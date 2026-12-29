@@ -1,0 +1,137 @@
+{
+  "id": 126,
+  "slug": "cuidados-bonsai-sageretia-theezans",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Sageretia (Ciruelo Dulce Chino) en Casa",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai sageretia: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai sageretia",
+  "secondaryKeywords": [
+    "cuidados bonsai sageretia",
+    "regadera cuello largo roseta latón",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Regadera Cuello Largo Roseta Latón"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Riego frecuente / Luz brillante",
+    "speciesFit": "Sageretia theezans (Ciruelo dulce)",
+    "seasonality": "Protección bajo 8 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Sageretia theezans (Ciruelo dulce chino) es un bonsái subtropical de hoja pequeña y brotes rojizos que exige mucha luz natural, protección frente a temperaturas inferiores a 6–8 °C y un sustrato siempre ligeramente húmedo sin llegar a secarse del todo. Si pierde hojas en invierno dentro de casa, casi siempre se debe a falta de luz junto a la ventana o aire seco de radiadores.",
+  "products": [
+    {
+      "name": "Regadera de Cuello Largo con Roseta Fina de Latón (2L–4L)",
+      "badge": "Riego Suave Diario",
+      "bestFor": "Mantener húmedo el cepellón fino de la Sageretia sin deslavar la akadama ni golpear sus brotes tiernos",
+      "materialSpec": "Cuerpo resistente + alcachofa microperforada de latón",
+      "dimensionSpec": "Capacidad 2 a 4 litros · Cuello estilizado",
+      "originSpec": "Diseño japonés tradicional",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–42 € / USD",
+      "keySpecs": [
+        "Lluvia ultrafina que empapa de forma uniforme",
+        "Cuello largo para entrar bajo la copa densa de la Sageretia",
+        "Roseta desmontable para limpieza de cal"
+      ],
+      "pros": [
+        "Evita que el agua rebose por el borde dejando el centro seco en macetas compactas.",
+        "Permite dosificar la humedad diaria con mucha precisión."
+      ],
+      "cons": [
+        "Conviene aclarar la roseta si se usa con abono líquido."
+      ],
+      "analysis": "La Sageretia tiene un sistema radicular muy denso y fino que consume agua con rapidez en primavera y verano. Una regadera de cuello largo con roseta fina de latón permite aplicar la técnica de doble pasada suavemente bajo su copa tupida sin doblar los brotes nuevos rojizos ni arrastrar la capa superficial del sustrato.",
+      "queryES": "regadera cuello largo bonsai roseta laton",
+      "queryUS": "long spout bonsai watering can brass rose"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caracteristicas-sageretia",
+      "heading": "Por qué gusta tanto la Sageretia y qué la diferencia de un Olmo o un Ficus.",
+      "paragraphs": [
+        "Originaria del sur de China y zonas húmedas de Asia, la Sageretia theezans destaca por tres rasgos muy atractivos en bonsái: sus hojas diminutas y brillantes de borde finamente aserrado, el precioso contraste cobrizo-rojizo de sus brotes jóvenes al salir, y una corteza escamosa que se desprende en placas dejando tonos canela y grises en ejemplares adultos.",
+        "A diferencia del Ficus Retusa —que tolera varios días de olvido en el riego— o del Olmo chino —que resiste heladas ligeras en exterior—, la Sageretia es mucho más sensible tanto a la sequía del cepellón como al frío invernal. Entender ese punto intermedio es la clave para disfrutarla sin sustos."
+      ]
+    },
+    {
+      "id": "luz-temperatura-riego",
+      "heading": "Luz, temperatura invernal y pauta de riego sin ahogar las raíces.",
+      "paragraphs": [
+        "Desde mediados de primavera hasta principios de otoño, si las noches no bajan de 10 °C, tu Sageretia crecerá con mucho más vigor en exterior, ubicada en un sitio luminoso con sol suave de mañana y sombra ligera en las horas más ardientes de julio y agosto. Cuando llegue el frío otoñal, trasládala al interior pegada a un ventanal muy soleado (orientación sur o este), lejos de radiadores y con una bombilla LED de cultivo si los días son grises.",
+        "En cuanto al riego, nunca dejes que la akadama se seque por completo: sus hojas delgadas se arrugan en cuestión de horas si falta agua. Riega en cuanto la superficie aclare ligeramente, dejando escurrir el exceso por el drenaje."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados de Sageretia theezans",
+        "headers": ["Estación", "Ubicación Ideal", "Riego y Humedad", "Poda y Abono"],
+        "rows": [
+          ["Primavera", "Exterior luminoso (cuando noches >10 °C)", "Riego diario en cuanto aclare superficie", "Trasplante cada 2 años + abono orgánico equilibrado"],
+          ["Verano", "Sol de mañana + semisombra tarde (>30 °C)", "1–2 riegos/día; bandeja húmeda con rejilla", "Pinzado frecuente dejando 2 pares de hojas"],
+          ["Otoño", "Meter dentro antes de bajar de 8 °C", "Espaciar riego al bajar temperatura", "Reducir nitrógeno; limpieza de brotes débiles"],
+          ["Invierno", "Ventana muy luminosa (12–18 °C) + LED si falta sol", "Mantener humedad suave constante; ojo aire seco", "Sin abono; solo mantenimiento ligero"]
+        ]
+      }
+    },
+    {
+      "id": "poda-alambrado-trasplante",
+      "heading": "Cómo podar, alambrar y trasplantar una Sageretia sin frenar su brotación.",
+      "paragraphs": [
+        "La Sageretia brota con enorme facilidad desde madera vieja y emite chupones largos si recibe buena luz. Para mantener una silueta compacta, deja alargar cada brote nuevo hasta 5 o 6 pares de hojas y recorta con tijeras finas Satsuki dejando 1 o 2 pares. Esa rutina multiplica la ramificación fina en pocas temporadas.",
+        "Si necesitas corregir alguna rama con alambre de aluminio anodizado, hazlo preferiblemente en primavera o verano y vigila cada 3 o 4 semanas porque engorda rápido y la corteza delgada se marca enseguida. En el trasplante (cada 2 años al inicio de la primavera), utiliza 70 % akadama de grano fino-medio y 30 % pómez o grava volcánica, sin podar más de un tercio de las raíces."
+      ],
+      "callout": {
+        "label": "Alerta de aire seco invernal",
+        "text": "Si ves las puntas de los brotes nuevos arrugadas o caen hojas verdes sanas en enero, comprueba la humedad de la habitación: por debajo del 40 % la Sageretia sufre mucho y agradece un humidificador de niebla fría."
+      }
+    },
+    {
+      "id": "plagas-y-errores-comunes",
+      "heading": "Plagas habituales en interior y errores que debes evitar.",
+      "paragraphs": [
+        "En ambientes interiores cálidos y con poca ventilación, la Sageretia es un imán para dos plagas concretas: el pulgón verde en los brotes tiernos de primavera y la araña roja cuando el aire de la calefacción está muy seco."
+      ],
+      "bullets": [
+        "Revisa el envés de las hojas cada semana si notas puntitos amarillos o tela muy fina: aplica jabón potásico o aceite de neem.",
+        "No dejes agua estancada en el plato bajo la maceta; sus raíces finas necesitan oxígeno entre riegos.",
+        "No la saques y metas de casa cada día: los cambios bruscos de temperatura provocan caída foliar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La Sageretia es realmente un bonsái de interior?",
+      "answer": "Es una especie subtropical que no tolera heladas, por lo que debe pasar el invierno dentro de casa en climas fríos. Sin embargo, agradece muchísimo estar en exterior luminoso durante los meses cálidos de primavera y verano."
+    },
+    {
+      "question": "¿Por qué los brotes nuevos de mi Sageretia salen rojos y luego se vuelven verdes?",
+      "answer": "Es completamente normal y uno de los mayores atractivos de la especie. Los pigmentos antociánicos protegen las hojas jóvenes del sol intenso y van virando a verde oscuro brillante a medida que maduran."
+    },
+    {
+      "question": "¿Qué hago si mi Sageretia se quedó seca un fin de semana y tiene las hojas crujientes?",
+      "answer": "Aplica un riego de rescate por inmersión durante 10 minutos hasta que dejen de salir burbujas, colócala a la sombra luminosa sin sol directo y comprueba rascando un milímetro de corteza en el tronco si sigue verde. Si el cambium está vivo, rebrotará en 2–3 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

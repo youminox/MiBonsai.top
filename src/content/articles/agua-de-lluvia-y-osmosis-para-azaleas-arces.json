@@ -1,0 +1,129 @@
+{
+  "id": 276,
+  "slug": "agua-de-lluvia-y-osmosis-para-azaleas-arces",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Agua de Lluvia y Ósmosis Inversa en Bonsáis Sensibles a la Cal",
+  "metaDescription": "Guía práctica en español sobre agua de lluvia osmosis bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "agua de lluvia osmosis bonsai",
+  "secondaryKeywords": [
+    "agua de lluvia osmosis bonsai",
+    "medidor ph digital agua",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Medidor pH Digital Agua"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calidad del Agua",
+    "material": "pH 5.5–6.5 / Baja dureza",
+    "speciesFit": "Azaleas Satsuki, Arces, Gardenias, Camelias",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua de lluvia y el agua de ósmosis inversa son la solución definitiva para regar azaleas Satsuki, arces japoneses y camelias cuando el agua del grifo supera un pH de 7.2 o tiene alta dureza cálcica. Mientras el agua de lluvia es gratuita y ligeramente ácida de forma natural, el agua de ósmosis carece por completo de sales y conviene mezclarla con un 10% a 20% de agua del grifo o añadir quelatos de hierro y abono regular para evitar carencias minerales.",
+  "products": [
+    {
+      "name": "Medidor Digital de pH y TDS/EC para Agua de Riego",
+      "badge": "Control de Precisión",
+      "bestFor": "Medir la acidez real y la dureza de sales disueltas en el agua del grifo, lluvia u ósmosis",
+      "materialSpec": "Sonda de electrodo de vidrio con compensación automática de temperatura",
+      "dimensionSpec": "Formato bolsillo 155 mm · Pantalla LCD",
+      "originSpec": "Calibración estándar con sobres pH 4.01 / 6.86",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–26 € / USD",
+      "keySpecs": ["Lectura pH 0.0–14.0", "Medición TDS en ppm", "Incluye polvos de calibración"],
+      "pros": [
+        "Te confirma en 5 segundos si tu agua del grifo está bloqueando el hierro en azaleas y arces.",
+        "Permite ajustar la proporción exacta de mezcla entre agua de ósmosis y agua de red."
+      ],
+      "cons": [
+        "Requiere recalibración cada pocos meses y guardar el capuchón limpio para no resecar el sensor."
+      ],
+      "analysis": "Muchos aficionados añaden vinagre o ácido cítrico al ojo para bajar la cal del agua y terminan quemando las raicillas finas por exceso de acidez. Un medidor digital económico de pH y TDS elimina las adivinanzas: te muestra exactamente cuántas partes por millón de carbonatos lleva tu agua y te permite dejar el agua de mezcla en el rango seguro de pH 5.8 a 6.4 antes de llenar la regadera.",
+      "queryES": "medidor ph digital agua tds riego",
+      "queryUS": "digital ph tds meter water testing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-cal-mata-acidofilas",
+      "heading": "Qué provoca el agua calcárea en azaleas, arces japoneses y gardenias",
+      "paragraphs": [
+        "En buena parte de la costa mediterránea española, Madrid centro-sur o zonas calizas de México y Argentina, el agua corriente sale con un pH entre 7.6 y 8.4 cargado de bicarbonato cálcico. Cuando riegas diariamente una Azalea Satsuki en Kanuma con esa agua, los carbonatos neutralizan poco a poco la acidez del sustrato.",
+        "Por encima de pH 6.8, aunque el sustrato esté lleno de nutrientes, las raíces de las especies acidófilas pierden la capacidad química de absorber hierro y manganeso. El resultado es la clásica clorosis férrica: hojas nuevas amarillas con los nervios todavía verdes, puntas secas en verano y parada progresiva del crecimiento hasta la muerte de ramas enteras."
+      ],
+      "table": {
+        "caption": "Comparativa de tipos de agua para bonsáis sensibles a la cal",
+        "headers": ["Tipo de Agua", "pH Habitual", "Dureza (TDS / ppm)", "Ventaja Principal", "Precaución de Uso"],
+        "rows": [
+          ["Agua de lluvia limpia", "5.6 – 6.4", "10 – 40 ppm", "Gratuita, oxigenada y naturalmente blanda", "Desechar primeros 10 min de lluvia que lavan el tejado"],
+          ["Ósmosis inversa pura", "6.2 – 6.8", "5 – 25 ppm", "Cero cal y cero cloro todo el año", "Mezclar 15% agua grifo o abonar con regularidad"],
+          ["Agua destilada / aire acond.", "6.5 – 7.0", "0 – 15 ppm", "Útil en emergencias para 1 o 2 Shohin", "Cara a volumen; sin minerales ni tampón pH"],
+          ["Grifo reposada 24h", "7.4 – 8.3 (zona dura)", "250 – 500 ppm", "Elimina cloro libre volátil", "No elimina la cal ni baja el pH"]
+        ]
+      }
+    },
+    {
+      "id": "como-recoger-conservar-lluvia",
+      "heading": "Cómo recoger y almacenar agua de lluvia sin algas ni mosquitos",
+      "paragraphs": [
+        "Si dispones de terraza o jardín, instalar un depósito con filtro conectado a un bajante de canalón es la inversión más rentable para tu colección. La primera regla es instalar un desviador o dejar correr los primeros minutos de aguacero para que no entre polvo de obra, hollín o excrementos de aves en el bidón.",
+        "Guarda el agua siempre en recipientes opacos con tapa ajustada y malla mosquitera en la entrada. La luz solar directa sobre bidones translúcidos dispara la proliferación de algas verdes que luego taponan la roseta fina de tu regadera."
+      ]
+    },
+    {
+      "id": "uso-correcto-agua-osmosis",
+      "heading": "El peligro de usar agua de ósmosis pura al 100% sin minerales",
+      "paragraphs": [
+        "El agua de ósmosis inversa doméstica elimina entre el 95% y el 99% de los sólidos disueltos, lo que es fantástico para erradicar el calcio y el sodio. Sin embargo, regar meses enteros exclusivamente con agua ultrapura sin ningún aporte mineral puede provocar carencias de calcio y magnesio en el árbol, además de volver inestable el pH del sustrato.",
+        "La técnica profesional consiste en mezclar entre un 80% y un 90% de agua de ósmosis con un 10% o 20% de agua del grifo reposada (buscando un TDS final de 60 a 100 ppm), o bien utilizar ósmosis pura combinada con un programa constante de abono orgánico completo y quelatos de hierro en primavera."
+      ],
+      "callout": {
+        "label": "Alternativa rápida sin equipo de ósmosis",
+        "text": "Si solo tienes una o dos azaleas y no puedes recoger lluvia ni instalar ósmosis, evita el vinagre casero a ojo y usa agua mineral embotellada de mineralización muy débil (residuo seco inferior a 50 mg/L) o jarras filtrantes descalcificadoras de intercambio iónico."
+      }
+    },
+    {
+      "id": "que-especies-la-necesitan-mas",
+      "heading": "Qué especies agradecen el agua blanda y cuáles prefieren algo de cal",
+      "paragraphs": [
+        "No toda la colección necesita el mismo trato. Las Azaleas Satsuki, Camelias, Gardenias, Enkianthus y Arces japoneses de hojas finas (como Deshojo o Kiyohime) agradecen de forma espectacular el riego con lluvia u ósmosis, manteniendo hojas limpias sin bordes quemados hasta el otoño.",
+        "Por el contrario, especies calcícolas mediterráneas como Olivos, Acebuches, Higueras, Romeros, Granados y Sabinas toleran e incluso aprovechan sin problemas un agua de dureza media, por lo que puedes reservar tu agua blanda exclusivamente para las acidófilas y los ejemplares en sustrato Kanuma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el agua que suelta el aparato de aire acondicionado para regar bonsáis?",
+      "answer": "Sí, es agua condensada prácticamente libre de cal y cloro. Solo asegúrate de recogerla en un recipiente limpio, no dejarla estancada al sol durante semanas y mezclarla con un poco de agua normal o abono regular para aportar trazas minerales."
+    },
+    {
+      "question": "¿El agua de lluvia sirve también para pulverizar las hojas sin dejar manchas blancas?",
+      "answer": "Es la mejor opción para pulverizar. Al no contener carbonatos de calcio ni magnesio, se evapora sin dejar esos cercos blancos calcáreos que ensucian las hojas brillantes de Ficus, Camelias y Azaleas."
+    },
+    {
+      "question": "¿Puedo usar agua de descalcificador doméstico de sal para mis bonsáis?",
+      "answer": "No, nunca. Los descalcificadores de sal intercambian el calcio por sodio, y el sodio acumulado quema las raíces de los bonsáis mucho más rápido que la propia cal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

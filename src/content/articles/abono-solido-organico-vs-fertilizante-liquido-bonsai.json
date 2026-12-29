@@ -1,0 +1,164 @@
+{
+  "id": 289,
+  "slug": "abono-solido-organico-vs-fertilizante-liquido-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Abono Sólido Orgánico vs Fertilizante Líquido en Bonsái",
+  "metaDescription": "Comparativa directa Biogold / Hanagokoro vs Bonsai Focus / Compo Líquido: analizamos durabilidad, resultados reales en bonsái y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "abono solido vs liquido bonsai",
+  "secondaryKeywords": [
+    "biogold / hanagokoro",
+    "bonsai focus / compo líquido",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold / Hanagokoro",
+    "Bonsai Focus / Compo Líquido"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Fertilización",
+    "material": "Pellets orgánicos vs Solución NPK",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primavera a otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El abono sólido orgánico en pellets (como Biogold o Hanagokoro) es la base más segura y equilibrada para bonsáis en akadama porque libera nutrientes lentamente en cada riego durante 4–6 semanas sin quemar raíces ni alargar entrenudos. El fertilizante líquido (como Bonsai Focus o Compo Bonsái) actúa en horas y permite cortar el nitrógeno al instante tras un pinzado, pero exige constancia semanal y precaución para no salinizar la maceta.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre abono sólido orgánico y fertilizante líquido en bonsái.",
+    "headers": ["Criterio", "Abono Sólido Orgánico (Biogold / Hanagokoro)", "Fertilizante Líquido (Bonsai Focus / Compo)", "Ventaja Según Uso"],
+    "rows": [
+      ["Velocidad de acción", "Lenta y progresiva (4 a 6 semanas)", "Inmediata (absorción en 24–48 horas)", "Líquido para respuesta rápida"],
+      ["Riesgo de quemar raíces", "Prácticamente nulo en dosis normal", "Medio-alto si se aplica en sustrato seco", "Sólido mucho más seguro"],
+      ["Impacto en entrenudos", "Mantiene entrenudos cortos y madera densa", "Puede alargar brotes si lleva exceso de N", "Sólido en árboles refinados"],
+      ["Comodidad de aplicación", "Poner cestas 1 vez al mes y olvidarse", "Medir y mezclar en regadera cada 7–15 días", "Sólido para colecciones grandes"],
+      ["Limpieza en interior", "Olor orgánico ligero + posible moho blanco", "Cero olor y totalmente limpio en maceta", "Líquido en salón / interior"],
+      ["Efecto sobre akadama", "Nutre microfauna y mantiene grano sano", "Acumula sales si no riegas hasta drenar", "Sólido cuida más el sustrato"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Biogold Original / Hanagokoro Abono Sólido Orgánico Japonés",
+      "badge": "Estándar de Exterior",
+      "bestFor": "Nutrición continua sin estrés para coníferas, arces, olmos y árboles en refinamiento",
+      "materialSpec": "Pellets de materia orgánica fermentada (NPK suave ~5-6-3 o 4-5-1)",
+      "dimensionSpec": "Bolsas 900 g a 5 kg",
+      "originSpec": "Fabricación en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–32 € / USD",
+      "keySpecs": ["Liberación gradual 4–6 semanas", "Aporta micronutrientes naturales", "Compatible con cestas porta-abono"],
+      "pros": [
+        "Imposible sobredosificar gravemente si respetas el número de pastillas por tamaño de maceta.",
+        "Cada riego disuelve una fracción mínima de alimento, evitando picos de crecimiento desordenado.",
+        "Estimula la actividad microbiana beneficiosa dentro de la akadama."
+      ],
+      "cons": [
+        "En interiores cerrados puede desprender un ligero olor húmedo los primeros días.",
+        "Atrae pájaros en exterior si no se protege dentro de cestas con tapa."
+      ],
+      "analysis": "Biogold y Hanagokoro representan la forma tradicional japonesa de alimentar bonsáis. Al depender de la humedad y la temperatura del sustrato para descomponerse, liberan exactamente más alimento en los días templados en que el árbol está activo y frenan en días fríos, sincronizándose de forma natural con la fisiología del árbol.",
+      "queryES": "biogold original abono organico bonsai",
+      "queryUS": "biogold hanagokoro bonsai fertilizer"
+    },
+    {
+      "name": "Growth Technology Bonsai Focus / Compo Fertilizante Líquido",
+      "badge": "Mejor Control Preciso",
+      "bestFor": "Bonsáis de interior (Ficus, Carmona), prebonsáis en engorde y refuerzos puntuales",
+      "materialSpec": "Solución líquida mineral/orgánico-mineral con quelatos y algas (Bonsai Focus)",
+      "dimensionSpec": "Botellas 300 ml – 1 L",
+      "originSpec": "Reino Unido (Focus) / Alemania (Compo)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "11–18 € / USD",
+      "keySpecs": ["Dosis exacta por tapón", "Cero olor ni residuos en maceta", "Incluye oligoelementos quelatados"],
+      "pros": [
+        "Limpio e inodoro: perfecto para Ficus, Sageretias o Carmonas cultivados dentro de casa.",
+        "Permite cortar el aporte de nitrógeno el mismo día que haces una poda o defoliado.",
+        "Bonsai Focus incorpora extractos de algas marinas que mejoran el vigor radicular."
+      ],
+      "cons": [
+        "Obliga a acordarse de mezclarlo en la regadera cada semana o quince días.",
+        "Si se aplica con el sustrato seco o a dosis excesiva puede quemar las puntas de las hojas."
+      ],
+      "analysis": "Frente a la lentitud del abono sólido, los fertilizantes líquidos de calidad como Bonsai Focus permiten dirigir el metabolismo del árbol semana a semana. Cuando necesitas que un prebonsái engorde rápido o cuando mantienes un árbol en el salón donde no quieres pellets fermentando sobre la maceta, la vía líquida es limpia, inmediata y económica.",
+      "queryES": "bonsai focus fertilizante liquido bonsai",
+      "queryUS": "growth technology bonsai focus liquid fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actuan-en-akadama-vs-turba",
+      "heading": "Por qué se comportan distinto en akadama frente a tierra orgánica",
+      "paragraphs": [
+        "El sustrato mineral clásico de bonsái (akadama, pómice, kiryuzuna) es prácticamente estéril: no contiene materia orgánica en descomposición ni vida microbiana inicial. Cuando echas un fertilizante líquido mineral puro en akadama, gran parte de la solución pasa rápido y escapa por los agujeros de drenaje en el siguiente riego, obligando a reponerlo cada 7–10 días.",
+        "El abono sólido orgánico como Biogold o Hanagokoro va soltando partículas orgánicas finas que se alojan entre los poros de la akadama, alimentan bacterias beneficiosas y mantienen una reserva constante de nutrientes adherida a la arcilla volcánica."
+      ]
+    },
+    {
+      "id": "estrategia-combinada-profesional",
+      "heading": "La estrategia mixta: cómo combinan ambos los coleccionistas experimentados",
+      "paragraphs": [
+        "No tienes por qué elegir exclusivamente uno para toda la vida. La técnica más eficaz en colecciones activas combina ambos mundos según el objetivo de cada árbol:"
+      ],
+      "bullets": [
+        "Árboles formados y refinados (arces, pinos, sabinas): 80% abono sólido orgánico en cestas como base estable, con algún refuerzo líquido suave en otoño bajo en nitrógeno.",
+        "Prebonsáis en engorde o macetas de entrenamiento: abono sólido abundante en corona + riego semanal con fertilizante líquido para acelerar el grosor del tronco.",
+        "Bonsáis de interior en casa: fertilizante líquido limpio (Bonsai Focus) cada 15 días en primavera-verano sobre sustrato previamente humedecido."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-abonar",
+      "heading": "Cuatro errores al abonar que queman hojas y estropean brotes",
+      "paragraphs": [
+        "El primer error es abonar árboles enfermos o recién trasplantados: si no hay raíces blancas activas, el abono se acumula en forma de sales tóxicas y agrava la pudrición. El segundo es aplicar fertilizante líquido sobre la tierra seca; riega siempre antes con agua limpia.",
+        "El tercer error es dejar pastillas sólidas en la maceta durante olas de calor por encima de 35 °C en pleno agosto, cuando muchos árboles detienen su crecimiento y el exceso de sales fermentadas puede estresar las raicillas. Finalmente, evita el exceso de nitrógeno líquido en primavera temprana en caducos ya formados si no quieres hojas enormes."
+      ]
+    },
+    {
+      "id": "diferencias-por-grupo-botanico",
+      "heading": "Qué prefiere cada especie: coníferas, caducos de hoja fina y tropicales",
+      "paragraphs": [
+        "Las coníferas como pinos y enebros responden extraordinariamente bien al abono sólido orgánico en cestas porque sus micorrizas aprovechan la liberación gradual de carbono y nitrógeno orgánico sin sufrir picos osmóticos. En pinos negros y silvestres, el exceso de fertilizante líquido químico suele producir acículas desproporcionadamente largas y debilitar la simbiosis fúngica.",
+        "Por el contrario, los caducos en formación (olmos, arces, carpes) y los bonsáis tropicales de interior (Ficus, Sageretia) agradecen mucho el impulso rápido del fertilizante líquido equilibrado entre primavera y verano, siempre combinado con riegos abundantes de agua limpia que arrastren cualquier sal sobrante fuera de la maceta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué abono comprar en Amazon según tu situación",
+    "paragraphs": [
+      "Si cultivas principalmente en exterior (terraza, balcón o jardín) y quieres resultados seguros sin complicarte cada semana con dosificadores, compra Biogold Original o Hanagokoro junto con un pack de cestas porta-abono con tapa. Te durará toda la temporada con un mantenimiento mínimo.",
+      "Si tienes bonsáis dentro de casa, buscas cero olores o quieres un complemento rápido para activar árboles jóvenes, elige Bonsai Focus (o Compo Bonsái si buscas máxima facilidad de compra) y aplícalo siempre a dosis moderada tras regar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué le sale moho blanco al abono sólido Biogold o Hanagokoro?",
+      "answer": "Es totalmente normal y beneficioso: se trata de hongos saprófitos inofensivos descomponiendo la materia orgánica del pellet para transformarla en nutrientes asimilables. No daña al árbol."
+    },
+    {
+      "question": "¿Puedo usar fertilizante líquido universal de plantas verdes en mi bonsái?",
+      "answer": "Solo si lo diluyes a la mitad o un tercio de la dosis recomendada y el producto incluye micronutrientes. Aun así, los abonos formulados para bonsái tienen proporciones de nitrógeno más contenidas para no disparar hojas gigantes."
+    },
+    {
+      "question": "¿Cuándo hay que dejar de abonar en otoño?",
+      "answer": "Deja de aplicar abonos ricos en nitrógeno a finales de verano. Puedes usar abonos de otoño bajos en nitrógeno (o fósforo/potasio líquido) hasta que las hojas caducas empiecen a cambiar de color, y suspende todo abonado en invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "por-que-se-caen-las-hojas-de-mi-bonsai",
+    "como-revivir-un-bonsai-seco-prueba-cambium",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

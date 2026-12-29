@@ -1,0 +1,134 @@
+{
+  "id": 311,
+  "slug": "como-hacer-esquejes-bonsai-ficus-olmo-olivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cómo Reproducir Bonsáis por Esqueje Leñoso y Semileñoso",
+  "metaDescription": "Guía paso a paso para hacer esquejes de bonsái en Ficus, Olmo chino, Olivo y Arce: época ideal, uso de hormona enraizante, sustrato de pómice y humedad controlada.",
+  "primaryKeyword": "como hacer esquejes de bonsai",
+  "secondaryKeywords": [
+    "como hacer esquejes de bonsai",
+    "hormona enraizante y pómice",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Hormona Enraizante y Pómice"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Propagación",
+    "material": "Hormona IBA + Pómice 2–4 mm",
+    "speciesFit": "Ficus, Olmo chino, Olivo y Arce",
+    "seasonality": "Primavera y Final de Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aprovechar las podas de formación para hacer esquejes es la vía más rápida para multiplicar bonsáis idénticos a la planta madre. Elige ramas sanas de 10 a 15 cm (semileñosas en verano o leñosas al final del invierno), retira las hojas inferiores dejando solo dos o tres arriba, impregna la base cortada en bisel con hormona enraizante y plántalos en pómice fino húmedo bajo luz indirecta y alta humedad ambiental.",
+  "products": [
+    {
+      "name": "Hormona Enraizante en Polvo/Gel (IBA) + Sustrato Pómice Volcánico 2–4 mm",
+      "badge": "Combo de Enraizamiento",
+      "bestFor": "Estimular raíces rápidas en esquejes de Ficus, Olmo chino, Olivo y Granado sin pudrición",
+      "materialSpec": "Ácido indolbutírico (IBA) + piedra pómez mineral estéril",
+      "dimensionSpec": "Bote 50–100 g + Pómice 5 L",
+      "originSpec": "Uso hortícola profesional",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "16–28 € / USD",
+      "keySpecs": ["Acelera formación de callo radicular", "Drenaje máximo libre de hongos", "Oxigenación constante de la base"],
+      "pros": [
+        "El pómice puro mantiene humedad superficial alrededor del tallo sin encharcar ni pudrir la base cortada.",
+        "La hormona enraizante multiplica el porcentaje de éxito en especies más lentas como el Olivo o el Arce."
+      ],
+      "cons": [
+        "Conviene sacudir el exceso de hormona en polvo antes de plantar para que no forme costra impermeable."
+      ],
+      "analysis": "Enraizar esquejes en tierra negra o turba suele terminar en tallos negros podridos por falta de oxígeno. Combinar pómice volcánico tamizado de 2 a 4 mm con un toque de hormona enraizante en la herida limpia crea el microentorno húmedo pero hiperoxigenado donde las células del cambium se diferencian en raíces blancas.",
+      "queryES": "hormona enraizante esquejes piedra pomice bonsai",
+      "queryUS": "rooting hormone powder pumice bonsai cuttings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-esqueje-y-epoca",
+      "heading": "Esqueje tierno, semileñoso o leñoso: cuándo cortar según cada especie.",
+      "paragraphs": [
+        "No todas las especies enraízan con el mismo tipo de madera ni en el mismo mes. Los esquejes semileñosos (ramas de la temporada actual cuya base empieza a endurecer y cambiar de verde a marrón claro) ofrecen la mejor tasa de éxito en verano y principio de otoño porque combinan buenas reservas con tejidos activos.",
+        "Los esquejes leñosos (ramas maduras sin hojas cortadas a finales de invierno justo antes de hincharse las yemas) funcionan especialmente bien en caducos vigorosos como Olmo chino, Sauce, Membrillero o Granado, mientras que el Ficus enraíza en casi cualquier época cálida por encima de 20 °C."
+      ],
+      "table": {
+        "caption": "Guía rápida de esquejado para las especies más habituales en bonsái",
+        "headers": ["Especie", "Tipo de Esqueje", "Mejor Época", "Tiempo de Enraizado"],
+        "rows": [
+          ["Ficus Retusa / Microcarpa", "Semileñoso o leñoso", "Primavera y Verano (>20 °C)", "2 a 4 semanas"],
+          ["Olmo chino (Ulmus parvifolia)", "Semileñoso o leñoso", "Final invierno o Junio", "3 a 5 semanas"],
+          ["Olivo / Acebuche", "Leñoso grueso o semileñoso", "Final invierno / Primavera", "6 a 12 semanas"],
+          ["Arce japonés (Acer palmatum)", "Semileñoso", "Final de primavera / Junio", "4 a 8 semanas"]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-corte-hormona",
+      "heading": "Cómo preparar el esqueje paso a paso para evitar deshidratación.",
+      "paragraphs": [
+        "Corta una rama sana sin flores de entre 10 y 15 cm usando una tijera bien afilada o navaja limpia justo por debajo de un nudo (donde se concentran las hormonas naturales de crecimiento). Realiza un corte en bisel limpio de 45° para aumentar la superficie de absorción y elimina todas las hojas del tercio inferior.",
+        "Si las hojas superiores son grandes, recórtalas por la mitad horizontalmente para reducir la pérdida de agua por transpiración mientras el esqueje aún no tiene raíces. En Ficus, deja escurrir o enjuaga ligeramente la savia blanca lechosa durante cinco minutos antes de aplicar la hormona enraizante, sacudiendo el sobrante."
+      ],
+      "callout": {
+        "label": "Truco del agujero previo",
+        "text": "No claves el tallo impregnado de hormona directamente haciendo fuerza contra el pómice o arrastrarás todo el polvo hacia arriba. Haz primero un hoyo con un palillo de bambú, introduce el esqueje 3–4 cm y presiona suavemente el grano alrededor."
+      }
+    },
+    {
+      "id": "entorno-humedad-y-trasplante",
+      "heading": "Control de humedad ambiental y cuándo pasarlo a maceta individual.",
+      "paragraphs": [
+        "Sin raíces, un esqueje solo sobrevive si el aire alrededor de sus hojas tiene humedad alta y sombra luminosa. Cubre la bandeja con una cúpula transparente perforada o una bolsa alta sujeta con alambres para evitar que toque las hojas, ventilando diez minutos al día para prevenir moho gris."
+      ],
+      "bullets": [
+        "Nunca coloques la bandeja cubierta al sol directo: el efecto invernadero cocerá los esquejes en minutos.",
+        "No tires del tallo cada semana para comprobar si ya tiene raíces; romperás las puntas recién nacidas.",
+        "Sabrás que ha enraizado cuando veas brotes nuevos vigorosos y raíces asomando por los agujeros inferiores.",
+        "Espera a la siguiente primavera para separar los esquejes que hayan compartido bandeja."
+      ]
+    },
+    {
+      "id": "primeros-cuidados-esqueje-enraizado",
+      "heading": "Cómo aclimatar y formar el esqueje durante su primer año de vida.",
+      "paragraphs": [
+        "Una vez que el esqueje muestra brotación activa firme, no destapes la cúpula de golpe: abre las rejillas o retira la cubierta progresivamente durante una semana para que las hojas nuevas engrosen su cutícula y soporten el aire seco exterior.",
+        "No abones nada durante las primeras cuatro semanas de enraizado. Cuando el brote nuevo haya alargado tres o cuatro hojas estables, inicia un abonado líquido suave cada quince días y deja crecer el tallo libremente durante la primera temporada para engordar la base antes de aplicar el primer alambre de movimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden enraizar esquejes de bonsái directamente en un vaso de agua?",
+      "answer": "En Ficus y Sauce funciona rápido, pero las llamadas 'raíces de agua' son frágiles y sufren mucho al pasarlas después al sustrato mineral. Enraizar directamente en pómice húmedo produce raíces adaptadas desde el primer día."
+    },
+    {
+      "question": "¿Qué grosor máximo puede tener un esqueje de Olivo o Ficus?",
+      "answer": "En Ficus y Olivo es posible enraizar estacas gruesas de 2 a 4 cm de diámetro (incluso ramas de poda estructural), aunque tardan más semanas y requieren calor constante y muy buen drenaje."
+    },
+    {
+      "question": "¿Sirven las lentejas o el aloe vera casero como hormona enraizante?",
+      "answer": "Aportan un estímulo suave en especies fáciles como Ficus o Sauce, pero en leñosas exigentes como Olivo o Arce japonés la hormona IBA comercial ofrece resultados mucho más fiables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

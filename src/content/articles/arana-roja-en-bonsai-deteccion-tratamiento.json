@@ -1,0 +1,137 @@
+{
+  "id": 63,
+  "slug": "arana-roja-en-bonsai-deteccion-tratamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Araña Roja en Bonsáis: Prueba del Papel Blanco y Tratamiento Efectivo",
+  "metaDescription": "Guía práctica en español sobre arana roja en bonsai como eliminar: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "arana roja en bonsai como eliminar",
+  "secondaryKeywords": [
+    "arana roja en bonsai como eliminar",
+    "aceite de neem ecológico",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Aceite de Neem Ecológico"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Control de Plagas",
+    "material": "Aceite de neem / Jabón potásico / Acaricida",
+    "speciesFit": "Enebros, olmos, ficus y arces",
+    "seasonality": "Verano seco e interiores calefactados"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La araña roja (Tetranychus urticae) es un ácaro diminuto que prospera con calor y aire seco, debilitando rápidamente enebros, olmos y ficus al succionar savia del envés de las hojas. Para confirmarla realiza la prueba del papel blanco sacudiendo una rama sobre un folio: si caen puntitos rojos que se mueven al aplastarlos, trata de inmediato pulverizando el envés con jabón potásico más aceite de neem o acaricida específico cada 5–7 días.",
+  "products": [
+    {
+      "name": "Aceite de Neem Ecológico Prensado en Frío Concentrado para Bonsái y Plantas",
+      "badge": "Preventivo y Control Natural",
+      "bestFor": "Frenar plagas chupadoras como araña roja, pulgón y mosca blanca en balcones e interiores",
+      "materialSpec": "Aceite vegetal de Azadirachta indica puro emulsionable",
+      "dimensionSpec": "Envase de 250 ml a 500 ml",
+      "originSpec": "Uso autorizado en agricultura ecológica",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–20 € / USD",
+      "keySpecs": [
+        "Actúa por contacto e ingestión bloqueando la muda del ácaro",
+        "Seguro para aplicar en terrazas y viviendas",
+        "Compatible en mezcla con jabón potásico"
+      ],
+      "pros": [
+        "Rompe el ciclo reproductivo de ninfas y adultos cuando se aplica con constancia.",
+        "No deja residuos tóxicos persistentes ni mancha de forma permanente la corteza."
+      ],
+      "cons": [
+        "En infestaciones muy avanzadas y severas puede requerir alternar con un acaricida específico."
+      ],
+      "analysis": "El aceite de neem prensado en frío es una de las herramientas preventivas más eficaces del cultivador doméstico. Combinado con unas gotas de jabón potásico para que emulsione bien en el agua y moje el envés de las hojas, asfixia los estadios juveniles de la araña roja e interrumpe su alimentación sin dañar la microfauna beneficiosa del sustrato.",
+      "queryES": "aceite de neem ecologico plantas",
+      "queryUS": "cold pressed neem oil bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-y-prueba-papel-blanco",
+      "heading": "Cómo detectar la araña roja antes de que seque media copa: prueba del papel blanco.",
+      "paragraphs": [
+        "A simple vista la araña roja mide menos de medio milímetro, por lo que casi nadie ve el ácaro hasta que el follaje ya está gravemente dañado. En frondosas como el Olmo chino o el Arce, las hojas adquieren un aspecto punteado amarillo o bronceado apagado como si tuvieran polvo fino. En coníferas como los Enebros (Juniperus), el síntoma más traicionero es que las escamas pierden su verde vivo, se vuelven grisáceas y luego amarillean de golpe.",
+        "Para salir de dudas en diez segundos, coloca una hoja de papel blanco limpio debajo de una rama sospechosa y dale dos o tres golpecitos secos con el dedo. Observa el papel a buena luz durante quince segundos: si ves motas diminutas de color rojizo o ámbar que empiezan a caminar, y al pasar el dedo dejan una micro-raya rojiza, tienes araña roja confirmada."
+      ]
+    },
+    {
+      "id": "ciclo-biologico-por-que-vuelve",
+      "heading": "Por qué una sola fumigación nunca elimina la plaga.",
+      "paragraphs": [
+        "El motivo por el que la araña roja reaparece a la semana siguiente de pulverizar es su velocidad reproductiva. A 30 °C con baja humedad ambiental, un huevo eclosiona en apenas 3 a 5 días y los adultos ponen decenas de huevos nuevos bajo finas telarañas hidrofóbicas que repelen el agua.",
+        "Cualquier tratamiento de contacto (jabón potásico, aceite de neem o acaricida adulticida) mata a los ejemplares móviles, pero rara vez destruye todos los huevos protegidos. Por eso es obligatorio repetir la aplicación tres veces seguidas en intervalos de 5 a 7 días para cortar cada nueva generación recién nacida antes de que vuelva a poner huevos."
+      ],
+      "table": {
+        "caption": "Plan de choque de 3 semanas contra araña roja según gravedad",
+        "headers": ["Nivel de Plaga", "Síntomas Visibles", "Tratamiento Recomendado", "Frecuencia"],
+        "rows": [
+          ["Preventivo / Inicial", "Punteado leve en 2–3 hojas, sin telarañas", "Ducha foliar con agua + jabón potásico y aceite de neem", "Cada 7 días (3 pases)"],
+          ["Moderado", "Hojas bronceadas, enebro apagado, varios ácaros en papel", "Jabón potásico (limpia telaraña) + neem o acaricida autorizado", "Cada 5 días (3–4 pases)"],
+          ["Severo", "Telarañas finas en puntas y caída masiva de hojas", "Acaricida específico (ovicida + adulticida) al atardecer", "Días 1, 6 y 14 + aislamiento del árbol"]
+        ]
+      }
+    },
+    {
+      "id": "como-pulverizar-correctamente",
+      "heading": "Dónde y a qué hora pulverizar para no quemar las hojas.",
+      "paragraphs": [
+        "La araña roja vive y se reproduce casi exclusivamente en el envés (cara inferior) de las hojas o en el interior denso de las almohadillas de los enebros. Si pulverizas solo desde arriba, el producto no toca ni al 20 % de la colonia.",
+        "Inclina la maceta o dirige la boquilla del pulverizador de abajo hacia arriba empapando bien el reverso de todas las hojas y las axilas de las ramas. Realiza siempre el tratamiento al caer la tarde, nunca a pleno sol ni con temperaturas superiores a 30 °C, ya que los aceites vegetales y jabones pueden provocar quemaduras solares en la epidermis foliar."
+      ],
+      "callout": {
+        "label": "El agua es tu mejor aliado",
+        "text": "La araña roja detesta la humedad. En tardes calurosas de verano, lavar con fuerza el follaje de enebros y olmos con agua limpia cada dos o tres días rompe sus telarañas y frena en seco la expansión de la plaga."
+      }
+    },
+    {
+      "id": "prevencion-ambiente-y-errores",
+      "heading": "Cómo prevenir rebrotes en verano y en pisos con calefacción.",
+      "paragraphs": [
+        "Si un árbol ha sufrido araña roja una vez, volverá a tenerla si las condiciones ambientales siguen siendo cálidas y secas."
+      ],
+      "bullets": [
+        "Aísla inmediatamente el bonsái afectado del resto de tu colección para evitar que los ácaros caminen de maceta en maceta o viajen con el viento.",
+        "Evita colocar bonsáis de interior cerca de radiadores o salidas directas de aire acondicionado que resecan el aire por debajo del 35 % de humedad.",
+        "No abuses de abonos ricos en nitrógeno durante olas de calor: los brotes excesivamente tiernos atraen mucho más a los ácaros chupadores.",
+        "Realiza pulverizaciones preventivas mensuales con jabón potásico o neem desde finales de primavera en especies propensas como Olmo chino y Enebro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los insecticidas normales para pulgón matan la araña roja?",
+      "answer": "No. La araña roja no es un insecto sino un ácaro arácnido. Muchos insecticidas químicos convencionales (como los piretroides) no solo no la matan, sino que eliminan a sus depredadores naturales y provocan una explosión mayor de la plaga."
+    },
+    {
+      "question": "¿Puedo usar alcohol diluido en las hojas?",
+      "answer": "No es recomendable pulverizar alcohol sobre toda la copa de un bonsái porque deshidrata y quema los brotes tiernos; el jabón potásico emulsionado con aceite de neem es mucho más seguro y eficaz."
+    },
+    {
+      "question": "¿Si mi enebro ya tiene ramas marrones por araña roja, volverán a ponerse verdes?",
+      "answer": "Las escamas completamente marrones y secas ya están muertas y conviene podarlas tras controlar la plaga. Si el resto del árbol conserva verde sano y eliminas los ácaros, emitirá nueva brotación desde las zonas verdes activas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

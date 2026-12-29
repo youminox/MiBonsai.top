@@ -1,0 +1,135 @@
+{
+  "id": 37,
+  "slug": "como-podar-un-bonsai-por-primera-vez-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Podar un Bonsái por Primera Vez sin Debilitarlo",
+  "metaDescription": "Guía práctica para podar un bonsái por primera vez sin debilitarlo: cuándo cortar, regla de las dos hojas, ángulo de corte y tijeras recomendadas.",
+  "primaryKeyword": "como podar un bonsai",
+  "secondaryKeywords": [
+    "como podar un bonsai",
+    "wazakura tijeras satsuki s58c 180 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Tijeras Satsuki S58C 180 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda y Formación",
+    "material": "Tijeras Satsuki S58C",
+    "speciesFit": "Caducos y Tropicales",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para podar un bonsái por primera vez sin debilitarlo, asegúrate de que el árbol esté sano y en crecimiento activo, nunca podes más del 30 % del follaje en una sola sesión y aplica la regla básica de dejar crecer cada brote nuevo hasta 6 u 8 hojas antes de recortarlo a 2 o 3 hojas orientadas hacia el exterior. Usa tijeras afiladas de punta fina para lograr cortes limpios que cicatricen rápido.",
+  "products": [
+    {
+      "name": "Wazakura Tijeras Satsuki S58C 180 mm (Forja Japonesa)",
+      "badge": "Herramienta Recomendada",
+      "bestFor": "Realizar los primeros cortes de mantenimiento y aclareo de brotes tiernos sin magullar la rama",
+      "materialSpec": "Acero al carbono japonés S58C",
+      "dimensionSpec": "180 mm · 110 g",
+      "originSpec": "Sanjo, Prefectura de Niigata, Japón",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "32–44 € / USD",
+      "keySpecs": ["Punta estrecha de precisión", "Asas ergonómicas mariposa", "Corte limpio sin aplastamiento"],
+      "pros": [
+        "Su hoja delgada entra con facilidad entre brotes apretados sin dañar las yemas que queremos conservar.",
+        "El acero S58C corta peciolos y ramitas verdes con un clic seco que favorece una cicatrización limpia."
+      ],
+      "cons": [
+        "Requiere limpiar la savia tras su uso y aplicar aceite ligero para evitar oxidación superficial."
+      ],
+      "analysis": "El mayor obstáculo al podar por primera vez suele ser una tijera doméstica ancha que machaca la corteza alrededor del corte. Las Wazakura Satsuki de 180 mm permiten apoyar la hoja justo por encima del nudo elegido y cortar con precisión quirúrgica, reduciendo el riesgo de retiradas de savia en ramitas jóvenes.",
+      "queryES": "wazakura tijeras bonsai satsuki s58c 180mm",
+      "queryUS": "wazakura satsuki bonsai scissors s58c 180mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-esta-listo-para-podar",
+      "heading": "Cómo saber si tu bonsái está listo para su primera poda.",
+      "paragraphs": [
+        "Antes de tocar las tijeras, observa el estado fisiológico del árbol. Un bonsái recién comprado en una gran superficie suele llegar estresado por cambios bruscos de luz y transporte; podarlo esa misma semana mientras pierde hojas es el camino más rápido para debilitarlo aún más. Espera siempre a ver brotes nuevos de color verde tierno y un sustrato que drene correctamente.",
+        "Tampoco se debe realizar una poda intensa justo después de un trasplante con recorte de raíces ni durante olas de calor extremas por encima de 35 °C. La regla de seguridad para principiantes es sencilla: árbol vigoroso, hojas turgentes y buena iluminación previa garantizan reservas suficientes de energía en el tronco y las raíces para rebrotar con fuerza."
+      ],
+      "callout": {
+        "label": "Regla del 30 %",
+        "text": "En tu primera intervención nunca elimines más de un tercio del volumen total de hojas verdes. Mantener masa foliar activa permite que el árbol siga fotosintetizando y bombeando savia hacia las raíces."
+      }
+    },
+    {
+      "id": "paso-a-paso-primera-poda",
+      "heading": "Paso a paso: qué ramas cortar primero y la regla de las dos hojas.",
+      "paragraphs": [
+        "Coloca el bonsái a la altura de tus ojos sobre una mesa bien iluminada y gira la maceta para identificar el frente principal, que es el lado desde el que mejor se aprecia la base del tronco y la apertura de las ramas. Empieza limpiando únicamente lo evidente: ramitas secas, brotes que nacen directamente en la base del tronco y chupones verticales que crecen disparados hacia arriba desde el interior de la copa.",
+        "Para mantener la silueta de los brotes verdes, aplica la técnica clásica de crecimiento y corte: deja que cada rama joven alargue hasta desarrollar entre 6 y 8 hojas nuevas, y entonces recórtala dejando únicamente las 2 o 3 hojas más cercanas al tronco. Fíjate en hacia dónde apunta la última hoja que conservas, porque la nueva rama brotará exactamente en esa misma dirección."
+      ],
+      "table": {
+        "caption": "Calendario orientativo para la primera poda según el tipo de bonsái",
+        "headers": ["Grupo de Especie", "Poda de Mantenimiento", "Poda Fuerte de Ramas", "Precaución Clave"],
+        "rows": [
+          ["Ficus y Carmona (Tropicales)", "Todo el año en crecimiento", "Final de primavera / inicio verano", "Sellar cortes gruesos por látex"],
+          ["Olmo chino y Zelkova", "Primavera a otoño", "Final de invierno antes de brotar", "Dejar 2 hojas mirando al exterior"],
+          ["Arce japonés y Caducos", "Pinzado suave en primavera", "Otoño tras caer hoja o fin invierno", "Evitar podar en plena brotación por sangrado"],
+          ["Olivo y Acebuche", "Primavera y verano", "Final de invierno / inicio primavera", "No defoliar en exceso en invierno"]
+        ]
+      }
+    },
+    {
+      "id": "errores-tipicos-primer-corte",
+      "heading": "Los 4 errores más frecuentes al podar por primera vez.",
+      "paragraphs": [
+        "El fallo más habitual consiste en recortar el árbol como si fuera un seto de jardín, pasando la tijera en línea recta por el contorno exterior de la copa. Ese recorte uniforme multiplica las puntas externas, bloquea la entrada de luz al interior y acaba secando las ramas bajas y medias por falta de sol.",
+        "Otro error clásico es dejar muñones largos de madera muerta al eliminar una rama secundaria completa, o cortar demasiado pegado a la yema que queremos conservar, deshidratando el tejido por la base del peciolo."
+      ],
+      "bullets": [
+        "Cortar demasiado cerca de la yema: deja siempre 2 o 3 milímetros de tallo por encima del nudo para evitar que la yema terminal se seque.",
+        "Olvidar la desinfección: pasa un algodón con alcohol por las hojas de la tijera antes de cambiar de un árbol a otro.",
+        "Dejar crecer ramas que se cruzan hacia el centro del tronco o apuntan directamente hacia el espectador en la parte frontal.",
+        "Podar ramas gruesas con tijeras de pinzado finas: para diámetros superiores a 5 mm utiliza una podadora cóncava."
+      ]
+    },
+    {
+      "id": "cuidados-posteriores-corte",
+      "heading": "Cuidados inmediatos después de podar tu bonsái.",
+      "paragraphs": [
+        "Tras reducir la masa de hojas, el árbol transpirará menos agua durante los días siguientes. Revisa el sustrato con el dedo antes de regar para no encharcar las raíces por seguir el mismo ritmo de riego que tenía con toda la copa frondosa. Si realizaste cortes en ramas leñosas de más de 5 mm de diámetro, aplica pasta selladora japonesa sobre la herida limpia para evitar la pérdida de humedad y la entrada de esporas.",
+        "Mantén el bonsái en un lugar luminoso pero protegido del viento seco fuerte durante una semana y suspende el abono rico en nitrógeno hasta que notes que las nuevas yemas comienzan a hincharse. En pocas semanas verás aparecer dos brotes donde antes solo había uno, iniciando así la ramificación fina que da carácter de árbol maduro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo podar mi bonsái en pleno invierno si es de interior?",
+      "answer": "En especies tropicales de interior como Ficus o Carmona puedes hacer pequeños recortes de mantenimiento si el árbol recibe buena luz y sigue sacando brotes nuevos. Si está detenido por falta de luz invernal, espera a la primavera."
+    },
+    {
+      "question": "¿Qué hago si tras podar una rama sale savia blanca o líquido?",
+      "answer": "En Ficus es látex natural y en Arces puede ser sangrado de savia primaveral. Pulveriza un poco de agua fría para cortar el goteo, seca con papel limpio y cubre los cortes gruesos con pasta selladora."
+    },
+    {
+      "question": "¿Es obligatorio usar pasta cicatrizante en todos los cortes?",
+      "answer": "No hace falta en recortes finos de brotes verdes de menos de 4 mm, ya que cicatrizan solos con rapidez. Sí es muy recomendable en podas de ramas leñosas de mayor grosor para proteger el cambium."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

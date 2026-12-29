@@ -1,0 +1,137 @@
+{
+  "id": 223,
+  "slug": "sustrato-ideal-bonsais-tropicales-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Sustrato Ideal para Bonsáis Tropicales de Interior (Ficus y Carmona)",
+  "metaDescription": "Guía práctica en español sobre mejor sustrato bonsai interior ficus: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "mejor sustrato bonsai interior ficus",
+  "secondaryKeywords": [
+    "mejor sustrato bonsai interior ficus",
+    "akadama ibaraki + pómice",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki + Pómice"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos Tropicales",
+    "material": "Akadama + Pómice + Orgánico",
+    "speciesFit": "Ficus, Carmona, Sageretia, Portulacaria",
+    "seasonality": "Trasplante primavera-verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor sustrato para bonsáis tropicales de interior como Ficus Retusa, Carmona o Sageretia combina un 60 % de akadama Ibaraki tamizada (grano 2–5 mm) con un 30 % de piedra pómez (pómice) y un 10 % de corteza de pino compostada o fibra de coco gruesa. Esta mezcla drena rápido para evitar pudrición en salones sin brisa, pero retiene humedad suficiente entre riegos.",
+  "products": [
+    {
+      "name": "Pack Sustrato Akadama Ibaraki + Pómice Tamizada para Bonsái (2–5 mm)",
+      "badge": "Mezcla Ganadora Interior",
+      "bestFor": "Trasplantar Ficus, Carmona, Serissa y Sageretia logrando raíces sanas en cultivo de interior",
+      "materialSpec": "Akadama japonesa doble línea roja + Pómice volcánica",
+      "dimensionSpec": "Granulometría 2–5 mm · 4L a 10L",
+      "originSpec": "Ibaraki, Japón + Pómice cribada",
+      "useLevel": "Todos los niveles",
+      "priceRange": "19–34 € / USD",
+      "keySpecs": [
+        "Indicador visual de humedad por cambio de color",
+        "Pómice ligera que mantiene la aireación constante",
+        "Libre de polvo fino tras tamizado"
+      ],
+      "pros": [
+        "Evita el encharcamiento mortal dentro de casa donde la evaporación es mucho más lenta que en terraza.",
+        "La akadama aclara al secarse y avisa al instante cuándo toca volver a regar."
+      ],
+      "cons": [
+        "En hogares con calefacción muy seca conviene añadir un 10 % de fibra de coco gruesa o corteza fina."
+      ],
+      "analysis": "Dentro de una vivienda no hay viento ni sol directo constante que sequen la maceta. Por eso los bonsáis tropicales plantados en turba negra sufren pudrición radicular silenciosa en invierno. Combinar akadama Ibaraki dura con pómice volcánica garantiza que el exceso de agua escurra en segundos mientras cada gránulo conserva la humedad justa en sus microporos.",
+      "queryES": "akadama ibaraki pomice sustrato bonsai",
+      "queryUS": "akadama pumice bonsai soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-interior-necesita-aireacion",
+      "heading": "Por qué un bonsái de interior necesita más aireación en las raíces que uno de terraza.",
+      "paragraphs": [
+        "A primera vista podría parecer que un salón cálido seca la tierra más rápido, pero ocurre justo lo contrario: sin radiación solar plena ni corriente de viento cruzando la copa, la transpiración del árbol dentro de casa cae a menos de la mitad respecto al exterior. Un sustrato orgánico compacto puede tardar diez días en secarse en invierno, asfixiando las raíces finas.",
+        "Los bonsáis tropicales como Ficus retusa, Ficus benjamina, Carmona (Ehretia microphylla) y Sageretia theezans desarrollan raíces carnosas y abundantes que exigen intercambio constante de oxígeno. Un sustrato mineral poroso basado en akadama y pómice permite regar en profundidad sin miedo a crear zonas anaeróbicas en el fondo de la maceta."
+      ]
+    },
+    {
+      "id": "proporciones-exactas-segun-especie",
+      "heading": "Mezclas recomendadas según especie tropical y humedad de tu vivienda.",
+      "paragraphs": [
+        "No todos los tropicales tienen el mismo consumo de agua. Mientras la Carmona y la Sageretia se resienten rápido si el sustrato llega a secarse del todo, el Ficus y sobre todo la Portulacaria afra (árbol de jade enano) almacenan agua en tronco y hojas y prefieren un sustrato aún más drenante."
+      ],
+      "table": {
+        "caption": "Fórmulas de sustrato mineral para bonsáis tropicales de interior",
+        "headers": ["Especie Tropical", "Akadama (2–5 mm)", "Pómice / Volcánica", "Orgánico (Coco/Corteza)", "Notas de Riego"],
+        "rows": [
+          ["Ficus Retusa / Benjamina", "60 %", "30 %", "10 %", "Dejar secar ligeramente la capa superior"],
+          ["Carmona / Sageretia", "65 %", "20 %", "15 %", "No dejar secar por completo nunca"],
+          ["Portulacaria afra (Jade)", "30 %", "70 % (pómice/lava)", "0 %", "Sustrato casi de cactus; secar bien entre riegos"],
+          ["Ligustrum / Aligustre chino", "60 %", "30 %", "10 %", "Alta demanda de agua en brotación"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-trasplantar-tropicales",
+      "heading": "Cuándo trasplantar tropicales de interior sin frenar su crecimiento.",
+      "paragraphs": [
+        "A diferencia de arces o pinos que se trasplantan al final del invierno en yema hinchada, los bonsáis tropicales detestan las raíces frías. Si trasplantas un Ficus o una Carmona en febrero en una casa a 19 °C, las raíces cortadas no cicatrizan y pueden pudrirse.",
+        "La ventana óptima para trasplantar especies tropicales llega entre finales de primavera y principios de verano (mayo a julio en el hemisferio norte), cuando las temperaturas mínimas nocturnas superan los 15–18 °C y el árbol está en pleno crecimiento activo. En ese momento puedes limpiar toda la turba vieja de vivero, peinar el cepellón y pasar al nuevo sustrato de akadama y pómice."
+      ],
+      "callout": {
+        "label": "Tamizado obligatorio",
+        "text": "Pasa siempre la akadama y la pómice por un tamiz de malla de 1.5–2 mm antes de usarlas. El polvo del fondo de la bolsa es el responsable de que el sustrato se convierta en barro al cabo de un año."
+      }
+    },
+    {
+      "id": "mantener-humedad-sin-encharcar",
+      "heading": "Trucos para equilibrar humedad en pisos con calefacción.",
+      "paragraphs": [
+        "El gran enemigo de los tropicales en invierno es el aire reseco de radiadores y bombas de calor, que no humedece el sustrato pero deshidrata hojas y brotes tiernos."
+      ],
+      "bullets": [
+        "Coloca la maceta sobre una bandeja ancha con arlita o grava húmeda manteniendo el nivel de agua siempre por debajo de las patas de la maceta para no pudrir raíces.",
+        "No uses cubremacetas cerrados sin drenaje que acumulen agua estancada bajo el tiesto y bloqueen la entrada de aire.",
+        "Revisa el color de la akadama cada dos días y aplica riego en doble pasada en el fregadero hasta escurrir por completo.",
+        "Gira la maceta un cuarto de vuelta cada semana para que todas las caras de la copa reciban luz homogénea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar akadama al 100 % para mi Ficus de interior?",
+      "answer": "Sí funciona bien los dos primeros años, pero añadir un 30 % de pómice evita que la akadama se deshaga tan rápido, mejora la aireación y alarga el tiempo entre trasplantes a 3 o 4 años."
+    },
+    {
+      "question": "¿Qué sustituto sirve si no encuentro pómice en mi zona?",
+      "answer": "Puedes sustituir la pómice en la misma proporción por grava volcánica (puzolana) de 2–5 mm bien lavada o kiryuzuna, manteniendo siempre el tamizado previo para quitar polvo."
+    },
+    {
+      "question": "¿Por qué le salen bolitas blancas o moho superficial al sustrato dentro de casa?",
+      "answer": "Suele deberse a hongos saprófitos inofensivos sobre restos orgánicos o acumulación de sales de cal. Mejora la ventilación de la habitación, retira los pellets de abono viejo y riega con agua blanda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

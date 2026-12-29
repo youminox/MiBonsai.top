@@ -1,0 +1,133 @@
+{
+  "id": 110,
+  "slug": "cuidados-bonsai-granado-punica-granatum",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Granado Enano (Nejikan): Flor y Fruto",
+  "metaDescription": "Guía completa de cuidados del bonsái Granado enano (Punica granatum / Nejikan): sol directo, riego en floración, abono Biogold, poda sin perder flores y frío.",
+  "primaryKeyword": "cuidados bonsai granado",
+  "secondaryKeywords": [
+    "cuidados bonsai granado",
+    "biogold original abono japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold Original Abono Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especie de Flor y Fruto",
+    "material": "Biogold Original + Akadama",
+    "speciesFit": "Punica granatum nana / Nejikan",
+    "seasonality": "Exterior Todo el Año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái de Granado (Punica granatum, especialmente la variedad enana nana y el tronco retorcido japonés Nejikan) es un árbol caduco de exterior que requiere pleno sol durante toda la temporada para producir sus flores rojo anaranjado y sus pequeños frutos otoñales. Riega con regularidad evitando encharcamientos, abona de forma constante con Biogold Original desde la brotación y evita podar las puntas de las ramas en mayo, que es donde nacen los botones florales.",
+  "products": [
+    {
+      "name": "Biogold Original Abono Orgánico Japonés Sólido para Bonsái (900 g)",
+      "badge": "Abono Ideal Frutales",
+      "bestFor": "Nutrir el granado de forma equilibrada sin quemar flores ni disparar brotes largos",
+      "materialSpec": "Pellets orgánicos fermentados (NPK 5.5-6.5-3.5) con oligoelementos",
+      "dimensionSpec": "Bolsa 900 g · Liberación lenta 4–6 semanas",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "19–28 € / USD",
+      "keySpecs": ["Aporte alto de fósforo para floración", "No quema raíces finas", "Sin olor fuerte en terraza"],
+      "pros": [
+        "Su equilibrio con buen fósforo favorece una floración abundante y cuajado de frutos sanos.",
+        "Se dosifica fácilmente en bolas triangulares sobre el sustrato."
+      ],
+      "cons": [
+        "En verano conviene retirar las bolas agotadas cada 4–5 semanas para no formar costra."
+      ],
+      "analysis": "Los bonsáis de flor y fruto como el Granado consumen mucha energía entre mayo y septiembre. Biogold Original aporta una liberación constante y suave que sostiene las flores y permite que el árbol madure sus pequeñas granadas sin debilitar la ramificación.",
+      "queryES": "biogold original abono bonsai 900g",
+      "queryUS": "biogold original bonsai fertilizer 900g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-ubicacion-y-frio-invernal",
+      "heading": "Pleno sol para florecer y protección frente a heladas fuertes.",
+      "paragraphs": [
+        "El Granado es una especie mediterránea y asiática que ama el calor y la radiación solar directa. Cuanto más sol reciba en primavera y verano (mínimo 5–6 horas diarias), más intensas serán sus flores acampanadas y más cortos sus entrenudos. En climas muy extremos por encima de 38 °C basta con proteger la maceta del sol directo de la tarde para no cocer las raíces.",
+        "En otoño sus hojas estrechas viran a un amarillo dorado espectacular antes de caer. Aunque resiste el frío invernal mejor que un ficus, en maceta plana de bonsái sufre si las heladas bajan de -3 °C: resguárdalo en un porche, invernadero frío o junto a una pared orientada al sur durante los picos de enero."
+      ]
+    },
+    {
+      "id": "el-secreto-de-la-poda-sin-perder-flores",
+      "heading": "Cuándo podar el granado para no cortar las flores del año.",
+      "paragraphs": [
+        "El error más habitual con el Granado es pinzar todas las puntas en mayo buscando mantener la silueta perfecta, eliminando sin saberlo todos los futuros capullos florales. El granado florece en las yemas terminales de los brotes cortos y maduros de la temporada.",
+        "La poda estructural gruesa se realiza al final del invierno antes de abrir las yemas. Al llegar la primavera, deja crecer los brotes fuertes hasta finales de mayo o junio para que formen flor; únicamente recorta los chupones verticales vigorosos que salgan del tronco o del cuello."
+      ],
+      "table": {
+        "caption": "Calendario práctico de cultivo del bonsái Granado",
+        "headers": ["Época", "Riego", "Abonado", "Trabajo Principal"],
+        "rows": [
+          ["Fin de invierno", "Moderado al hinchar yemas", "Aún no", "Poda estructural y trasplante cada 2–3 años"],
+          ["Primavera", "Regular al secar superficie", "Biogold Original tras brotar", "Dejar madurar brotes florales sin pinzar"],
+          ["Verano", "Diario (no mojar flores abiertas)", "Biogold + refuerzo PK suave", "Limpiar flores marchitas; dejar 1–2 frutos máx."],
+          ["Otoño / Invierno", "Espaciado tras caída de hoja", "Suspender en invierno", "Retirar frutos en diciembre para no agotar árbol"]
+        ]
+      }
+    },
+    {
+      "id": "cuantos-frutos-dejar-sin-debilitar",
+      "heading": "Cuajado de frutos: por qué debes aclarar las granadas en verano.",
+      "paragraphs": [
+        "Ver un bonsái de 25 cm cargado con diez granadas rojas resulta tentador, pero supone un desgaste energético enorme que puede secar ramas bajas al invierno siguiente. En un ejemplar sano y maduro deja únicamente 1 o 2 frutos bien situados cerca de ramas fuertes; en árboles jóvenes o recién trasplantados el año anterior, retira todas las flores marchitas antes de que cuajen.",
+        "Además, los frutos maduros pesan mucho y pueden doblar o partir ramas finas si no los sujetas o aclaras a tiempo. Retíralos en diciembre para que el árbol descanse con sus reservas intactas."
+      ],
+      "callout": {
+        "label": "No mojes las flores al regar",
+        "text": "Durante la floración de junio y julio, riega siempre directamente al sustrato con regadera de cuello largo. Mojar las flores abiertas acorta su vida y dificulta la polinización."
+      }
+    },
+    {
+      "id": "trasplante-sustrato-y-madera-fragil",
+      "heading": "Sustrato drenante, madera quebradiza y control de pulgón.",
+      "paragraphs": [
+        "Trasplanta cada 2 o 3 años al inicio de la primavera en una mezcla muy aireada de 70 % akadama y 30 % pómice o lava volcánica, recortando con limpieza las raíces gruesas inferiores. Ten presente tres detalles clave del Granado durante su cultivo:"
+      ],
+      "bullets": [
+        "Sus ramas viejas son sorprendentemente quebradizas al doblarlas: alambra con mucha suavidad cuando los brotes aún están verdes o modela principalmente por poda direccional.",
+        "Tiene tendencia natural a emitir brotes basales desde el cuello del tronco; elimínalos con el dedo en cuanto asomen para no robar fuerza a la copa principal.",
+        "Vigila el pulgón verde y la mosca blanca en brotes tiernos de primavera y trátalos pronto con jabón potásico antes de que se abran las flores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Granado normal y el Granado Nejikan?",
+      "answer": "El Granado Nejikan es una variedad japonesa muy apreciada en bonsái por su tronco naturalmente retorcido en espiral desde joven y sus hojas y frutos de tamaño reducido."
+    },
+    {
+      "question": "¿Se pueden comer las granadas de un bonsái?",
+      "answer": "Las de la variedad Punica granatum nana son comestibles pero muy ácidas y llenas de semillas duras; en bonsái se cultivan exclusivamente por su valor ornamental."
+    },
+    {
+      "question": "¿Por qué se le secan algunas ramitas finas al granado en invierno?",
+      "answer": "Es bastante común que el granado retire savia de ramitas interiores muy débiles o sombreadas durante el reposo invernal; simplemente límpialas con tijeras finas en primavera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

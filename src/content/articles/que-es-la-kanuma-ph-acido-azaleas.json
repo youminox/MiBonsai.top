@@ -1,0 +1,137 @@
+{
+  "id": 167,
+  "slug": "que-es-la-kanuma-ph-acido-azaleas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Qué Es la Kanuma: Sustrato Ácido Indispensable para Azaleas y Camelias",
+  "metaDescription": "Guía práctica en español sobre que es kanuma bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "que es kanuma bonsai",
+  "secondaryKeywords": [
+    "que es kanuma bonsai",
+    "kanuma japonesa grano medio",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kanuma Japonesa Grano Medio"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos Especializados",
+    "material": "Piedra pómez volcánica ácida",
+    "speciesFit": "Azaleas Satsuki, Camelias, Gardenias, Rododendros",
+    "seasonality": "Trasplante tras floración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kanuma es un sustrato mineral japonés de origen volcánico, muy ligero y de color amarillo pálido, caracterizado por su pH ácido natural (entre 5,0 y 5,5). Es indispensable para cultivar bonsáis acidófilos como Azaleas Satsuki, Camelias, Gardenias y Rododendros, cuyas raicillas ultrafinas sufren clorosis férrica y mueren si se plantan en akadama neutra o tierra calcárea.",
+  "products": [
+    {
+      "name": "Kanuma Japonesa Auténtica Grano Medio (2–6 mm) Saco 5L–14L",
+      "badge": "Obligatoria para Acidófilas",
+      "bestFor": "Trasplantar Azaleas Satsuki, Camelias y especies de pH ácido con máxima aireación",
+      "materialSpec": "Pómez volcánica meteorizada de Tochigi, Japón",
+      "dimensionSpec": "Granulometría 2–6 mm · pH 5,0–5,5",
+      "originSpec": "Prefectura de Tochigi, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–34 € / USD",
+      "keySpecs": [
+        "Acidez natural estable (pH 5,0–5,5)",
+        "Cambia de color al humedecerse (amarillo pálido a ocre)",
+        "Alta retención de agua sin perder oxígeno"
+      ],
+      "pros": [
+        "Permite que las raíces capilares finísimas de la azalea colonicen toda la maceta sin asfixia.",
+        "Su cambio de tonalidad entre seca y mojada funciona como indicador visual perfecto para el riego."
+      ],
+      "cons": [
+        "Es más blanda y quebradiza que la akadama Hard Quality; nunca la presiones con fuerza al palillar."
+      ],
+      "analysis": "Intentar cultivar una Azalea Satsuki en akadama normal o sustrato universal acaba casi siempre en hojas amarillas con nervios verdes (clorosis férrica) y ramas que se secan de golpe. La Kanuma japonesa auténtica proporciona exactamente la acidez y la esponjosidad que requieren las raíces fibrosas de las ericáceas.",
+      "queryES": "kanuma japonesa bonsai grano medio",
+      "queryUS": "kanuma japanese bonsai soil medium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-azaleas-mueren-sin-kanuma",
+      "heading": "Por qué las Azaleas y Camelias necesitan pH ácido y qué aporta la Kanuma.",
+      "paragraphs": [
+        "Las especies calcífugas o acidófilas —como la Azalea Satsuki (Rhododendron indicum), la Camelia, la Gardenia o el Brezo— evolucionaron en suelos volcánicos ácidos ricos en materia orgánica drenante. En medios neutros o alcalinos (pH superior a 6,5), el hierro presente en el sustrato se vuelve químicamente insoluble para sus raíces. El resultado es un bloqueo nutricional inmediato: las hojas nuevas nacen amarillas y el árbol pierde vigor hasta morir.",
+        "La Kanuma, extraída cerca de la ciudad de Kanuma en la prefectura de Tochigi (Japón), mantiene de forma natural un pH ácido cercano a 5,2. Además, su estructura granular porosa retiene la humedad constante que exigen las azaleas sin formar barro compacto que pudra sus finísimas raíces."
+      ]
+    },
+    {
+      "id": "como-usar-kanuma-pura-o-mezclada",
+      "heading": "Kanuma pura al 100 % o mezclada: qué conviene según tu clima y especie.",
+      "paragraphs": [
+        "En Japón, la enorme mayoría de Azaleas Satsuki en maceta de bonsái se cultiva en Kanuma 100 % pura, tamizada en grano fino-medio (2–5 mm) para el cepellón y grano algo mayor (5–7 mm) en la capa de drenaje inferior. Su capacidad de absorción permite mantener la humedad homogénea alrededor de todo el cepellón.",
+        "Sin embargo, en zonas muy lluviosas o en camelias y arces japoneses con tendencia a clorosis en aguas duras, se pueden hacer mezclas específicas. Nunca mezcles kanuma con piedra caliza ni con gravas alcalinas que neutralizarían su acidez."
+      ],
+      "table": {
+        "caption": "Uso y mezcla recomendada de Kanuma según especie",
+        "headers": ["Especie", "Proporción Recomendada", "Granulometría Ideal", "Frecuencia de Trasplante"],
+        "rows": [
+          ["Azalea Satsuki (Rhododendron)", "100 % Kanuma pura", "2–5 mm (Shohin: 2–3 mm)", "Cada 2 años tras la floración"],
+          ["Camelia / Gardenia", "70 % Kanuma + 30 % Akadama o Kiryuzuna", "3–6 mm", "Cada 2–3 años"],
+          ["Arce Japonés en agua muy caliza", "80 % Akadama + 20 % Kanuma", "3–5 mm", "Cada 2 años en primavera"],
+          ["Esquejes de azalea", "50 % Kanuma fina + 50 % Musgo Sphagnum picado", "1–3 mm", "Enraizamiento en 2–3 meses"]
+        ]
+      }
+    },
+    {
+      "id": "reglas-criticas-manejo-kanuma",
+      "heading": "Cuidado al palillar y regar: las particularidades de trabajar con Kanuma.",
+      "paragraphs": [
+        "A diferencia de la kiryuzuna pétrea o la piedra pómez dura, la kanuma es un mineral relativamente blando que puede pulverizarse si se presiona con brusquedad. Durante el trasplante, tamiza muy bien el saco en seco para eliminar todo el polvo amarillo fino y, al introducir el sustrato entre las raíces con un palillo de bambú, haz movimientos suaves de vibración en lugar de apisonar con fuerza.",
+        "Otro detalle decisivo es el agua de riego: si vives en una región mediterránea o urbana con agua de grifo muy dura (alta en cal), regar continuamente con esa agua irá subiendo el pH de la kanuma con los meses. Usa agua de lluvia, agua destilada o filtrada por ósmosis inversa para conservar el efecto ácido durante todo el ciclo entre trasplantes."
+      ],
+      "callout": {
+        "label": "Cuándo trasplantar una Azalea en Kanuma",
+        "text": "A diferencia de otros árboles que se trasplantan antes de brotar en febrero-marzo, las Azaleas Satsuki se trasplantan justo después de terminar su floración (finales de mayo o junio), retirando flores marchitas para que toda la energía vaya a generar raíces nuevas en la Kanuma fresca."
+      }
+    },
+    {
+      "id": "errores-frecuentes-kanuma",
+      "heading": "Errores comunes con la Kanuma que acortan la vida del sustrato.",
+      "paragraphs": [
+        "Por su color llamativo amarillo claro, muchos principiantes cometen errores de manejo o almacenamiento que degradan el grano antes de tiempo."
+      ],
+      "bullets": [
+        "No laves la kanuma bajo el grifo antes de trasplantar: el grano blando se empapa y se deshace al manipularlo; tamízala siempre en seco.",
+        "No dejes que un bonsái en kanuma se seque por completo en verano: cuando se deshidrata del todo le cuesta mucho volver a absorber agua por arriba.",
+        "Evita usar abonos ricos en calcio o cal agrícola sobre kanuma, y elige fertilizantes específicos para plantas acidófilas o quelato de hierro si notas clorosis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Kanuma para un Olivo, un Pino o un Ficus?",
+      "answer": "No es lo ideal. Los olivos prefieren suelos neutros o ligeramente alcalinos, y los pinos se desarrollan mucho mejor en mezcla de akadama y kiryuzuna. Reserva la kanuma para especies acidófilas."
+    },
+    {
+      "question": "¿Por qué la Kanuma se vuelve verde en la superficie con los meses?",
+      "answer": "Es simplemente una fina capa de algas o musgo incipiente favorecida por la humedad y la luz solar. No daña al árbol, aunque conviene rascarla suavemente de vez en cuando para que no forme costra impermeable."
+    },
+    {
+      "question": "¿Cuánto dura la Kanuma sin deshacerse en la maceta?",
+      "answer": "En climas sin heladas severas aguanta en buen estado entre 2 y 3 años. Como las azaleas producen una masa enorme de raíces fibrosas muy rápido, de todas formas conviene trasplantarlas cada 2 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

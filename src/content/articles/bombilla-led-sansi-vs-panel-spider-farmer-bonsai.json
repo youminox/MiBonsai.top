@@ -1,0 +1,176 @@
+{
+  "id": 262,
+  "slug": "bombilla-led-sansi-vs-panel-spider-farmer-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "SANSI 36W E27 vs Spider Farmer SF300: Mejor Luz LED Bonsái",
+  "metaDescription": "Comparativa directa SANSI Bombilla 36W E27 vs Spider Farmer SF300: analizamos durabilidad, resultados reales en bonsái y cuál comprar en Amazon España y USA/Latam.",
+  "primaryKeyword": "sansi 36w vs spider farmer sf300 bonsai",
+  "secondaryKeywords": [
+    "sansi bombilla 36w e27",
+    "spider farmer sf300",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla 36W E27",
+    "Spider Farmer SF300"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Iluminación Interior",
+    "material": "LED Full Spectrum 4000K",
+    "speciesFit": "Ficus, Portulacaria, Carmona y Semilleros",
+    "seasonality": "Todo el año en interior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La bombilla SANSI 36W E27 y el panel Spider Farmer SF300 son las dos mejores soluciones LED de espectro completo en Amazon para mantener bonsáis tropicales vivos y compactos dentro de casa, pero cubren escalas distintas. Elige la SANSI 36W E27 si quieres iluminar 1 o 2 bonsáis en una lámpara de pinza o flexo estándar gastando poco; elige el panel Spider Farmer SF300 (33W reales, 60 cm de largo) si tienes una estantería o mesa con 3 a 5 árboles alineados que necesitan luz uniforme sin sombras laterales.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: SANSI 36W E27 vs Spider Farmer SF300 para bonsáis de interior.",
+    "headers": ["Parámetro", "SANSI Bombilla LED 36W E27", "Spider Farmer SF300 Panel LED"],
+    "rows": [
+      ["Consumo Real", "36 W", "33 W (±5 %)"],
+      ["Formato / Instalación", "Casquillo E27 estándar (rosca)", "Barra plana 60 × 15 cm colgante"],
+      ["Cobertura Óptima Bonsái", "1 a 2 árboles (foco puntual)", "3 a 5 árboles en estantería (60×35 cm)"],
+      ["Diodos / Disipación", "Chips cerámicos SANSI sin ventilador", "Diodos OSRAM alta eficiencia (2,3 µmol/J)"],
+      ["Perfil Ideal", "Escritorio, rincón o lámpara de pie", "Estantería dedicada o mueble de cultivo"]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED de Cultivo 36W E27 Espectro Completo (4000K Luz Natural)",
+      "badge": "Mejor para 1–2 Bonsáis",
+      "bestFor": "Iluminar un Ficus, Carmona o Portulacaria sobre el escritorio o mesa auxiliar usando una lámpara E27",
+      "materialSpec": "Cuerpo cerámico hueco patentado (disipación pasiva silenciosa)",
+      "dimensionSpec": "12 × 12 × 14 cm · Casquillo E27 · ~450 g",
+      "originSpec": "SANSI Lighting",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "28–39 € / USD",
+      "keySpecs": ["PPFD ~265 µmol/s/m² a 30 cm", "Luz blanca cálida agradable a la vista", "Vida útil 25.000 h"],
+      "pros": [
+        "Se enrosca en cualquier portalámparas E27 resistente (de metal o cerámica) sin obras ni cables colgantes.",
+        "Su espectro blanco 4000K no tiñe el salón de luz morada molesta y realza el verde natural de las hojas.",
+        "La tecnología cerámica disipa el calor sin ventiladores ruidosos."
+      ],
+      "cons": [
+        "Pesa casi medio kilo: exige un flexo o pinza rígida que no se venza hacia abajo.",
+        "Su haz de 60° concentra la intensidad en un círculo de unos 35–40 cm de diámetro, insuficiente para varios árboles en fila."
+      ],
+      "analysis": "La SANSI de 36W es la reina indiscutible de las bombillas de cultivo individuales. Mientras las tiras LED baratas USB de tres brazos apenas entregan 20–30 PPFD (insuficientes para evitar que un Ficus alargue entrenudos), esta bombilla genera más de 250 µmol/m²/s a 30 cm de distancia: potencia real suficiente para lograr hojas pequeñas y brotación densa en invierno.",
+      "queryES": "sansi bombilla led cultivo 36w e27",
+      "queryUS": "sansi 36w led grow light bulb e27"
+    },
+    {
+      "name": "Spider Farmer SF300 Panel LED de Cultivo (33W · Diodos OSRAM)",
+      "badge": "Mejor para Estanterías",
+      "bestFor": "Iluminar simultáneamente una fila de 3 a 5 bonsáis Shohin/medianos o bandejas de esquejes y semilleros",
+      "materialSpec": "Placa de aluminio ultrafina con diodos OSRAM + protección silicona",
+      "dimensionSpec": "60 × 15 × 3,5 cm · Incluye ganchos de acero",
+      "originSpec": "Spider Farmer",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "59–79 € / USD",
+      "keySpecs": ["Cobertura rectangular homogénea", "Silencioso 0 dB", "Espectro completo + Rojo 660nm/IR"],
+      "pros": [
+        "Reparte la luz a lo largo de 60 cm de forma uniforme, evitando que los árboles de los extremos se inclinen hacia el centro.",
+        "Su perfil extraplano se atornilla o cuelga fácilmente bajo baldas de estanterías metálicas o de madera.",
+        "Consumo eléctrico mínimo (33 W) con una eficiencia fotónica superior por vatio."
+      ],
+      "cons": [
+        "Requiere un punto de cuelgue superior (balda, soporte o techo), no sirve para una lámpara de mesa normal.",
+        "Cuesta aproximadamente el doble que una sola bombilla SANSI 36W."
+      ],
+      "analysis": "Cuando pasas de tener un solo bonsái de interior a mantener cuatro o cinco árboles en una estantería durante el invierno, poner tres bombillas E27 se vuelve antiestético y aparatoso. El Spider Farmer SF300 soluciona el montaje con una barra limpia de 60 cm que baña toda la superficie con luz blanca cálida de alta penetración y apenas genera calor sobre las copas.",
+      "queryES": "spider farmer sf300 led cultivo",
+      "queryUS": "spider farmer sf300 led grow light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanta-luz-necesita-bonsai-interior",
+      "heading": "Por qué las ventanas orientadas al norte y las tiras LED USB no bastan.",
+      "paragraphs": [
+        "El ojo humano se adapta muy bien a habitaciones que nos parecen luminosas, pero el vidrio moderno de doble acristalamiento filtra gran parte de la radiación fotosintéticamente activa. A dos metros de una ventana, un bonsái recibe menos del 10 % de la luz que tendría en un balcón exterior.",
+        "Para que un Ficus retusa, una Portulacaria afra o una Carmona mantengan entrenudos cortos y raíces activas en interior necesitan al menos entre 150 y 300 µmol/m²/s (PPFD) durante 10–12 horas diarias. Las clásicas lámparas flexibles USB de 10 W con luz rosa apenas alcanzan 25 PPFD a 20 cm, por eso los árboles acaban tirando hojas igualmente."
+      ],
+      "callout": {
+        "label": "Temporizador obligatorio",
+        "text": "Conecta tanto la SANSI 36W como el Spider Farmer SF300 a un enchufe temporizador de 12 horas (por ejemplo, de 08:00 a 20:00). Los árboles también necesitan oscuridad nocturna para respirar."
+      }
+    },
+    {
+      "id": "distancia-y-cobertura-real",
+      "heading": "Distancia óptima sobre la copa y cobertura real de cada lámpara.",
+      "paragraphs": [
+        "La intensidad de la luz cae drásticamente con el cuadrado de la distancia. Si cuelgas la bombilla SANSI 36W a un metro del árbol, perderás más del 75 % de su potencia útil. La distancia ideal para ambos modelos oscila entre 25 y 40 centímetros por encima del ápice del bonsái.",
+        "En esa cota de 30 cm, la SANSI 36W concentra un cono potente ideal para un árbol mediano (hasta 35–40 cm de ancho de copa) o dos Shohin muy juntos. El Spider Farmer SF300, al distribuir sus 33 W en una barra de 60 cm, cubre cómodamente una bandeja rectangular de 60 × 35 cm con intensidad casi idéntica de punta a punta."
+      ],
+      "table": {
+        "caption": "Guía de colocación y rendimiento real en bonsáis de interior",
+        "headers": ["Escenario de Cultivo", "Opción Ganadora", "Altura sobre Ápice", "Horas Diarias"],
+        "rows": [
+          ["1 Ficus o Jade en mesa de salón", "SANSI 36W E27", "30 – 35 cm", "10 – 12 horas"],
+          ["Estantería con 3–5 Shohin", "Spider Farmer SF300", "25 – 30 cm", "12 horas"],
+          ["Semillero o esquejes en bandeja", "Spider Farmer SF300", "20 – 25 cm", "12 – 14 horas"],
+          ["Complemento junto a ventana tenue", "SANSI 36W E27", "35 – 40 cm", "8 – 10 horas"]
+        ]
+      }
+    },
+    {
+      "id": "temperatura-y-estetica-en-casa",
+      "heading": "Estética en el salón, calor emitido y consumo eléctrico mensual.",
+      "paragraphs": [
+        "A diferencia de los antiguos focos morados (blurple) que convertían el salón en una discoteca molesta para la vista, tanto SANSI (4000K) como Spider Farmer (blanco cálido 3000K/5000K + toque rojo) emiten una luz blanca natural muy agradable que permite disfrutar del color verde del musgo y la corteza del bonsái.",
+        "En cuanto a la factura de la luz, ambos consumen prácticamente lo mismo (33–36 W): encendidos 12 horas al día durante un mes entero suponen apenas unos 12–13 kWh, es decir, alrededor de 2 a 3 euros/dólares al mes. Ninguno incorpora ventiladores, así que funcionan en silencio absoluto."
+      ],
+      "bullets": [
+        "Si eliges la SANSI 36W, asegúrate de que el portalámparas sea cerámico o metálico apto para 60 W y evita pantallas cerradas que atrapen el calor detrás de la bombilla.",
+        "Rota los árboles bajo la SANSI cada semana para que la cara trasera reciba la misma intensidad que el centro."
+      ]
+    },
+    {
+      "id": "cuidado-con-especies-de-exterior",
+      "heading": "Lo que ni siquiera un panel LED puede resolver: arces, pinos y olmos.",
+      "paragraphs": [
+        "Conviene recordar una regla fundamental del cultivo: ninguna lámpara LED sustituye la dormancia invernal fría que necesitan los árboles caducos y coníferas de clima templado. Usa la SANSI 36W o el Spider Farmer SF300 para especies tropicales y subtropicales (Ficus, Portulacaria, Carmona, Sageretia, Serissa, Eugenia) o para rescatar brotes tras un trasplante invernal de urgencia, nunca para mantener un pino o un arce japonés en el salón todo el año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: SANSI 36W o Spider Farmer SF300.",
+    "paragraphs": [
+      "Compra la bombilla SANSI 36W E27 si tienes uno o dos bonsáis tropicales sobre una mesa, escritorio o rincón luminoso y quieres la solución más económica y sencilla de instalar en un portalámparas E27 estándar.",
+      "Elige el panel Spider Farmer SF300 si estás montando una estantería dedicada con tres a cinco bonsáis, bandejas de esquejes o semilleros: su cobertura rectangular de 60 cm con diodos OSRAM evita que los árboles crezcan torcidos buscando un único punto de luz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La bombilla SANSI 36W quema las hojas si está muy cerca?",
+      "answer": "Al ser LED no irradia tanto calor infrarrojo como una halógena, pero su cuerpo cerámico sí se calienta y la alta intensidad lumínica a menos de 15 cm puede blanquear o quemar brotes tiernos. Mantén siempre un mínimo de 25–30 cm sobre las hojas más altas."
+    },
+    {
+      "question": "¿Se puede regular la intensidad del Spider Farmer SF300?",
+      "answer": "El modelo básico SF300 no incluye potenciómetro regulador integrado (a diferencia de paneles más grandes como el SF1000), pero al consumir solo 33 W puedes ajustar la intensidad subiendo o bajando unos centímetros las cadenas de cuelgue."
+    },
+    {
+      "question": "¿Cuánto duran estas luces LED antes de perder eficacia?",
+      "answer": "Tanto los chips cerámicos de SANSI como los diodos OSRAM de Spider Farmer están calibrados para superar las 25.000–50.000 horas de uso, lo que equivale a más de 6 a 10 años encendidos 12 horas diarias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

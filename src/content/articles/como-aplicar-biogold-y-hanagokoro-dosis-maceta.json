@@ -1,0 +1,133 @@
+{
+  "id": 138,
+  "slug": "como-aplicar-biogold-y-hanagokoro-dosis-maceta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Cómo Dosificar Biogold y Hanagokoro Según el Tamaño de tu Maceta",
+  "metaDescription": "Guía práctica en español sobre como usar biogold dosis bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como usar biogold dosis bonsai",
+  "secondaryKeywords": [
+    "como usar biogold dosis bonsai",
+    "biogold original + cestas abono",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold Original + Cestas Abono"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Nutrición Orgánica",
+    "material": "Pellets fermentados NPK 5.5-6.5-3.5",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primavera y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La dosis estándar de Biogold Original o Hanagokoro es de 1 a 2 pellets (o bolas) por cada 2–3 cm de longitud de la maceta, colocados en el perímetro exterior donde se concentran las raíces absorbentes jóvenes. En una maceta mediana de 20 cm corresponden unas 8 a 12 unidades de Biogold o de 5 a 7 bolas grandes de Hanagokoro, renovándolas cada 4 a 6 semanas durante la primavera y el otoño, y siempre usando cestas portabonos para evitar aves y disgregación.",
+  "products": [
+    {
+      "name": "Biogold Original 900g + Cestas Portabonos con Tapa",
+      "badge": "Dúo Imprescindible",
+      "bestFor": "Dosificar abono orgánico japonés limpio sin atascar la akadama ni atraer pájaros",
+      "materialSpec": "Pellets fermentados NPK 5.5-6.5-3.5 + cestas de polipropileno",
+      "dimensionSpec": "Bolsa 900 g + pack 20–30 cestas",
+      "originSpec": "Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–38 € / USD",
+      "keySpecs": ["Liberación lenta 4–6 semanas", "Sin quemaduras por sales", "Cestas con pincho fijador"],
+      "pros": [
+        "Las cestas mantienen los pellets intactos frente al viento, la lluvia y los mirlos que escarban el sustrato.",
+        "Evita que la pasta orgánica descompuesta selle los poros superficiales de la akadama."
+      ],
+      "cons": [
+        "Con calor intenso de verano el abono orgánico fermenta rápido y desprende un olor terroso ligero."
+      ],
+      "analysis": "Biogold Original destaca por su formato triangular que no rueda sobre la maceta y su fermentación controlada libre de patógenos. Acompañarlo de cestas portabonos con tapa es la forma más limpia de aprovechar hasta el último gramo sin ensuciar el musgo ni obstruir el drenaje superficial.",
+      "queryES": "biogold original bonsai cestas abono",
+      "queryUS": "biogold original bonsai fertilizer baskets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tamano-biogold-hanagokoro",
+      "heading": "Por qué no se ponen las mismas unidades de Biogold que de Hanagokoro.",
+      "paragraphs": [
+        "Aunque ambos son abonos orgánicos sólidos japoneses de referencia, sus formatos tienen pesos y velocidades de descomposición diferentes. Cada triángulo de Biogold Original pesa alrededor de 2 gramos y cuenta con un equilibrio NPK 5.5-6.5-3.5 pensado para una liberación suave y homogénea sin disparar entrenudos largos.",
+        "Hanagokoro (habitualmente en formato de bolas medianas o grandes de 4 a 6 gramos, con NPK aproximado 4-5-1 o 4-4-1 según el lote) aporta un peso por pieza notablemente mayor. Si aplicas doce bolas grandes de Hanagokoro en una maceta Shohin donde pondrías doce piezas de Biogold, estarías duplicando o triplicando la carga orgánica y arriesgando un exceso de nitrógeno en brotación."
+      ],
+      "table": {
+        "caption": "Tabla de dosificación práctica según longitud de maceta y estado del árbol",
+        "headers": ["Longitud Maceta", "Biogold Original (piezas)", "Hanagokoro Mediano (bolas)", "Objetivo del Árbol"],
+        "rows": [
+          ["10 – 14 cm (Shohin)", "4 – 6 piezas", "2 – 3 bolas", "Mantenimiento y ramificación fina"],
+          ["15 – 22 cm (Estándar)", "8 – 12 piezas", "4 – 6 bolas", "Vigor equilibrado en copa formada"],
+          ["23 – 32 cm (Grande)", "14 – 20 piezas", "7 – 10 bolas", "Engorde ligero y recuperación"],
+          ["Prebonsái en colador", "25 – 35 piezas", "12 – 18 bolas", "Máximo crecimiento vegetativo"]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-cestas-abono",
+      "heading": "Dónde clavar las cestas y cómo regar para activar el fertilizante.",
+      "paragraphs": [
+        "Muchos aficionados cometen el error de amontonar todos los pellets justo alrededor de la base del tronco (nebari). En esa zona solo hay raíces gruesas de anclaje que apenas absorben nutrientes; el exceso de humedad y materia orgánica junto a la corteza puede incluso pudrir el cuello radicular.",
+        "Distribuye las cestas o los pellets de forma equidistante a unos 2 o 3 centímetros del borde interior de la maceta, que es donde se ramifican las puntas blancas absorbentes. Riega directamente sobre las cestas con la regadera de roseta fina: cada vez que el agua atraviesa el pellet, arrastra aminoácidos y nutrientes disueltos hacia todo el cepellón."
+      ],
+      "callout": {
+        "label": "Cuándo empezar tras un trasplante",
+        "text": "Nunca pongas abono sólido inmediatamente después de trasplantar. Espera de 4 a 6 semanas hasta comprobar que el árbol ha emitido brotes nuevos estables y las raíces cortadas han cicatrizado."
+      }
+    },
+    {
+      "id": "calendario-primavera-otono",
+      "heading": "Calendario de aplicación: cuándo aumentar, pausar o retirar el abono.",
+      "paragraphs": [
+        "En caducos maduros como arces o carpes ya ramificados, conviene moderar o retrasar la primera carga fuerte de primavera hasta que las primeras hojas endurezcan, evitando así entrenudos largos y hojas gigantes. Desde mayo hasta mediados de junio aplica la dosis completa, retira o suspende la reposición durante las olas de calor por encima de 34 °C —cuando la planta ralentiza su metabolismo— y retoma con fuerza en septiembre y octubre para que el árbol acumule reservas en raíces de cara al invierno."
+      ],
+      "bullets": [
+        "En coníferas como pinos y enebros, mantén un abonado constante desde primavera hasta finales de otoño si el clima es templado.",
+        "Si observas moho blanco algodonoso sobre los pellets húmedos durante los primeros días, no te alarmes: son hongos saprófitos beneficiosos iniciando la descomposición.",
+        "Pasadas 5 o 6 semanas, retira el residuo agotado de las cestas antes de colocar la tanda nueva para no acumular pasta muerta."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-abono-organico",
+      "heading": "Errores habituales al abonar con pellets orgánicos y cómo corregirlos.",
+      "paragraphs": [
+        "El fallo más repetido en terrazas con bonsáis jóvenes es mezclar simultáneamente un abonado sólido completo de Biogold con riegos semanales de fertilizante líquido químico de alta graduación. Aunque ambos tipos pueden combinarse con criterio en prebonsáis de engorde, hacerlo a dosis plenas en macetas pequeñas dispara la salinidad del sustrato y quema las puntas de las hojas en olmos y arces.",
+        "También conviene vigilar la orientación de las cestas respecto a la pendiente de la maceta: si el sustrato forma un ligero montículo hacia el tronco, clava las cestas horizontalmente para que la lluvia de la regadera atraviese el pellet y no resbale por fuera. En especies sensibles a la cal, alterna cada dos meses un riego limpio con agua blanda para lavar sales residuales acumuladas en el fondo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo disolver Biogold en agua para usarlo como abono líquido?",
+      "answer": "Sí, aunque pierde su ventaja de liberación lenta. Si necesitas un aporte rápido en verano o en plantas debilitadas, puedes macerar 15 piezas en un litro de agua durante una semana, colar y diluir el concentrado al 1:10 antes de regar."
+    },
+    {
+      "question": "¿Atrae gusanos o larvas el uso de Hanagokoro y Biogold?",
+      "answer": "Biogold sufre una fermentación previa más completa y apenas huele ni atrae moscas. Hanagokoro, al ser más rico en harina de pescado y colza menos curada, puede atraer larvas de mosca del mantillo si el sustrato permanece encharcado; usar cestas con tapa reduce mucho el problema."
+    },
+    {
+      "question": "¿Qué hago con el abono si mi bonsái enferma de golpe?",
+      "answer": "Retira inmediatamente todas las cestas o pellets del sustrato, lava la tierra con un riego abundante de agua limpia y no vuelvas a abonar hasta que el árbol muestre brotación sana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

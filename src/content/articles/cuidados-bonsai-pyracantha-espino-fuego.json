@@ -1,0 +1,128 @@
+{
+  "id": 285,
+  "slug": "cuidados-bonsai-pyracantha-espino-fuego",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Pyracantha (Espino de Fuego) con Frutos",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai pyracantha: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai pyracantha",
+  "secondaryKeywords": [
+    "cuidados bonsai pyracantha",
+    "biogold original abono japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold Original Abono Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies de Fruto",
+    "material": "Exterior · Sol pleno",
+    "speciesFit": "Pyracantha coccinea / angustifolia",
+    "seasonality": "Flor mayo · Frutos otoño-invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Pyracantha o espino de fuego es un árbol de exterior muy resistente que requiere sol directo abundante para florecer en blanco en primavera y cubrirse de frutos rojos o naranjas en otoño. Su secreto de cultivo está en regar con generosidad durante la floración y el engorde de los frutos sin encharcar, abonar con orgánico equilibrado como Biogold y no podar todas las ramas en primavera para conservar los brotes florales.",
+  "products": [
+    {
+      "name": "Biogold Original Abono Orgánico Japonés para Bonsái (900 g)",
+      "badge": "Nutrición Equilibrada",
+      "bestFor": "Alimentar la floración y el cuajado masivo de frutos en Pyracantha sin quemar raíces",
+      "materialSpec": "Abono sólido orgánico fermentado NPK 5.5 - 6.5 - 3.5",
+      "dimensionSpec": "Bolsa 900 g en pellets triangulares",
+      "originSpec": "Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–25 € / USD",
+      "keySpecs": ["Fósforo superior al nitrógeno", "Liberación lenta 4–6 semanas", "Aporta oligoelementos"],
+      "pros": [
+        "Su proporción equilibrada con buen aporte de fósforo favorece racimos densos de flores sin disparar chupones largos.",
+        "No saliniza el sustrato durante el riego diario intensivo de verano."
+      ],
+      "cons": [
+        "Conviene colocarlo en cestas con tapa para que los pájaros no se lleven los pellets."
+      ],
+      "analysis": "Los árboles de fruto como la Pyracantha sufren si reciben abonos químicos cargados de nitrógeno en primavera, porque priorizan crecer en verde y abortan las flores. Biogold Original ofrece un perfil nutricional más rico en fósforo y liberación gradual constante, ideal para sostener tanto el desarrollo de ramas como la carga de decenas de bayas rojas o anaranjadas hasta el invierno.",
+      "queryES": "biogold original abono bonsai 900g",
+      "queryUS": "biogold original bonsai fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-clima-y-ubicacion-pyracantha",
+      "heading": "Ubicación exterior, sol pleno y resistencia frente a heladas",
+      "paragraphs": [
+        "La Pyracantha (especialmente Pyracantha coccinea y angustifolia) es una especie perenne o semiperenne de exterior que necesita muchas horas de sol directo al día para producir madera corta, hojas pequeñas y una floración explosiva. En sombra o en interior, el árbol se debilita rápidamente, pierde hojas interiores y rara vez da frutos.",
+        "Tolera bien el frío invernal (hasta unos -5 °C en maceta de bonsái), aunque conviene resguardar el tiesto de vientos helados continuos para que no se deshidrate el sustrato congelado. En veranos mediterráneos muy tórridos por encima de 36 °C, agradece una ligera protección en las horas centrales si está en una maceta muy pequeña."
+      ]
+    },
+    {
+      "id": "calendario-riego-abono-poda",
+      "heading": "Calendario anual de riego, abonado y poda sin perder las bayas",
+      "paragraphs": [
+        "El error más habitual con el espino de fuego es pinzarlo con demasiado entusiasmo en marzo y abril. La Pyracantha florece en espolones cortos de madera de dos años; si recortas todas las puntas antes de mayo, eliminarás las flores."
+      ],
+      "table": {
+        "caption": "Guía estacional de cuidados para el bonsái Pyracantha",
+        "headers": ["Estación", "Riego", "Abonado", "Poda y Modelado"],
+        "rows": [
+          ["Primavera (Mar–May)", "Diario; no secar en floración", "Orgánico suave tras cuajar fruto", "Respetar espolones con capullos florales"],
+          ["Verano (Jun–Ago)", "Muy abundante (1–2 veces/día)", "Biogold constante cada 5 semanas", "Acortar chupones largos a 2–3 hojas"],
+          ["Otoño (Sep–Nov)", "Moderado según lluvia", "Refuerzo bajo en N (PK) en sep-oct", "Limpieza estética para lucir frutos"],
+          ["Invierno (Dic–Feb)", "Espaciado, sin encharcar", "Sin abono", "Poda estructural fuerte y trasplante"]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-espinas-y-alambrado",
+      "heading": "Poda de espinas, alambrado y maduración de frutos",
+      "paragraphs": [
+        "Como su nombre indica, el espino de fuego desarrolla espinas afiladas en los brotes vigorosos. En bonsái es recomendable recortar con tijera fina las espinas más largas para trabajar con seguridad sin pincharse, salvo que quieras conservar alguna corta para acentuar el carácter silvestre en árboles grandes.",
+        "Al alambrar, recuerda que la madera madura de Pyracantha es bastante rígida y puede partirse si intentas doblar ramas viejas de golpe. Trabaja preferiblemente ramas jóvenes de uno o dos años con alambre de aluminio anodizado a finales de verano o invierno, y retíralo en cuanto empiece a marcar la corteza lisa."
+      ],
+      "callout": {
+        "label": "Cuándo retirar los frutos para no agotar el árbol",
+        "text": "Mantener cientos de bayas maduras hasta marzo consume muchas reservas del árbol. Disfruta del espectáculo otoñal y navideño, pero retira todos los frutos con tijera entre enero y febrero antes de que empiece la nueva brotación primaveral."
+      }
+    },
+    {
+      "id": "trasplante-sustrato-y-plagas",
+      "heading": "Trasplante, sustrato mineral y prevención de fuego bacteriano y pulgón",
+      "paragraphs": [
+        "Trasplanta los ejemplares jóvenes cada 2 años y los adultos cada 3 años a finales de invierno, justo antes de que se abran las yemas. Utiliza una mezcla con muy buen drenaje y buena retención húmeda como 70% Akadama Hard Quality + 30% Pómice (o Kiryuzuna en climas muy lluviosos).",
+        "Vigila en primavera el pulgón verde sobre los brotes tiernos y en verano la araña roja si el ambiente es muy seco. También es importante desinfectar siempre las tijeras con alcohol al podar una Pyracantha porque la familia de las rosáceas puede ser sensible al fuego bacteriano si se hacen cortes en días húmedos con herramientas sucias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Pyracantha no ha echado flores ni frutos este año?",
+      "answer": "Las dos causas más frecuentes son falta de sol directo (necesita al menos 5–6 horas diarias) o haber podado en primavera los brotes cortos de madera vieja donde se forman los ramilletes florales."
+    },
+    {
+      "question": "¿Se puede mantener una Pyracantha dentro de casa junto a una ventana?",
+      "answer": "No sobrevivirá a medio plazo. Necesita el frío invernal para completar su ciclo fisiológico y la radiación solar directa del exterior para mantenerse sana y libre de hongos."
+    },
+    {
+      "question": "¿Los pájaros se comen las bayas de la Pyracantha?",
+      "answer": "Sí, en invierno mirlos y zorzales adoran sus frutos. Si quieres conservarlos más tiempo para disfrutar de su color en terraza, puedes colocar una red discreta o retirar los frutos si empiezan a dañar las yemas vecinas al picotear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

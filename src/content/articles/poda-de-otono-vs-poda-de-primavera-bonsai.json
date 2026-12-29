@@ -1,0 +1,137 @@
+{
+  "id": 221,
+  "slug": "poda-de-otono-vs-poda-de-primavera-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Poda de Otoño vs Poda de Primavera: Qué Cortar en Cada Estación",
+  "metaDescription": "Guía práctica en español sobre cuando podar bonsai primavera otono: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuando podar bonsai primavera otono",
+  "secondaryKeywords": [
+    "cuando podar bonsai primavera otono",
+    "wazakura podadora cóncava 200 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Podadora Cóncava 200 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda y Calendario",
+    "material": "Acero japonés S55C",
+    "speciesFit": "Caducos y Coníferas",
+    "seasonality": "Primavera y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia clave entre poda de otoño y poda de primavera está en su objetivo fisiológico: en otoño (cuando cae la hoja) realizas la poda estructural de ramas gruesas y limpieza de arquitectura sin pérdida de savia ni hemorragias, mientras que en primavera y principios de verano ejecutas la poda en verde y el pinzado continuo para multiplicar la ramificación fina y cicatrizar rápido.",
+  "products": [
+    {
+      "name": "Wazakura Podadora Cóncava de Acero Japonés S55C 200 mm (Made in Japan)",
+      "badge": "Corte Estructural",
+      "bestFor": "Realizar cortes estructurales al ras en otoño e invierno que cicatrizan planos en primavera",
+      "materialSpec": "Acero al carbono japonés S55C forjado en Sanjo",
+      "dimensionSpec": "200 mm · 190 g · capacidad hasta 10–12 mm",
+      "originSpec": "Sanjo, Niigata, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "42–58 € / USD",
+      "keySpecs": [
+        "Boca cóncava que ahueca ligeramente la herida",
+        "Evita abultamientos feos al cerrar el callo",
+        "Palanca firme para madera dura de olmo y arce"
+      ],
+      "pros": [
+        "Permite suprimir ramas gruesas sobrantes en otoño dejando una cicatriz limpia que se sella en la siguiente brotación.",
+        "Forja japonesa robusta que mantiene la alineación de las cuchillas."
+      ],
+      "cons": [
+        "No debe usarse para cortar alambre metálico ni madera seca dura de Jin."
+      ],
+      "analysis": "A la hora de eliminar ramas estructurales mal ubicadas en otoño o final de invierno, la podadora cóncava Wazakura de 200 mm marca la diferencia entre un muñón antiestético y una transición suave del tronco. Al dejar una ligera concavidad, el cambium primaveral cubre la herida quedando nivelado con la corteza vecina.",
+      "queryES": "wazakura podadora concava 200mm japon",
+      "queryUS": "wazakura concave branch cutter 200mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "poda-otono-invierno-estructura",
+      "heading": "Poda de otoño e invierno: limpiar la arquitectura sin sangrado de savia.",
+      "paragraphs": [
+        "En cuanto los bonsáis caducos pierden todas sus hojas en noviembre, la estructura completa de tronco y ramas queda al descubierto como una radiografía. Al estar el árbol en reposo vegetativo con flujo de savia mínimo, es la ventana ideal para cortar ramas gruesas que cruzan hacia el interior, eliminar crecimientos en rueda de carro y seleccionar yemas de cara a la primavera.",
+        "Además, en especies muy propensas a 'sangrar' savia abundante si se podan al final del invierno (como arces japoneses, abedules, nogales o vides), podar justo tras la caída de la hoja en otoño —sellando inmediatamente con pasta cicatrizante— evita esa pérdida de presión radicular. Eso sí, en zonas de heladas muy severas, deja un pequeño margen de seguridad en ramas gruesas o espera a finales de febrero."
+      ]
+    },
+    {
+      "id": "poda-primavera-ramificacion",
+      "heading": "Poda de primavera: pinzado en verde y cicatrización acelerada.",
+      "paragraphs": [
+        "En primavera la prioridad cambia por completo. Cuando el árbol explota en brotes nuevos, realizar cortes drásticos de ramas principales desperdicia toda la energía que el árbol acaba de invertir en abrir hojas. Por eso la primavera es el reino de la poda en verde y el pinzado: acortar los brotes largos a dos yemas para forzar ramificación secundaria densa.",
+        "Por otro lado, si necesitas eliminar una rama mediana en primavera avanzada o principios de verano, la gran ventaja es la velocidad de cicatrización: con el cambium activo a pleno rendimiento, el callo comienza a formarse en cuestión de semanas, cerrando la herida mucho antes que un corte hecho en diciembre."
+      ],
+      "table": {
+        "caption": "Comparativa práctica: qué cortar en Otoño vs qué cortar en Primavera",
+        "headers": ["Tipo de Intervención", "Otoño (Tras caída hoja)", "Primavera (Brotación activa)", "Motivo Técnico"],
+        "rows": [
+          ["Ramas gruesas estructurales", "Óptimo en caducos", "Solo si es urgente (desgasta energía)", "En otoño se ve toda la silueta y no sangra"],
+          ["Pinzado de brotes tiernos", "No aplica (sin brote nuevo)", "Óptimo (cada 2–4 semanas)", "Multiplica ramificación fina y acorta entrenudos"],
+          ["Limpieza de ramas secas / cruzadas", "Óptimo y muy visible", "Aclarado puntual si sombrean", "Mejora entrada de luz al interior"],
+          ["Pinos y Coníferas", "Limpieza de acículas viejas y selección", "Pinzado/desvelado de velas", "Mantiene equilibrio entre zonas fuertes y débiles"]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-munon-en-otono",
+      "heading": "El truco de seguridad en otoño: dejar tocón de retirada frente a heladas.",
+      "paragraphs": [
+        "Cuando cortes una rama mediana en noviembre en una zona donde hiela con frecuencia, la madera recién expuesta puede sufrir ligera desecación invernal (retirada de savia o dieback) de unos milímetros hacia atrás. Si cortas al ras exacto en noviembre y el frío seca 3 mm de tejido, puedes perder una yema valiosa cercana.",
+        "Para evitarlo, en otoño deja un pequeño tocón de medio centímetro si hay riesgo de heladas fuertes y apura el corte cóncavo definitivo al ras en marzo cuando la savia vuelva a subir y la pasta cicatrizante selle sobre tejido vivo activo."
+      ],
+      "callout": {
+        "label": "Sellar siempre cortes > 5 mm",
+        "text": "Cualquier corte estructural superior al grosor de un lápiz debe cubrirse al instante con pasta cicatrizante japonesa (tipo Kiyonal o masilla) para impedir la entrada de hongos y la deshidratación de los bordes."
+      }
+    },
+    {
+      "id": "errores-de-calendario-poda",
+      "heading": "Tres errores de calendario al podar bonsáis que frenan su desarrollo.",
+      "paragraphs": [
+        "Respetar el ritmo estacional del árbol evita debilitamientos innecesarios y cicatrices lentas."
+      ],
+      "bullets": [
+        "Podar arces japoneses a finales de febrero o marzo justo cuando la savia empieza a subir: sangrarán durante días debilitando las yemas.",
+        "Hacer podas drásticas en otoño sobre árboles débiles o enfermos que no tienen reservas suficientes para brotar en primavera.",
+        "Dejar crecer libremente todo el árbol en primavera pensando 'ya lo podaré en otoño': perderás las ramas bajas por falta de luz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuándo podar un bonsái tropical de interior como un Ficus?",
+      "answer": "Los tropicales no tienen latencia invernal real; las podas fuertes estructurales es mejor hacerlas en verano (junio-julio) cuando están en exterior y rebrotan con máxima fuerza, y mantener podas ligeras de forma durante todo el año."
+    },
+    {
+      "question": "¿Puedo podar y trasplantar el mismo día en primavera?",
+      "answer": "Sí, de hecho al reducir la masa radicular en un trasplante conviene reducir proporcionalmente parte de las ramas largas o débiles para equilibrar la pérdida de raíces y evitar que el árbol se deshidrate."
+    },
+    {
+      "question": "¿Qué hago si podé un arce tarde y empezó a gotear savia sin parar?",
+      "answer": "Seca el corte con papel absorbente, cauteriza suavemente aplicando pasta cicatrizante espesa o masilla selladora y coloca el árbol en lugar fresco sin sol directo hasta que cese la presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

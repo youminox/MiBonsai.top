@@ -1,0 +1,134 @@
+{
+  "id": 136,
+  "slug": "trasplante-de-bosque-bonsai-yose-ue-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cómo Diseñar y Plantar un Bosque de Bonsáis (Yose-ue) con Perspectiva",
+  "metaDescription": "Guía práctica en español sobre como hacer bosque bonsai yose ue: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como hacer bosque bonsai yose ue",
+  "secondaryKeywords": [
+    "como hacer bosque bonsai yose ue",
+    "bandeja ovalada plana + keto tsuchi",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Bandeja Ovalada Plana + Keto Tsuchi"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Diseño y Trasplante",
+    "material": "Bandeja plana / Keto / Akadama",
+    "speciesFit": "Arces, Hayas, Olmos, Carpes y Cipreses",
+    "seasonality": "Final de invierno / Inicio primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para plantar un bosque de bonsáis (Yose-ue) con perspectiva natural debes reunir un número impar de árboles de la misma especie y distintos grosores —generalmente 5, 7 o 9 ejemplares—, elegir una bandeja ovalada muy plana o laja de piedra, situar el árbol principal (Shuboku) desplazado a un tercio del centro y colocar los troncos más finos hacia el fondo y los laterales. Así creas profundidad visual real y evitas alineaciones artificiales en fila india.",
+  "products": [
+    {
+      "name": "Bandeja Ovalada Plana de Cerámica + Keto Tsuchi Japonés",
+      "badge": "Conjunto Base Yose-ue",
+      "bestFor": "Plantar bosques de 5 a 9 árboles con reborde bajo y contención firme del sustrato",
+      "materialSpec": "Gres cerámico esmaltado o sin esmaltar + turba arcillosa Keto",
+      "dimensionSpec": "Bandeja de 38–50 cm largo × 3–4,5 cm alto",
+      "originSpec": "Cerámica Yixing / Sustrato japonés",
+      "useLevel": "Intermedio",
+      "priceRange": "35–65 € / USD",
+      "keySpecs": ["Perfil ultrabajo para escala paisajística", "Múltiples orificios de anclaje y drenaje", "Keto para sujetar bordes y musgo"],
+      "pros": [
+        "La poca altura de la bandeja resalta la esbeltez de los troncos y multiplica la sensación de bosque maduro.",
+        "Combinar rejillas de drenaje con alambre de anclaje y Keto Tsuchi impide que los árboles se muevan con el viento."
+      ],
+      "cons": [
+        "Al tener poco volumen de tierra, exige riegos más atentos durante los meses de julio y agosto."
+      ],
+      "analysis": "Un bosque Yose-ue pierde gran parte de su magia si se planta en una maceta honda convencional. La bandeja ovalada plana actúa como una ventana panorámica hacia el paisaje, mientras que el Keto Tsuchi amasado con Akadama fina permite elevar ligeramente una colina asimétrica donde asentar el árbol dominante y proteger las raíces superficiales.",
+      "queryES": "bandeja plana bonsai ovalada keto tsuchi",
+      "queryUS": "shallow oval bonsai tray forest pot keto soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seleccion-arboles-impar",
+      "heading": "Reglas de composición: por qué número impar y jerarquía de troncos.",
+      "paragraphs": [
+        "El ojo humano busca simetrías automáticas cuando observa grupos pares como cuatro o seis troncos, lo que rompe de inmediato la ilusión de un bosque silvestre. Por eso la escuela japonesa trabaja casi siempre con 3, 5, 7, 9 o más ejemplares de la misma especie —arce tridente, haya europea, olmo chino o ciprés hinoki— para que compartan ritmo de brotación, color otoñal y necesidad de riego.",
+        "Antes de sacar ningún árbol de su maceta de vivero, clasifícalos por grosor y altura sobre la mesa. Necesitas un árbol padre o dominante (Shuboku) claramente más grueso y alto que el resto, un árbol secundario (Fukuboku) de unos dos tercios de su altura que le haga contrapeso en el lado opuesto, y varios ejemplares jóvenes más delgados que ocuparán los planos traseros y los extremos para generar perspectiva aérea."
+      ],
+      "table": {
+        "caption": "Distribución orientativa para un bosque Yose-ue de 7 árboles en bandeja de 45 cm",
+        "headers": ["Rol del Árbol", "Cantidad", "Altura Relativa", "Ubicación en Bandeja", "Función Visual"],
+        "rows": [
+          ["Shuboku (Principal)", "1", "100 % (ej. 40 cm)", "Tercio izquierdo o derecho, plano frontal", "Marca el eje de gravedad y la dirección"],
+          ["Fukuboku (Secundario)", "1", "65–75 %", "Lado opuesto, ligeramente retrasado", "Equilibra la masa sin competir"],
+          ["Acompañantes medios", "2–3", "45–60 %", "Zona media creando triángulos", "Conectan los grupos izquierdo y derecho"],
+          ["Árboles de fondo (Perspectiva)", "2", "30–40 %", "Borde trasero y extremos", "Simulan lejanía en el horizonte"]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-raices-bandeja",
+      "heading": "Preparación de la bandeja y poda radical para que quepan juntos.",
+      "paragraphs": [
+        "El momento idóneo para ensamblar un Yose-ue de caducos es justo cuando las yemas comienzan a hincharse al final del invierno. Prepara primero la bandeja: coloca rejillas de plástico sobre los desagües y pasa varios tramos largos de alambre de aluminio de 1,5 mm por los agujeros inferiores, dejándolos abiertos como lazos preparados para abrazar cada grupo de raíces.",
+        "Extrae los plantones de sus macetas de cultivo, elimina la tierra vieja con palillo de bambú y recorta sin miedo las raíces que apuntan hacia abajo y los lados planos donde dos troncos deban acercarse mucho. Si el árbol principal y un acompañante deben quedar casi pegados para simular una rama baja o un brote basal, aplana el cepellón de ambos en la cara de contacto; en dos temporadas sus raíces se entrelazarán formando un único pan radicular solidario."
+      ]
+    },
+    {
+      "id": "plantacion-triangulos-y-angulo",
+      "heading": "Cómo colocar los árboles sin formar filas ni ocultar troncos.",
+      "paragraphs": [
+        "Extiende una cama fina de Akadama y Pómice de grano medio (3–5 mm) en el fondo de la bandeja, haciendo un pequeño montículo donde irá el Shuboku. Sitúa primero el árbol principal ligeramente inclinado hacia el espacio abierto más amplio de la bandeja y átalo con su alambre de anclaje. A continuación, coloca los árboles secundarios formando triángulos escalenos vistos desde arriba —nunca en línea recta ni formando un cuadrado—.",
+        "Agáchate cada dos minutos a la altura exacta de la bandeja para mirar el bosque de frente. Comprueba que todos los troncos son visibles desde el punto de observación frontal sin que uno tape por completo al de atrás. Si dos líneas verticales se superponen, desplaza el ejemplar trasero dos centímetros a izquierda o derecha antes de tensar el alambre definitivo."
+      ],
+      "callout": {
+        "label": "Regla de la luz interior",
+        "text": "Deja siempre un claro abierto (espacio negativo) entre el grupo principal y el grupo secundario, con el camino visual ligeramente en diagonal hacia atrás; esa ventana aporta profundidad inmediata."
+      }
+    },
+    {
+      "id": "relleno-keto-riego-post-trasplante",
+      "heading": "Sellado con Keto, musgo y cuidados críticos del primer año.",
+      "paragraphs": [
+        "Una vez anclados todos los ejemplares con firmeza, rellena los huecos entre raíces con sustrato drenante fino (Akadama de 1–3 mm mezclada con Kiryuzuna o pómice) usando un palillo para no dejar bolsas de aire. Si la bandeja tiene bordes muy bajos, levanta un ligero talud perimetral con Keto Tsuchi amasado para retener la tierra y cubre la superficie con musgo verde presionado suavemente."
+      ],
+      "bullets": [
+        "Riega en profundidad con roseta fina hasta que el agua salga transparente por todos los drenajes.",
+        "Sitúa el bosque recién plantado en semisombra protegida del viento seco durante las primeras tres semanas.",
+        "No abones hasta comprobar que todos los árboles han abierto sus primeras hojas nuevas con vigor.",
+        "Poda las ramas que crecen hacia el interior del bosque dejando las copas densas hacia el exterior de la silueta global."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden mezclar diferentes especies de árboles en un mismo bosque Yose-ue?",
+      "answer": "Es posible en paisajes muy concretos (por ejemplo, pino con enebro o arce con sotobosque de hierba), pero para lograr armonía estética y facilitar el riego, el abono y el tratamiento de plagas, lo más recomendable es usar una única especie."
+    },
+    {
+      "question": "¿Cuántos años pasan hasta que un bosque de bonsáis parece maduro?",
+      "answer": "Con plantones de vivero de 3 a 5 años bien seleccionados, en la segunda primavera tras el ensamblaje el bosque ya muestra una silueta triangular coherente y a partir del cuarto año las raíces fusionadas permiten levantarlo como una sola pieza."
+    },
+    {
+      "question": "¿Cada cuánto se trasplanta un bosque Yose-ue ya formado?",
+      "answer": "Cada 2 a 4 años según la velocidad de crecimiento de la especie. Cuando las raíces forman un bloque sólido, se extrae todo el conjunto de una sola vez, se recorta el perímetro inferior del cepellón y se vuelve a asentar sobre sustrato fresco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

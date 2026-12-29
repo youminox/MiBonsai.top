@@ -1,0 +1,137 @@
+{
+  "id": 54,
+  "slug": "cuidados-30-dias-despues-trasplantar-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cuidados Críticos Durante los 30 Días Posteriores al Trasplante",
+  "metaDescription": "Guía práctica en español sobre cuidados despues de trasplantar bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados despues de trasplantar bonsai",
+  "secondaryKeywords": [
+    "cuidados despues de trasplantar bonsai",
+    "hb-101 vitalizador natural japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "HB-101 Vitalizador Natural Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Post-Trasplante",
+    "material": "Bioestimulantes / Malla de sombreo",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primer mes tras el trasplante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante los 30 días posteriores al trasplante de un bonsái debes protegerlo del viento seco y del sol directo intenso, mantener el sustrato húmedo pero nunca encharcado, evitar cualquier abono sólido o químico hasta que veas brotes nuevos activos y suspender podas o alambrados. Puedes apoyar la recuperación con un bioestimulante suave sin NPK como HB-101 diluido en el riego.",
+  "products": [
+    {
+      "name": "HB-101 Vitalizador Natural Japonés Concentrado para Bonsái (100 ml)",
+      "badge": "Apoyo Post-Trasplante",
+      "bestFor": "Reducir el estrés radicular tras podas de raíces y estimular la emisión de pelos absorbentes",
+      "materialSpec": "Extracto vegetal natural de cedro japonés, ciprés, pino y llantén",
+      "dimensionSpec": "Frasco cuentagotas de 100 ml (alta concentración)",
+      "originSpec": "Fabricado en Japón por Flora Co.",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–28 € / USD",
+      "keySpecs": [
+        "Fórmula 100 % orgánica sin NPK mineral",
+        "Dilución estándar de 1 a 2 gotas por litro de agua",
+        "No quema raíces recién cortadas"
+      ],
+      "pros": [
+        "Puede aplicarse desde el primer riego tras el trasplante sin riesgo de estrés osmótico.",
+        "Un frasco de 100 ml rinde cientos de litros de agua de riego gracias a su altísima concentración."
+      ],
+      "cons": [
+        "No sustituye al abono orgánico o mineral una vez que el árbol ha superado la fase de recuperación."
+      ],
+      "analysis": "A diferencia de los fertilizantes con nitrógeno, fósforo y potasio, HB-101 actúa como tónico metabólico que no fuerza el crecimiento aéreo antes de que el sistema radicular esté listo. Aplicarlo una vez por semana en el agua de riego o pulverizado suavemente sobre el follaje ayuda a estabilizar la hidratación interna mientras cicatrizan los cortes de raíz.",
+      "queryES": "hb-101 vitalizador bonsai",
+      "queryUS": "hb-101 plant vitalizer bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeras-48-horas-clave",
+      "heading": "Las primeras 48 horas: ubicación, viento y riego inicial.",
+      "paragraphs": [
+        "Al terminar el trasplante, el sustrato nuevo contiene polvo fino de akadama o pómice y el árbol acaba de perder entre un 20 % y un 35 % de su masa radicular. El primer riego debe ser lento y muy abundante con regadera de roseta fina hasta que el agua salga completamente clara por los orificios inferiores, señal de que el polvo suelto se ha lavado y todos los poros están hidratados.",
+        "Coloca el bonsái en un rincón resguardado del viento y con luz filtrada o semisombra luminosa. El viento es incluso más peligroso que el sol en esta fase, porque deshidrata las hojas a mayor velocidad de la que las raíces podadas pueden bombear agua hacia arriba."
+      ]
+    },
+    {
+      "id": "cronograma-30-dias",
+      "heading": "Hoja de ruta semana a semana durante el primer mes.",
+      "paragraphs": [
+        "Controlar la ansiedad por abonar o tocar el árbol es la clave del éxito. Cada semana tras el trasplante cumple una función fisiológica distinta dentro del cepellón."
+      ],
+      "table": {
+        "caption": "Protocolo de cuidados durante los 30 días posteriores al trasplante",
+        "headers": ["Periodo", "Exposición Solar", "Riego y Pulverización", "Abono y Trabajos"],
+        "rows": [
+          ["Días 1 a 7", "Semisombra luminosa sin viento directo", "Sustrato húmedo constante; pulverizar copa 1–2 veces/día en caducifolios", "Cero abono NPK. Opcional HB-101 o vitaminas radiculares"],
+          ["Días 8 a 15", "Sol suave de primera hora de la mañana", "Reducir ligeramente si el sustrato tarda en secar por menor consumo", "Observar hinchado de yemas; prohibido podar o alambrar"],
+          ["Días 16 a 23", "Aumentar gradualmente horas de luz directa", "Regar cuando aclare la capa superior de akadama", "Si hay brotes nuevos firmes, mantener bioestimulante semanal"],
+          ["Días 24 a 30", "Ubicación habitual según especie", "Ciclo normal de doble pasada con regadera", "Iniciar abonado orgánico suave solo si el crecimiento es evidente"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-abonar-todavia",
+      "heading": "Por qué está prohibido abonar con NPK justo después de trasplantar.",
+      "paragraphs": [
+        "Muchos aficionados creen que echar abono justo al trasplantar ayudará al bonsái a recuperarse más rápido. En realidad ocurre lo contrario: las raíces recién cortadas tienen heridas abiertas y aún no poseen suficientes pelos absorbentes funcionales. Un exceso de sales minerales disueltas en el sustrato genera presión osmótica inversa, deshidratando los tejidos radiculares sanos y quemando las puntas nuevas.",
+        "Espera entre cuatro y seis semanas —o hasta observar al menos dos o tres pares de hojas nuevas abiertas con vigor— antes de colocar bolas de abono orgánico como Biogold o aplicar fertilizante líquido suave a mitad de dosis."
+      ],
+      "callout": {
+        "label": "Señal de alarma tras el trasplante",
+        "text": "Si a los pocos días las hojas jóvenes se doblan lacias hacia abajo aunque el sustrato esté empapado, no riegues más: pulveriza el follaje y cubre temporalmente la copa con una bolsa transparente perforada (efecto invernadero) en sombra total para frenar la transpiración."
+      }
+    },
+    {
+      "id": "proteccion-heladas-y-errores",
+      "heading": "Protección frente a heladas tardías y errores que arruinan la recuperación.",
+      "paragraphs": [
+        "Como la mayoría de trasplantes de caducifolios y coníferas se realizan al final del invierno o inicio de la primavera, una helada nocturna inesperada puede congelar el agua retenida en la akadama nueva y dañar las raicillas tiernas. Si la previsión anuncia temperaturas bajo cero durante los primeros 20 días, resguarda la maceta en un invernadero frío o garaje luminoso."
+      ],
+      "bullets": [
+        "No muevas ni gires el tronco para comprobar si ya ha enraizado: romperás las microconexiones recién formadas.",
+        "Evita dejar platos con agua estancada bajo la maceta buscando humedad ambiental; solo lograrás pudrir los cortes de raíz.",
+        "No realices alambrados ni podas drásticas de copa simultáneas en especies débiles o recién recuperadas.",
+        "Vigila el ataque oportunista de pulgón en los brotes tiernos de recuperación y actúa pronto con jabón potásico suave."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el bonsái tire algunas hojas viejas tras el trasplante?",
+      "answer": "Sí, en especies perennes como el Ficus o la Carmona es habitual que amarilleen y caigan algunas hojas antiguas interiores como mecanismo de ajuste hídrico mientras se equilibran copa y raíces."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para sacar un bonsái recién trasplantado a pleno sol?",
+      "answer": "De forma general, espera entre 15 y 21 días en semisombra luminosa, aumentando la exposición al sol directo de forma progresiva empezando por el sol suave de la mañana."
+    },
+    {
+      "question": "¿Puedo usar enraizantes con hormonas (ácido indolbutírico) al trasplantar?",
+      "answer": "En trasplantes rutinarios de árboles sanos no es imprescindible, aunque una aplicación ligera de complejos vitamínicos tipo Superthrive o extractos como HB-101 ayuda en trasplantes severos o especies exigentes como pinos y sabinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

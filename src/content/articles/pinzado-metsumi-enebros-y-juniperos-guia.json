@@ -1,0 +1,137 @@
+{
+  "id": 213,
+  "slug": "pinzado-metsumi-enebros-y-juniperos-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Pinzado Correcto en Enebros y Juníperos: Tijera vs Pellizco",
+  "metaDescription": "Guía práctica en español sobre como pinzar enebro junipero bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como pinzar enebro junipero bonsai",
+  "secondaryKeywords": [
+    "como pinzar enebro junipero bonsai",
+    "wazakura ashinaga 200 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Ashinaga 200 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda de Coníferas",
+    "material": "Acero japonés S58C",
+    "speciesFit": "Juniperus chinensis, Itoigawa, Rigida",
+    "seasonality": "Primavera - Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pinzado correcto en enebros y juníperos de escama (como el Itoigawa o Kishu) consiste en sujetar la base del brote con una mano y pellizcar o cortar con tijera fina el ápice alargado en la zona verde antes de que lignifique, alternando las dos técnicas según el vigor del árbol. Nunca cortes en horizontal 'al estilo seto' con tijera, pues dejarás puntas marrones secas y provocarás brotación juvenil en aguja.",
+  "products": [
+    {
+      "name": "Wazakura Tijeras Ashinaga de Mango Largo 200 mm (Acero Japonés S58C)",
+      "badge": "Precisión en Almohadillas",
+      "bestFor": "Entrar en el interior de las nubes de follaje de juníperos y cortar brotes en la base sin herir escamas vecinas",
+      "materialSpec": "Acero al carbono japonés S58C (Sanjo, Niigata)",
+      "dimensionSpec": "200 mm · cuello largo y hoja fina",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "34–46 € / USD",
+      "keySpecs": [
+        "Cuello largo que alcanza ramas internas sin estorbar",
+        "Hojas esbeltas para cortar peciolos individuales",
+        "Equilibrio ligero de 130 g"
+      ],
+      "pros": [
+        "Permite cortar exactamente el brote dominante en su punto de unión evitando el 'corte recto de seto'.",
+        "Mantiene el filo limpio frente a la resina de coníferas con un repaso rápido de Sabitori."
+      ],
+      "cons": [
+        "Requiere limpiar la resina al terminar cada sesión para que el pivote no se endurezca."
+      ],
+      "analysis": "Trabajar almohadillas densas de Juniperus chinensis con tijeras cortas y anchas acaba cortando la mitad de las escamas alrededor del brote que querías eliminar. El diseño Ashinaga de Wazakura alarga la distancia entre tus dedos y las puntas, permitiéndote ver con total claridad exactamente qué ramita estás seccionando.",
+      "queryES": "wazakura tijeras bonsai ashinaga 200mm",
+      "queryUS": "wazakura ashinaga bonsai scissors 200mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-tijera-vs-pellizco",
+      "heading": "Tijera vs pellizco con los dedos: cuándo elegir cada método en juníperos.",
+      "paragraphs": [
+        "Durante décadas se repitió la norma rígida de que los juníperos jamás debían tocarse con tijeras metálicas porque las puntas se ponían marrones. Hoy sabemos que ese pardeamiento no lo provoca el metal de la tijera, sino cortar transversalmente por la mitad de las escamas verdes en lugar de hacerlo en la unión natural del brote.",
+        "El pellizco con los dedos (metsumi) funciona de maravilla en árboles maduros con brotes tiernos muy alargados durante la primavera: sujetas la almohadilla con dos dedos de la mano izquierda y, con el pulgar e índice derechos, retuerces y tiras suavemente solo de la punta más larga que sobresale de la silueta. En cambio, en brotes ya endurecidos o para aclarar el interior de nubes densas, usar tijeras Ashinaga cortando justo en la axila de la bifurcación es mucho más limpio y evita desgarrar la corteza."
+      ]
+    },
+    {
+      "id": "diferencia-escama-y-aguja",
+      "heading": "Por qué un pinzado excesivo dispara el follaje juvenil en aguja.",
+      "paragraphs": [
+        "Los juníperos de escama como el Itoigawa o el Shimpaku reaccionan al estrés severo emitiendo brotes defensivos de hoja pinchuda juvenil (como la del Juniperus procumbens o rigida). Aunque a veces ocurre tras un trasplante fuerte o falta de luz, la causa más habitual en colecciones domésticas es el pinzado compulsivo y continuo semana tras semana.",
+        "Cuando pellizcas cada nuevo brote tierno en cuanto asoma durante todo el verano, el árbol interpreta una agresión constante (como un herbívoro ramoneando) y responde produciendo agujas defensivas duras y largas. La clave es dejar que la almohadilla crezca libremente un par de centímetros para ganar vigor y solo entonces seleccionar y recortar los brotes más largos."
+      ],
+      "table": {
+        "caption": "Guía de pinzado según tipo de junípero y objetivo de cultivo",
+        "headers": ["Especie / Variedad", "Tipo de Follaje", "Técnica Recomendada", "Frecuencia en Temporada"],
+        "rows": [
+          ["Juniperus chinensis 'Itoigawa'", "Escama fina compacta", "Pellizco en brote tierno + tijera en axila", "2 a 3 repasos entre mayo y septiembre"],
+          ["Juniperus procumbens 'Nana'", "Aguja corta rastrera", "Tijera fina en la base del brote largo", "Cada vez que alargue 3–4 cm"],
+          ["Juniperus rigida (Tosho)", "Aguja rígida punzante", "Solo tijera fina en yemas terminales", "1–2 veces al año, sin pellizco con dedos"],
+          ["Juniperus sabina / phoenicea", "Escama silvestre", "Poda con tijera en bifurcaciones", "Dejar tirar antes de retroceder"]
+        ]
+      }
+    },
+    {
+      "id": "como-limpiar-almohadillas",
+      "heading": "Limpieza interior de nubes: luz y aire para evitar que se sequen ramas bajas.",
+      "paragraphs": [
+        "Mantener el contorno exterior bonito no sirve de nada si el interior de cada nube se convierte en un tapón oscuro. Con el paso de los meses, las escamas interiores privadas de sol amarillean y mueren; si no las retiras, bloquean la circulación del aire y sirven de refugio perfecto para cochinillas y araña roja.",
+        "A finales de verano o en otoño, repasa cada almohadilla por debajo con unas pinzas y tijeras Ashinaga: elimina todas las escamas secas o débiles que nacen hacia abajo o hacia el tronco, aclarando un 20 % de la densidad interna. Así el sol penetra hasta las ramas internas y estimula brotación trasera que permite compactar aún más el diseño en el futuro."
+      ],
+      "callout": {
+        "label": "Regla del corte limpio",
+        "text": "Cuando uses tijeras en un junípero, busca siempre el tallo central del brote que sobresale y córtalo limpio en su base oculta bajo las escamas vecinas; nunca cortes 'a ras' rebanando hojas por la mitad."
+      }
+    },
+    {
+      "id": "errores-frecuentes-juniperos",
+      "heading": "Errores al pinzar enebros que debilitan la salud del árbol.",
+      "paragraphs": [
+        "Los juníperos almacenan gran parte de su energía en el follaje verde; respetar su ritmo evita caídas repentinas de vigor."
+      ],
+      "bullets": [
+        "Nunca pinces un junípero recién trasplantado ni un ejemplar débil con color verde apagado: déjalo crecer libre toda la temporada para que recupere raíces.",
+        "No elimines todo el follaje nuevo de golpe en una sola sesión; reparte el aclarado y pinzado dejando siempre verde activo en cada rama.",
+        "Evita pinzar en pleno invierno cuando las escamas cambian a tono bronceado por el frío: espera al arranque de primavera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a mi junípero se le han puesto las puntas marrones después de recortarlo?",
+      "answer": "Porque cortaste transversalmente a través de las escamas verdes con la tijera (efecto corte de seto). Las escamas seccionadas por la mitad se necrosan en la punta. Corta siempre en el tallo bajo la unión del brote."
+    },
+    {
+      "question": "¿Se puede pinzar un Juniperus procumbens con los dedos?",
+      "answer": "Es incómodo y poco limpio porque sus agujas pinchan y suelen desgarrarse en bloque. En juníperos de aguja usa siempre tijeras finas cortando entre las agujas sobre el tallito verde."
+    },
+    {
+      "question": "¿Qué hago si mi Itoigawa ha sacado ramas enteras con follaje de aguja juvenil?",
+      "answer": "No las cortes todas de golpe si el árbol está débil. Aporta buena luz solar, abono equilibrado y agua regular; cuando el árbol recupere vigor y emita nuevos brotes de escama, ve eliminando poco a poco las ramas de aguja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

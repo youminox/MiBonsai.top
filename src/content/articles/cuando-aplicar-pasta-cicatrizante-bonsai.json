@@ -1,0 +1,129 @@
+{
+  "id": 185,
+  "slug": "cuando-aplicar-pasta-cicatrizante-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Cuándo Aplicar Pasta Cicatrizante en Cortes de Poda y Cuándo No",
+  "metaDescription": "Guía práctica en español sobre cuando usar pasta cicatrizante bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuando usar pasta cicatrizante bonsai",
+  "secondaryKeywords": [
+    "cuando usar pasta cicatrizante bonsai",
+    "pasta cicatrizante kiyonal 100 g",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pasta Cicatrizante Kiyonal 100 g"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cicatrización y Poda",
+    "material": "Resina selladora japonesa",
+    "speciesFit": "Caducos, Frutales y Tropicales",
+    "seasonality": "Tras podas estructurales (>5 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aplica pasta cicatrizante inmediatamente después de cortar ramas de más de 5 mm en árboles caducos, arces, olmos o frutales para evitar que el borde del cambium se deshidrate y facilitar que el callo cierre de forma uniforme. En cambio, no la apliques en cortes finos de pinzado (<3 mm), en heridas activas de madera muerta (jin o shari) ni sobre pinos y enebros cuando exudan resina protectora.",
+  "products": [
+    {
+      "name": "Pasta Cicatrizante Japonesa Kiyonal (Tubo 100 g)",
+      "badge": "Estándar en Caducos",
+      "bestFor": "Sellar cortes de poda en arces, olmos, hayas, ficus y frutales sin manchar la corteza",
+      "materialSpec": "Emulsión selladora elástica a base de resina",
+      "dimensionSpec": "Tubo 100 g con boquilla aplicadora",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "14–21 € / USD",
+      "keySpecs": ["Secado rápido transparente", "No se agrieta con el sol", "Aplicación directa desde el tubo"],
+      "pros": [
+        "Forma una película flexible que protege la humedad del cambium sin ahogar el crecimiento del callo.",
+        "Su acabado discreto apenas se nota sobre cortezas lisas de Acer palmatum."
+      ],
+      "cons": [
+        "Se lava si llueve intensamente durante la primera hora tras aplicarla."
+      ],
+      "analysis": "Kiyonal es el sellador líquido de referencia para caducos y latifoliadas porque se extiende en capa fina con el aplicador del propio tubo, sella los vasos recién cortados en minutos y acompaña la expansión del anillo cicatricial sin despegarse antes de tiempo.",
+      "queryES": "pasta cicatrizante kiyonal bonsai 100g",
+      "queryUS": "kiyonal bonsai wound sealant 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-real-pasta",
+      "heading": "Qué hace realmente la pasta selladora (y qué no hace).",
+      "paragraphs": [
+        "Existe la falsa creencia de que la pasta cicatrizante acelera químicamente la multiplicación celular del árbol. En realidad, ninguna resina comercial hace crecer la madera más rápido; lo que sí hace es evitar la retirada hacia atrás de la corteza (dieback) causada por la desecación del viento y el sol sobre el tejido expuesto.",
+        "Al mantener húmedo el anillo del cambium justo en el borde del corte, el árbol no pierde energía sellando grietas profundas y concentra su respuesta en avanzar el callo de manera circular y plana sobre la herida."
+      ]
+    },
+    {
+      "id": "cuando-si-aplicar",
+      "heading": "Casos en los que sí es recomendable sellar el corte.",
+      "paragraphs": [
+        "En latifoliadas y caducos de savia fluida, cualquier corte de diámetro superior a 5 milímetros agradece una película protectora aplicada en los primeros diez minutos tras la poda. Especies como el Arce japonés, la Higuera, el Granado o el Manzano pierden mucha humedad por las heridas abiertas si sopla viento seco.",
+        "También resulta útil al realizar podas de raíces gruesas durante un trasplante drástico en ficus o caducos antes de enterrar el cepellón en sustrato húmedo, reduciendo el riesgo de pudrición en el corte."
+      ],
+      "table": {
+        "caption": "Criterio de aplicación de pasta cicatrizante según especie y tipo de corte",
+        "headers": ["Especie / Caso", "Diámetro del Corte", "¿Usar Pasta?", "Tipo Recomendado"],
+        "rows": [
+          ["Pinzado de brotes tiernos", "1 a 3 mm", "No necesario", "Ninguna"],
+          ["Caducos (Arce, Olmo, Haya)", "5 mm o más", "Sí, siempre", "Líquida (Kiyonal) o Masilla verde"],
+          ["Coníferas (Pino, Enebro)", "Menos de 10 mm", "No (su resina sella sola)", "Ninguna o masilla tapa blanca en cortes >15 mm"],
+          ["Trabajos de Jin / Shari", "Cualquier tamaño", "No (se busca madera muerta)", "Polisulfuro de calcio cuando esté seca"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-no-aplicar",
+      "heading": "Cuándo evitar el sellador para no perjudicar al árbol.",
+      "paragraphs": [
+        "El primer escenario donde jamás debes poner pasta es sobre heridas de pinzado diario o recortes de ramificación fina de menos de 3 milímetros. Aplicar pegotes de masilla en docenas de puntas ensucia la copa, retiene humedad innecesaria y no aporta beneficio alguno.",
+        "En coníferas resinosas como el Pinus thunbergii o el Pinus sylvestris, la propia resina natural que brota tras el corte forma un escudo antiséptico eficaz; solo en cortes muy grandes sobre el tronco principal de un pino conviene colocar masilla japonesa específica tras limpiar los bordes. Por último, nunca selles una herida que ya está infectada con hongos o supurando savia fermentada: primero limpia hasta madera sana y deja secar al aire."
+      ],
+      "callout": {
+        "label": "No tapes el borde sin limpiar",
+        "text": "Si el corte quedó astillado, repásalo con bisturí o podadora cóncava antes de poner la pasta. Sellar fibras levantadas atrapa burbujas de aire y humedad."
+      }
+    },
+    {
+      "id": "como-aplicar-sin-excesos",
+      "heading": "Cómo aplicarla en capa fina y cuándo retirarla.",
+      "paragraphs": [
+        "Tanto si usas pasta líquida como masilla sólida, el secreto está en aplicar una capa delgada que cubra exactamente la madera desnuda y apenas un milímetro del borde de la corteza sana. Un pegote grueso no protege más y puede ocultar problemas debajo.",
+        "Si empleas masilla moldeable tipo Cut Paste, recuerda que al cabo de uno o dos años, cuando el callo haya avanzado por debajo, la propia masilla se despega sola o conviene retirarla con suavidad para comprobar que el cierre avanza sano. En el caso de pastas líquidas como Kiyonal, la película elástica se integra con la expansión natural del anillo cicatricial y no suele requerir retirada manual salvo que se levante un borde suelto.",
+        "Como pauta práctica en tu taller, guarda siempre el tubo o bote a la sombra y limpia la boquilla antes de cerrar el tapón para que no se seque un tapón duro en la salida."
+      ],
+      "bullets": [
+        "Repasa siempre los bordes astillados con bisturí o podadora cóncava antes de sellar.",
+        "Aplica la pasta en los primeros quince minutos tras el corte, antes de que el cambium se reseque.",
+        "Evita tapar heridas ya infectadas o con madera blanda en descomposición sin limpiar primero.",
+        "En días de helada nocturna, pospón las podas gruesas hasta que pasen los fríos intensos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cera de velas o pintura plástica en lugar de pasta de bonsái?",
+      "answer": "No es recomendable. La cera caliente quema el cambium vivo y muchas pinturas domésticas contienen disolventes tóxicos para la corteza del bonsái."
+    },
+    {
+      "question": "¿Cuánto tiempo tengo para aplicar la pasta después de podar?",
+      "answer": "Lo ideal es aplicarla en los primeros cinco a quince minutos, antes de que el tejido superficial empiece a secarse con el aire."
+    },
+    {
+      "question": "¿Se puede aplicar Kiyonal si va a llover el mismo día?",
+      "answer": "Conviene esperar al menos un par de horas sin lluvia para que la emulsión polimerice y forme una película impermeable."
+    }
+  ]
+}

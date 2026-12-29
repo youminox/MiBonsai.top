@@ -1,0 +1,138 @@
+{
+  "id": 62,
+  "slug": "calendario-anual-abonado-bonsai-npk-estaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Calendario Anual de Abonado en Bonsáis: Nitrógeno en Primavera y PK en Otoño",
+  "metaDescription": "Guía práctica en español sobre cuando abonar un bonsai calendario: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuando abonar un bonsai calendario",
+  "secondaryKeywords": [
+    "cuando abonar un bonsai calendario",
+    "biogold original abono japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold Original Abono Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Abonado Estacional",
+    "material": "Orgánico sólido (Biogold) / PK otoñal",
+    "speciesFit": "Caducifolios, coníferas y tropicales",
+    "seasonality": "Primavera a otoño"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario de abonado de un bonsái sigue dos fases claras: desde mediados de primavera hasta principios de verano aplica un abono equilibrado o rico en nitrógeno (N) para impulsar brotes y hojas nuevas, haz una pausa durante las olas de calor extremo de verano, y en otoño cambia a una fórmula baja en nitrógeno y alta en fósforo y potasio (PK) para lignificar ramas, engordar yemas y preparar el árbol frente al frío invernal.",
+  "products": [
+    {
+      "name": "Biogold Original Abono Orgánico Japonés Sólido para Bonsái (NPK 5.5-6.5-3.5)",
+      "badge": "Referencia Japonesa en Cultivo",
+      "bestFor": "Nutrición progresiva de primavera y verano sin riesgo de quemar raíces finas",
+      "materialSpec": "Pellets triangulares fermentados de origen 100 % orgánico",
+      "dimensionSpec": "Bolsa de 900 g a 5 kg",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "22–38 € / USD",
+      "keySpecs": [
+        "Liberación lenta durante 4 a 6 semanas",
+        "Forma triangular que no rueda al regar",
+        "Bajo olor tras hidratarse en el sustrato"
+      ],
+      "pros": [
+        "No quema el cepellón incluso en sustratos minerales puros como akadama y kiryuzuna.",
+        "Fomenta entrenudos cortos y crecimiento equilibrado sin disparar chupones débiles."
+      ],
+      "cons": [
+        "Su precio por kilo es superior al de abonos orgánicos genéricos de jardín."
+      ],
+      "analysis": "Biogold Original es el estándar en viveros de bonsái porque libera nutrientes de forma gradual cada vez que riegas, evitando los picos de salinidad propios de los abonos químicos. Colocar sus pellets sobre el borde de la maceta permite dosificar por tamaño de árbol (aproximadamente 1 pellet por cada 2–3 cm de maceta) y retirarlos fácilmente en agosto o antes de un trabajo.",
+      "queryES": "biogold original abono bonsai",
+      "queryUS": "biogold original bonsai fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "entender-npk-en-bonsai",
+      "heading": "Qué significa NPK y por qué cambia la proporción según la época del año.",
+      "paragraphs": [
+        "Todo fertilizante muestra tres números en su envase, correspondientes a Nitrógeno (N), Fósforo (P) y Potasio (K). El nitrógeno construye tejido verde, hojas y alargamiento de brotes; el fósforo fortalece el sistema radicular, la floración y la maduración de yemas; y el potasio refuerza las paredes celulares, la resistencia a la sequía y la tolerancia a las heladas.",
+        "En bonsáis en formación que necesitan engordar el tronco se busca más nitrógeno durante la primavera, mientras que en árboles ya ramificados de exposición se modera el nitrógeno para mantener hojas pequeñas y entrenudos compactos, priorizando el equilibrio orgánico y un refuerzo otoñal rico en P y K."
+      ]
+    },
+    {
+      "id": "calendario-estacion-por-estacion",
+      "heading": "Calendario anual paso a paso para exterior e interior.",
+      "paragraphs": [
+        "Las fechas exactas varían un par de semanas según vivas en clima mediterráneo cálido, meseta fría o trópico, pero la regla fisiológica es universal: se abona cuando el árbol está metabólicamente activo y se detiene cuando entra en letargo por frío o calor extremo."
+      ],
+      "table": {
+        "caption": "Calendario de abonado NPK según estación y estado del bonsái",
+        "headers": ["Estación", "Objetivo Fisiológico", "Fórmula NPK Recomendada", "Ritmo / Precaución"],
+        "rows": [
+          ["Primavera temprana (Tras brotar)", "Impulsar brotación y masa foliar", "Equilibrado o N alto (ej. 5-5-5 o 8-4-4)", "Empezar cuando las hojas nuevas endurezcan; no abonar recién trasplantado"],
+          ["Final de primavera", "Consolidar crecimiento y ramas", "Orgánico sólido (Biogold) o 6-6-6", "Renovar pellets cada 4–5 semanas"],
+          ["Pleno verano (>32–35 °C)", "Evitar estrés osmótico en calor extremo", "Suspender o reducir al 25 % en exterior", "En tropicales de interior con crecimiento activo mantener dosis suave"],
+          ["Otoño (Septiembre – Noviembre)", "Lignificar madera y cargar reservas en raíces", "Bajo en N, alto en P y K (ej. 0-10-10 o 2-8-8)", "Fundamental para pasar el invierno fuerte y brotar con fuerza en primavera"],
+          ["Invierno", "Reposo vegetativo (caducos y coníferas)", "Cero abono en exterior", "En Ficus/tropicales en casa: dosis mínima mensual solo si brotan"]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-caducos-coniferas-florales",
+      "heading": "Ajustes clave entre árboles en formación, árboles maduros y frutales.",
+      "paragraphs": [
+        "En caducifolios maduros como Arces japoneses o Olmos de copa terminada, un exceso de nitrógeno en primavera produce hojas gigantes y entrenudos largos que arruinan la proporción. Por eso muchos cultivadores esperan a que el primer brote primaveral termine de endurecer sus hojas antes de colocar el abono sólido.",
+        "En cambio, los pinos y coníferas que han sido desvelados o pinzados agradecen un abonado constante desde finales de primavera y especialmente en otoño para formar yemas robustas. Por su parte, frutales y árboles de flor (Manzano, Granado, Azalea Satsuki) requieren suspender el abono rico en nitrógeno justo cuando abren los capullos florales para no provocar la caída prematura de la flor, retomándolo en cuanto cuaja el fruto o termina la floración."
+      ],
+      "callout": {
+        "label": "Regla básica de seguridad",
+        "text": "Nunca abones un bonsái enfermo, deshidratado, con el sustrato seco o recién trasplantado. Riega primero con agua limpia y espera al menos 30–40 días tras un trasplante antes de introducir fertilizante."
+      }
+    },
+    {
+      "id": "solido-vs-liquido-combinacion",
+      "heading": "Cómo combinar abono sólido orgánico y líquido sin pasarse de dosis.",
+      "paragraphs": [
+        "La estrategia más segura en sustratos minerales de akadama y pómice consiste en mantener una base continua de abono sólido orgánico y complementar puntualmente con líquido si el árbol lo pide."
+      ],
+      "bullets": [
+        "Coloca las bolas de abono sólido cerca del borde de la maceta o dentro de cestitas porta-abono para evitar que los pájaros las roben y para impedir que se apelmacen sobre el nebari.",
+        "Si usas abono líquido mineral, aplícalo siempre sobre el sustrato previamente humedecido, nunca en seco.",
+        "En otoño, utiliza un PK líquido o abono específico de otoño cada 10–15 días hasta que las hojas caducas empiecen a cambiar de color.",
+        "Lava el sustrato con un riego abundante de agua sola cada dos semanas si usas fertilizantes líquidos para evitar acumulación de sales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salen pequeños gusanos blancos o moho sobre las bolas de Biogold?",
+      "answer": "Es un proceso natural de descomposición orgánica causado por microorganismos benignos y larvas de mosca del mantillo que se alimentan del pellet húmedo. Usar cestitas de plástico con tapa o enterrar ligeramente el abono reduce el contacto superficial y el olor."
+    },
+    {
+      "question": "¿Puedo abonar mi bonsái en agosto si vivo en una zona fresca de montaña?",
+      "answer": "Sí. La pausa veraniega solo es obligatoria cuando las temperaturas diurnas superan los 32–34 °C y el árbol frena su crecimiento. En climas atlánticos o de montaña suaves se puede seguir abonando todo el verano."
+    },
+    {
+      "question": "¿Qué ocurre si abono en invierno un árbol de exterior?",
+      "answer": "Las raíces inactivas no absorben nutrientes; el abono químico se acumula en forma de sales dañinas y el orgánico no se descompone por el frío, pudriéndose sobre el sustrato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

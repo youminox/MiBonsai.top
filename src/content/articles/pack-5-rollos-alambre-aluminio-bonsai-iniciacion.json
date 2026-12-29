@@ -1,0 +1,198 @@
+{
+  "id": 81,
+  "slug": "pack-5-rollos-alambre-aluminio-bonsai-iniciacion",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Pack 5 Rollos de Alambre Aluminio (1.0 a 3.0 mm): Análisis",
+  "metaDescription": "Análisis del Pack de 5 Rollos de Alambre Aluminio (1.0 a 3.0 mm) + alicate para iniciación en bonsái: rendimiento, pros, contras y comparativa con Wazakura y Ryuga.",
+  "primaryKeyword": "kit rollos alambre bonsai 1mm 3mm",
+  "secondaryKeywords": [
+    "set 5 calibres aluminio + alicate",
+    "wazakura alambre japonés",
+    "ryuga bobina 500 g",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Set 5 Calibres Aluminio + Alicate",
+    "Wazakura Alambre Japonés",
+    "Ryuga Bobina 500 g"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Alambrado y Modelado",
+    "material": "Aluminio anodizado multicalibre",
+    "speciesFit": "Caducos, Tropicales y Coníferas jóvenes",
+    "seasonality": "Todo el año (evitar brotación muy tierna)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pack de 5 rollos de alambre de aluminio anodizado (1.0, 1.5, 2.0, 2.5 y 3.0 mm) con alicate incluido es la puerta de entrada más económica en Amazon para dar forma a uno o dos bonsáis pequeños sin invertir en cinco bobinas grandes de medio kilo. Cumple bien en ramas finas de Ficus, Olmo y Junípero joven, aunque para proyectos grandes conviene pasar después a rollos Wazakura o Ryuga.",
+  "comparisonTable": {
+    "caption": "Comparativa del Pack 5 Rollos de Iniciación frente a bobinas individuales de Wazakura y Ryuga.",
+    "headers": ["Producto", "Calibres Incluidos", "Metraje / Peso", "Calidad del Temple", "Perfil Ideal"],
+    "rows": [
+      ["Set 5 Calibres Aluminio + Alicate", "1.0, 1.5, 2.0, 2.5 y 3.0 mm", "5 rollos cortos (5–10 m cada uno)", "Correcta en finos, algo irregular en 3.0 mm", "Principiantes con 1–3 árboles pequeños"],
+      ["Wazakura Alambre Japonés", "1 calibre por bobina (1.0–5.0 mm)", "150 g o 500 g por rollo", "Recocido japonés muy uniforme", "Aficionados que buscan precisión en caducos"],
+      ["Ryuga Bobina 500 g", "1 calibre por bobina (1.0–6.0 mm)", "500 g de alto rendimiento", "Firmeza equilibrada para ramas medias", "Colecciones medianas y prebonsáis"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Set 5 Rollos Alambre Aluminio Anodizado (1.0–3.0 mm) + Cortaalambres",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Practicar el alambrado por primera vez en árboles pequeños sin gastar en bobinas sueltas",
+      "materialSpec": "Aluminio anodizado marrón/negro + alicate básico de acero al carbono",
+      "dimensionSpec": "5 rollos (1.0, 1.5, 2.0, 2.5 y 3.0 mm) · Longitud total ~35–50 m",
+      "originSpec": "Kit estándar de importación",
+      "useLevel": "Principiante",
+      "priceRange": "14–23 € / USD",
+      "keySpecs": ["Cinco grosores listos al instante", "Incluye cortaalambres funcional", "Ideal para Shohin y comerciales"],
+      "pros": [
+        "Permite aprender a elegir el diámetro correcto comparando cinco medidas reales sobre las ramas.",
+        "El precio completo del kit suele ser inferior al de una sola bobina japonesa de 500 g.",
+        "El alicate incluido cumple para trocear aluminio de 1 a 3 mm en los primeros meses."
+      ],
+      "cons": [
+        "El rollo de 3.0 mm suele traer pocos metros y se agota en una sola sesión si alambras ramas principales.",
+        "El acabado anodizado y la uniformidad del recocido son inferiores a Wazakura; el cortaalambres incluido tiene punta más tosca que un Ryuga."
+      ],
+      "analysis": "Cuando empiezas en el bonsái y solo tienes un Olmo chino, un Ficus o un pequeño Enebro de vivero, comprar cinco bobinas profesionales de 500 gramos supone gastar más de cien euros y acumular kilos de alambre que tardarás años en gastar. Este pack de cinco calibres resuelve el problema inicial con inteligencia: te da exactamente los grosores más útiles (de 1.0 a 3.0 mm) para aprender la técnica sin frenar tu presupuesto.",
+      "queryES": "pack 5 rollos alambre bonsai 1mm 3mm",
+      "queryUS": "bonsai wire 5 sizes 1mm 3mm starter kit"
+    },
+    {
+      "name": "Wazakura Alambre de Aluminio Anodizado Japonés (150 g)",
+      "badge": "Siguiente Paso de Calidad",
+      "bestFor": "Reponer los calibres que más gastes con aluminio japonés mucho más dócil",
+      "materialSpec": "Aluminio recocido japonés anodizado",
+      "dimensionSpec": "150 g por bobina · Calibres 1.0 a 5.0 mm",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–19 € / USD por rollo",
+      "keySpecs": ["Cero efecto muelle", "Tono marrón corteza muy natural", "No daña yemas delicadas"],
+      "pros": [
+        "Se siente notablemente más suave al envolver cortezas lisas de Arce o Carpe.",
+        "Mantiene la curva exacta sin tener que sobredoblar tanto la rama."
+      ],
+      "cons": [
+        "Hay que comprar cada calibre por separado."
+      ],
+      "analysis": "En cuanto termines los rollos de 1.5 y 2.0 mm de tu kit de iniciación, notarás el salto de calidad al reponerlos con bobinas individuales de Wazakura.",
+      "queryES": "wazakura alambre aluminio 150g",
+      "queryUS": "wazakura anodized aluminum bonsai wire 150g"
+    },
+    {
+      "name": "Ryuga Alambre de Aluminio Anodizado (Bobina 500 g)",
+      "badge": "Mejor Coste por Metro",
+      "bestFor": "Quien ya tiene varios prebonsáis y consume metros rápidamente en 2.5, 3.0 y 4.0 mm",
+      "materialSpec": "Aluminio anodizado tono cobre oscuro",
+      "dimensionSpec": "500 g por bobina",
+      "originSpec": "Especificación Ryuga",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "18–26 € / USD por rollo",
+      "keySpecs": ["Gran autonomía de trabajo", "Buena rigidez en calibres medios", "Muy rentable por kilo"],
+      "pros": [
+        "Sale mucho más barato por metro que cualquier pack corto de iniciación.",
+        "Excelente firmeza para sujetar ramas primarias rebeldes."
+      ],
+      "cons": [
+        "Excesivo si solo tienes un árbol pequeño en casa."
+      ],
+      "analysis": "Si ya has comprobado que el modelado te apasiona y estás formando cinco o diez árboles a la vez, la bobina de 500 g de Ryuga es la compra lógica.",
+      "queryES": "ryuga alambre bonsai 500g",
+      "queryUS": "ryuga bonsai wire 500g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-realmente-el-pack",
+      "heading": "Qué esperar del pack de 5 rollos (y dónde están sus límites reales).",
+      "paragraphs": [
+        "Los sets de cinco calibres en Amazon suelen presentar cinco rollos enrollados de entre 5 y 10 metros cada uno (o bobinas pequeñas de 50–100 g) acompañados de un cortaalambres de acero pintado. Es importante leer bien el peso o metraje en la ficha del vendedor para no confundir cinco rollos cortos con bobinas industriales.",
+        "En la práctica, esa cantidad alcanza perfectamente para alambrar por completo dos o tres bonsáis pequeños de 20 a 30 cm de altura, permitiéndote experimentar con el movimiento de ramas primarias (2.5–3.0 mm), secundarias (1.5–2.0 mm) y brotes apicales finos (1.0 mm)."
+      ],
+      "table": {
+        "caption": "Uso práctico de cada uno de los 5 calibres del kit en un bonsái estándar",
+        "headers": ["Calibre del Pack", "Grosor de Rama Ideal", "Aplicación Típica", "Duración Estimada del Rollo"],
+        "rows": [
+          ["1.0 mm", "2 – 3 mm", "Puntas de copa y ramillas muy finas", "Varios árboles (sobra material)"],
+          ["1.5 mm", "3 – 5 mm", "Ramas secundarias de Olmo, Arce y Ficus", "2 – 3 árboles pequeños"],
+          ["2.0 mm", "5 – 7 mm", "Ramas medias y anclaje en macetas Shohin", "1 – 2 árboles"],
+          ["2.5 mm", "7 – 9 mm", "Ramas primarias ligeras y troncos jóvenes", "1 árbol mediano"],
+          ["3.0 mm", "9 – 12 mm", "Bajar ramas principales o anclar maceta", "Uso puntual (el primero en agotarse)"]
+        ]
+      }
+    },
+    {
+      "id": "calidad-del-alicate-incluido",
+      "heading": "El cortaalambres del kit: útil para empezar, pero cuidado al retirar.",
+      "paragraphs": [
+        "El alicate que acompaña a estos kits económicos suele ser de acero al carbono básico con muelle de apertura y punta relativamente ancha. Sirve sin problemas para cortar tramos nuevos del rollo antes de alambrar, pero al retirar alambre clavado sobre una corteza delicada hay que extremar la precaución.",
+        "Si ves que la punta del alicate no entra limpia entre la espiral y la madera sin pellizcar la corteza, no fuerces: en cuanto puedas, invierte en un cortaalambres de punta roma específico como Ryuga o Wazakura."
+      ],
+      "callout": {
+        "label": "Truco para ramas gruesas con alambre de 2.5–3.0 mm",
+        "text": "Si una rama de 12 mm ofrece resistencia con un solo hilo de 3.0 mm, no la fuerces doblando el alambre: aplica un segundo hilo paralelo de 2.0 o 2.5 mm bien pegado al primero para duplicar la sujeción."
+      }
+    },
+    {
+      "id": "consejos-primer-alambrado",
+      "heading": "Cuatro reglas rápidas para aprovechar tus primeros 5 rollos sin romper ramas.",
+      "paragraphs": [
+        "Incluso con un kit económico, la técnica de aplicación manda sobre el material. Dedica diez minutos a observar el flujo de la rama antes de cortar el primer tramo de aluminio."
+      ],
+      "bullets": [
+        "Ancla siempre el alambre en el tronco o en una rama vecina opuesta antes de empezar a girar sobre la rama objetivo.",
+        "Mantén un ángulo constante de 45 grados en toda la espiral: demasiado cerrado estrangula y demasiado abierto no sujeta la curva.",
+        "Si quieres doblar hacia abajo, pasa el alambre por encima del hombro de la curva para que el metal soporte la tensión exterior.",
+        "Revisa el árbol cada 4 semanas en primavera-verano y corta el alambre antes de que empiece a morder la corteza."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-reemplazo",
+      "heading": "Cómo organizar los 5 rollos y cuándo dar el salto a bobinas profesionales.",
+      "paragraphs": [
+        "Al abrir el pack, etiqueta o ata cada rollo con una pequeña goma elástica indicando su diámetro en milímetros: a simple vista, distinguir un tramo suelto de 2.0 mm frente a uno de 2.5 mm cuesta más de lo que parece cuando estás concentrado en la copa del árbol.",
+        "Una vez agotes el rollo de 1.5 mm o 2.0 mm —que suelen ser los más demandados en bonsáis comerciales— no compres otro pack entero de 5 medidas; repón únicamente ese calibre con una bobina individual de 150 g o 500 g de Wazakura o Ryuga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el pack de 5 rollos y cuándo saltar directo a bobinas sueltas.",
+    "paragraphs": [
+      "Compra el pack de 5 rollos con alicate si estás empezando desde cero, tienes uno o dos bonsáis pequeños de interior o balcón y quieres comprobar qué grosores utilizas realmente antes de gastar más dinero.",
+      "Si ya tienes más de cuatro árboles o estás trabajando troncos gruesos de prebonsái que requieren calibres de 3.5 a 5.0 mm, este kit se te quedará corto el primer fin de semana: en ese caso te compensa comprar directamente bobinas de 500 g de Ryuga o 150/500 g de Wazakura en los calibres concretos que necesites."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el aluminio de 3.0 mm de este pack para anclar el bonsái en los trasplantes?",
+      "answer": "Para sujetar el cepellón en macetas medianas de 18–25 cm suele bastar alambre de 2.0 mm o 2.5 mm, así que los calibres centrales del pack te sirven perfectamente como alambre de anclaje."
+    },
+    {
+      "question": "¿Qué color conviene elegir si el pack ofrece negro, marrón o plateado?",
+      "answer": "Elige siempre marrón oscuro o negro mate. El aluminio plateado brilla mucho al sol y distrae visualmente de la silueta del árbol durante los meses que permanece puesto."
+    },
+    {
+      "question": "¿Se oxida este alambre si lo dejo puesto todo el invierno en exterior?",
+      "answer": "No, el aluminio anodizado no se oxida con la lluvia ni el riego. Lo que sí debes vigilar es el engrosamiento de la madera en primavera para retirarlo a tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+    "que-grosor-calibre-alambre-elegir-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

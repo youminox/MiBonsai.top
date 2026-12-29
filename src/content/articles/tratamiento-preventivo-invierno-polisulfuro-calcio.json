@@ -1,0 +1,132 @@
+{
+  "id": 261,
+  "slug": "tratamiento-preventivo-invierno-polisulfuro-calcio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Tratamiento Preventivo de Invierno con Polisulfuro de Calcio Diluido",
+  "metaDescription": "Guía práctica en español sobre tratamiento invierno polisulfuro bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "tratamiento invierno polisulfuro bonsai",
+  "secondaryKeywords": [
+    "tratamiento invierno polisulfuro bonsai",
+    "líquido de jin polisulfuro",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Líquido de Jin Polisulfuro"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Fitosanitario Invernal",
+    "material": "Polisulfuro cálcico diluido",
+    "speciesFit": "Caducos y Coníferas exterior",
+    "seasonality": "Invierno en latencia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tratamiento preventivo de invierno con polisulfuro de calcio diluido (líquido de jin) elimina huevos de araña roja, cochinillas invernantes, líquenes y esporas de hongos como el oídio y la negrilla antes de que brote el árbol en primavera. Aplícalo únicamente durante el reposo invernal total (diciembre a febrero en el hemisferio norte), pulverizando al 3–5 % en caducos sin hojas (dilución 1:20 a 1:30) y protegiendo siempre el sustrato y las macetas con plástico.",
+  "products": [
+    {
+      "name": "Líquido de Jin (Polisulfuro de Calcio Concentrado) para Bonsái — 250 / 500 ml",
+      "badge": "Doble Uso: Jin + Invierno",
+      "bestFor": "Blanquear madera muerta (jin/shari) puro y realizar pulverizaciones fungicidas-acaricidas diluidas en invierno",
+      "materialSpec": "Solución concentrada de polisulfuro cálcico (~25–30 %)",
+      "dimensionSpec": "Botella opaca de 250 ml o 500 ml",
+      "originSpec": "Formulado específico para bonsái",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "14–24 € / USD",
+      "keySpecs": ["Acción fungicida y acaricida", "Preserva y blanquea madera muerta", "Uso diluido en latencia"],
+      "pros": [
+        "Con un solo envase cubres el blanqueo de jins en verano y la desinfección preventiva invernal de toda la colección.",
+        "Elimina formas invernantes de cochinilla, ácaros y hongos sin generar resistencias químicas."
+      ],
+      "cons": [
+        "Olor intenso a azufre (huevos podridos) y capacidad de manchar de amarillo irreversiblemente cerámica y ropa."
+      ],
+      "analysis": "El líquido de jin clásico no sirve solo para dar ese tono blanco hueso a la madera muerta de enebros y pinos; diluido en agua entre el 3 % y el 5 %, es uno de los tratamientos de invierno más antiguos y eficaces del bonsái tradicional japonés para limpiar la corteza de patógenos antes del despertar primaveral.",
+      "queryES": "liquido de jin polisulfuro calcio bonsai",
+      "queryUS": "bonsai lime sulfur jin liquid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-polisulfuro-invierno",
+      "heading": "Cómo actúa el polisulfuro de calcio frente a hongos y plagas ocultas.",
+      "paragraphs": [
+        "Aunque en enero un arce, un olmo o un manzano parezcan completamente dormidos, las grietas de su corteza y las escamas de sus yemas esconden miles de esporas de hongos (oídio, roya, chancro) y puestas invernantes de araña roja, pulgón y cochinilla. Si no se reducen antes de marzo, estallarán en cuanto suban las temperaturas.",
+        "Al pulverizar polisulfuro de calcio diluido sobre las ramas desnudas, el compuesto alcalino reacciona con el oxígeno y el dióxido de carbono del aire liberando azufre elemental finísimo y sulfuro cálcico. Ese velo mineral destruye por contacto las membranas de las esporas fúngicas y asfixia los huevos de ácaros y cochinillas sin dejar residuos sistémicos dentro de la savia."
+      ],
+      "callout": {
+        "label": "Precaución crítica con la madera y el sustrato",
+        "text": "Antes de pulverizar, cubre la superficie de la maceta y del sustrato con una bolsa de plástico o film transparente: el polisulfuro es muy alcalino y si gotea sobre la akadama alterará el pH y dañará las micorrizas."
+      }
+    },
+    {
+      "id": "diluciones-seguras-por-especie",
+      "heading": "Tabla de dilución exacta: por qué nunca debes aplicarlo puro sobre ramas vivas.",
+      "paragraphs": [
+        "Para blanquear un jin o shari de madera muerta se aplica el líquido puro o al 50 % con pincel, pero sobre corteza viva y yemas latentes esa concentración quemaría el cambium de inmediato. La clave del tratamiento preventivo de invierno es medir la dilución con jeringuilla o probeta.",
+        "En árboles de hoja caduca completamente desnudos en pleno reposo (diciembre-enero), se utiliza habitualmente una dilución del 3 % al 5 % (30 a 50 ml por litro de agua, es decir, 1:20 a 1:30). En coníferas perennes de hoja verde o caducos con yemas muy sensibles ya hinchadas en febrero, se rebaja al 2 % (1:50) o se evita mojar las acículas jóvenes."
+      ],
+      "table": {
+        "caption": "Dosis de polisulfuro de calcio según especie y estado fenológico",
+        "headers": ["Grupo de Árbol", "Momento Exacto", "Dilución Segura", "Precaución Específica"],
+        "rows": [
+          ["Caducos (Arce, Olmo, Manzano)", "Reposo total sin hojas (Dic–Ene)", "1:20 a 1:30 (3–5 %)", "No aplicar si las yemas ya están verdes"],
+          ["Coníferas (Pino, Enebro)", "Pleno invierno nublado (Ene)", "1:40 a 1:50 (2–2,5 %)", "No repetir más de 1 vez por invierno"],
+          ["Azaleas y Perennes de hoja tierna", "No recomendado", "Sustituir por aceite parafínico / cobre", "Quema el follaje perenne sensible"],
+          ["Tropicales de interior (Ficus)", "No aplicable", "No usar polisulfuro", "Usar jabón potásico o neem"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-aplicacion-sin-manchas",
+      "heading": "Paso a paso: cómo aplicarlo sin manchar macetas, terrazas ni pulmones.",
+      "paragraphs": [
+        "El polisulfuro de calcio tiñe permanentemente el gres poroso, la piedra de la terraza y la ropa, además de corroer los latones y metales de ciertos pulverizadores si no se limpian de inmediato. Elige un día seco, sin viento, con temperaturas entre 5 °C y 15 °C y sin previsión de lluvia durante las siguientes 24 horas.",
+        "Envuelve la maceta entera con una bolsa de plástico atada alrededor de la base del tronco. Ponte guantes de nitrilo, gafas de protección y mascarilla si trabajas en un balcón semicerrado. Pulveriza de arriba abajo mojando tronco, horquillas y el envés de las ramas hasta el punto de goteo, y limpia el pulverizador bombeando agua limpia abundante justo al terminar."
+      ],
+      "bullets": [
+        "Nunca apliques polisulfuro con sol directo intenso ni con temperaturas bajo cero (<2 °C).",
+        "No mezcles jamás el polisulfuro con aceites minerales de invierno ni con abonos ácidos en el mismo depósito."
+      ]
+    },
+    {
+      "id": "alternativas-suaves-aceite-cobre",
+      "heading": "Alternativas cuando ya han hinchado las yemas o en especies perennes.",
+      "paragraphs": [
+        "Si llegas tarde a finales de febrero y las yemas de tu arce o granado ya muestran punta verde, no te arriesgues con el polisulfuro de calcio. En esa ventana tardía, o en especies de hoja perenne como encinas, olivos y azaleas, resulta mucho más seguro alternar un tratamiento de cobre (oxicloruro de cobre) para hongos con un aceite parafínico de verano o jabón potásico para cochinillas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El tratamiento de invierno con polisulfuro deja el tronco blanco para siempre?",
+      "answer": "Al secarse sobre la corteza oscura deja un ligero velo grisáceo-blanquecino durante unas semanas que desaparece progresivamente con las lluvias de primavera, dejando la corteza mucho más limpia de algas y líquenes."
+    },
+    {
+      "question": "¿Puedo usar un pulverizador de presión previa normal o se estropea?",
+      "answer": "Puedes usar un pulverizador de plástico estándar, pero en cuanto acabes debes vaciarlo, enjuagarlo dos veces y pulverizar agua limpia durante treinta segundos para que el azufre alcalino no atasque la boquilla ni degrade las juntas."
+    },
+    {
+      "question": "¿Cuántas veces al año se hace este tratamiento preventivo?",
+      "answer": "Basta con una única aplicación en pleno invierno (o dos espaciadas 20 días si el árbol sufrió un ataque severo de cochinilla o oídio el verano anterior)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 89,
+  "slug": "cortaalambres-bonsai-wazakura-punta-roma-195mm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Wazakura Cortaalambres Punta Redondeada 195 mm S58C: Análisis",
+  "metaDescription": "Análisis del cortaalambres Wazakura Punta Redondeada 195 mm en acero japonés S58C: seguridad en corte al ras, pros, contras y comparativa con TianBonsai y Ryuga.",
+  "primaryKeyword": "cortaalambres bonsai wazakura 195mm",
+  "secondaryKeywords": [
+    "wazakura wire cutter 195 mm",
+    "tianbonsai cortaalambres master",
+    "ryuga cortaalambres inox",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Wire Cutter 195 mm",
+    "TianBonsai Cortaalambres Master",
+    "Ryuga Cortaalambres Inox"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Alambrado y Modelado",
+    "material": "Acero al carbono japonés S58C",
+    "speciesFit": "Aluminio y Cobre recocido",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cortaalambres japonés Wazakura de 195 mm con punta redondeada (roma) está forjado en acero al carbono S58C en Sanjo para trocear alambre de aluminio y cobre pegado a la corteza sin clavar picos metálicos en la madera. Frente al TianBonsai Master inoxidable y el Ryuga Inox ofrece un cierre más nítido y menor esfuerzo de mano en calibres de hasta 4–5 mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de Wazakura Wire Cutter 195 mm frente a TianBonsai Master y Ryuga Inox.",
+    "headers": ["Modelo", "Acero", "Longitud", "Capacidad Recomendada", "Perfil Ideal"],
+    "rows": [
+      ["Wazakura Wire Cutter 195 mm", "Acero al carbono japonés S58C", "195 mm", "Aluminio hasta 5 mm / Cobre hasta 3.5 mm", "Quien busca forja japonesa y filo de alta dureza"],
+      ["TianBonsai Cortaalambres Master", "Acero inoxidable 4Cr13MoV (HRC55)", "205 mm", "Aluminio hasta 5 mm / Cobre hasta 3.5 mm", "Equilibrio anticorrosión y gran palanca"],
+      ["Ryuga Cortaalambres Inox", "Acero inoxidable satinado SUS", "180 / 205 mm", "Aluminio hasta 5 mm / Cobre hasta 3 mm", "Aficionados en climas muy húmedos"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Cortaalambres Punta Redondeada 195 mm (Acero S58C)",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Retirar alambre de modelado vuelta a vuelta pegado a cortezas delicadas de arces, pinos y olmos",
+      "materialSpec": "Acero al carbono japonés S58C forjado en Sanjo",
+      "dimensionSpec": "195 mm · ~215 g · cabeza corta redondeada",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "36–52 € / USD",
+      "keySpecs": ["Punta roma anti-arañazos", "Cuchillas simétricas de alta palanca", "Corte al ras del alambre"],
+      "pros": [
+        "La cabeza roma y compacta apoya contra el tronco sin clavar puntas afiladas en el cambium al morder cada espiral.",
+        "El acero S58C templado corta aluminio de 4 mm y cobre recocido con un clic seco sin deformar los labios de corte.",
+        "La longitud intermedia de 195 mm equilibra maniobrabilidad en copas cerradas y palanca suficiente."
+      ],
+      "cons": [
+        "Al ser acero al carbono, requiere secarlo y aplicar aceite si trabajas bajo humedad o savia de pino.",
+        "No debe usarse nunca sobre alambre de acero galvanizado o hierro duro."
+      ],
+      "analysis": "Un alicate diagonal de electricista parece válido sobre el papel hasta que intentas cortar un alambre ligeramente hundido en la corteza de un Arce japonés: su punta afilada en cuña pincha la madera o te obliga a retorcer la muñeca. El Wazakura de 195 mm resuelve exactamente ese gesto con una mandíbula corta, gruesa y redondeada que muerde justo en el extremo frontal.",
+      "queryES": "wazakura cortaalambres bonsai 195mm",
+      "queryUS": "wazakura bonsai wire cutter 195mm japan"
+    },
+    {
+      "name": "TianBonsai Cortaalambres Serie Master 205 mm",
+      "badge": "Mejor Alternativa Inoxidable",
+      "bestFor": "Quien busca máxima palanca (205 mm) y acero inoxidable sin mantenimiento",
+      "materialSpec": "Acero aleado inoxidable 4Cr13MoV (HRC55)",
+      "dimensionSpec": "205 mm · ~225 g",
+      "originSpec": "TianBonsai CNC",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "32–45 € / USD",
+      "keySpecs": ["Inoxidable HRC55", "Mangos largos de gran palanca", "Tope de cierre protector"],
+      "pros": [
+        "Cero riesgo de óxido aunque lo dejes en el banco de exterior.",
+        "El centímetro extra de mango facilita cortar aluminio grueso de 4.5–5 mm."
+      ],
+      "cons": [
+        "Cabeza ligeramente más ancha en copas muy densas de Shohin."
+      ],
+      "analysis": "La Serie Master de TianBonsai es el rival más duro para Wazakura cuando priorizas acero inoxidable y precio algo más ajustado.",
+      "queryES": "tianbonsai cortaalambres master 205mm",
+      "queryUS": "tianbonsai master wire cutter 205mm"
+    },
+    {
+      "name": "Ryuga Cortaalambres Acero Inoxidable (180 / 205 mm)",
+      "badge": "Opción Muy Polivalente",
+      "bestFor": "Elegir entre 180 mm para árboles pequeños o 205 mm para colecciones grandes",
+      "materialSpec": "Acero inoxidable grado SUS",
+      "dimensionSpec": "180 mm o 205 mm · ~190 g",
+      "originSpec": "Control Ryuga",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–39 € / USD",
+      "keySpecs": ["Dos tamaños disponibles", "Acabado satinado antideslizante", "Muy resistente a humedad"],
+      "pros": [
+        "La versión de 180 mm entra con mucha soltura en bonsáis Mame y Shohin.",
+        "Excelente relación calidad-precio en Amazon."
+      ],
+      "cons": [
+        "En cobre recocido de 3.5 mm conviene ir siempre a la versión de 205 mm."
+      ],
+      "analysis": "Ryuga permite ajustar el tamaño exacto a tu colección manteniendo una calidad de corte fiable y libre de óxido.",
+      "queryES": "ryuga cortaalambres bonsai inoxidable",
+      "queryUS": "ryuga stainless bonsai wire cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-punta-roma",
+      "heading": "Por qué desenrollar el alambre a mano rompe ramas y la punta roma las salva.",
+      "paragraphs": [
+        "Cuando un principiante retira su primer alambrado intentando desenrollar la espiral entera con los dedos, casi siempre ocurre lo mismo: el extremo libre del alambre hace palanca en sentido contrario y arranca un brote tierno o rasga la corteza joven.",
+        "La técnica profesional consiste en trocear el alambre en pequeños arcos cada media vuelta usando un cortaalambres de punta roma como el Wazakura 195 mm. Al apoyar la nariz redondeada suavemente contra el alambre, las cuchillas frontales lo seccionan limpiamente y cada trozo cae solo sin ejercer tensión sobre la rama."
+      ],
+      "table": {
+        "caption": "Capacidad de corte segura para el Wazakura 195 mm S58C",
+        "headers": ["Tipo de Alambre", "Calibre Seguro", "Consejo de Uso"],
+        "rows": [
+          ["Aluminio anodizado", "1.0 mm a 5.0 mm", "Corte limpio en una sola presión"],
+          ["Cobre recocido de bonsái", "1.0 mm a 3.5 mm", "Apoyar bien al fondo de la boca en 3.5 mm"],
+          ["Alambre de anclaje maceta", "1.5 mm a 3.0 mm (aluminio)", "Limpiar restos de tierra antes de cerrar"],
+          ["Alambre de acero / hierro", "No recomendado", "Mella el bisel S58C de inmediato"]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-del-filo-s58c",
+      "heading": "Cómo evitar mellar el cortaalambres y mantenerlo libre de óxido.",
+      "paragraphs": [
+        "Aunque el acero S58C es muy tenaz, sus filos están biselados para metales blandos no ferrosos (aluminio y cobre). El único descuido que arruina un cortaalambres en un segundo es intentar cortar con él un alambre de acero galvanizado o un clavo olvidado en una maceta de madera."
+      ],
+      "bullets": [
+        "Limpia el pivote y las mandíbulas tras retirar alambre de pinos resinosos con goma Sabitori o alcohol.",
+        "Aplica una gota de aceite de camelia en el eje central cada pocas semanas.",
+        "No uses el cortaalambres para arrancar tocones leñosos ni cortar ramas verdes."
+      ],
+      "callout": {
+        "label": "Posición de corte al ras",
+        "text": "Sitúa las mandíbulas perpendiculares al hilo de alambre, nunca en diagonal forzada: reducirás a la mitad la fuerza necesaria y evitarás microdesviaciones del filo."
+      }
+    },
+    {
+      "id": "aluminio-vs-cobre-en-el-corte",
+      "heading": "Diferencia real al cortar aluminio anodizado frente a cobre recocido.",
+      "paragraphs": [
+        "Aunque los dos metales se utilizan para modelar ramas, su comportamiento bajo las cuchillas del Wazakura 195 mm es distinto. El aluminio anodizado es blando y cede con una presión progresiva suave incluso en calibres de 4.0 o 5.0 mm, sin transmitir sacudidas bruscas a la rama mientras cortas.",
+        "El cobre recocido, en cambio, se vuelve bastante rígido tras haber sido doblado sobre la madera. Al cortar tramos de cobre de 2.5 a 3.5 mm notarás un chasquido más seco; por eso conviene sujetar la rama con la mano libre justo detrás del punto de corte para evitar que el rebote dañe yemas cercanas."
+      ]
+    },
+    {
+      "id": "longitud-195mm-vs-160mm-y-210mm",
+      "heading": "Por qué 195 mm es la medida todoterreno frente a modelos cortos y largos.",
+      "paragraphs": [
+        "En el catálogo japonés existen cortaalambres pequeños de 160 mm pensados para Shohin y modelos pesados de 210–220 mm orientados a pinos grandes alambrados con cobre grueso. El Wazakura de 195 mm se sitúa exactamente en el punto dulce intermedio.",
+        "Su cabeza es lo bastante estilizada para colarse entre ramas secundarias de un Olmo o un Arce de 30 cm, pero sus mangos ofrecen la longitud suficiente para no fatigarte la palma cuando toca desalambrar un árbol completo en una sola tarde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Wazakura 195 mm S58C, TianBonsai Master o Ryuga Inox?",
+    "paragraphs": [
+      "Elige el Wazakura de 195 mm si valoras la forja japonesa en acero S58C, su medida intermedia muy equilibrada y una punta compacta pensada para maniobrar en copas densas sin dañar brotes.",
+      "Si prefieres olvidarte por completo del aceitado en climas húmedos costeros o buscas una herramienta ligeramente más económica, tanto TianBonsai Master (205 mm) como Ryuga Inox (180 o 205 mm) ofrecen un rendimiento excelente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Wazakura 195 mm para cortar ramas finas además de alambre?",
+      "answer": "No se recomienda. Su filo es grueso y simétrico para cizallar metal blando; si lo usas en madera verde aplastará las fibras vegetales en lugar de hacer un corte limpio."
+    },
+    {
+      "question": "¿Puede cortar alambre de cobre recocido de 4 mm?",
+      "answer": "Con esfuerzo en la zona trasera de la boca puede cortarlo, pero para trabajar habitualmente con cobre grueso de 4 a 5 mm resulta más cómodo un cortaalambres más largo de 210–220 mm."
+    },
+    {
+      "question": "¿Cómo sé si el alambre ya se está clavando y debo cortarlo?",
+      "answer": "En primavera y verano revisa el árbol cada 3–4 semanas: en cuanto veas que la corteza empieza a abultarse ligeramente a los lados de la espiral (antes de dejar surco), es el momento exacto de cortarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+    "que-grosor-calibre-alambre-elegir-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": 98,
+  "slug": "oidio-polvo-blanco-hojas-olmo-roble-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Oídio (Polvo Blanco) en Olmos, Robles y Arces Bonsái: Prevención y Cura",
+  "metaDescription": "Cómo detectar, prevenir y curar el oídio (ceniza blanca) en bonsáis de olmo, roble y arce: ventilación, poda de limpieza, azufre mojable y fungicidas ecológicos.",
+  "primaryKeyword": "oidio hongos hojas bonsai",
+  "secondaryKeywords": [
+    "oidio hongos hojas bonsai",
+    "fungicida ecológico para bonsái",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Fungicida Ecológico para Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sanidad Vegetal",
+    "material": "Fungicida Azufre / Cola de Caballo",
+    "speciesFit": "Roble, Olmo, Arce, Rosal y Manzano",
+    "seasonality": "Primavera y Final de Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El oídio es un hongo superficial que cubre las hojas tiernas de robles, olmos, arces y manzanos con un polvo blanco similar a la harina, deformando los brotes cuando se combinan noches húmedas, días templados y poca ventilación. Para curarlo sin dañar el árbol, retira las hojas muy afectadas, evita mojar la copa al atardecer, coloca el bonsái en un punto más aireado y aplica un fungicida ecológico a base de azufre mojable o bicarbonato potásico cada 7–10 días hasta cortar el ciclo.",
+  "products": [
+    {
+      "name": "Fungicida Ecológico Listo para Usar para Bonsái (Azufre / Cola de Caballo / Bicarbonato)",
+      "badge": "Tratamiento Seguro",
+      "bestFor": "Frenar el oídio en sus primeras manchas sin quemar brotes jóvenes de caducos",
+      "materialSpec": "Fórmula de contacto apta para jardinería doméstica",
+      "dimensionSpec": "Pulverizador 500–750 ml",
+      "originSpec": "Uso autorizado en cultivo doméstico",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": ["Acción rápida por contacto", "Apto para exterior y terrazas", "Sin residuos persistentes"],
+      "pros": [
+        "Corta la esporulación blanca en 48–72 horas si se cubre bien el haz y el envés de las hojas.",
+        "El formato listo para usar evita errores de dosificación que podrían quemar follaje fino."
+      ],
+      "cons": [
+        "No debe aplicarse con temperaturas superiores a 28–30 °C ni a pleno sol."
+      ],
+      "analysis": "Tener un fungicida ecológico específico en el armario evita que un brote de oídio en mayo arruine toda la brotación de un roble o un olmo en cuestión de una semana. Aplicado al atardecer cuando baja el calor, protege las hojas sanas vecinas e impide que el micelio siga extendiéndose.",
+      "queryES": "fungicida ecologico oidio bonsai listo usar",
+      "queryUS": "organic powdery mildew fungicide bonsai spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identificar-oidio-temprano",
+      "heading": "Cómo reconocer el oídio antes de que deforme los brotes nuevos.",
+      "paragraphs": [
+        "A diferencia de los hongos de raíz o de la negrilla pegajosa que sigue al pulgón, el oídio aparece como manchas circulares de polvo blanco mate o grisáceo sobre la cara superior de las hojas más tiernas y en las puntas de los brotes recientes. Si frotas suavemente con el dedo, parte del polvo se desprende dejando la hoja ligeramente amarillenta o abarquillada debajo.",
+        "Robles (Quercus), carpes, olmos, manzanos y rosales son auténticos imanes para este hongo, especialmente tras el abonado primaveral o después de un defoliado de verano cuando emiten follaje nuevo muy blando."
+      ]
+    },
+    {
+      "id": "por-que-aparece-en-terrazas",
+      "heading": "Las tres condiciones que disparan el oídio en bonsáis de balcón.",
+      "paragraphs": [
+        "Mucha gente cree que el oídio necesita lluvia constante, pero ocurre justo lo contrario: sus esporas germinan mejor con humedad ambiental alta (60–80 %) combinada con temperaturas suaves de 18 a 25 °C y ausencia de viento. Los balcones cerrados con muros de cristal o las esquinas muy resguardadas donde el aire queda estancado son el caldo de cultivo perfecto.",
+        "Además, el exceso de nitrógeno en primavera produce tejidos vegetales con paredes celulares muy finas que las hifas del hongo perforan sin esfuerzo."
+      ],
+      "table": {
+        "caption": "Plan de acción contra el oídio según gravedad del ataque",
+        "headers": ["Fase de Infección", "Síntoma Visible", "Medida Cultural", "Tratamiento Recomendado"],
+        "rows": [
+          ["Preventiva (primavera húmeda)", "Sin manchas aún en especies sensibles", "Separar macetas y mejorar brisa", "Extracto de cola de caballo cada 15 días"],
+          ["Inicial (1–5 hojas)", "Pequeños puntos blancos aislados", "Cortar hojas manchadas y no mojar copa", "Bicarbonato potásico o azufre suave"],
+          ["Moderada (brotes tiernos)", "Hojas arrugadas cubiertas de ceniza", "Reducir nitrógeno y mover a más sol", "Fungicida ecológico cada 7 días (2–3 veces)"],
+          ["Severa (toda la copa)", "Brotación detenida y necrosis", "Aislar del resto de bonsáis", "Poda de limpieza + fungicida sistémico específico"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-curacion-paso-a-paso",
+      "heading": "Protocolo paso a paso para erradicar el polvo blanco sin quemar el árbol.",
+      "paragraphs": [
+        "En cuanto detectes las primeras manchas harinosas, separa ese bonsái un metro del resto de tu colección para frenar la dispersión de esporas por el viento. Con tijeras limpias, recorta las hojas más invadidas y tíralas a la basura orgánica (nunca las dejes caer sobre la akadama de la maceta).",
+        "Al caer la tarde, cuando el sol ya no incida directamente sobre el árbol y la temperatura esté por debajo de 26 °C, pulveriza toda la copa —incluyendo el envés de las hojas y las puntas de los tallos— con el fungicida elegido. Repite la aplicación a los 7 días para eliminar cualquier nueva germinación."
+      ],
+      "callout": {
+        "label": "Precaución con el azufre y los aceites",
+        "text": "Nunca apliques azufre mojable si has pulverizado aceite de neem o aceite parafínico en los últimos 15 días, ni cuando el termómetro supere los 28 °C: la combinación produce quemaduras químicas severas en las hojas de arces y olmos."
+      }
+    },
+    {
+      "id": "prevencion-cultural-duradera",
+      "heading": "Cambios de cultivo para que no vuelva la próxima temporada.",
+      "paragraphs": [
+        "Tratar con fungicidas sin corregir el entorno solo apaga el fuego temporalmente. Para mantener tus caducos limpios año tras año:"
+      ],
+      "bullets": [
+        "Riega siempre directamente al sustrato con regadera de cuello largo sin mojar el follaje en noches frescas.",
+        "Aclara ligeramente las ramas interiores demasiado densas para que circule el aire por el centro de la copa.",
+        "Equilibra el abonado evitando cargas excesivas de nitrógeno rápido al inicio de la primavera.",
+        "Desinfecta tus tijeras de pinzado con alcohol al 70 % después de tocar cualquier brote con oídio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El oídio puede matar a mi bonsái de olmo o roble?",
+      "answer": "Rara vez mata a un árbol adulto en una sola temporada, pero debilita mucho los brotes jóvenes, frena la fotosíntesis y reduce las reservas con las que el árbol afrontará el invierno."
+    },
+    {
+      "question": "¿Sirve limpiar las hojas blancas con leche o agua oxigenada?",
+      "answer": "Los remedios caseros como suero de leche diluido tienen un efecto preventivo muy ligero, pero si la infección ya está declarada resultan insuficientes frente a un fungicida específico de azufre o bicarbonato potásico."
+    },
+    {
+      "question": "¿Se contagia el oídio del roble a mis pinos o ficus?",
+      "answer": "Las especies de oídio suelen ser bastante específicas de cada familia botánica, por lo que no saltarán a un pino, aunque sí pueden contagiarse con facilidad entre robles, olmos, arces y manzanos cercanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

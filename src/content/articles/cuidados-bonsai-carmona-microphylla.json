@@ -1,0 +1,134 @@
+{
+  "id": 44,
+  "slug": "cuidados-bonsai-carmona-microphylla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Carmona (Árbol del Té): Humedad y Floración",
+  "metaDescription": "Guía práctica de cuidados del bonsái Carmona microphylla (Árbol del Té): cómo mantener la humedad ambiental, luz, riego exacto y floración blanca.",
+  "primaryKeyword": "cuidados bonsai carmona arbol del te",
+  "secondaryKeywords": [
+    "cuidados bonsai carmona arbol del te",
+    "bandeja de humedad con grava bonsái",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Bandeja de Humedad con Grava Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Tropical / Subtropical",
+    "speciesFit": "Carmona microphylla (Ehretia)",
+    "seasonality": "Interior cálido luminoso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Carmona microphylla (Árbol del Té) es un bonsái tropical sensible que exige mucha luz natural junto a una ventana, temperaturas estables por encima de 15 °C y humedad ambiental constante sin encharcar las raíces. Colocar la maceta sobre una bandeja de humedad con grava y agua sin que el fondo toque el líquido evita que sus hojas brillantes se sequen en pisos con calefacción.",
+  "products": [
+    {
+      "name": "Bandeja de Humedad para Bonsái con Grava Volcánica / Decorativa",
+      "badge": "Aliado Imprescindible",
+      "bestFor": "Crear un microclima húmedo constante alrededor de Carmonas y Ficus en interiores secos",
+      "materialSpec": "Resina cerámica resistente + canto rodado / grava",
+      "dimensionSpec": "25–30 cm largo × 3 cm alto",
+      "originSpec": "Accesorio estándar cultivo interior",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "14–24 € / USD",
+      "keySpecs": ["Evaporación pasiva continua", "Aísla la maceta del agua estancada", "Protege muebles de humedad"],
+      "pros": [
+        "Mantiene la humedad relativa alrededor de las hojas sin pudrir las raíces, ya que la maceta apoya sobre la grava seca en superficie.",
+        "Recoge el agua sobrante del riego diario sin manchar repisas ni mesas de madera."
+      ],
+      "cons": [
+        "Conviene limpiar la grava cada pocas semanas para evitar acumulación de cal o algas verdes."
+      ],
+      "analysis": "La Carmona suele sufrir muchísimo en invierno cuando la calefacción doméstica desploma la humedad ambiental por debajo del 35 %. Usar una bandeja con grava húmeda bajo la maceta genera una columna ascendente de vapor suave que reduce la caída de hojas y favorece la apertura de sus pequeñas flores blancas.",
+      "queryES": "bandeja humedad bonsai grava",
+      "queryUS": "bonsai humidity tray with rocks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caracter-sensible-carmona",
+      "heading": "Por qué la Carmona es más exigente que un Ficus y cómo entenderla.",
+      "paragraphs": [
+        "La Carmona microphylla (también llamada Ehretia buxifolia) conquista a primera vista por sus hojas pequeñas verde oscuro brillante y su capacidad para producir flores blancas diminutas seguidas de bayas rojas o negras durante buena parte del año. Sin embargo, es un árbol mucho menos tolerante a los errores que un Ficus retusa o un Olmo chino.",
+        "No soporta corrientes de aire frío, sufre si se queda seca de golpe aunque sea un solo día en verano, y tampoco perdona un cepellón encharcado en barro compacto. La clave con la Carmona es la estabilidad: mismo rincón muy luminoso, agua templada cuando la superficie empiece a secar y cero cambios bruscos de temperatura."
+      ]
+    },
+    {
+      "id": "luz-temperatura-humedad",
+      "heading": "Luz, temperatura mínima y manejo de la humedad ambiental.",
+      "paragraphs": [
+        "Coloca tu Carmona justo al lado de una ventana luminosa orientada al este o al sur, donde reciba abundante claridad natural y algo de sol directo suave. En habitaciones oscuras pierde rápidamente las hojas interiores y deja de florecer. En verano agradece salir al exterior en semisombra protegida del sol abrasador de mediodía, siempre que las noches no bajen de 14 °C.",
+        "Dentro de casa, el aire seco de radiadores y aires acondicionados marchita sus brotes tiernos. Utiliza una bandeja con grava y agua bajo la maceta (asegurándote de que el nivel del agua quede por debajo de la base de la maceta) y pulveriza suavemente el entorno de las hojas por la mañana cuando no haya flores abiertas."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de síntomas en bonsái Carmona microphylla",
+        "headers": ["Síntoma Observado", "Causa Probable", "Solución Inmediata"],
+        "rows": [
+          ["Hojas amarillas blandas que caen", "Exceso de agua o falta de luz", "Espaciar riegos y acercar a ventana"],
+          ["Hojas secas crujientes aún verdes", "Falta de riego o golpe de calor seco", "Riego por inmersión de rescate 10 min"],
+          ["Hojas pegajosas con puntos blancos", "Pulgón o cochinilla algodonosa", "Aplicar jabón potásico en envés y brotes"],
+          ["No saca flores ni brotes nuevos", "Poca luz o falta de abono fosfórico", "Mejorar iluminación y abonar en primavera"]
+        ]
+      }
+    },
+    {
+      "id": "riego-poda-floracion",
+      "heading": "Riego preciso, poda suave y cuidado de la floración.",
+      "paragraphs": [
+        "El sustrato de la Carmona debe mantenerse ligeramente húmedo de forma constante, sin llegar nunca al extremo de secarse como un desierto ni convertirse en un pantano. Comprueba la humedad con el dedo a diario: en cuanto notes que la capa superior pierde oscuridad, riega suavemente con agua templada (el agua helada directa del grifo estresa sus raíces tropicales).",
+        "Al podar para mantener la forma, recuerda que las flores nacen sobre los brotes jóvenes del año. Si pinzas continuamente todos los ápices cada semana, eliminarás los futuros capullos florales. Deja alargar los brotes hasta cinco o seis hojas, disfruta de la floración blanca y recorta entonces a dos hojas."
+      ],
+      "callout": {
+        "label": "Agua sin cloro ni frío",
+        "text": "Deja reposar una botella de agua a temperatura ambiente durante 24 horas antes de regar tu Carmona. Así disipas el cloro libre y evitas el choque térmico en las raíces."
+      }
+    },
+    {
+      "id": "trasplante-y-plagas",
+      "heading": "Trasplante en akadama y prevención de cochinilla y pulgón.",
+      "paragraphs": [
+        "Muchas Carmonas compradas en centros comerciales vienen plantadas en una arcilla gris pegajosa importada que se compacta como cemento. El trasplante para renovar ese barro por una mezcla aireada de 70 % akadama y 30 % pómice o fibra de coco es vital, pero debe hacerse exclusivamente al final de la primavera o principio del verano cuando hace calor y sin recortar más del 25 % de las raíces.",
+        "La Carmona es especialmente atractiva para el pulgón verde en primavera y la cochinilla algodonosa en interiores cálidos. Revisa cada semana el envés de las hojas y las axilas de las ramas; ante los primeros puntos blancos o melaza pegajosa, limpia con un bastoncillo humedecido en alcohol y aplica jabón potásico."
+      ],
+      "bullets": [
+        "Nunca trasplantes una Carmona en invierno ni justo cuando esté debilitada perdiendo hojas.",
+        "Evita alambrar con fuerza ramas maduras: la madera de Carmona es quebradiza y se parte con facilidad; prefiere el modelado mediante poda direccional o tensores suaves.",
+        "Si sale floración abundante, aumenta ligeramente el aporte de potasio y fósforo durante la primavera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La Carmona microphylla es tóxica para perros o gatos?",
+      "answer": "No se considera gravemente tóxica, aunque sus pequeñas bayas rojas o negras no son comestibles para humanos ni mascotas y pueden causar molestias digestivas leves si se ingieren en cantidad."
+    },
+    {
+      "question": "¿Por qué se secan los brotes nuevos de mi Carmona?",
+      "answer": "Generalmente ocurre por sequedad ambiental extrema cerca de un radiador, por un descuido puntual de riego o por corrientes de aire frío al abrir la ventana en invierno."
+    },
+    {
+      "question": "¿Puedo sacar mi Carmona al balcón en verano?",
+      "answer": "Sí, le sienta estupendamente siempre que las noches superen los 15 °C y la ubiques en semisombra luminosa protegida del sol directo de la tarde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

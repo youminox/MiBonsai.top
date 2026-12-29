@@ -1,0 +1,133 @@
+{
+  "id": 102,
+  "slug": "cuidados-bonsai-buganvilla-floracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Buganvilla para Lograr Floraciones Intensas",
+  "metaDescription": "Guía de cuidados del bonsái Buganvilla (Bougainvillea): sol directo, riego controlado para inducir floración, abono rico en PK, poda y protección invernal.",
+  "primaryKeyword": "cuidados bonsai buganvilla",
+  "secondaryKeywords": [
+    "cuidados bonsai buganvilla",
+    "lombrico bonsái otoño pk",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Otoño PK"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especie de Flor",
+    "material": "Abono PK + Sol Directo",
+    "speciesFit": "Bougainvillea glabra / sanderiana",
+    "seasonality": "Exterior Cálido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un bonsái de Buganvilla (Bougainvillea) florezca con intensidad necesita un mínimo de 5 a 6 horas diarias de sol directo sin obstáculos, un abonado rico en fósforo y potasio (PK) desde finales de primavera y una técnica clave de riego controlado: dejar que el sustrato se seque casi por completo entre riegos en verano para frenar el crecimiento de brotes verdes largos e inducir la formación de brácteas de color.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Otoño Fertilizante Líquido Bajo en Nitrógeno (Alto PK)",
+      "badge": "Estímulo Floral",
+      "bestFor": "Frenar el exceso de hoja verde en Buganvilla y potenciar flores y lignificación",
+      "materialSpec": "Abono líquido mineral-orgánico rico en fósforo (P) y potasio (K) con microelementos",
+      "dimensionSpec": "Botella 250–500 ml con tapón dosificador",
+      "originSpec": "Fabricación española (Lombrico)",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "9–15 € / USD",
+      "keySpecs": ["Bajo en nitrógeno", "Asimilación rápida", "Fácil dosificación en regadera"],
+      "pros": [
+        "Estimula la emisión de botones florales sin disparar chupones largos y espinosos.",
+        "Fortalece los tejidos del árbol de cara a la bajada de temperaturas otoñales."
+      ],
+      "cons": [
+        "No sustituye a la exposición solar directa: sin sol, el abono PK no genera flores."
+      ],
+      "analysis": "El fallo más común con la Buganvilla es abonarla con fertilizantes altos en nitrógeno durante todo el verano, obteniendo un arbusto verde precioso pero sin una sola flor. Cambiar a una fórmula baja en nitrógeno y rica en PK como Lombrico Otoño redirige la energía del árbol hacia la floración y mantiene entrenudos compactos.",
+      "queryES": "lombrico bonsai otono fertilizante pk",
+      "queryUS": "low nitrogen high pk liquid bonsai fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-y-temperatura-buganvilla",
+      "heading": "Sol directo y protección frente al frío: la base de su metabolismo.",
+      "paragraphs": [
+        "La Buganvilla es una trepadora subtropical amante del calor y la radiación solar intensa. En sombra parcial o detrás de un cristal sobrevive emitiendo hojas grandes y tiernas, pero rara vez producirá sus vistosas brácteas fucsias, moradas o naranjas. Necesita ubicarse en el punto más soleado de tu terraza o balcón durante toda la primavera y el verano.",
+        "Su punto débil es el frío intenso: cuando las temperaturas nocturnas bajan de 5 °C puede perder todas sus hojas (comportándose como semicaduca) y por debajo de 0 °C sufre daños irreversibles en ramas finas y raíces. En zonas con heladas invernales conviene resguardarla en un invernadero frío luminoso o una galería acristalada sin calefacción directa."
+      ]
+    },
+    {
+      "id": "truco-riego-para-inducir-floracion",
+      "heading": "El truco del estrés hídrico controlado para multiplicar las flores.",
+      "paragraphs": [
+        "Si riegas una Buganvilla con demasiada generosidad y la abonas con nitrógeno elevado, interpreta que tiene recursos infinitos y se dedica únicamente a crecer en longitud lanzando ramas espinosas de medio metro. En cambio, cuando espacias ligeramente el riego en verano hasta notar que la capa superior del sustrato está seca y las hojas pierden un punto de turgencia antes de volver a regar a fondo, la planta activa su mecanismo reproductivo y llena las puntas de flores.",
+        "Aplica este control suave únicamente en árboles sanos y establecidos; nunca dejes secar un ejemplar recién trasplantado."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados del bonsái Buganvilla",
+        "headers": ["Estación", "Riego", "Abonado", "Poda y Trasplante"],
+        "rows": [
+          ["Primavera", "Moderado, dejando secar superficie", "Equilibrado suave al brotar", "Trasplante tardío (con calor estable >18 °C)"],
+          ["Verano", "Controlado para inducir floración", "Fórmula baja en N y alta en PK", "Pinzado tras cada oleada de floración"],
+          ["Otoño", "Reducir frecuencia al bajar calor", "PK hasta mediados de otoño", "Limpieza de flores secas y ramas cruzadas"],
+          ["Invierno", "Espaciado (sustrato casi seco)", "Sin abono", "Protección bajo cubierta si baja de 4 °C"]
+        ]
+      }
+    },
+    {
+      "id": "poda-alambrado-y-raices-fragiles",
+      "heading": "Poda de floración, alambrado cuidadoso y raíces extremadamente frágiles.",
+      "paragraphs": [
+        "La Buganvilla florece sobre brotes nuevos del año. Cuando una rama termina su ciclo de floración, recórtala dejando 2 o 3 pares de hojas cerca de la estructura principal para provocar una segunda o tercera oleada floral en la misma temporada. Sus brotes jóvenes se lignifican rápido y son bastante quebradizos al doblarlos, por lo que conviene alambrar cuando los tallos aún están verdes y flexibles o modelar mediante poda direccional.",
+        "Al trasplantar —siempre bien entrada la primavera, cuando las mínimas nocturnas superen los 15 °C—, manipula el cepellón con extremo cuidado: sus raíces son finas, carnosas y se rompen con facilidad. Utiliza una mezcla muy drenante (60 % akadama + 40 % pómice o lava) y no podes más de un 25 % de raíces en una sola intervención."
+      ],
+      "callout": {
+        "label": "Cuidado con las espinas al pinzar",
+        "text": "Muchas variedades comerciales conservan espinas largas en las axilas de las hojas. Puedes despuntarlas con cuidado usando tijeras finas para trabajar el alambrado sin pincharte ni dañar las hojas vecinas."
+      }
+    },
+    {
+      "id": "plagas-y-problemas-habituales",
+      "heading": "Plagas frecuentes y por qué se caen las hojas en invierno.",
+      "paragraphs": [
+        "Vigila estos síntomas habituales para no asustarte ni actuar tarde durante el cultivo anual de tu Buganvilla:"
+      ],
+      "bullets": [
+        "Caída repentina de hojas en noviembre: es normal si baja la temperatura por debajo de 8–10 °C; reduce el riego casi a cero mientras esté sin hojas y reanúdalo poco a poco al ver brotes nuevos en primavera.",
+        "Pulgón negro o verde en los racimos florales nuevos: elimínalo rápido con jabón potásico al atardecer para evitar que deforme las brácteas.",
+        "Hojas amarillas con nervios verdes en verano: síntoma de riego excesivo en sustrato viejo o falta de hierro (aplica quelato de hierro EDDHA)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Buganvilla tiene muchas hojas verdes pero no echa ni una flor?",
+      "answer": "Casi siempre ocurre por dos motivos combinados: recibe menos de 4 horas de sol directo al día o la estás regando y abonando en exceso con fertilizante rico en nitrógeno."
+    },
+    {
+      "question": "¿Puedo tener una Buganvilla dentro de casa todo el año?",
+      "answer": "No es recomendable. Necesita sol directo exterior y ventilación para florecer y mantenerse compacta; dentro de casa solo debe pasar los meses fríos si en tu zona hiela."
+    },
+    {
+      "question": "¿Cuándo es el mejor momento para trasplantar un bonsái de Buganvilla?",
+      "answer": "A diferencia de olmos o arces que se trasplantan al final del invierno, la Buganvilla debe trasplantarse en primavera avanzada (mayo en el hemisferio norte), cuando ya hace calor constante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

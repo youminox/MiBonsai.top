@@ -1,0 +1,134 @@
+{
+  "id": 330,
+  "slug": "como-tallar-uro-hueco-natural-tronco-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Tallar un Uro (Hueco Natural) para Ocultar Cortes Grandes",
+  "metaDescription": "Guía práctica en español sobre como hacer uro hueco tronco bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsái",
+  "primaryKeyword": "como hacer uro hueco tronco bonsai",
+  "secondaryKeywords": [
+    "como hacer uro hueco tronco bonsai",
+    "wazakura podadora esférica 210 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Podadora Esférica 210 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Madera Muerta y Cicatrices",
+    "material": "Podadora Esférica / Gubia",
+    "speciesFit": "Olivo, Olmo, Arce y Frutales",
+    "seasonality": "Final de Invierno / Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un uro es una cavidad orgánica tallada en el tronco de un bonsái caduco o perenne para transformar una cicatriz plana y antiestética —o un corte grueso que nunca llegará a cerrar— en un hueco natural envejecido por el tiempo. Se realiza vaciando el centro leñoso con una podadora esférica (knob cutter) o gubia curva en sentido vertical descendente, evitando bordes circulares perfectos y sellando únicamente el anillo vivo del cambium para que el labio cicatricial abrace la oquedad.",
+  "products": [
+    {
+      "name": "Wazakura Podadora Esférica (Knob Cutter) 210 mm Forjada en Japón",
+      "badge": "Herramienta para Uros",
+      "bestFor": "Vaciar tocones gruesos y esculpir cavidades cóncavas en troncos de caducos y olivos",
+      "materialSpec": "Acero al carbono S58C forjado en Sanjo",
+      "dimensionSpec": "210 mm · Mordaza semiesférica",
+      "originSpec": "Sanjo, Niigata, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": ["Corte hemisférico profundo", "Gran palanca de 210 mm", "Filo limpio sin astillado"],
+      "pros": [
+        "Permite excavar madera seca o verde poco a poco en forma de cuenco sin necesitar herramientas eléctricas.",
+        "Deja bordes curvos limpios que facilitan el avance uniforme del callo cicatricial."
+      ],
+      "cons": [
+        "No debe forzarse sobre madera petrificada muy dura de acebuche seco sin aliviar antes con sierra o gubia."
+      ],
+      "analysis": "Mientras la podadora cóncava deja un corte en cuña al ras, la podadora esférica Wazakura de 210 mm está diseñada específicamente para morder hacia dentro del tronco y extraer bocados redondeados. Es la herramienta manual más segura para convertir un muñón circular de vivero en un uro estrecho, alargado y natural en apenas quince minutos.",
+      "queryES": "wazakura podadora esferica 210mm bonsai",
+      "queryUS": "wazakura spherical knob cutter 210mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-hacer-uro-en-vez-de-cerrar",
+      "heading": "Cuándo conviene tallar un uro en lugar de esperar a que cierre la herida.",
+      "paragraphs": [
+        "En árboles jóvenes de corteza rápida como el Ficus o el Arce tridente, una cicatriz de dos centímetros puede cerrarse por completo en un par de temporadas si se recorta bien con podadora cóncava. Sin embargo, en ejemplares maduros de Olivo, Manzano, Granado o Prunus con cortes gruesos de más de 4 o 5 centímetros, la herida jamás llegará a cubrirse del todo.",
+        "Dejar un disco plano de madera muerta en mitad del tronco delata al instante que el árbol fue serrado en un vivero. Tallar un uro transforma ese defecto en una virtud: imita el hueco donde antiguamente se rompió una rama por una tormenta o donde anidan pájaros en un árbol centenario."
+      ],
+      "callout": {
+        "label": "Regla estética del uro",
+        "text": "Un uro realista nunca es redondo como una moneda ni horizontal. Debe tener forma de gota o almendra vertical, más estrecha y apuntada en la parte superior y ligeramente más ancha hacia abajo para evacuar el agua de lluvia."
+      }
+    },
+    {
+      "id": "paso-a-paso-tallado-manual",
+      "heading": "Cómo tallar un uro paso a paso con podadora esférica y gubia.",
+      "paragraphs": [
+        "Empieza dibujando con un lápiz o tiza el contorno alargado en forma de lágrima alrededor del antiguo corte. La punta superior debe seguir el flujo vertical de las fibras de la corteza para que el árbol parezca envejecido de forma natural.",
+        "Con la podadora esférica Wazakura, ve dando pequeños bocados desde el centro hacia fuera, profundizando de forma progresiva hasta crear una pequeña cueva sombreada. Después, limpia las paredes internas con una gubia curva estrecha o un formón pequeño para suavizar marcas mecánicas y asegurar que el fondo no forme un bolsillo donde se estanque agua."
+      ],
+      "table": {
+        "caption": "Comportamiento del uro según la especie de bonsái",
+        "headers": ["Especie", "Durabilidad de la Madera", "Cierre del Labio", "Tratamiento Interno"],
+        "rows": [
+          ["Olivo / Acebuche", "Muy alta (madera densa)", "Lento y muy escultórico", "Endurecedor de madera o líquido jin suave"],
+          ["Olmo chino / Zelkova", "Media (puede pudrir en humedad)", "Rápido y abultado", "Drenaje inferior perfecto + endurecedor"],
+          ["Arce japonés / Tridente", "Media-baja (cuidado con hongos)", "Muy rápido", "Solo en cortes inevitables + sellado borde"],
+          ["Granado / Manzano", "Media", "Medio", "Limpiar madera blanda cada 2 años"]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-madera-y-drenaje",
+      "heading": "Cómo evitar que el hueco acumule agua y pudra el corazón del tronco.",
+      "paragraphs": [
+        "El error técnico más grave al tallar un uro es excavar hacia abajo como una taza sin salida. Si el agua de lluvia o del riego diario se queda estancada dentro de la cavidad, los hongos xilófagos reblandecerán el duramen y ahuecarán el tronco en exceso.",
+        "Inclina siempre el suelo interno del uro hacia el exterior como un pequeño tobogán para que escurra hasta la última gota. Una vez seco al cabo de una semana, puedes aplicar un endurecedor de madera muerta transparente en el interior y sellar únicamente el borde verde del cambium con pasta cicatrizante japonesa."
+      ],
+      "bullets": [
+        "Evita pintar el interior del uro en caducos con polisulfuro cálcico blanco brillante: queda artificial; prefiere madera natural envejecida o un tinte oscuro muy diluido.",
+        "No talles uros en pleno invierno húmedo con heladas continuas: espera a finales de invierno o primavera cuando la savia empieza a moverse.",
+        "Mantén limpio el hueco de hojas secas y restos de abono durante el año."
+      ]
+    },
+    {
+      "id": "diferencia-uro-vs-shari",
+      "heading": "Uro en caducos frente a Shari en coníferas: no mezcles lenguajes.",
+      "paragraphs": [
+        "Aunque ambos trabajan la madera muerta, el uro es propio de árboles frondosos (caducos y latifolios) donde la humedad y los microorganismos crean cavidades sombrías y recogidas.",
+        "En pinos y enebros, en cambio, la resina preserva largas venas de madera muerta blanqueada al sol llamadas Shari. Respetar la anatomía propia de cada especie hace que tu bonsái parezca un árbol antiguo real y no una escultura forzada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tallar un uro usando una herramienta rotativa tipo Dremel?",
+      "answer": "Sí, en maderas muy duras como el Olivo o el Acebuche agiliza el vaciado inicial usando fresas de carburo. No obstante, termina siempre los bordes cercanos a la corteza viva con gubia manual o podadora esférica para evitar quemar el cambium por fricción."
+    },
+    {
+      "question": "¿Qué hago si el labio cicatricial acaba cerrando el uro con los años?",
+      "answer": "Es señal de un árbol sanísimo y muy vigoroso. Si quieres mantener la oquedad visible, basta con recortar ligeramente el borde interno del callo con una cuchilla afilada cada dos primaveras."
+    },
+    {
+      "question": "¿Sirve una podadora cóncava normal para hacer un uro?",
+      "answer": "La podadora cóncava trabaja bien en superficie, pero su boca recta no puede excavar en profundidad dentro del tronco sin atascarse. Para hacer cavidades cóncavas reales hace falta la boca hemisférica de una podadora esférica o una gubia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

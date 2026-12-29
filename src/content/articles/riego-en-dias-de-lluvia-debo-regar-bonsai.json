@@ -1,0 +1,132 @@
+{
+  "id": 290,
+  "slug": "riego-en-dias-de-lluvia-debo-regar-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Si Llueve Todo el Día, ¿Hay Que Regar Igualmente los Bonsáis de Exterior?",
+  "metaDescription": "Guía práctica en español sobre regar bonsai dias de lluvia: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "regar bonsai dias de lluvia",
+  "secondaryKeywords": [
+    "regar bonsai dias de lluvia",
+    "xlux sensor humedad sustrato",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "XLUX Sensor Humedad Sustrato"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Riego Exterior",
+    "material": "Sensor de humedad / Regadera",
+    "speciesFit": "Todas las especies de exterior",
+    "seasonality": "Otoño, invierno y primavera lluviosa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No te fíes automáticamente de la lluvia: aunque llueva varias horas, los bonsáis de copa muy densa (como olmos, arces en verano o juníperos tupidos) actúan como un paraguas y desvían el agua fuera de la maceta pequeña. Comprueba siempre el sustrato tocando a 2 cm o usando un sensor de humedad; si la akadama bajo la copa está seca, hay que regar igualmente.",
+  "products": [
+    {
+      "name": "XLUX Sensor Higrómetro de Humedad de Sustrato para Plantas y Bonsái",
+      "badge": "Comprobación Rápida",
+      "bestFor": "Verificar en dos segundos si la lluvia ha calado realmente hasta el centro del cepellón sin excavar",
+      "materialSpec": "Sonda metálica analógica sin pilas",
+      "dimensionSpec": "Sonda de ~17 cm · Escala 1–10 (Dry/Moist/Wet)",
+      "originSpec": "Marca XLUX",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": ["No necesita baterías", "Lectura instantánea en profundidad", "Escala visual clara"],
+      "pros": [
+        "Evita el error clásico de ver la superficie mojada por un chubasco y asumir que el núcleo está hidratado.",
+        "Muy útil en macetas profundas o árboles con musgo denso que oculta el color de la akadama."
+      ],
+      "cons": [
+        "En sustratos minerales muy gruesos (pómice o kiryu de 6–8 mm), la sonda lee algo menos que en tierra orgánica: conviene probar en un par de puntos y limpiar la punta tras usar."
+      ],
+      "analysis": "En días grises de lluvia intermitente es muy fácil equivocarse con el riego. El sensor XLUX te permite pinchar suavemente junto al borde de la maceta y confirmar al instante si la humedad ha penetrado en la zona radicular o si la copa tupida del árbol ha dejado el cepellón seco.",
+      "queryES": "xlux sensor humedad suelo plantas bonsai",
+      "queryUS": "xlux soil moisture meter plants bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "efecto-paraguas-copa-bonsai",
+      "heading": "El efecto paraguas: por qué un bonsái puede morir de sed bajo la lluvia",
+      "paragraphs": [
+        "Uno de los sustos más frecuentes entre aficionados ocurre en primavera o verano tras una semana de tiempo inestable: ves llover todos los días por la ventana, dejas la regadera guardada y el viernes descubres que tu Arce o tu Olmo tiene las hojas crujientes y secas.",
+        "La explicación es puramente geométrica. Una maceta de bonsái tiene una superficie de recogida diminuta (a menudo de apenas 15 × 20 cm), y justo encima hay una copa ancha y compacta formada durante años de pinzado. En lluvias finas o rachas cortas con viento lateral, el 90% de las gotas golpea las hojas exteriores y resbala fuera del borde del tiesto. Además, si la maceta tiene musgo espeso o raíces en superficie, el agua superficial puede escurrir sin penetrar."
+      ],
+      "table": {
+        "caption": "Cuándo basta la lluvia y cuándo debes regar manualmente",
+        "headers": ["Escenario de Lluvia", "Estado Habitual del Sustrato", "¿Hay Que Regar?"],
+        "rows": [
+          ["Llovizna fina (<3 horas) + árbol con hoja densa", "Superficie húmeda, núcleo seco por efecto paraguas", "Sí: comprobar y regar a fondo si está seco"],
+          ["Lluvia continua suave todo el día (sin viento)", "Suele calar bien en caducos sin hoja o copas abiertas", "Solo revisar al tacto bajo el tronco"],
+          ["Temporal de lluvia + viento fuerte en balcón techado", "El viento seca rápido y la pared tapa la lluvia", "Sí: casi seguro no ha entrado agua suficiente"],
+          ["Varios días seguidos de lluvia intensa en invierno", "Sustrato saturado y frío", "No: vigilar drenaje y proteger de encharcamiento"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-la-lluvia-es-demasiada",
+      "heading": "El extremo opuesto: qué hacer tras 5 días seguidos de lluvia intensa",
+      "paragraphs": [
+        "Así como una lluvia corta engaña por defecto, una semana entera de temporal atlántico o lluvias torrenciales de otoño puede saturar las macetas y pudrir raíces, sobre todo en pinos, enebros, olivos y árboles que todavía conserven algo de turba vieja.",
+        "Si el sustrato es mineral puro (akadama + kiryuzuna o pómice bien tamizada), el exceso de agua saldrá por los agujeros de drenaje sin problemas. Aun así, en temporales de más de 4 o 5 días seguidos con temperaturas frías, es buena idea inclinar ligeramente la maceta apoyando un listón de madera de 2 cm bajo un extremo: por física hidráulica, la inclinación rompe la columna de agua retenida en el fondo y acelera el drenaje."
+      ],
+      "callout": {
+        "label": "Regla de oro para el musgo y los abonos",
+        "text": "La lluvia natural es agua blanda oxigenada excelente para lavar sales acumuladas del sustrato. Aprovecha los días de lluvia suave para sacar incluso tus bonsáis de interior (Ficus, Carmona) si la temperatura supera los 16 °C: les dará una ducha limpia imposible de imitar con agua del grifo."
+      }
+    },
+    {
+      "id": "como-comprobar-humedad-en-10-segundos",
+      "heading": "Tres formas rápidas de saber si la lluvia ha calado de verdad",
+      "paragraphs": [
+        "Antes de decidir si coges la regadera en un día nublado, haz una de estas tres comprobaciones rápidas:"
+      ],
+      "bullets": [
+        "Prueba del peso: levanta la maceta con dos manos; tras unos meses de práctica notarás al instante si pesa como una piedra mojada o ligera como un tiesto seco.",
+        "Tacto bajo el tronco: aparta suavemente el musgo o la capa superior cerca de la base del tronco (la zona más protegida por la copa) y toca a 2 cm de profundidad.",
+        "Sensor o palillo: introduce un palillo de madera o el sensor XLUX en el punto medio entre el tronco y el borde."
+      ]
+    },
+    {
+      "id": "proteccion-especies-sensibles-lluvia",
+      "heading": "Qué especies conviene resguardar durante temporales prolongados",
+      "paragraphs": [
+        "Si se anuncia una semana entera de lluvia fría ininterrumpida en otoño o invierno, agrupa bajo un porche luminoso los árboles más sensibles al exceso de agua fría: olivos, acebuches, pinos recién trasplantados y cualquier ejemplar que aún conserve barro compacto de vivero. El resto de caducos sanos en akadama bien tamizada agradecerán la ducha natural sin inconvenientes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua de lluvia fría de primavera o otoño daña las raíces de los bonsáis?",
+      "answer": "En especies de exterior no supone ningún problema: están adaptadas al agua de lluvia fresca. Únicamente evita sacar a lluvia fría (por debajo de 12–14 °C) especies tropicales como Ficus o Carmona."
+    },
+    {
+      "question": "¿La lluvia lava el abono sólido de las cestas?",
+      "answer": "Las lluvias intensas disuelven algo más rápido las pastillas de abono orgánico, lo cual es positivo porque evita acumulaciones de sales, aunque puede acortar su duración de 5 semanas a unas 3–4 semanas."
+    },
+    {
+      "question": "¿Debo quitar el plato inferior si dejo el bonsái bajo la lluvia?",
+      "answer": "Sí, quita siempre cualquier plato o bandeja plana bajo la maceta cuando llueva. Si el plato se llena de agua, las raíces quedarán sumergidas y se asfixiarán en pocas horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

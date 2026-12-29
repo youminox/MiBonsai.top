@@ -1,0 +1,136 @@
+{
+  "id": 203,
+  "slug": "calendario-tareas-bonsai-primavera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Calendario de Tareas de Bonsái en Primavera: Brotación, Trasplante y Abono",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai primavera calendario: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai primavera calendario",
+  "secondaryKeywords": [
+    "cuidados bonsai primavera calendario",
+    "biogold original abono japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Biogold Original Abono Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calendario Estacional",
+    "material": "Abono orgánico / Sustrato",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Primavera (Marzo - Mayo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario de tareas de bonsái en primavera gira en torno a tres ventanas fisiológicas: trasplante justo cuando las yemas se hinchan antes de abrir hoja nueva, pinzado continuo de brotes tiernos para compactar entrenudos y arranque del abonado orgánico cuatro semanas después de trasplantar o tras el primer endurecimiento foliar. Quien respeta este orden evita quemar raíces nuevas y obtiene ramificación densa.",
+  "products": [
+    {
+      "name": "Biogold Original Abono Orgánico Japonés en Pellets (900 g)",
+      "badge": "Estándar de Primavera",
+      "bestFor": "Alimentar bonsáis trasplantados y en brotación activa sin riesgo de quemar raicillas",
+      "materialSpec": "Fermentación orgánica lenta NPK 5.5-6.5-3.5",
+      "dimensionSpec": "Pellets triangulares · 900 g",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "22–34 € / USD",
+      "keySpecs": [
+        "Liberación progresiva con cada riego",
+        "Forma piramidal que no rueda por el sustrato",
+        "Enriquecido con micronutrientes y aminoácidos"
+      ],
+      "pros": [
+        "No quema raíces jóvenes aunque se duplique ligeramente la dosis tras la primavera.",
+        "Equilibrio alto en nitrógeno y fósforo ideal para consolidar brotación primaveral y raíz fina."
+      ],
+      "cons": [
+        "En ambientes húmedos genera un ligero moho blanco superficial inocuo que conviene no confundir con plaga."
+      ],
+      "analysis": "Colocar pellets de Biogold Original sobre el borde de la maceta cuando la primera oleada de hojas primaverales ya ha madurado garantiza una nutrición constante durante seis a ocho semanas. Su forma triangular evita que las bolitas rueden fuera de la maceta con el viento o con el chorro de la regadera, y su liberación gradual acompaña el ritmo real de absorción del árbol.",
+      "queryES": "biogold original abono bonsai 900g",
+      "queryUS": "biogold original bonsai fertilizer 900g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trasplante-yemas-hinchadas",
+      "heading": "Ventana de trasplante: leer las yemas mejor que el calendario del móvil.",
+      "paragraphs": [
+        "En primavera la temperatura diurna sube con rapidez, pero cada especie despierta a su propio ritmo según la latitud y la exposición del jardín. Trasplantar en una fecha fija sin observar la yema es arriesgado: si cortas raíces cuando el árbol ya desplegó hojas tiernas, la transpiración supera la capacidad de absorción y los brotes se marchitan en horas.",
+        "El momento óptimo en caducos como arces, olmos y carpes llega cuando las yemas terminales se hinchan, muestran un tono verdoso o rojizo brillante y están a punto de reventar las escamas. En pinos y enebros la ventana se abre ligeramente más tarde, cuando las puntas de las raíces blancas empiezan a alargarse dentro de la maceta. Tras el trasplante, protege el ejemplar del viento seco y del sol directo de mediodía durante dos semanas."
+      ]
+    },
+    {
+      "id": "riego-y-abonado-primaveral",
+      "heading": "Ajuste del riego y arranque seguro del abonado orgánico.",
+      "paragraphs": [
+        "A medida que aumenta la masa foliar en abril y mayo, el consumo de agua se multiplica por tres respecto al invierno. Conviene revisar la humedad de la akadama cada mañana y regar a fondo con roseta fina cuando la superficie aclare, vigilando especialmente los árboles recién trasplantados cuya menor densidad radicular retiene agua durante más horas al principio.",
+        "Respecto al abonado, nunca fertilices un bonsái recién trasplantado. Las raíces cortadas no pueden asimilar sales minerales y sufren necrosis osmótica. Espera entre tres y cuatro semanas hasta comprobar brotación firme y estable; entonces coloca cestillos con abono sólido orgánico como Biogold en el perímetro de la maceta o inicia fertirrigación suave a mitad de dosis."
+      ],
+      "table": {
+        "caption": "Hoja de ruta mensual de primavera por grupo de especies",
+        "headers": ["Mes", "Caducos (Arce, Olmo, Haya)", "Coníferas (Pino, Enebro)", "Tropicales (Ficus, Carmona)"],
+        "rows": [
+          ["Marzo", "Trasplante en yema hinchada y poda fina", "Revisión de alambre y limpieza de acículas viejas", "Mantener en interior luminoso sin corrientes frías"],
+          ["Abril", "Pinzado (mekiri) de brotes largos a 2 hojas", "Trasplante de pinos y enebros; pinzado de velas", "Trasplante en climas cálidos; inicio de abono suave"],
+          ["Mayo", "Abonado pleno y control preventivo de pulgón", "Desvelado en pino negro y abonado rico en N", "Salida progresiva al exterior tras heladas"]
+        ]
+      }
+    },
+    {
+      "id": "pinzado-y-alambrado",
+      "heading": "Pinzado continuo de brotes y vigilancia del alambre de invierno.",
+      "paragraphs": [
+        "La primera brotación primaveral concentra toda la reserva de almidón almacenada en tronco y raíces durante el otoño. Si dejas crecer libremente los brotes apicales, los entrenudos se alargan varios centímetros y las ramas bajas se debilitan por falta de luz. En especies de hoja opuesta como el arce palmeado, pellizca el brote central en cuanto despliegue el primer par de hojas para forzar brotación trasera.",
+        "Al mismo tiempo, el engrosamiento del cambium en primavera es explosivo. Un alambre colocado en enero sobre un olmo o un larix puede clavarse en la corteza en apenas quince días de mayo. Revisa semanalmente los giros más apretados y retira con cortaalambres en cuanto veas la menor marca sobre la epidermis."
+      ],
+      "callout": {
+        "label": "Alerta de heladas tardías",
+        "text": "Un brote recién abierto de arce japonés o glicinia se quema a -1 °C. Ten a mano manta térmica o resguarda los árboles recién brotados bajo porche si la previsión anuncia caída nocturna."
+      }
+    },
+    {
+      "id": "prevencion-plagas-primavera",
+      "heading": "Prevención temprana de pulgón, cochinilla y hongos de brote.",
+      "paragraphs": [
+        "La savia dulce que circula por los brotes tiernos de primavera atrae de inmediato a colonias de pulgón verde y negro, especialmente en manzanos, granados, olmos y rosales bonsái. Inspecciona el envés de las hojas nuevas dos veces por semana antes de que enrollen los ápices."
+      ],
+      "bullets": [
+        "Aplica jabón potásico diluido o aceite de neem al atardecer de forma preventiva cada 15 días en primavera.",
+        "Airea la copa aclarando brotes que nacen hacia el interior para evitar microclimas húmedos propicios al oídio.",
+        "Retira las malas hierbas de la superficie de la maceta antes de que compitan por el abono recién colocado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo abonar un bonsái en primavera si no lo he trasplantado este año?",
+      "answer": "Sí, en árboles no trasplantados puedes iniciar el abonado orgánico en cuanto veas las primeras hojas desplegadas y temperaturas nocturnas estables por encima de 10 °C, ayudando a sostener la brotación."
+    },
+    {
+      "question": "¿Qué hago si un arce ya ha abierto las hojas y todavía no lo he trasplantado?",
+      "answer": "Si el sustrato aún drena aceptablemente, pospón el trasplante completo hasta la próxima primavera. Un trasplante agresivo con hoja tierna abierta deshidrata el árbol; limítate a perforar canales de aireación con palillo."
+    },
+    {
+      "question": "¿Cuándo sacar al exterior los bonsáis tropicales como Ficus o Carmona?",
+      "answer": "Sácalos de forma gradual a semisombra cuando las mínimas nocturnas superen de forma constante los 12–14 °C, evitando el sol directo de golpe durante los primeros diez días para no quemar las hojas de interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

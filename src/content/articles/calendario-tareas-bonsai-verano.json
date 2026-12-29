@@ -1,0 +1,136 @@
+{
+  "id": 211,
+  "slug": "calendario-tareas-bonsai-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Calendario de Tareas de Bonsái en Verano: Riego, Sombra y Plagas",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai verano calendario: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai verano calendario",
+  "secondaryKeywords": [
+    "cuidados bonsai verano calendario",
+    "malla de sombreo 50% anti-uv",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Malla de Sombreo 50% Anti-UV"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calendario Estacional",
+    "material": "Malla sombreo 50% / Riego",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Verano (Junio - Agosto)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario de tareas de bonsái en verano se centra en proteger las raíces del sobrecalentamiento, ajustar el riego a dos pasadas diarias en días de calor extremo y detener el abonado pesado cuando las temperaturas superan los 32 °C. Instalar una malla de sombreo al 50 % anti-UV sobre especies delicadas como arces y azaleas evita quemaduras foliares y deshidratación irreversible.",
+  "products": [
+    {
+      "name": "Malla de Sombreo 50% Anti-UV con Ojales Reforzados para Terraza y Jardín",
+      "badge": "Protección Estival",
+      "bestFor": "Filtrar la radiación solar intensa de julio y agosto sobre arces japoneses, hayas y azaleas",
+      "materialSpec": "Polietileno de alta densidad (HDPE) con tratamiento anti-UV",
+      "dimensionSpec": "2 x 3 m / 3 x 4 m · sombreo 50 %",
+      "originSpec": "Uso hortícola exterior",
+      "useLevel": "Todos los niveles",
+      "priceRange": "16–32 € / USD",
+      "keySpecs": [
+        "Reduce temperatura bajo copa entre 4 y 7 °C",
+        "Permite paso libre de aire y agua de lluvia",
+        "Ojales metálicos perimetrales para tensar con bridas"
+      ],
+      "pros": [
+        "Evita bordes quemados en hojas de arce y reduce la evaporación del sustrato a la mitad.",
+        "Dejando pasar un 50 % de luz, las ramas interiores no pierden vigor ni se etiolan."
+      ],
+      "cons": [
+        "En zonas de viento fuerte conviene tensarla bien con cuerda elástica para que no golpee las copas."
+      ],
+      "analysis": "Cuando el termómetro supera los 34 °C, las macetas oscuras de bonsái absorben calor como un horno y pueden cocer las raicillas finas pegadas a la pared cerámica. Colocar una malla de sombreo al 50 % a medio metro por encima de los bancos crea una semisombra ventilada que mantiene activos los estomas sin frenar la fotosíntesis.",
+      "queryES": "malla de sombreo 50 anti uv jardin terraza",
+      "queryUS": "50 percent shade cloth uv resistant garden"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gestion-agua-y-calor",
+      "heading": "Estrategia de riego y protección térmica de macetas en olas de calor.",
+      "paragraphs": [
+        "En verano el bonsái no solo bebe más agua por transpiración foliar: la radiación directa sobre la maceta evapora la humedad desde los laterales en cuestión de horas. En días por encima de 32 °C, el riego único nocturno no basta; conviene regar en profundidad al amanecer para cargar el sustrato antes del pico solar y realizar un segundo repaso al caer la tarde.",
+        "Igualmente importante es proteger la propia maceta. Un tiesto fino de gres oscuro expuesto al sol de las cuatro de la tarde alcanza fácilmente 45 °C en su interior, deteniendo la actividad radicular. Además de usar malla de sombreo al 50 % en especies sensibles, evita apoyar macetas directamente sobre baldosas negras o chapas metálicas; colócalas sobre listones de madera o bandejas con grava húmeda (sin que el fondo toque el agua)."
+      ]
+    },
+    {
+      "id": "abonado-y-podas-verano",
+      "heading": "Qué hacer con el abono y las podas durante julio y agosto.",
+      "paragraphs": [
+        "Durante las semanas más tórridas del verano, muchos árboles de clima templado como arces, hayas y robles entran en una pausa metabólica defensiva (parada estival). Mantener abono sólido químico o fertirrigación intensa en ese periodo acumula sales alrededor de las raíces y quema las puntas de las hojas.",
+        "Retira o reduce el abono sólido en julio y agosto si superas habitualmente los 32 °C, y reanúdalo con fuerza a finales de agosto cuando refresquen las noches. En cuanto a poda, limita las intervenciones en caducos templados a un pinzado ligero de brotes largos desordenados; en cambio, junio y julio son meses excelentes para trabajar árboles tropicales como Ficus y Bougainvillea."
+      ],
+      "table": {
+        "caption": "Calendario estival de cuidados por meses y grupos de especies",
+        "headers": ["Mes", "Caducos Templados", "Coníferas (Pino / Enebro)", "Tropicales (Ficus / Olivo)"],
+        "rows": [
+          ["Junio", "Defoliado selectivo en árboles fuertes; instalar malla 50 %", "Desvelado en pino negro (mekiri) si procede", "Poda drástica, alambrado y abonado intenso"],
+          ["Julio", "Riego 2 veces/día; suspender abono en olas de calor", "Sol pleno salvo macetas muy pequeñas; vigilar araña roja", "Pinzado continuo y riegos abundantes"],
+          ["Agosto", "Revisión de alambre clavado; preparar vuelta de abono", "Limpieza suave de acículas viejas a final de mes", "Trasplante de emergencia si hace falta; abono pleno"]
+        ]
+      }
+    },
+    {
+      "id": "plagas-tipicas-verano",
+      "heading": "Plagas de verano: araña roja y trips bajo el calor seco.",
+      "paragraphs": [
+        "Mientras el pulgón prefiere la humedad fresca de primavera, el verano seco y caluroso es el reino de la araña roja (Tetranychus urticae) y los trips. La araña roja pasa inadvertida al principio porque mide menos de medio milímetro, pero deja un punteado amarillento mate en las hojas de olmos, juníperos y ficus antes de tejer telarañas finas.",
+        "Para frenarla sin recurrir a acaricidas agresivos, pulveriza agua limpia sobre el follaje al anochecer —una vez que haya bajado el sol— para subir la humedad puntual y romper su microclima seco, y aplica aceite de neem con jabón potásico cada cinco días en cuanto detectes el primer punteado."
+      ],
+      "callout": {
+        "label": "Vacaciones sin sustos",
+        "text": "Si te ausentas más de dos días en julio o agosto, no dejes tus bonsáis en manos de un vecino sin experiencia sin hacer un ensayo previo o instalar un kit de goteo automático con temporizador."
+      }
+    },
+    {
+      "id": "errores-estivales-evitables",
+      "heading": "Errores de verano que cuestan árboles en menos de 48 horas.",
+      "paragraphs": [
+        "La mayoría de bajas estivales ocurren por confiar en riegos superficiales o por intervenir en el peor momento térmico del año."
+      ],
+      "bullets": [
+        "No trasplantes nunca especies de clima templado (arces, pinos, olmos) en pleno julio o agosto; salvo emergencia extrema, espera al otoño o primavera.",
+        "Evita regar el follaje a mediodía bajo sol directo si el agua queda encharcada sobre hojas tiernas.",
+        "No dejes los bonsáis dentro de casa con aire acondicionado directo pensando que estarán más frescos: el aire seco del split deshidrata el follaje en días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es bueno duchar o pulverizar las hojas del bonsái en verano?",
+      "answer": "Sí, pero hazlo exclusivamente al atardecer cuando ya no dé el sol directo sobre el árbol. Refresca los tejidos, limpia el polvo ambiental y dificulta la proliferación de araña roja."
+    },
+    {
+      "question": "¿Los pinos y olivos también necesitan malla de sombreo en verano?",
+      "answer": "Los pinos adultos y olivos toleran pleno sol si tienen buen volumen de sustrato, aunque en terrazas orientadas al sur a más de 38 °C agradecerán sombra ligera en las horas centrales o protección directa sobre la maceta."
+    },
+    {
+      "question": "¿Qué hago si vuelvo de vacaciones y un bonsái está totalmente seco con hojas crujientes?",
+      "answer": "Sumérgele la maceta en un barreño con agua hasta que dejen de salir burbujas, colócalo en sombra total fresca y raspa suavemente un milímetro de corteza en una rama: si está verde debajo, aún puede rebrotar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

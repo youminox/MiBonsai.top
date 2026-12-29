@@ -1,0 +1,133 @@
+{
+  "id": 49,
+  "slug": "proporciones-sustrato-bonsai-segun-clima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Proporciones Exactas de Sustrato para Bonsái Según tu Clima Local",
+  "metaDescription": "Aprende a ajustar las proporciones de akadama, pómice, grava volcánica y kiryuzuna según tu clima (húmedo, templado o seco) y la especie de tu bonsái.",
+  "primaryKeyword": "mezcla sustrato bonsai segun clima",
+  "secondaryKeywords": [
+    "mezcla sustrato bonsai segun clima",
+    "superfly bonsai boon mix",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Superfly Bonsai Boon Mix"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mezclas Minerales",
+    "material": "Akadama / Pómice / Lava",
+    "speciesFit": "Adaptación climática",
+    "seasonality": "Planificación trasplante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe una única receta universal de sustrato para bonsái: la proporción entre akadama (retención de agua) y áridos volcánicos como pómice, lava o kiryuzuna (drenaje y aireación) debe adaptarse a la lluvia y evaporación de tu ciudad. En climas húmedos aumenta la roca volcánica al 40–50 %, mientras que en zonas secas y cálidas sube la akadama al 65–75 %.",
+  "products": [
+    {
+      "name": "Superfly Bonsai Boon Mix (Mezcla Profesional Akadama + Pómice + Lava)",
+      "badge": "Fórmula Equilibrada",
+      "bestFor": "Aficionados que buscan una mezcla mineral tamizada lista para usar en climas templados y secos",
+      "materialSpec": "1/3 Akadama + 1/3 Pómice + 1/3 Roca Volcánica",
+      "dimensionSpec": "Bolsa lista para trasplante · Grano 3–6 mm",
+      "originSpec": "Fórmula clásica Boon Manakitivipart",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–36 € / USD",
+      "keySpecs": ["Pre-tamizada sin polvo", "Equilibrio aire-agua 1:1:1", "Apta para caducos y coníferas"],
+      "pros": [
+        "Evita tener que comprar tres sacos gigantes distintos si solo vas a trasplantar dos o tres árboles.",
+        "La combinación triple mantiene el cepellón aireado incluso bajo riegos diarios intensos."
+      ],
+      "cons": [
+        "En climas extremadamente áridos y ventosos puede secar rápido en verano, exigiendo añadir un 15 % extra de akadama."
+      ],
+      "analysis": "La célebre fórmula Boon Mix (partes iguales de akadama, pómice y lava negra/roja) es el punto de partida más versátil de la horticultura moderna de bonsái. Garantiza una estructura física estable que no se compacta y sirve como base fiable que luego puedes ajustar añadiendo un poco más de akadama o kiryuzuna según tu zona.",
+      "queryES": "mezcla sustrato bonsai akadama pomice lava",
+      "queryUS": "superfly bonsai boon mix soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-copiar-recetas-falla",
+      "heading": "Por qué copiar la mezcla de otro país puede secar o pudrir tu árbol.",
+      "paragraphs": [
+        "Uno de los errores más comunes al buscar recetas de sustrato en internet es copiar al pie de la letra la mezcla de un cultivador que vive en un clima opuesto al tuyo. Una fórmula pensada para un patio lluvioso de Galicia, Bilbao o Londres —donde llueve ciento cincuenta días al año y la humedad relativa supera el 75 %— secará en pocas horas bajo el viento cálido de julio en Madrid, Sevilla, Monterrey o Santiago.",
+        "La función de la mezcla no es solo alimentar la planta, sino regular cuánto tiempo tarda el agua en evaporarse entre riego y riego. Si tu sustrato se seca en cuatro horas, el árbol sufre estrés hídrico continuo; si tarda seis días en secarse en invierno, las raíces se asfixian."
+      ]
+    },
+    {
+      "id": "papel-cada-componente",
+      "heading": "Qué aporta cada componente mineral a la mezcla.",
+      "paragraphs": [
+        "Para diseñar tu propia proporción basta entender qué hace cada ingrediente. La akadama aporta retención de humedad media, intercambio de nutrientes y aviso visual de color. La piedra pómez (pómice) retiene agua en poros internos muy finos sin deshacerse nunca y estimula raíces muy ramificadas. La grava o lava volcánica aporta drenaje máximo y peso estructural sin retener apenas agua.",
+        "Por último, la kiryuzuna es una arena volcánica pesada rica en hierro pensada para coníferas (pinos, enebros, sabinas) que necesitan menos humedad constante, mientras que la kanuma sustituye a la akadama exclusivamente en especies acidófilas como la Azalea Satsuki."
+      ],
+      "table": {
+        "caption": "Proporciones orientativas de sustrato según clima local y grupo de especie",
+        "headers": ["Clima Local", "Caducos y Tropicales (Arce, Ficus, Olmo)", "Coníferas (Pino, Enebro)", "Mediterráneos (Olivo, Romero)"],
+        "rows": [
+          ["Húmedo / Lluvioso (Norte, costa fría)", "50 % Akadama + 30 % Pómice + 20 % Lava", "40 % Akadama + 40 % Kiryuzuna + 20 % Pómice", "40 % Akadama + 60 % Volcánica / Pómice"],
+          ["Templado Equilibrado", "60 % Akadama + 25 % Pómice + 15 % Lava", "50 % Akadama + 50 % Kiryuzuna", "50 % Akadama + 50 % Pómice / Lava"],
+          ["Seco / Caluroso (>35 °C en verano)", "70 % Akadama + 20 % Pómice + 10 % Fibra coco", "60 % Akadama + 40 % Kiryuzuna", "60 % Akadama + 40 % Pómice"]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-por-ritmo-riego",
+      "heading": "Cómo ajustar la mezcla a tu disponibilidad horaria de riego.",
+      "paragraphs": [
+        "El clima no es la única variable: tu horario diario también manda. Si trabajas fuera todo el día y en verano solo puedes regar una vez al amanecer y otra al anochecer, una mezcla excesivamente drenante (con demasiada lava gruesa) en macetas pequeñas Shohin puede quedarse seca a las tres de la tarde.",
+        "En ese caso, aumenta el porcentaje de akadama y pómice de grano fino-medio (2 a 4 mm) o añade un 10 % de fibra de coco o turba gruesa cribada como tampón de humedad. Por el contrario, si riegas mediante riego automático programado o vives en una zona muy lluviosa, prioriza proporciones más altas de lava y pómice."
+      ],
+      "callout": {
+        "label": "Regla del componente orgánico",
+        "text": "Si añades fibra de coco o corteza de pino compostada para retener agua en climas áridos, no superes el 10–15 % del volumen total para no perder los beneficios de aireación del sustrato mineral."
+      }
+    },
+    {
+      "id": "errores-frecuentes-mezclas",
+      "heading": "Errores habituales al preparar mezclas en casa.",
+      "paragraphs": [
+        "El error más extendido es mezclar arena fina de río o arena de obra con tierra negra pensando que mejorará el drenaje. Las partículas demasiado finas de arena rellenan los huecos entre los granos y crean un bloque compacto durísimo en cuanto se secan.",
+        "También conviene evitar el uso de perlita blanca en grandes proporciones dentro de mezclas para exterior: es tan ligera que flota con el riego y acaba acumulándose en la superficie de la maceta."
+      ],
+      "bullets": [
+        "Tamiza por separado cada ingrediente antes de medir las proporciones en volumen (por ejemplo, usando un cazo medidor).",
+        "Homogeneiza la mezcla en seco dentro de un barreño amplio antes de empezar a rellenar la maceta.",
+        "Anota en una etiqueta la proporción usada y la fecha del trasplante para evaluar al año siguiente si secó demasiado rápido o lento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar akadama con sustrato universal comercial para ahorrar?",
+      "answer": "En prebonsáis grandes dentro de macetas profundas de entrenamiento puede añadirse un 15–20 % de turba gruesa cribada si el clima es muy seco, pero en macetas planas definitivas la tierra universal fina se apelmaza y arruina el drenaje de la akadama."
+    },
+    {
+      "question": "¿La proporción cambia si el bonsái es muy pequeño (Shohin o Mame)?",
+      "answer": "En macetas muy pequeñas cambia sobre todo la granulometría (usa grano de 1.5 a 3 mm) y conviene subir ligeramente la proporción de akadama o pómice frente a la lava para evitar que se sequen en cuestión de horas."
+    },
+    {
+      "question": "¿Qué sustrato uso si no consigo kiryuzuna para mis pinos?",
+      "answer": "Puedes sustituir la kiryuzuna perfectamente por piedra pómez (pómice) o grava volcánica de 3 a 5 mm mezclada al 50 % con akadama dura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

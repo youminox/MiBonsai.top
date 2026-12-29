@@ -1,0 +1,134 @@
+{
+  "id": 43,
+  "slug": "cuidados-bonsai-arce-japones-acer-palmatum",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Arce Japonés (Acer palmatum): Sol, Agua y Otoño",
+  "metaDescription": "Guía de cuidados del bonsái Arce japonés (Acer palmatum): ubicación en semisombra, agua blanda sin cal, sustrato de akadama, pinzado y color otoñal.",
+  "primaryKeyword": "cuidados bonsai arce japones",
+  "secondaryKeywords": [
+    "cuidados bonsai arce japones",
+    "akadama ibaraki hard quality",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Caduco de Exterior",
+    "speciesFit": "Acer palmatum",
+    "seasonality": "Exterior · Semisombra estival"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Arce japonés (Acer palmatum) es un bonsái estrictamente de exterior que necesita sol directo suave por la mañana y sombra luminosa en las horas centrales del verano para no quemar sus hojas finas. Exige riego con agua blanda libre de cal, sustrato mineral aireado a base de akadama dura de Ibaraki y protección contra vientos secos cálidos.",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Doble Línea Roja (14L / Grano Medio)",
+      "badge": "Sustrato Esencial Arce",
+      "bestFor": "Garantizar pH ligeramente ácido, drenaje rápido y retención húmeda constante en raíces de Acer palmatum",
+      "materialSpec": "Arcilla volcánica japonesa horneada",
+      "dimensionSpec": "Grano medio 3–6 mm · Saco 14 litros",
+      "originSpec": "Prefectura de Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": ["Doble horneado alta dureza", "pH 6.2–6.5 ideal para arces", "Cambia de color al secar"],
+      "pros": [
+        "Su pH ligeramente ácido previene la clorosis férrica que amarillea las hojas de los arces en suelos alcalinos.",
+        "La versión Hard Quality resiste dos o tres años sin deshacerse en barro bajo riegos diarios."
+      ],
+      "cons": [
+        "Conviene tamizar el polvo del fondo del saco antes de usarla en el trasplante."
+      ],
+      "analysis": "El éxito con un Acer palmatum depende en más de un 70 % de la calidad del sustrato y del agua. La akadama japonesa de Ibaraki aporta la acidez justa y una estructura porosa que mantiene las finas raíces blancas del arce hidratadas sin asfixia, avisando visualmente al cambiar de tono cuando toca regar.",
+      "queryES": "akadama ibaraki hard quality bonsai",
+      "queryUS": "ibaraki akadama bonsai soil hard quality"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sol-viento-quemaduras-arce",
+      "heading": "Luz, viento seco y cómo evitar puntas quemadas en verano.",
+      "paragraphs": [
+        "El síntoma más frustrante para quienes cultivan Acer palmatum es ver cómo las delicadas puntas de sus hojas palmeadas se secan y se vuelven marrones en junio o julio. A diferencia de un Olivo o un Pino, el Arce japonés proviene de sotobosques húmedos de montaña y sufre mucho con el sol abrasador de mediodía combinado con viento seco y cálido.",
+        "En primavera y otoño disfruta de sol directo durante casi todo el día, lo que acorta los entrenudos y potencia los colores rojos y naranjas. Sin embargo, desde finales de mayo hasta septiembre conviene colocarlo bajo una malla de sombreo del 40–50 % o en una ubicación donde reciba sol directo únicamente hasta las once de la mañana."
+      ]
+    },
+    {
+      "id": "agua-blanda-y-sustrato",
+      "heading": "Calidad del agua y sustrato: por qué la cal bloquea al Arce japonés.",
+      "paragraphs": [
+        "El Acer palmatum es una especie ligeramente acidófila que detesta el agua calcárea y los sustratos pesados con turba vieja. Si riegas habitualmente con agua muy dura de grifo (pH superior a 7.5), las sales de calcio alcalinizan la akadama e impiden que las raíces absorban hierro y manganeso, mostrando hojas pálidas con los nervios verdes.",
+        "Siempre que sea posible, riega con agua de lluvia recogida, agua filtrada de mineralización débil o mezcla de ósmosis. En el trasplante —cada dos años en árboles jóvenes o cada tres en maduros, justo cuando las yemas se hinchan sin haber abierto todavía las hojas— emplea una mezcla de 70 % akadama Ibaraki y 30 % pómice o kanuma."
+      ],
+      "table": {
+        "caption": "Calendario anual de cultivo para Acer palmatum",
+        "headers": ["Estación", "Exposición Solar", "Riego y Agua", "Pinzado / Poda", "Abonado"],
+        "rows": [
+          ["Primavera", "Sol directo suave", "Abundante con agua blanda", "Pinzado Metsumi al abrir 2 hojas", "Iniciar tras endurecer primera brotación"],
+          ["Verano", "Sol mañana / Sombra tarde", "Diario; refrescar suelo alrededor", "Defoliado parcial solo si muy sano", "Reducir o pausar con >32 °C"],
+          ["Otoño", "Sol directo para coloración", "Mantener humedad sin encharcar", "Poda estructural tras caer hoja", "Abono otoñal 0-10-10 sin nitrógeno"],
+          ["Invierno", "Exterior protegido de viento helado", "Espaciado, evitar helada en maceta", "Revisión de ramas finas", "Sin abono"]
+        ]
+      }
+    },
+    {
+      "id": "pinzado-metsumi-y-poda",
+      "heading": "Técnica de pinzado primaveral (Metsumi) y poda sin sangrado.",
+      "paragraphs": [
+        "Cuando las yemas del Arce japonés se abren en primavera, cada brote central empuja con fuerza entre el primer par de hojas nuevas. Si retiras con unas pinzas o con los dedos ese brote central diminuto justo cuando las dos primeras hojas empiezan a desplegarse (técnica conocida como Metsumi), frenas la elongación del entrenudo y obligas a formar yemas axilares compactas.",
+        "Respecto a la poda de ramas gruesas, nunca cortes ramas importantes del Acer palmatum al inicio de la primavera cuando la savia sube a toda presión, ya que el árbol sangrará abundante líquido y puede debilitar la zona. Las podas estructurales gruesas se realizan en otoño, justo al caer la hoja, o en pleno invierno cuando no haya heladas fuertes, sellando siempre con pasta cicatrizante."
+      ],
+      "callout": {
+        "label": "Secreto del color otoñal",
+        "text": "Para lograr rojos intensos en otoño, el Arce japonés necesita tres factores combinados: sol directo moderado en septiembre-octubre, noches frescas con contraste térmico y haber reducido el abono nitrogenado desde finales de verano."
+      }
+    },
+    {
+      "id": "invierno-y-proteccion",
+      "heading": "Reposo invernal y protección de raíces frente a heladas.",
+      "paragraphs": [
+        "Como caduco de clima templado, el Acer palmatum necesita pasar frío invernal en exterior para completar su latencia y brotar con fuerza en primavera; jamás intentes cultivarlo dentro de una vivienda calefactada. Soporta bien heladas ligeras, pero las raíces finas dentro de una maceta plana de cerámica son más vulnerables que un árbol plantado en el jardín.",
+        "Si en tu zona las temperaturas nocturnas bajan de -4 °C, resguarda la maceta en un invernadero frío, bajo una mesa protegida del viento helado o entierra la maceta en corteza de pino húmeda hasta que pase el temporal."
+      ],
+      "bullets": [
+        "Nunca abones un Arce japonés recién brotado en primavera con nitrógeno alto: dispara entrenudos larguísimos y hojas enormes.",
+        "Al alambrar en verano, protege la corteza lisa y fina con tiras de rafia o utiliza alambre de aluminio fino durante periodos cortos.",
+        "Evita mojar las hojas a pleno sol de mediodía para no favorecer quemaduras ni hongos foliares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Arce japonés tiene las puntas de las hojas secas y marrones?",
+      "answer": "Las causas habituales son exceso de sol directo vespertino, viento cálido y seco, riego con agua muy dura cargada de sales o un sustrato compactado que impide que las raíces absorban agua al ritmo que la copa transpira."
+    },
+    {
+      "question": "¿Puedo tener un bonsái de Arce japonés dentro de casa?",
+      "answer": "No. Necesita obligatoriamente el ciclo de frío invernal en exterior para descansar y aire fresco todo el año. En interior acaba agotando sus reservas y muriendo en uno o dos inviernos."
+    },
+    {
+      "question": "¿Cuándo es el mejor momento para trasplantar un Acer palmatum?",
+      "answer": "Al final del invierno o inicio de la primavera, justo en la semana en que las yemas están hinchadas y rojas pero antes de que desplieguen las primeras hojas verdes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

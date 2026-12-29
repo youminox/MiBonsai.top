@@ -1,0 +1,132 @@
+{
+  "id": 112,
+  "slug": "como-colocar-rejillas-drenaje-maceta-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cómo Colocar Rejillas de Drenaje y Horquillas de Alambre Correctamente",
+  "metaDescription": "Aprende a colocar rejillas de drenaje y horquillas de alambre en tu maceta de bonsái paso a paso: medida exacta, doblez limpio y anclaje firme del árbol.",
+  "primaryKeyword": "como poner rejilla drenaje maceta bonsai",
+  "secondaryKeywords": [
+    "como poner rejilla drenaje maceta bonsai",
+    "wazakura rejillas de drenaje",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Rejillas de Drenaje"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante y Anclaje",
+    "material": "Malla Plástica + Alambre Aluminio",
+    "speciesFit": "Todas las especies en maceta",
+    "seasonality": "Primavera (Trasplante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar las rejillas de drenaje en una maceta de bonsái corta un cuadro de malla plástica de 1,5 cm más ancho que cada agujero inferior, fabrica una horquilla en U con alambre de aluminio fino de 1–1,5 mm, introdúcela desde arriba atravesando la rejilla y el agujero de la maceta y dobla las patas por debajo pegadas al fondo. Así impides que escape la akadama, bloqueas la entrada de babosas y dejas libre el paso del agua y del alambre grueso de anclaje del árbol.",
+  "products": [
+    {
+      "name": "Wazakura Rejillas de Drenaje para Macetas de Bonsái (Pack Malla Plástica + Alambre)",
+      "badge": "Listo para Trasplantar",
+      "bestFor": "Preparar de 10 a 20 macetas de bonsái con malla rígida de luz exacta de 2 mm",
+      "materialSpec": "Polietileno semirrígido resistente a la putrefacción y humedad continua",
+      "dimensionSpec": "Piezas precortadas / planchas recortables · Malla ~2 mm",
+      "originSpec": "Diseño tradicional japonés",
+      "useLevel": "Todos los niveles",
+      "priceRange": "9–15 € / USD",
+      "keySpecs": ["Paso de agua sin atascos", "No se oxida como la malla metálica", "Recortable con tijeras normales"],
+      "pros": [
+        "Su luz de 2 mm retiene perfectamente la akadama de drenaje sin frenar la salida de agua.",
+        "Al ser plástica no libera óxidos ni se deshace tras años enterrada."
+      ],
+      "cons": [
+        "Si los agujeros de tu maceta son muy grandes (>4 cm), conviene usar plancha continua recortada a medida."
+      ],
+      "analysis": "Colocar las rejillas bien fijadas es el paso cero de cualquier trasplante limpio. Las rejillas Wazakura tienen la rigidez justa para no hundirse bajo el peso del árbol y de la grava volcánica, permitiendo que el agua fluya libremente y manteniendo fuera a cochinillas de humedad y lombrices.",
+      "queryES": "wazakura rejillas drenaje maceta bonsai",
+      "queryUS": "wazakura bonsai drainage mesh screens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fijar-rejillas-con-horquilla",
+      "heading": "Por qué no basta con apoyar la rejilla suelta sobre el agujero.",
+      "paragraphs": [
+        "Quien coloca una rejilla de plástico suelta en el fondo de la maceta sin sujetarla con alambre descubre el problema en cuanto empieza a palillear el sustrato: la punta del palillo o el peso de las raíces desplazan la malla hacia un lado, dejan medio agujero al descubierto y la akadama acaba escapándose por debajo con cada riego.",
+        "Fijar cada rejilla con una horquilla de alambre de aluminio en forma de U tarda menos de veinte segundos y garantiza que la malla quede plana, inmóvil y perfectamente centrada durante los tres o cuatro años que pasen hasta el siguiente trasplante."
+      ]
+    },
+    {
+      "id": "paso-a-paso-rejilla-y-anclaje",
+      "heading": "Cómo hacer la horquilla y pasar el alambre de sujeción del árbol.",
+      "paragraphs": [
+        "Antes de tocar las raíces del árbol, prepara siempre la maceta limpia siguiendo esta secuencia:"
+      ],
+      "table": {
+        "caption": "Guía rápida de calibres de alambre para rejillas y anclaje de bonsái",
+        "headers": ["Función en la Maceta", "Calibre Aluminio Recomendado", "Dónde Se Coloca", "Consejo Clave"],
+        "rows": [
+          ["Horquilla para rejilla pequeña (<2 cm)", "1,0 mm", "Atraviesa malla en centro", "Doblar patas hacia los lados pegadas al fondo"],
+          ["Horquilla para rejilla grande (3–5 cm)", "1,5 mm", "Atraviesa malla en 2 puntos", "Evitar que las patas sobresalgan bajo las patas"],
+          ["Anclaje árbol Shohin / Pequeño", "1,5 – 2,0 mm", "Por agujeros de drenaje o anclaje", "Dejar cabos largos antes de poner tierra"],
+          ["Anclaje árbol Mediano / Grande", "2,5 – 3,5 mm", "Cruzado sobre cepellón", "Proteger raíces gruesas con tubo de goma"]
+        ]
+      }
+    },
+    {
+      "id": "paso-practico-horquilla-sin-estorbar",
+      "heading": "Truco para que la horquilla no estorbe al pasar el alambre de anclaje.",
+      "paragraphs": [
+        "Corta un trozo de alambre de aluminio de 1 o 1,5 mm de unos 12 cm de largo y dóblalo por la mitad formando una U estrecha. Pasa las dos puntas de la U desde arriba hacia abajo atravesando la rejilla justo en la zona que coincide con el centro del agujero de drenaje.",
+        "Dale la vuelta a la maceta, apoya un dedo dentro para que la rejilla no suba y abre las dos patas del alambre hacia lados opuestos aplastándolas bien contra la base cerámica. Si tu maceta solo tiene dos agujeros principales y debes usar esos mismos orificios para pasar el alambre grueso de sujeción del árbol, introduce el alambre de anclaje antes de tensar la rejilla o pásalo por dos cuadraditos de la propia malla sin rasgarla."
+      ],
+      "callout": {
+        "label": "Cuidado con las patas bajo la maceta",
+        "text": "Comprueba siempre con la mano que las puntas dobladas de la horquilla quedan más altas que el borde inferior de las patas de la maceta; si sobresalen hacia abajo, rayarán la mesa expositora o el alféizar."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-el-drenaje",
+      "heading": "Errores comunes con las rejillas y el drenaje inferior.",
+      "paragraphs": [
+        "Evita estos fallos clásicos que comprometen la estabilidad, la higiene y el drenaje del trasplante durante años:"
+      ],
+      "bullets": [
+        "Usar mosquitera metálica de hierro o acero común: se oxida rápidamente con el agua de riego y los abonos, tiñendo el drenaje y acabando deshecha.",
+        "Cortar la rejilla demasiado justa al diámetro del agujero: al apretar la tierra durante el palilleo puede colarse por el orificio y dejar pasar el sustrato.",
+        "Usar tela geotextil tupida o papel de filtro de café en el fondo: retiene demasiada agua en la base y frena la salida rápida de sales y aireación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar trozos de tela o piedras grandes en vez de rejillas de drenaje?",
+      "answer": "Las piedras grandes sueltas no impiden que se cuele la tierra fina ni que entren babosas; las telas tupidas retienen demasiada agua. La rejilla plástica rígida de 2 mm sigue siendo la solución más limpia y eficaz."
+    },
+    {
+      "question": "¿Qué hago si mi maceta es muy pequeña y solo tiene un agujero central?",
+      "answer": "Coloca una única rejilla fijada con horquilla fina de 1 mm en el centro y pasa por el mismo agujero (atravesando la malla por dos cuadraditos separados) el alambre de aluminio de 1,5 mm para sujetar el arbolito."
+    },
+    {
+      "question": "¿Se reutilizan las rejillas de drenaje en el siguiente trasplante?",
+      "answer": "Sí, perfectamente. Basta con lavarlas bajo el grifo con un cepillo para quitar restos de raíces y volver a usarlas con una horquilla nueva de alambre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

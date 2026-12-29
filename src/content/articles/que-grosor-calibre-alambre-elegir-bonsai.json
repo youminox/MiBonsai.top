@@ -1,0 +1,138 @@
+{
+  "id": 56,
+  "slug": "que-grosor-calibre-alambre-elegir-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Qué Calibre de Alambre Elegir Según el Grosor de la Rama (Regla 1/3)",
+  "metaDescription": "Guía práctica en español sobre que grosor de alambre usar en bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "que grosor de alambre usar en bonsai",
+  "secondaryKeywords": [
+    "que grosor de alambre usar en bonsai",
+    "pack 5 rollos alambre 1.0 a 3.0 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pack 5 Rollos Alambre 1.0 a 3.0 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calibres y Modelado",
+    "material": "Aluminio anodizado / Cobre recocido",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir el calibre de alambre correcto en bonsái aplica la regla de 1/3: el grosor del alambre de aluminio debe medir aproximadamente un tercio del diámetro de la rama que vas a doblar (por ejemplo, alambre de 2.0 mm para una rama de 6 mm). Si usas cobre recocido, puedes bajar un calibre porque su resistencia mecánica es mayor que la del aluminio.",
+  "products": [
+    {
+      "name": "Pack de 5 Rollos de Alambre de Aluminio Anodizado para Bonsái (1.0 / 1.5 / 2.0 / 2.5 / 3.0 mm)",
+      "badge": "Kit Multicalibre Completo",
+      "bestFor": "Cubrir desde ramificación fina hasta ramas primarias y troncos jóvenes sin comprar bobinas sueltas",
+      "materialSpec": "Aluminio anodizado marrón/negro de alta ductilidad",
+      "dimensionSpec": "5 calibres escalonados de 1.0 mm a 3.0 mm",
+      "originSpec": "Estándar métrico internacional",
+      "useLevel": "Principiante e intermedio",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Escalonado exacto cada 0.5 mm",
+        "Acabado oscuro discreto sobre la corteza",
+        "Suficiente metraje para varios árboles shohin y chuhin"
+      ],
+      "pros": [
+        "Permite aplicar la regla de 1/3 con precisión sin forzar calibres incorrectos.",
+        "Suele incluir cortaalambres básico o estuche ordenado para tener todos los grosores a mano."
+      ],
+      "cons": [
+        "Para troncos gruesos de más de 2 cm necesitarás añadir bobinas de 4.0 o 5.0 mm o usar doble alambre."
+      ],
+      "analysis": "Tener un solo rollo de 2.0 mm para todo el árbol es el motivo por el que muchas ramas finas se rompen y las gruesas rebotan. Un set escalonado de 1.0 a 3.0 mm te permite adaptar la fuerza exacta a cada nivel de ramificación, reduciendo lesiones en la corteza y logrando curvas limpias a la primera.",
+      "queryES": "pack 5 rollos alambre bonsai aluminio 1mm 3mm",
+      "queryUS": "5 rolls bonsai aluminum training wire set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-tercio-explicada",
+      "heading": "Cómo funciona la regla del tercio y cómo probar la resistencia antes de enrollar.",
+      "paragraphs": [
+        "Elegir un alambre demasiado fino obliga a dar muchas vueltas y aun así la rama vuelve a su posición original tras soltarla. Elegir uno demasiado grueso dificulta el giro alrededor de brotes delicados y multiplica el riesgo de partir la rama por exceso de rigidez del metal.",
+        "La regla práctica del 1/3 resuelve el problema en segundos: mide o estima a ojo el diámetro de la rama en su base y divídelo entre tres. Para una rama de 9 mm de grosor corresponde un alambre de 3.0 mm; para una ramita secundaria de 3 mm basta un calibre de 1.0 mm. Antes de enrollar, apoya un tramo corto de alambre junto a la rama e intenta doblar ambos dedos a la vez: el alambre debe ofrecer una resistencia ligeramente superior a la de la madera."
+      ]
+    },
+    {
+      "id": "tabla-calibres-aluminio-cobre",
+      "heading": "Tabla de equivalencias según diámetro de rama, aluminio y cobre.",
+      "paragraphs": [
+        "No todas las maderas ni todos los metales se comportan igual. El cobre recocido se endurece al doblarse (endurecimiento por acritud), por lo que un alambre de cobre de 1.5 mm sujeta tanto como uno de aluminio de 2.0 a 2.5 mm. En especies muy blandas como el sauce o el ficus joven conviene ajustar a la baja, mientras que en pinos, enebros y olivos maduros se requiere el calibre completo."
+      ],
+      "table": {
+        "caption": "Guía de selección de calibre según diámetro de rama y material",
+        "headers": ["Diámetro de Rama / Tronco", "Aluminio Anodizado", "Cobre Recocido", "Aplicación Típica"],
+        "rows": [
+          ["2 – 3 mm", "1.0 mm", "0.8 mm", "Ramificación terciaria y brotes finos"],
+          ["4 – 5 mm", "1.5 mm", "1.0 – 1.2 mm", "Ramas secundarias de caducifolios"],
+          ["6 – 8 mm", "2.0 – 2.5 mm", "1.5 mm", "Ramas primarias de shohin y chuhin"],
+          ["9 – 12 mm", "3.0 – 3.5 mm", "2.0 – 2.5 mm", "Ramas estructurales o troncos jóvenes"],
+          ["Más de 14 mm", "4.0 – 6.0 mm (o doble)", "3.0 – 4.0 mm", "Troncos maduros con rafia o tensor"]
+        ]
+      }
+    },
+    {
+      "id": "doble-alambrado-y-conicidad",
+      "heading": "Cuándo usar doble alambre y cómo reducir calibre hacia las puntas.",
+      "paragraphs": [
+        "Si una rama gruesa supera la fuerza de tu alambre de mayor calibre (por ejemplo, tienes rollo de 3.0 mm pero necesitas la fuerza equivalente a 4.5 mm), puedes aplicar dos alambres de 3.0 mm en paralelo. No suman el doble exacto de grosor, pero multiplican la capacidad de retención con mucha mayor facilidad de enrollado alrededor de la madera.",
+        "También es frecuente empezar una rama larga con alambre de 2.5 mm en su nacimiento junto al tronco y cambiar a un alambre de 1.5 mm en el último tercio donde la rama se vuelve fina. Para hacer la transición limpia, ancla el alambre fino dando un par de vueltas junto al tramo final del grueso antes de continuar hacia el ápice de la rama."
+      ],
+      "callout": {
+        "label": "Alternativa en ramas muy rígidas",
+        "text": "Si una rama estructural gruesa no cede ni con alambre de 4 mm, no la fuerces: utiliza un tensor de acero o alambre fijado a una raíz o al borde de la maceta para ir bajándola progresivamente cada pocas semanas."
+      }
+    },
+    {
+      "id": "diferencias-especies-blandas-duras",
+      "heading": "Ajustes rápidos según la dureza de la madera de tu bonsái.",
+      "paragraphs": [
+        "La regla de 1/3 es un punto de partida fiable, pero la especie manda sobre el resultado final. Conviene ajustar ligeramente según la elasticidad natural de cada árbol."
+      ],
+      "bullets": [
+        "Coníferas con memoria elástica (pino silvestre, enebro): suelen intentar recuperar su forma; usa el calibre completo o ligeramente superior en aluminio.",
+        "Especies de madera quebradiza (azalea, granado, buganvilla): prefiere calibres algo más suaves o doble alambre fino para no astillar al enrollar.",
+        "Árboles de crecimiento muy rápido (ficus, olmo chino): evita calibres excesivos y revisa cada mes para que no se claven.",
+        "Cerezos, manzanos y frutales: su corteza lisa se marca con facilidad; protege con cinta o retira antes de los 90 días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué tres calibres debería empezar si solo compro lo básico?",
+      "answer": "Para la mayoría de bonsáis pequeños y medianos, los tres calibres más versátiles en aluminio son 1.0 mm (ramillas finas), 1.5 mm (ramas secundarias) y 2.5 mm (ramas primarias y anclaje)."
+    },
+    {
+      "question": "¿Es mejor un alambre grueso o dos finos paralelos?",
+      "answer": "Siempre que el calibre único adecuado sea manejable, un solo alambre ofrece un aspecto más limpio y ejerce presión más uniforme. El doble alambre es una solución excelente cuando el grosor único (4 o 5 mm) resulta demasiado duro para doblarlo con las manos."
+    },
+    {
+      "question": "¿Por qué algunas marcas indican el alambre en calibres AWG o números japoneses en lugar de milímetros?",
+      "answer": "En Estados Unidos se usa la escala AWG (números más altos significan alambre más fino, por ejemplo 12 AWG equivale a unos 2.0 mm), mientras que en España y Europa se trabaja casi siempre en milímetros directos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

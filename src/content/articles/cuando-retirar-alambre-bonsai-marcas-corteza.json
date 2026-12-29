@@ -1,0 +1,137 @@
+{
+  "id": 57,
+  "slug": "cuando-retirar-alambre-bonsai-marcas-corteza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Cuándo Retirar el Alambre del Bonsái y Cómo Curar Marcas Clavadas",
+  "metaDescription": "Guía práctica en español sobre cuando quitar alambre bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuando quitar alambre bonsai",
+  "secondaryKeywords": [
+    "cuando quitar alambre bonsai",
+    "wazakura cortaalambres 195 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Cortaalambres 195 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Retirada de Alambre",
+    "material": "Acero al carbono S55C / Pasta cicatrizante",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Revisión mensual en primavera-verano"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes retirar el alambre del bonsái justo cuando empiece a hundirse ligeramente en la corteza sin llegar a romperla, lo que ocurre entre 6 y 10 semanas en caducifolios vigorosos durante primavera y entre 6 y 10 meses en coníferas. Nunca lo desenrolles tirando: córtalo en cada vuelta con un cortaalambres de punta redondeada para evitar desgarrar brotes o partir ramas.",
+  "products": [
+    {
+      "name": "Wazakura Cortaalambres Japonés para Bonsái 195 mm Acero al Carbono S55C",
+      "badge": "Corte Seguro de Precisión",
+      "bestFor": "Trocear alambre de aluminio y cobre pegado a la corteza sin dañar yemas ni madera",
+      "materialSpec": "Acero al carbono forjado S55C en Sanjo, Japón",
+      "dimensionSpec": "195 mm de longitud total",
+      "originSpec": "Hecho en Japón",
+      "useLevel": "Principiante a profesional",
+      "priceRange": "32–48 € / USD",
+      "keySpecs": [
+        "Punta corta y redondeada que protege la corteza",
+        "Hojas alineadas para cortar al ras del tronco",
+        "Capacidad de corte hasta 4.0 mm en aluminio"
+      ],
+      "pros": [
+        "Su punta roma evita pinchazos accidentales en la madera al deslizarse bajo el alambre clavado.",
+        "La palanca de 195 mm corta calibres gruesos con un solo apretón limpio."
+      ],
+      "cons": [
+        "Requiere secar y aceitar tras el uso para evitar oxidación superficial en climas húmedos."
+      ],
+      "analysis": "Intentar quitar un alambre con alicates domésticos de punta afilada o desenrollándolo a mano acaba casi siempre rompiendo alguna ramita secundaria o arrancando tiras de corteza. El cortaalambres específico de Wazakura está diseñado para morder perpendicularmente cada espira de alambre y dejarla caer en piezas cortas sin mover la rama de su sitio.",
+      "queryES": "wazakura cortaalambres bonsai 195 mm",
+      "queryUS": "wazakura bonsai wire cutter 195mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "momento-exacto-retirada",
+      "heading": "Cómo saber el día exacto en que el alambre ha cumplido su función.",
+      "paragraphs": [
+        "El alambre no dobla la madera por arte de magia: simplemente la mantiene inmóvil mientras el árbol deposita un nuevo anillo de crecimiento lignificado que fija la curvatura. Si retiras el alambre demasiado pronto, la rama recupera parte de su posición anterior; si lo dejas demasiado tiempo, la corteza crece por encima del metal y forma espirales permanentes.",
+        "En especies de corteza lisa como el Arce japonés, el Haya o el Ficus, cualquier hendidura profunda tarda años en desaparecer, por lo que debes retirar el alambre en cuanto veas que presiona la epidermis y deja una huella muy tenue. En pinos y enebros de corteza escamosa se tolera una ligera mordida superficial porque la nueva corteza rugosa la disimula con el tiempo, pero jamás debes esperar a que el alambre quede enterrado bajo el cambium."
+      ]
+    },
+    {
+      "id": "tiempos-segun-especie-y-estacion",
+      "heading": "Plazos habituales de permanencia según especie y ritmo de engorde.",
+      "paragraphs": [
+        "La velocidad a la que se clava un alambre depende directamente de la actividad metabólica del árbol. Un olmo abonado en primavera puede marcar el alambre en apenas cuatro semanas, mientras que un pino negro alambrado en noviembre no engrosa ni una décima de milímetro hasta abril."
+      ],
+      "table": {
+        "caption": "Plazos orientativos de revisión y retirada del alambre",
+        "headers": ["Especie", "Tiempo en Crecimiento Activo", "Tiempo en Reposo Invernal", "Sensibilidad de Corteza"],
+        "rows": [
+          ["Ficus y Olmo Chino", "4 – 8 semanas", "No suele engrosar", "Muy alta en primavera-verano"],
+          ["Arce Japonés y Haya", "6 – 10 semanas", "3 – 4 meses", "Extrema (marcas casi permanentes)"],
+          ["Enebro / Sabina (Juniperus)", "4 – 6 meses", "6 – 9 meses", "Media (disimula marcas leves)"],
+          ["Pino Negro y Pino Silvestre", "5 – 8 meses", "8 – 12 meses", "Media-baja en ramas maduras"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-corte-seguro",
+      "heading": "Por qué cortar vuelta por vuelta en lugar de desenrollar.",
+      "paragraphs": [
+        "Desenrollar el alambre girándolo en sentido contrario parece ahorrar dinero para reutilizarlo, pero es una trampa peligrosa. Cada vez que empujas un alambre rígido hacia atrás sobre una rama recién fijada, aplicas torsión innecesaria que puede despegar brotes finos, desgarrar yemas dormidas o partir ramillas secas por el camino.",
+        "La técnica profesional consiste en sujetar la rama con una mano y cortar cada espira de alambre por la cara externa de la curva utilizando un cortaalambres específico de punta roma. Empieza desde la punta de la rama hacia el tronco, retirando los fragmentos de 2 o 3 cm sin tirar."
+      ],
+      "callout": {
+        "label": "Si la rama rebota al quitar el alambre",
+        "text": "Si al retirar el alambre notas que la rama aún tiende a subir o abrirse, deja descansar el árbol dos semanas para que respire la corteza y vuelve a alambrar en sentido inverso o desplazando la espiral para no pisar la huella anterior."
+      }
+    },
+    {
+      "id": "curar-marcas-clavadas",
+      "heading": "Qué hacer si el alambre ya se ha clavado en la corteza.",
+      "paragraphs": [
+        "Cuando descubres un alambre incrustado en una rama gruesa, actúa con calma para no arrancar tejido vivo sano junto con el metal."
+      ],
+      "bullets": [
+        "Corta el alambre en todos los tramos visibles y extrae cada segmento suavemente siguiendo la curva de la hendidura, nunca tirando en perpendicular.",
+        "Si un trozo pequeño está completamente cubierto por madera nueva y tirar de él desgarraría media rama, déjalo cortado al ras para que el árbol lo encapsule sin infecciones.",
+        "Aplica pasta cicatrizante japonesa (como Kiyonal o masilla sólida) sobre las heridas abiertas donde la corteza se haya levantado.",
+        "En marcas profundas de troncos jóvenes de caducifolios, realizar ligeros cortes longitudinales muy superficiales con cuchilla afilada a lo largo del borde ayuda a igualar el callo en dos o tres temporadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar el alambre de cobre después de quitarlo?",
+      "answer": "El cobre recocido se endurece al doblarlo (pierde maleabilidad). Para volver a usarlo deberías recocerlo al fuego al rojo vivo y dejarlo enfriar, pero si lo cortas en trozos pequeños al retirarlo del bonsái te aseguras de proteger siempre las ramas."
+    },
+    {
+      "question": "¿Las marcas leves de alambre desaparecen solas?",
+      "answer": "En coníferas, olivos y árboles de corteza rugosa las marcas leves suelen disimularse en 2 a 4 años conforme descama la corteza. En arces, hayas y árboles de corteza lisa pueden permanecer visibles durante muchos años."
+    },
+    {
+      "question": "¿Qué hago si el cortaalambres no cabe entre el alambre clavado y la corteza?",
+      "answer": "Levanta primero el alambre unos milímetros haciendo palanca suave con la punta roma de un palillo o alicate fino en un tramo accesible, corta ahí y ve desenclavando el resto por segmentos cortos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

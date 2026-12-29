@@ -1,0 +1,137 @@
+{
+  "id": 159,
+  "slug": "que-es-la-kiryuzuna-y-como-mezclarla-pinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Qué Es la Kiryuzuna Japonesa y Por Qué la Aman los Pinos y Enebros",
+  "metaDescription": "Guía práctica en español sobre que es kiryuzuna bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "que es kiryuzuna bonsai",
+  "secondaryKeywords": [
+    "que es kiryuzuna bonsai",
+    "kiryuzuna japonesa grano medio",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kiryuzuna Japonesa Grano Medio"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos Minerales",
+    "material": "Arena volcánica rica en hierro",
+    "speciesFit": "Pinos, Enebros, Cipreses y Sabinas",
+    "seasonality": "Trasplantes de primavera y otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kiryuzuna (arena de Kiryu) es un sustrato volcánico japonés de origen mineral, muy rico en óxido de hierro y de color ocre-anaranjado, famoso por su alta dureza y excelente drenaje. A diferencia de la akadama, no se deshace en barro con el paso de los años, lo que la hace indispensable para mezclar con akadama en pinos, enebros y sabinas que necesitan raíces muy oxigenadas y ciclos largos entre trasplantes.",
+  "products": [
+    {
+      "name": "Kiryuzuna Japonesa Auténtica Grano Medio (3–6 mm) Saco 5L–14L",
+      "badge": "Mineral Esencial para Coníferas",
+      "bestFor": "Mezclas drenantes de pinos, juníperos, tejos y sabinas que permanecen 4–5 años sin trasplante",
+      "materialSpec": "Roca volcánica porosa rica en hierro (Prefectura de Gunma)",
+      "dimensionSpec": "Granulometría 3–6 mm · pH neutro-ligeramente ácido (6.5–6.8)",
+      "originSpec": "Importación de Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–35 € / USD",
+      "keySpecs": [
+        "No se degrada ni compacta con heladas",
+        "Porosidad interna que retiene aire y humedad justa",
+        "Favorece el desarrollo de micorrizas beneficiosas"
+      ],
+      "pros": [
+        "Mantiene la estructura porosa de la maceta durante años, evitando la asfixia radicular en coníferas.",
+        "Su contenido natural en hierro previene clorosis y refuerza el verde intenso de las acículas."
+      ],
+      "cons": [
+        "Trae bastante polvo fino mineral en el saco; es obligatorio tamizarla antes de usar."
+      ],
+      "analysis": "Cualquier aficionado que haya trasplantado un pino o un enebro en akadama 100 % sabe que al tercer año la arcilla se deshace y retiene demasiada agua. Añadir entre un 30 % y un 50 % de Kiryuzuna japonesa de grano medio (3–6 mm) crea una estructura rígida que garantiza drenaje instantáneo incluso tras lluvias continuadas de otoño o invierno.",
+      "queryES": "kiryuzuna japonesa bonsai grano medio",
+      "queryUS": "kiryuzuna japanese bonsai soil medium"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-propiedades-kiryuzuna",
+      "heading": "Origen volcánico y por qué las coníferas prosperan en Kiryuzuna.",
+      "paragraphs": [
+        "Extraída de depósitos volcánicos en la región montañosa de Kiryu (prefectura de Gunma, Japón), la kiryuzuna es una arena pétrea porosa de dureza muy superior a la akadama. Mientras que la akadama es una arcilla granulada que retiene abundante agua y nutrientes pero se erosiona con las heladas y el paso del tiempo, la kiryuzuna conserva su forma angular durante cinco años o más sin compactarse.",
+        "Las coníferas —especialmente el pino negro japonés (Pinus thunbergii), el pino blanco (P. parviflora), el pino silvestre y los juníperos (Juniperus itoigawa, chinensis y sabina)— viven en simbiosis con hongos micorrícicos blancos que rodean sus raíces. Esos hongos mueren rápidamente si el sustrato queda encharcado y sin oxígeno. La kiryuzuna crea miles de microcámaras de aire donde las micorrizas colonizan el cepellón con facilidad."
+      ]
+    },
+    {
+      "id": "proporciones-de-mezcla-segun-especie",
+      "heading": "Proporciones exactas: cómo mezclar Kiryuzuna con Akadama y Pómice.",
+      "paragraphs": [
+        "Aunque algunos maestros cultivan pinos maduros en kiryuzuna casi pura en climas muy lluviosos, en la mayoría de terrazas españolas y latinoamericanas conviene combinarla con akadama Hard Quality (doble línea roja). La akadama aporta retención hídrica y capacidad de intercambio catiónico para retener abonos, mientras que la kiryuzuna asegura el esqueleto drenante.",
+        "En zonas secas y calurosas (Madrid, Sevilla, Monterrey, Santiago), aumentar ligeramente la akadama reduce el riesgo de deshidratación estival. Por el contrario, en costas húmedas o zonas de lluvia frecuente (Galicia, País Vasco, Bogotá), subir la proporción de kiryuzuna al 40–50 % protege las raíces frente a hongos de pudrición."
+      ],
+      "table": {
+        "caption": "Fórmulas recomendadas de mezcla con Kiryuzuna según especie y clima",
+        "headers": ["Especie / Grupo", "Clima Seco / Caluroso", "Clima Húmedo / Lluvioso", "Tamaño de Grano Ideal"],
+        "rows": [
+          ["Pino Negro / Silvestre", "60 % Akadama + 40 % Kiryuzuna", "50 % Akadama + 50 % Kiryuzuna", "3–6 mm (Shohin: 2–4 mm)"],
+          ["Pino Blanco (Parviflora)", "50 % Akadama + 50 % Kiryuzuna", "40 % Akadama + 60 % Kiryuzuna", "3–5 mm bien tamizado"],
+          ["Enebros / Sabinas / Itoigawa", "70 % Akadama + 30 % Kiryuzuna", "50 % Akadama + 30 % Kiryuzuna + 20 % Pómice", "3–5 mm"],
+          ["Tejos y Cipreses", "70 % Akadama + 30 % Kiryuzuna", "60 % Akadama + 40 % Kiryuzuna", "3–6 mm"]
+        ]
+      }
+    },
+    {
+      "id": "tamizado-y-uso-correcto",
+      "heading": "El paso obligatorio antes de trasplantar: tamizado y limpieza del polvo.",
+      "paragraphs": [
+        "La kiryuzuna nunca debe volcarse directamente del saco a la maceta. Al rozarse las piedras volcánicas durante el transporte marítimo y terrestre, se acumula en el fondo una cantidad notable de polvo rojizo fino. Si ese polvo entra en la maceta, se deposita en los agujeros de drenaje formando un tapón impermeable con los primeros riegos.",
+        "Utiliza un tamiz triple de acero inoxidable: primero pasa el contenido por la malla fina (1,5–2 mm) para descartar todo el polvo, y reserva la fracción media (3–6 mm) para el cuerpo del cepellón. Si trasplantas árboles grandes en macetas profundas, coloca una capa de 1 a 2 cm de grano grueso (6–8 mm) en el fondo como lecho de drenaje."
+      ],
+      "callout": {
+        "label": "No la sustituyas por arena de río",
+        "text": "La arena de río o sílice común no tiene porosidad interna ni libera hierro asimilable; además suele compactarse si es demasiado fina. Si no consigues kiryuzuna, el sustituto más cercano es la piedra pómez (pómice) o la grava volcánica porosa de 3–5 mm."
+      }
+    },
+    {
+      "id": "errores-comunes-con-kiryuzuna",
+      "heading": "Errores frecuentes al usar Kiryuzuna en bonsáis no coníferos.",
+      "paragraphs": [
+        "No todas las especies necesitan kiryuzuna. Aplicarla en proporciones altas a árboles muy demandantes de agua —como arces japoneses, sauces, azaleas Satsuki o olmos en macetas planas— te obligará a regar dos o tres veces al día en verano sin aportar ninguna ventaja frente a la akadama pura o la kanuma."
+      ],
+      "bullets": [
+        "No laves la kiryuzuna con agua antes de usarla si vas a trasplantar a raíz desnuda en días fríos; basta con tamizarla bien en seco.",
+        "Vigila el riego las primeras semanas tras el trasplante: al no oscurecer tanto como la akadama al mojarse, la kiryuzuna puede engañar a la vista.",
+        "Conserva las bolsas abiertas bien cerradas para que no entre humedad ni semillas de malas hierbas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La kiryuzuna sustituye completamente a la akadama en un pino?",
+      "answer": "No es lo más recomendable para aficionados. La kiryuzuna pura retiene muy poca agua y exige riegos constantes y abonado muy frecuente. Combinarla al 30–50 % con akadama Hard Quality ofrece el equilibrio perfecto entre drenaje y retención."
+    },
+    {
+      "question": "¿Se puede reutilizar la kiryuzuna tras un trasplante?",
+      "answer": "Sí, es uno de los pocos sustratos minerales reutilizables si el árbol estaba sano (sin plagas de raíz ni hongos). Basta lavarla, secarla al sol y volverla a tamizar para eliminar restos de raicillas viejas."
+    },
+    {
+      "question": "¿Sirve la kiryuzuna para Ficus o Olivo?",
+      "answer": "En olivos mediterráneos que odian el encharcamiento funciona excelente mezclada al 30 % con akadama o grava volcánica. En Ficus Retusa también ayuda en climas muy húmedos, aunque la piedra pómez resulta más ligera y económica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

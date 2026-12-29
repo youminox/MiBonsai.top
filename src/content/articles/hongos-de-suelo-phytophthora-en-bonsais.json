@@ -1,0 +1,133 @@
+{
+  "id": 312,
+  "slug": "hongos-de-suelo-phytophthora-en-bonsais",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Hongos Vasculares y de Raíz en Bonsáis: Prevención con Drenaje Mineral",
+  "metaDescription": "Cómo prevenir y detectar hongos de raíz y cuello como Phytophthora en bonsáis: síntomas en copa, importancia del drenaje con akadama, pómice y kiryuzuna, y manejo del riego.",
+  "primaryKeyword": "hongos raices bonsai prevencion",
+  "secondaryKeywords": [
+    "hongos raices bonsai prevencion",
+    "akadama + pómice + kiryuzuna",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama + Pómice + Kiryuzuna"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sanidad Radicular",
+    "material": "Sustrato mineral drenante 3–6 mm",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los hongos de suelo como Phytophthora, Pythium o Fusarium rara vez atacan a un bonsái sano en sustrato aireado: proliferan cuando el agua queda estancada sin oxígeno en tierras compactadas o macetas sin drenaje. La prevención definitiva consiste en cultivar en mezclas minerales tamizadas sin polvo (akadama, piedra pómez y kiryuzuna de 3–6 mm), dejar que el sustrato airee ligeramente entre riegos y desinfectar siempre herramientas de trasplante.",
+  "products": [
+    {
+      "name": "Mezcla Mineral Profesional para Bonsái: Akadama + Pómice + Kiryuzuna (3–6 mm)",
+      "badge": "Escudo Anti-Pudrición",
+      "bestFor": "Garantizar oxigenación continua en las raíces y evitar asfixia por hongos de suelo",
+      "materialSpec": "Arcilla volcánica japonesa + piedra pómez + grava ferruginosa",
+      "dimensionSpec": "Granulometría tamizada 3–6 mm",
+      "originSpec": "Componentes minerales naturales",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "22–38 € / USD",
+      "keySpecs": ["Cero turba compactable", "Alta porosidad estructural", "Drenaje inmediato tras cada riego"],
+      "pros": [
+        "La combinación de pómice y kiryuzuna mantiene canales abiertos de oxígeno incluso tras varios días de lluvia continua.",
+        "Evita el encharcamiento frío en el fondo de la maceta donde germinan las zoosporas de Phytophthora."
+      ],
+      "cons": [
+        "Exige mayor frecuencia de riego en verano que los sustratos con turba, lo que a cambio multiplica la salud radicular."
+      ],
+      "analysis": "Sustituir la tierra negra de vivero por un trío mineral bien tamizado de akadama, pómice y kiryuzuna transforma por completo la sanidad de la colección. Al drenar el exceso de agua en cuestión de segundos y succionar aire fresco hacia el fondo del cepellón, los patógenos anaerobios pierden el entorno húmedo y sin oxígeno que necesitan para atacar.",
+      "queryES": "akadama pomice kiryuzuna sustrato bonsai",
+      "queryUS": "akadama pumice lava rock bonsai soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actuan-hongos-raiz",
+      "heading": "Por qué aparecen Phytophthora y la pudrición radicular en macetas de bonsái.",
+      "paragraphs": [
+        "Las esporas de hongos y oomicetos como Phytophthora y Pythium están presentes de forma natural en casi cualquier jardín. Mientras las raíces del bonsái viven en un sustrato poroso bien oxigenado, su corteza suberosa y su flora microbiana actúan como barrera eficaz. El problema estalla cuando la akadama vieja se deshace en barro fino o la turba de vivero permanece saturada de agua durante días cálidos.",
+        "Al quedarse sin oxígeno, las puntas radiculares mueren por asfixia y liberan exudados químicos que atraen inmediatamente a las zoosporas nadadoras de Phytophthora. En pocas semanas, el hongo invade los vasos conductores del cuello del tronco, bloqueando el paso de savia hacia la copa."
+      ]
+    },
+    {
+      "id": "sintomas-aviso-temprano",
+      "heading": "Señales tempranas de infección radicular frente a una simple sequía.",
+      "paragraphs": [
+        "El síntoma más engañoso de la pudrición radicular es que la copa se marchita exactamente igual que si le faltara agua, porque las raíces muertas ya no pueden bombearla. Si riegas más ante ese marchitamiento, aceleras el colapso."
+      ],
+      "table": {
+        "caption": "Diagnóstico diferencial: hongos de raíz vs sequía puntual",
+        "headers": ["Indicador", "Hongo de Raíz (Phytophthora / Pythium)", "Falta Puntual de Agua"],
+        "rows": [
+          ["Estado del sustrato", "Húmedo, frío y oscuro pese al marchitamiento", "Seco, claro y ligero al levantar la maceta"],
+          ["Aspecto de las raíces", "Negras o marrones, corteza se pela al tirar (hilo central)", "Blancas o crema firmes, aunque algo arrugadas"],
+          ["Olor del cepellón", "Olor agrio a pantano o materia podrida", "Olor limpio a tierra seca"],
+          ["Base del tronco (Cuello)", "Oscurecimiento blando o mancha marrón bajo corteza", "Corteza firme y verde al raspar suavemente"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-rescate-y-prevencion",
+      "heading": "Cómo actuar si detectas raíces negras y cómo blindar el drenaje.",
+      "paragraphs": [
+        "Cuando confirmas pudrición radicular al sacar el árbol de la maceta, cada minuto cuenta. Retira con suavidad todo el sustrato viejo encharcado, poda con tijeras limpias todas las raíces oscuras, blandas y malolientes hasta llegar a tejido blanco firme, y desinfecta tus herramientas al terminar.",
+        "Replantar el árbol en una maceta limpia usando pómice puro o 70 % pómice + 30 % akadama gruesa (con capa de drenaje en el fondo de grano 6–8 mm) devuelve el oxígeno de inmediato. Sitúa el bonsái en semisombra protegida y aplica un tratamiento fungicida específico anti-oomicetos (como fosetil-Al o propamocarb según normativa local) únicamente en los dos primeros riegos."
+      ],
+      "callout": {
+        "label": "Tamizado obligatorio",
+        "text": "Antes de usar cualquier saco de akadama, pómice o kiryuzuna, pásalo por un tamiz de malla de 2 mm para descartar el polvo fino. Ese polvillo es el que termina formando cemento impermeable en el fondo de la maceta."
+      }
+    },
+    {
+      "id": "habitos-preventivos-taller",
+      "heading": "Cuatro hábitos de taller que mantienen a raya los hongos vasculares.",
+      "paragraphs": [
+        "La higiene diaria y el diseño de las mesas de cultivo previenen más bajas que cualquier botella de fungicida."
+      ],
+      "bullets": [
+        "No reutilices nunca sustrato viejo de un árbol enfermo o muerto para rellenar macetas nuevas.",
+        "Coloca siempre rejillas de malla sobre los agujeros de drenaje y añade una capa base de pómice o grava gruesa de 1 cm.",
+        "Evita apoyar las macetas directamente sobre tierra de jardín o platos con agua retenida.",
+        "Desinfecta rastrillos y cortarraíces con alcohol al 70 % entre trasplantes de árboles distintos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cobre o el azufre sirven para curar Phytophthora en las raíces?",
+      "answer": "Son buenos preventivos superficiales en hojas y ramas, pero tienen poca eficacia sistémica contra oomicetos profundos de raíz. La verdadera solución es restaurar el drenaje mineral y la aireación."
+    },
+    {
+      "question": "¿Cada cuántos años hay que cambiar la akadama para que no se deshaga en barro?",
+      "answer": "En caducos vigorosos conviene trasplantar cada 2 años y en coníferas cada 3 a 4 años, usando siempre akadama de doble línea roja (Hard Quality) que resiste mucho mejor las heladas y el riego."
+    },
+    {
+      "question": "¿Puedo mezclar algo de fibra de coco o turba con el sustrato mineral?",
+      "answer": "En climas extremadamente secos puedes añadir un 10 % de corteza de pino compostada o fibra de coco cribada, pero evita superar ese porcentaje si quieres mantener el cepellón a salvo de hongos de humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

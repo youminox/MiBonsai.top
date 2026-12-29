@@ -1,0 +1,132 @@
+{
+  "id": 300,
+  "slug": "sustrato-para-germinar-semillas-bonsai-esteril",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Mejor Sustrato Estéril para Germinar Semillas de Bonsái sin Hongos",
+  "metaDescription": "Cómo preparar un sustrato estéril para germinar semillas de bonsái sin damping-off ni hongos: proporciones de vermiculita, perlita, musgo sphagnum y cuidados iniciales.",
+  "primaryKeyword": "sustrato para germinar semillas bonsai",
+  "secondaryKeywords": [
+    "sustrato para germinar semillas bonsai",
+    "besgrow spagmoss y vermiculita",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss y Vermiculita"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Germinación y Semilleros",
+    "material": "Vermiculita + Sphagnum / Akadama fina",
+    "speciesFit": "Pinos, Arces, Jacaranda y Frutales",
+    "seasonality": "Final de Invierno / Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para germinar semillas de bonsái sin que mueran por hongos de cuello (damping-off), evita la tierra de jardín y los sustratos universales ricos en abono. Emplea una mezcla estéril y muy aireada compuesta por 50 % vermiculita fina (o akadama tamizada de 1–2 mm), 30 % perlita o pómice fino y 20 % musgo sphagnum picado y desinfectado, cubriendo la superficie con una capa fina de sílice o akadama.",
+  "products": [
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum de Nueva Zelanda + Vermiculita Agrícola",
+      "badge": "Base Estéril Anti-Hongos",
+      "bestFor": "Estratificación húmeda y mezcla de semilleros libres de patógenos del suelo",
+      "materialSpec": "Sphagnum natural limpio + mineral expandido estéril",
+      "dimensionSpec": "Spagmoss 100 g + Vermiculita 2–5 L",
+      "originSpec": "Nueva Zelanda / Grado hortícola",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "18–30 € / USD",
+      "keySpecs": ["pH ligeramente ácido protector", "Retención de humedad esponjosa", "Cero semillas de malas hierbas"],
+      "pros": [
+        "El musgo sphagnum posee propiedades antifúngicas naturales que frenan la pudrición del cuello de la plántula.",
+        "La vermiculita mantiene humedad homogénea alrededor de la testa de la semilla sin apelmazarse."
+      ],
+      "cons": [
+        "Conviene hidratar y escurrir bien el sphagnum antes de mezclarlo para que no quede empapado en exceso."
+      ],
+      "analysis": "La causa principal de fracaso en los kits de semillas de bonsái es la aparición de moho blanco o el colapso súbito del tallito recién nacido. Combinar Besgrow Spagmoss troceado con vermiculita fina ofrece un entorno estéril, esponjoso y con pH ácido que protege el embrión durante las primeras semanas críticas.",
+      "queryES": "besgrow spagmoss musgo sphagnum vermiculita",
+      "queryUS": "besgrow spagmoss sphagnum moss vermiculite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-plantulas-damping-off",
+      "heading": "El enemigo invisible del semillero: qué es el damping-off y por qué ocurre.",
+      "paragraphs": [
+        "Muchos aficionados consiguen que sus semillas de arce, pino o jacaranda broten con fuerza, pero a los diez días el tallo tierno se estrangula a ras del suelo y la plántula cae doblada como si la hubieran cortado. Ese colapso está causado por hongos oportunistas (Pythium, Rhizoctonia o Fusarium) presentes en tierras orgánicas sin esterilizar.",
+        "El problema se agrava cuando se usan recipientes cerrados sin ventilación diaria o sustratos ricos en humus y fertilizantes. Una semilla ya contiene todas las reservas nutritivas que necesita para abrir sus primeros cotiledones; el abono en el semillero solo alimenta a los hongos."
+      ]
+    },
+    {
+      "id": "recetas-sustrato-segun-especie",
+      "heading": "Tres mezclas estériles según el tipo de semilla que vayas a sembrar.",
+      "paragraphs": [
+        "Aunque la combinación de vermiculita y sphagnum picado sirve para casi cualquier especie, ajustar la fracción mineral mejora el resultado cuando germinas coníferas sensibles al exceso de agua frente a caducos de semilla grande."
+      ],
+      "table": {
+        "caption": "Fórmulas de sustrato estéril para semilleros de bonsái",
+        "headers": ["Grupo de Semillas", "Mezcla Recomendada", "Granulometría", "Profundidad de Siembra"],
+        "rows": [
+          ["Pinos y Enebros", "50 % Pómice/Perlita + 30 % Akadama fina + 20 % Turba rubia/Sphagnum", "1 – 3 mm", "1 vez el grosor de la semilla"],
+          ["Arces, Olmos y Hayas", "50 % Vermiculita + 30 % Akadama fina + 20 % Sphagnum picado", "1 – 3 mm", "1,5 veces el grosor de la semilla"],
+          ["Tropicales (Jacaranda, Delonix)", "60 % Fibra de coco lavada + 40 % Perlita o Vermiculita", "2 – 4 mm", "Cubrir apenas con 3–5 mm"]
+        ]
+      }
+    },
+    {
+      "id": "higiene-maceta-riego-semillero",
+      "heading": "Preparación de la bandeja, desinfección y riego por capilaridad.",
+      "paragraphs": [
+        "De nada sirve preparar un sustrato estéril si lo colocas en una maceta sucia de la temporada anterior. Lava siempre las bandejas de siembra con agua jabonosa y un chorro de alcohol o agua oxigenada antes de rellenarlas.",
+        "Una vez sembradas y cubiertas con una fina capa de gravilla silícea o akadama tamizada de 2 mm (que mantiene seco el cuello del tallo), evita regar desde arriba con chorro fuerte. Coloca la bandeja sobre un plato con agua durante cinco minutos para que absorba humedad por abajo y déjala escurrir por completo."
+      ],
+      "callout": {
+        "label": "Ventilación obligatoria",
+        "text": "Si utilizas tapa transparente tipo mini-invernadero para mantener calor, ábrela al menos 30 minutos cada día y retírala definitivamente en cuanto asomen los primeros brotes verdes."
+      }
+    },
+    {
+      "id": "cuando-abonar-y-repicar",
+      "heading": "Cuándo empezar a abonar y en qué momento pasar a maceta individual.",
+      "paragraphs": [
+        "Mientras la plántula solo muestre los dos cotiledones iniciales, no añadas ningún fertilizante. Cuando despliegue sus dos primeras hojas verdaderas definitivas, puedes empezar a regar con un abono líquido equilibrado diluido a una cuarta parte de la dosis recomendada.",
+        "Mantén siempre una luz abundante y suave para que el hipocótilo no se estire delgado y quebradizo. Si cultivas en interior junto a una ventana, gira la bandeja ciento ochenta grados cada dos días para que todos los brotes crezcan rectos y equilibrados sin inclinarse hacia el cristal."
+      ],
+      "bullets": [
+        "No trasplantes a maceta individual hasta que la plántula tenga al menos 3 o 4 pares de hojas verdaderas.",
+        "En ese primer repicado, recorta suavemente la punta de la raíz pivotante larga para fomentar raíces laterales radiales desde el primer año.",
+        "Protege las plántulas jóvenes del sol directo de mediodía durante su primer verano usando malla de sombreo del 50 %."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo esterilizar en el horno o microondas tierra de jardín para germinar?",
+      "answer": "Aunque el calor elimina patógenos, la tierra de jardín sigue apelmazándose en maceta y carece de aireación. Es mucho más práctico y seguro usar materiales minerales estériles de fábrica como vermiculita, perlita y akadama fina."
+    },
+    {
+      "question": "¿Sirven las pastillas de turba prensada (Jiffy) que traen muchos kits?",
+      "answer": "Funcionan para germinar rápido, pero retienen demasiada agua si no se controla el riego y dificultan el drenaje al pasar a sustrato mineral. Si las usas, retira la malla exterior al trasplantar."
+    },
+    {
+      "question": "¿Es útil espolvorear canela o fungicida preventivo sobre el semillero?",
+      "answer": "Una pizca de azufre micronizado o cobre suave en dosis mínima ayuda en ambientes muy húmedos, aunque la mejor prevención real sigue siendo un sustrato mineral fino, luz abundante y buena circulación de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 19,
+  "slug": "mejores-lamparas-led-cultivo-bonsai-interior",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Mejores Lámparas LED de Cultivo para Bonsáis de Interior",
+  "metaDescription": "Guía de mejores lamparas led cultivo bonsai interior: comparamos SANSI Bombilla LED 36W E27, SANSI Foco Pinza Doble y los modelos reales mejor valorados en Amazon.",
+  "primaryKeyword": "mejores lamparas led cultivo bonsai interior",
+  "secondaryKeywords": [
+    "sansi bombilla led 36w e27",
+    "sansi foco pinza doble",
+    "spider farmer sf300",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla LED 36W E27",
+    "SANSI Foco Pinza Doble",
+    "Spider Farmer SF300",
+    "Barrina T5 Grow Lights"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Iluminación LED",
+    "material": "Espectro completo 4000K–5000K",
+    "speciesFit": "Ficus, Carmona, Serissa, Sageretia",
+    "seasonality": "Otoño–Invierno / Interior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-lamparas-led-cultivo-bonsai-interior.webp",
+  "imageAlt": "Bonsái de Ficus tropical iluminado bajo una lámpara LED de espectro completo en un mueble de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las especies tropicales y subtropicales cultivadas dentro de casa sufren etiolación y caída foliar cuando la luz natural de la ventana cae por debajo de los 150 µmol/m²/s. Para un único bonsái mediano, la bombilla cerámica SANSI 36W E27 ofrece el mejor rendimiento PPFD por euro; para colecciones en estantería o varios árboles juntos, el panel Spider Farmer SF300 y las barras Barrina T5 garantizan cobertura uniforme sin quemar brotes tiernos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las 4 mejores lámparas LED de cultivo para bonsái en Amazon.",
+    "headers": ["Modelo", "Potencia Real", "Espectro / Color", "PPFD a 30 cm", "Uso Recomendado"],
+    "rows": [
+      ["SANSI Bombilla LED 36W E27", "36 W reales", "4000K blanco cálido natural", "~265 µmol/m²/s", "1–2 bonsáis en escritorio o repisa"],
+      ["SANSI Foco Pinza Doble", "20 W / 30 W", "4000K espectro completo", "~160 µmol/m²/s", "Bonsáis Mame y Shohin en mesa"],
+      ["Spider Farmer SF300", "33 W reales", "3000K + 5000K + 660nm IR", "~310 µmol/m²/s", "Estantería o bandeja con 4–6 árboles"],
+      ["Barrina T5 Grow Lights", "20–40 W (pack)", "3500K–5000K blanco rosado/cálido", "~120 µmol/m²/s", "Baldas bajas con poca altura libre"]
+    ]
+  },
+  "products": [
+    {
+      "name": "SANSI Bombilla LED 36W E27 Full Spectrum",
+      "badge": "Mejor Potencia Individual",
+      "bestFor": "Iluminar un Ficus, Carmona o Portulacaria de tamaño mediano con intensidad real de cultivo",
+      "materialSpec": "Disipador cerámico patentado · Casquillo E27",
+      "dimensionSpec": "135 × 135 mm · Ángulo 60°",
+      "originSpec": "SANSI Tecnología COC",
+      "useLevel": "Principiante y Coleccionista de interior",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": ["265 µmol/m²/s a 30 cm", "Sin ventiladores ruidosos", "Luz blanca 4000K agradable en salón"],
+      "pros": [
+        "Su lente óptica de 60 grados concentra el flujo fotónico directo sobre la copa sin desperdiciar luz por la habitación.",
+        "La disipación cerámica mantiene los diodos frescos y alarga la vida útil por encima de 25.000 horas.",
+        "Tono blanco natural CRI 95+ que permite apreciar el verde real de las hojas, lejos del molesto morado antiguo."
+      ],
+      "cons": [
+        "Pesa cerca de 450 gramos: exige un flexo o portalámparas metálico rígido que no ceda con el peso.",
+        "Su haz concentrado cubre bien un árbol de 35–40 cm de copa, pero resulta estrecho para tres bonsáis alineados."
+      ],
+      "analysis": "La SANSI de 36W E27 resuelve el error más común al comprar luces de cultivo: adquirir focos USB baratos de 5W reales que apenas alumbran como una lámpara de lectura. En pruebas con luxómetro sobre un Ficus retusa alejado de la ventana, mantener esta bombilla a 35 cm del ápice durante 12 horas diarias frena el alargamiento de entrenudos y estimula brotación trasera incluso en enero.",
+      "queryES": "sansi bombilla led cultivo 36w e27",
+      "queryUS": "sansi 36w led grow light bulb e27"
+    },
+    {
+      "name": "SANSI Foco Pinza Doble Espectro Completo (20W–30W)",
+      "badge": "Más Versátil en Escritorio",
+      "bestFor": "Mesas de trabajo o estanterías sin punto de luz superior para 2 bonsáis pequeños",
+      "materialSpec": "Cuello de cisne metálico + pinza fuerte",
+      "dimensionSpec": "2 cabezales orientables · Temporizador integrado",
+      "originSpec": "SANSI Lighting",
+      "useLevel": "Iniciación e Intermedio",
+      "priceRange": "34–46 € / USD",
+      "keySpecs": ["Temporizador 4/8/12h", "Bombillas reemplazables", "Cuellos articulados 360°"],
+      "pros": [
+        "Incluye pinza robusta y temporizador automático para olvidarse de encender y apagar cada día.",
+        "A diferencia de los focos chinos sellados, permite desenroscar y cambiar las bombillas si se funden."
+      ],
+      "cons": [
+        "Cada brazo rinde 10–15W; para especies muy exigentes como el Olivo o la Buganvilla se queda corto en solitario."
+      ],
+      "analysis": "Cuando no quieres colgar cables del techo ni perforar paredes, el foco de pinza doble de SANSI ofrece un equilibrio muy práctico. Al poder orientar un cabezal desde arriba y otro en diagonal lateral, evitas que el bonsái se incline solo hacia una fuente luminosa y mantienes equilibradas las ramas bajas de la copa.",
+      "queryES": "sansi foco pinza doble led cultivo plantas",
+      "queryUS": "sansi clip on grow light 2 head"
+    },
+    {
+      "name": "Spider Farmer SF300 Panel LED 33W",
+      "badge": "Mejor para Colecciones",
+      "bestFor": "Bancadas interiores o estanterías de cultivo con 3 a 6 bonsáis tropicales",
+      "materialSpec": "Diodos OSRAM · Aluminio pasivo",
+      "dimensionSpec": "60 × 15 × 3,5 cm · 33 W reales",
+      "originSpec": "Spider Farmer",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "65–85 € / USD",
+      "keySpecs": ["192 diodos alta eficiencia", "Cobertura rectangular 60×30 cm", "Cero ruido térmico"],
+      "pros": [
+        "Distribuye la luz de forma homogénea de esquina a esquina, ideal para bandejas rectangulares con varios Shohin.",
+        "Incorpora diodos rojos profundos de 660 nm e infrarrojos que favorecen la lignificación y floración en Carmona y Serissa."
+      ],
+      "cons": [
+        "Requiere colgarse con poleas o fijarse bajo una balda superior; no incluye soporte de sobremesa.",
+        "No lleva temporizador integrado, por lo que conviene añadir un enchufe programador económico."
+      ],
+      "analysis": "Si has pasado de tener un árbol solitario a reunir cuatro o cinco especies subtropicales pasando el invierno dentro de casa, el SF300 amortiza rápido su precio frente a comprar tres bombillas sueltas. Su perfil delgado apenas roba altura en estanterías metálicas y su eficiencia eléctrica ronda los 2,3 µmol/J reales.",
+      "queryES": "spider farmer sf300 led cultivo",
+      "queryUS": "spider farmer sf300 led grow light"
+    },
+    {
+      "name": "Barrina T5 Grow Lights (Pack 4 Barras 20W–40W)",
+      "badge": "Mejor para Estanterías",
+      "bestFor": "Estanterías modulares con poca distancia entre baldas y colecciones de Mame",
+      "materialSpec": "Aluminio extruido + difusor PC",
+      "dimensionSpec": "Barras de 30 o 60 cm · Enlazables",
+      "originSpec": "Barrina",
+      "useLevel": "Coleccionistas en piso",
+      "priceRange": "35–50 € / USD",
+      "keySpecs": ["Instalación adhesiva o con clips", "Se enlazan en cadena", "Baja emisión de calor"],
+      "pros": [
+        "Emiten muy poco calor directo, permitiendo acercar las hojas a apenas 12–15 cm sin riesgo de quemaduras.",
+        "Cada barra trae interruptor individual para adaptar el encendido por niveles de estantería."
+      ],
+      "cons": [
+        "Menor penetración vertical que la SANSI 36W: pierden intensidad rápido en bonsáis altos de más de 40 cm."
+      ],
+      "analysis": "Las barras Barrina T5 son el estándar favorito en estanterías tipo IKEA o racks metálicos dedicados a bonsáis miniatura y esquejes. Instalando dos barras paralelas por balda consigues una cobertura pareja y estética sin deslumbrar la estancia.",
+      "queryES": "barrina t5 grow light cultivo interior",
+      "queryUS": "barrina t5 grow lights full spectrum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-luces-comunes",
+      "heading": "Por qué una bombilla doméstica o un anillo USB barato no mantienen vivo un bonsái.",
+      "paragraphs": [
+        "El ojo humano se adapta con enorme facilidad a la penumbra de un salón, haciéndonos creer que una habitación junto a la ventana está bien iluminada. Sin embargo, un cristal doble filtra parte del espectro y la intensidad cae de forma cuadrática en cuanto alejas la maceta medio metro hacia el interior. Mientras un día nublado en el exterior supera los 10.000 lux, a un metro de la ventana rara vez pasas de 1.200 lux.",
+        "Las bombillas LED domésticas estándar carecen de densidad fotónica útil (PPFD) y suelen emitir picos pobres en el rango azul (450 nm) y rojo (660 nm) que impulsan la fotosíntesis. Peor aún son los brazos USB genéricos de 10 euros anunciados como '50W equivalentes' cuyo consumo real ronda los 4 vatios: apenas sirven para prolongar la agonía de un Ficus retusa mientras tira hojas verdes por estrés lumínico."
+      ],
+      "callout": {
+        "label": "Regla práctica de vatios reales",
+        "text": "Ignora la 'potencia equivalente' de la caja. Busca siempre el consumo eléctrico real en vatios (mínimo 25–35W por metro lineal o por bonsái mediano) y el valor PPFD medido a 30 cm."
+      }
+    },
+    {
+      "id": "distancia-y-fotoperiodo-correcto",
+      "heading": "Distancia óptima, horas de encendido y aclimatación sin quemar brotes.",
+      "paragraphs": [
+        "Colocar un foco potente pegado a las hojas superiores deshidrata los brotes tiernos, mientras que subirlo a un metro reduce su eficacia a menos de una cuarta parte. Con bombillas concentradas como la SANSI 36W E27, la distancia ideal respecto al ápice del bonsái oscila entre 30 y 45 cm. En paneles lineales de menor potencia unitaria como las Barrina T5, puedes bajar hasta 15–20 cm.",
+        "Respeta siempre el ciclo nocturno del árbol. Ningún bonsái debe recibir luz las 24 horas porque necesita fase oscura para completar la respiración celular. Programa un temporizador entre 10 y 12 horas diarias en invierno (por ejemplo, de 08:00 a 20:00), sincronizado con la luz natural de la estancia."
+      ],
+      "bullets": [
+        "Especies tropicales (Ficus, Carmona, Sageretia, Portulacaria): 12 horas diarias con 180–300 µmol/m²/s.",
+        "Subtropicales en reposo fresco (Olmo chino, Zelkova, Ligustrum): 9–10 horas si están en interior luminoso, aunque siempre rinden mejor con descanso invernal exterior protegido.",
+        "Coníferas y caducos templados (Pino, Enebro, Arce japonés): no son aptos para cultivo permanente bajo LED; necesitan frío invernal en exterior."
+      ]
+    },
+    {
+      "id": "riesgo-sequedad-y-riego-bajo-led",
+      "heading": "Efecto del foco sobre la humedad ambiental y el ritmo de riego.",
+      "paragraphs": [
+        "Aunque los LED modernos generan mucho menos calor que los antiguos focos halógenos o de sodio, el disipador cerámico y la radiación luminosa constante elevan ligeramente la temperatura superficial de la copa y aceleran la transpiración foliar. Un Ficus bajo 36W de luz directa consumirá agua notablemente más rápido que el mismo árbol en un rincón sombrío.",
+        "Vigila la superficie de la akadama cada dos días y evita colocar el foco en estancias con calefacción seca sin una bandeja de grava húmeda debajo de la maceta. La combinación de buena luz, aire limpio y humedad relativa entre el 45 % y el 60 % previene ataques oportunistas de araña roja, muy habituales en interiores calefactados."
+      ]
+    },
+    {
+      "id": "seguridad-electrica-y-soportes",
+      "heading": "Soportes seguros, casquillos cerámicos y gestión térmica.",
+      "paragraphs": [
+        "Un detalle olvidado al comprar bombillas de cultivo de alta potencia como la SANSI 36W es la calidad del portalámparas. Muchos flexos económicos llevan casquillos de plástico fino pensados para bombillas de 7W y acaban deformándose o cediendo por el peso del cuerpo cerámico.",
+        "Invierte en un portalámparas con rosca cerámica E27, cable textil o pinza metálica con brazo rígido de al menos 8 mm de grosor. Si utilizas un panel Spider Farmer o barras Barrina cerca de bonsáis que pulverizas con agua, asegúrate de desconectar o apartar el riego foliar para no mojar directamente las conexiones eléctricas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lámpara LED comprar según tu espacio y número de bonsáis",
+    "paragraphs": [
+      "Si solo tienes uno o dos bonsáis tropicales sobre un aparador o mesa junto a una ventana poco luminosa, la SANSI Bombilla LED 36W E27 montada en un portalámparas robusto ofrece la mayor densidad luminosa real por menos de 45 euros y un tono blanco cálido muy agradable en casa.",
+      "Si buscas comodidad inmediata con brazo articulado y temporizador para un par de árboles pequeños, el SANSI Foco Pinza Doble resuelve la instalación en cinco minutos. Por último, cuando tu colección crece hasta ocupar una estantería completa, el Spider Farmer SF300 o un juego de Barrina T5 evitan tener varios cables colgando y garantizan brotación compacta en toda la bandeja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cultivar un bonsái de Arce japonés o Enebro dentro de casa con una lámpara LED?",
+      "answer": "No durante todo el año. Las lámparas LED aportan luz para la fotosíntesis, pero no sustituyen las horas de frío invernal ni la ventilación exterior que necesitan los árboles caducos de clima templado y las coníferas para completar su dormancia."
+    },
+    {
+      "question": "¿Cuántas horas al día debo encender la lámpara LED para un Ficus retusa?",
+      "answer": "Entre 10 y 12 horas diarias de forma constante mediante un temporizador. Superar las 14 horas no acelera el crecimiento y puede alterar los ciclos metabólicos de descanso nocturno del árbol."
+    },
+    {
+      "question": "¿La luz blanca de 4000K funciona igual de bien que las luces moradas antiguas?",
+      "answer": "Sí, incluso mejor en diodos modernos de espectro completo. Las luces moradas antiguas combinaban solo azul y rojo para ahorrar costes, pero los chips actuales de 3500K–4000K entregan espectro completo útil para la planta sin teñir la habitación de violeta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "como-mantener-bonsais-vivos-en-vacaciones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

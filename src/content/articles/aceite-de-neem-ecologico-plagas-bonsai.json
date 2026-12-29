@@ -1,0 +1,207 @@
+{
+  "id": 210,
+  "slug": "aceite-de-neem-ecologico-plagas-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Aceite de Neem Puro Prensado en Frío para Bonsáis: Análisis",
+  "metaDescription": "Análisis técnico de Aceite de Neem Ecológico: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Jabón Potásico Castalia en Amazon",
+  "primaryKeyword": "aceite de neem bonsai plagas",
+  "secondaryKeywords": [
+    "aceite de neem ecológico",
+    "jabón potásico castalia",
+    "pulverizador flairosol",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Aceite de Neem Ecológico",
+    "Jabón Potásico Castalia",
+    "Pulverizador Flairosol"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Fitosanitarios Ecológicos",
+    "material": "Azadiractina prensada en frío",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primavera - Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aceite de neem ecológico prensado en frío es el fitosanitario preventivo y regulador de referencia para controlar pulgón, araña roja, mosca blanca y trips en bonsáis sin dañar fauna auxiliar ni intoxicar el entorno doméstico. Para que emulsione bien en agua y actúe de inmediato sobre insectos ya instalados, conviene combinarlo con jabón potásico Castalia y aplicarlo al atardecer mediante un pulverizador de niebla fina tipo Flairosol.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceite de neem ecológico y sus aliados de aplicación en Amazon.",
+    "headers": ["Producto", "Principio Activo / Función", "Modo de Acción", "Dosis Orientativa", "Plagas Objetivo"],
+    "rows": [
+      ["Aceite de Neem Ecológico", "Azadiractina natural (prensado frío)", "Inhibe alimentación, muda y puesta de huevos", "3–5 ml por litro de agua", "Pulgón, araña roja, trips, mosca blanca"],
+      ["Jabón Potásico Castalia", "Sales potásicas de ácidos grasos", "Contacto: reblandece cutícula y limpia melaza", "10–15 ml por litro de agua", "Pulgón, cochinilla algodonosa, negrilla"],
+      ["Pulverizador Flairosol", "Boquilla de presión continua ultrafina", "Niebla homogénea 360° bajo las hojas", "Depósito de 300 a 500 ml", "Cobertura total del envés foliar"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aceite de Neem Ecológico Puro Prensado en Frío (Concentrado para Plantas)",
+      "badge": "Preventivo Estrella",
+      "bestFor": "Proteger bonsáis de interior y exterior contra pulgón, araña roja, trips y mosca blanca",
+      "materialSpec": "Aceite vegetal de Azadirachta indica puro prensado en frío",
+      "dimensionSpec": "Envase 250 ml / 500 ml / 1 L",
+      "originSpec": "Extracción ecológica sin disolventes",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–24 € / USD",
+      "keySpecs": [
+        "Conserva intacta la azadiractina natural",
+        "Efecto translaminar suave de hasta 10–14 días",
+        "Biodegradable y seguro en terrazas o balcones"
+      ],
+      "pros": [
+        "Corta el ciclo reproductivo de las plagas sin generar resistencias químicas rápidas.",
+        "Un frasco de 250 ml rinde decenas de litros de mezcla, suficiente para toda la temporada."
+      ],
+      "cons": [
+        "No se disuelve solo en agua fría: exige emulsionarlo con jabón potásico o usar versión hidrosoluble.",
+        "Su olor intenso a ajo/nuez tostada dura unas horas tras la pulverización."
+      ],
+      "analysis": "A diferencia de los insecticidas sintéticos de choque que queman brotes tiernos de arces o dejan residuos tóxicos en terrazas con mascotas, el aceite de neem prensado en frío trabaja por ingestión y contacto interrumpiendo la metamorfosis de los insectos chupadores. Es especialmente valioso en bonsáis de interior como Ficus y Carmona, donde la sequedad de la calefacción dispara la araña roja si no se aplica una barrera preventiva cada dos semanas.",
+      "queryES": "aceite de neem ecologico plantas prensado en frio",
+      "queryUS": "cold pressed neem oil for plants organic"
+    },
+    {
+      "name": "Jabón Potásico Castalia Concentrado (Limpiador Foliar y Emulsionante)",
+      "badge": "Pareja Perfecta",
+      "bestFor": "Emulsionar el aceite de neem en agua y eliminar por contacto pulgón y melaza pegajosa",
+      "materialSpec": "Jabón potásico vegetal biodegradable",
+      "dimensionSpec": "Botella 500 ml / 1 L",
+      "originSpec": "Fabricado en España",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": [
+        "Disuelve la melaza que atrae hormigas y hongo negrilla",
+        "Actúa como mojante y emulsionante del neem",
+        "Cero plazo de seguridad"
+      ],
+      "pros": [
+        "Aporta efecto de choque inmediato mientras el neem actúa a medio plazo sobre larvas y huevos.",
+        "Deja las hojas brillantes y libres de polvo para mejorar la fotosíntesis."
+      ],
+      "cons": [
+        "No tiene efecto residual una vez que la gota se seca sobre la hoja."
+      ],
+      "analysis": "Mezclar aceite de neem puro directamente en agua hace que el aceite flote en gotas gruesas que pueden taponar el pulverizador y manchar hojas. Añadir una cucharada de jabón potásico Castalia por litro rompe la tensión superficial, crea una emulsión lechosa estable y multiplica la eficacia contra plagas con escudo ceroso ligero.",
+      "queryES": "jabon potasico castalia plantas 1 litro",
+      "queryUS": "potassium soap insecticidal spray plants"
+    },
+    {
+      "name": "Pulverizador de Niebla Fina Flairosol (300 ml / 500 ml)",
+      "badge": "Aplicación Uniforme",
+      "bestFor": "Aplicar neem y jabón potásico en el envés de las hojas de bonsáis sin empapar ni desperdiciar",
+      "materialSpec": "PET resistente con boquilla presurizada sin aerosol",
+      "dimensionSpec": "300 ml / 500 ml · niebla continua",
+      "originSpec": "Diseño Flairosol",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–16 € / USD",
+      "keySpecs": [
+        "Microgotas uniformes que cubren sin gotear en exceso",
+        "Pulveriza incluso inclinado para llegar bajo las ramas",
+        "Sin gases propelentes"
+      ],
+      "pros": [
+        "Permite cubrir toda la cara inferior de las hojas donde se esconden araña roja y trips.",
+        "Gasta la mitad de producto frente a pulverizadores baratos de gatillo grueso."
+      ],
+      "cons": [
+        "Hay que enjuagar la boquilla con agua tibia tras cada uso con aceites para no obstruirla."
+      ],
+      "analysis": "La eficacia de cualquier tratamiento ecológico depende al 80 % de dónde cae la gota. Un pulverizador Flairosol genera una nube envolvente continua que alcanza el interior de copas densas de Olmo chino o Junípero sin empapar el sustrato ni desperdiciar mezcla.",
+      "queryES": "pulverizador flairosol plantas 300ml",
+      "queryUS": "flairosol continuous mist spray bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-el-neem-en-bonsai",
+      "heading": "Cómo actúa realmente el aceite de neem y por qué no mata al instante.",
+      "paragraphs": [
+        "Quien espera ver caer fulminados a los pulgones diez segundos después de pulverizar aceite de neem suele pensar erróneamente que el producto no funciona. A diferencia de un piretroide neurotóxico, la azadiractina del neem actúa como un regulador del crecimiento y antialimentario: bloquea el apetito del insecto, impide que las ninfas muden de estadio y frena la eclosión de huevos.",
+        "Por eso los resultados visibles se consolidan entre 48 y 72 horas tras la aplicación, reduciendo drásticamente la población sin dañar abejas ni mariquitas depredadoras. Si ya tienes una plaga declarada, combinarlo con jabón potásico aporta ese derribo inmediato por contacto mientras el neem corta la siguiente generación."
+      ],
+      "callout": {
+        "label": "Regla de la temperatura",
+        "text": "Si el bote de aceite de neem puro se solidifica como mantequilla en invierno, es señal de pureza. Sumérgelo en un vaso con agua tibia unos minutos antes de medir la dosis."
+      }
+    },
+    {
+      "id": "receta-emulsion-y-aplicacion",
+      "heading": "Receta exacta de mezcla y protocolo seguro para no quemar hojas.",
+      "paragraphs": [
+        "La mezcla estándar para mantenimiento preventivo en bonsáis utiliza 3 ml de aceite de neem prensado en frío más 8 ml de jabón potásico por cada litro de agua tibia (preferiblemente blanda o de lluvia). Agita primero el neem con el jabón en un poco de agua templada hasta lograr un líquido blanquecino homogéneo y completa después hasta el litro.",
+        "Aplica siempre al caer la tarde o en días nublados, nunca bajo sol directo ni con temperaturas superiores a 30 °C. Una película aceitosa expuesta al sol intenso provoca efecto lupa y quema en cuestión de horas las hojas finas de arces japoneses, carpes o azaleas."
+      ],
+      "table": {
+        "caption": "Pauta de aplicación de aceite de neem según situación del bonsái",
+        "headers": ["Escenario", "Dosis Neem + Jabón", "Frecuencia", "Precaución"],
+        "rows": [
+          ["Preventivo primavera/verano", "3 ml neem + 5 ml jabón / L", "Cada 14–21 días", "Evitar flores abiertas y sol directo"],
+          ["Plaga activa (pulgón / trips)", "5 ml neem + 12 ml jabón / L", "3 aplicaciones cada 5–7 días", "Mojar bien el envés de todas las hojas"],
+          ["Araña roja en interior (Ficus)", "4 ml neem + 8 ml jabón / L", "Cada 5 días (3 veces)", "Aumentar humedad ambiental alrededor"],
+          ["Riego radicular sistémico leve", "4 ml neem hidrosoluble / L", "1 vez al mes", "Solo en sustratos bien drenantes"]
+        ]
+      }
+    },
+    {
+      "id": "sensibilidad-por-especies",
+      "heading": "Especies sensibles al aceite de neem: precauciones en arces y coníferas.",
+      "paragraphs": [
+        "Aunque el neem es muy seguro en Ficus, Olmos, Olivos y Cítricos, ciertas especies ornamentales reaccionan mal a concentraciones altas de aceites sobre el follaje. En Arces japoneses de hoja muy fina (como Acer palmatum 'Dissectum' o 'Deshojo') realiza siempre una prueba en dos o tres hojas bajas y espera 48 horas antes de pulverizar toda la copa.",
+        "En coníferas de acícula azulada como el Juniperus squamata o el Cedrus atlantica 'Glauca', los aceites pueden eliminar temporalmente la pruina cerosa que les da ese tono azulado característico, volviéndolas verde oscuro hasta la siguiente brotación. En estos casos prioriza tratamientos localizados o a dosis mínima."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-neem",
+      "heading": "Errores al usar neem que reducen su eficacia a cero.",
+      "paragraphs": [
+        "Incluso un aceite prensado en frío de primera calidad pierde su poder si se prepara o almacena de forma incorrecta."
+      ],
+      "bullets": [
+        "Guardar mezcla ya diluida en el pulverizador durante semanas: la azadiractina se degrada en agua en 24–48 horas; prepara solo lo que vayas a gastar en el día.",
+        "Pulverizar únicamente por encima de la copa: el 90 % de los ácaros y moscas blancas viven pegados al envés de las hojas.",
+        "Aplicarlo a pleno sol de mediodía o justo antes de una lluvia fuerte que lava el producto antes de secar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un buen aceite de neem en Amazon sin llevarte sucedáneos.",
+    "paragraphs": [
+      "Al revisar fichas en Amazon, comprueba que el envase indique explícitamente 'prensado en frío' (cold pressed) y contenga un porcentaje claro de aceite puro de semilla de neem sin perfumes añadidos de cosmética. Los aceites refinados pierden gran parte de la azadiractina activa.",
+      "Si cultivas más de cuatro o cinco bonsáis, la combinación ganadora en un solo pedido es una botella de 250 ml de neem ecológico puro, un envase de jabón potásico Castalia de 500 ml para emulsionar y reforzar el efecto de contacto, y un pulverizador de niebla fina Flairosol para cubrir el envés sin esfuerzo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El aceite de neem sirve para eliminar la cochinilla algodonosa o de escudo?",
+      "answer": "Ayuda contra las formas jóvenes móviles (ninfas), pero en cochinilla adulta con caparazón ceroso conviene retirarla primero manualmente con un bastoncillo con alcohol y aplicar después jabón potásico con neem para cortar la reproducción."
+    },
+    {
+      "question": "¿Puedo usar aceite de neem cosmético en mis bonsáis?",
+      "answer": "Siempre que sea 100 % puro prensado en frío sin aceites esenciales ni aditivos para la piel, sirve igual. No obstante, los formatos agrícolas suelen ser más económicos por litro y a veces vienen ya formulados para disolverse en agua."
+    },
+    {
+      "question": "¿Cuántas veces debo repetir el tratamiento si ya tengo pulgón?",
+      "answer": "Realiza un ciclo de tres aplicaciones separadas por 5 a 7 días para cubrir las ninfas que vayan naciendo de huevos previos, manteniendo siempre el riego por pulverización al atardecer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "por-que-se-caen-las-hojas-de-mi-bonsai",
+    "como-revivir-un-bonsai-seco-prueba-cambium",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

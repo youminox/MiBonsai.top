@@ -1,0 +1,184 @@
+{
+  "id": 93,
+  "slug": "pinzas-bonsai-wazakura-espatula-rastrillo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Wazakura Pinzas con Espátula y Rastrillo 2 en 1: Análisis",
+  "metaDescription": "Análisis técnico de Wazakura Pinzas Inox 220 mm con espátula/rastrillo: acero japonés, agarre, pros, contras y comparativa frente a TianBonsai y Ryuga en Amazon.",
+  "primaryKeyword": "pinzas bonsai wazakura espatula",
+  "secondaryKeywords": [
+    "wazakura pinzas inox 220 mm",
+    "tianbonsai pinzas espátula",
+    "ryuga pinzas rectas",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Pinzas Inox 220 mm",
+    "TianBonsai Pinzas Espátula",
+    "Ryuga Pinzas Rectas"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mantenimiento y Trasplante",
+    "material": "Acero Inoxidable SUS420J2 / 4Cr13",
+    "speciesFit": "Pinos, Enebros, Caducos y Shohin",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pinzas con espátula (o rastrillo) Wazakura de 220 mm en acero inoxidable son la herramienta auxiliar más práctica para limpiar acículas secas de pinos, retirar malas hierbas de raíz sin levantar el musgo y alisar la capa superior de akadama tras el trasplante. Frente a las pinzas TianBonsai equivalentes ofrecen un acabado de puntas más fino y mejor tensión elástica en el muelle, mientras que superan en versatilidad a las pinzas rectas simples de Ryuga.",
+  "comparisonTable": {
+    "caption": "Comparativa de pinzas para bonsái disponibles en Amazon España y USA/Latam.",
+    "headers": ["Modelo", "Acero", "Longitud", "Extremo Opuesto", "Uso Principal"],
+    "rows": [
+      ["Wazakura Pinzas Inox 220 mm", "Acero inoxidable japonés", "220 mm", "Espátula o mini rastrillo", "Limpieza de pinos, deshierbe y asentado de musgo"],
+      ["TianBonsai Pinzas Espátula", "Inoxidable 3Cr13 / 4Cr13", "210 mm", "Espátula plana ancha", "Retirar restos y prensar sustrato en trasplantes"],
+      ["Ryuga Pinzas Rectas", "Acero inoxidable satinado", "200 mm", "Sin espátula (punta recta)", "Trabajo fino en Mame/Shohin y extracción de yemas"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Pinzas de Bonsái con Espátula / Rastrillo 220 mm Inox (Made in Japan)",
+      "badge": "Mejor Acabado",
+      "bestFor": "Deshierbe preciso, limpieza de acículas viejas en pinos y colocación de musgo con la espátula trasera",
+      "materialSpec": "Acero inoxidable japonés resistente a la corrosión",
+      "dimensionSpec": "220 mm · 52 g",
+      "originSpec": "Fabricado en Japón (Sanjo / Tsubame)",
+      "useLevel": "Principiante a Coleccionista",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": ["Punta estriada antideslizante", "Espátula trasera biselada", "Tensión suave sin fatiga"],
+      "pros": [
+        "Las puntas cierran de forma perfectamente paralela, sujetando una sola acícula o cochinilla sin resbalar.",
+        "La longitud de 220 mm permite llegar al interior de copas densas sin mancharse ni romper brotes.",
+        "La espátula trasera sirve tanto para prensar musgo en bordes como para remover la costra superficial del sustrato."
+      ],
+      "cons": [
+        "Las versiones con mini rastrillo pueden engancharse en el bolsillo si no se guardan en funda.",
+        "Precio ligeramente superior al de las pinzas genéricas sin marca."
+      ],
+      "analysis": "Quien nunca ha usado unas pinzas específicas de bonsái suele subestimarlas hasta que prueba las Wazakura de 220 mm. A diferencia de unas pinzas de depilar o de cocina, la lámina tiene el grosor justo para transmitir fuerza a la punta sin doblarse cuando tiras de una mala hierba enraizada en akadama dura. Sus estrías internas muerden con firmeza las acículas amarillas de Pinus thunbergii o Pinus sylvestris y el extremo en espátula resulta comodísimo para alisar abono desmenuzado o apretar las juntas de musgo recién colocado.",
+      "queryES": "wazakura pinzas bonsai espatula 220mm",
+      "queryUS": "wazakura bonsai tweezers spatula 220mm"
+    },
+    {
+      "name": "TianBonsai Pinzas con Espátula Acero Inoxidable 210 mm",
+      "badge": "Alternativa Económica",
+      "bestFor": "Aficionados que buscan una herramienta 2 en 1 económica para tareas de trasplante y limpieza",
+      "materialSpec": "Acero inoxidable 3Cr13",
+      "dimensionSpec": "210 mm · 48 g",
+      "originSpec": "Fabricación China (TianBonsai)",
+      "useLevel": "Principiante",
+      "priceRange": "11–16 € / USD",
+      "keySpecs": ["Punta curva o recta según versión", "Espátula plana", "Acabado cepillado"],
+      "pros": [
+        "Precio muy accesible para completar un kit básico de mantenimiento.",
+        "Espátula suficientemente rígida para raspar algas en la base del tronco."
+      ],
+      "cons": [
+        "El muelle central es algo más duro que en las Wazakura, cansando un poco el pulgar en sesiones largas.",
+        "Los cantos interiores pueden venir algo menos pulidos de fábrica."
+      ],
+      "analysis": "Las pinzas con espátula de TianBonsai cumplen con honestidad si buscas gastar lo mínimo sin caer en chapa blanda que se deforma al primer uso. Su acero 3Cr13 aguanta la humedad del riego diario sin oxidarse y la espátula funciona bien para tapar pequeñas grietas en el sustrato. Eso sí, para trabajos minuciosos de limpieza de yemas en coníferas, el tacto de la punta Wazakura es notablemente más preciso.",
+      "queryES": "tianbonsai pinzas espatula bonsai",
+      "queryUS": "tianbonsai bonsai tweezers spatula"
+    },
+    {
+      "name": "Ryuga Pinzas Rectas de Acero Inoxidable 200 mm",
+      "badge": "Solo Precisión",
+      "bestFor": "Retirar brotes, insectos y yemas diminutas en bonsáis Mame y Shohin sin estorbo trasero",
+      "materialSpec": "Acero inoxidable grado SUS",
+      "dimensionSpec": "200 mm · 40 g",
+      "originSpec": "Control de calidad Ryuga",
+      "useLevel": "Intermedio",
+      "priceRange": "14–20 € / USD",
+      "keySpecs": ["Diseño recto clásico", "Punta fina estriada", "Peso ultraligero"],
+      "pros": [
+        "Al carecer de espátula o rastrillo en la cola, resultan más ligeras y manejables en mano pequeña.",
+        "Excelente alineación de puntas para pinzado de acículas en pinos de aguja corta."
+      ],
+      "cons": [
+        "Pierdes la función de espátula para alisar akadama o asentar musgo."
+      ],
+      "analysis": "Ryuga apuesta por unas pinzas puras sin añadido trasero para quienes ya tienen rastrillo independiente en la mesa de trabajo. Con 200 mm de largo son rápidas, equilibradas y muy cómodas para limpiar cochinillas algodonosas en axilas de ramas o entresacar yemas de arces en primavera.",
+      "queryES": "ryuga pinzas bonsai acero inoxidable",
+      "queryUS": "ryuga stainless steel bonsai tweezers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "usos-diarios-pinzas-bonsai",
+      "heading": "Para qué sirve realmente una pinza de bonsái (más allá de quitar malas hierbas).",
+      "paragraphs": [
+        "Las pinzas son la herramienta que más veces tocarás a la semana si tienes pinos, enebros o varios caducos en tu terraza. Arrancar tréboles (Oxalis) con los dedos casi siempre parte el tallo y deja el bulbo enterrado en la akadama; con la punta fina de unas pinzas Wazakura puedes bajar 1 cm dentro del grano y extraer la raíz completa sin descolocar el sustrato.",
+        "En coníferas, permiten arrancar acículas viejas de dos o tres años tirando en el sentido natural de crecimiento sin desgarrar la vaina de la rama. También resultan insustituibles para retirar restos de abono orgánico agotado como Biogold, apartar hojas secas atrapadas en la bifurcación de las ramas y capturar orugas o caracoles diminutos antes de que devoren los brotes tiernos."
+      ]
+    },
+    {
+      "id": "espatula-vs-rastrillo-en-la-cola",
+      "heading": "Espátula plana o mini rastrillo en el extremo trasero: cuál te conviene.",
+      "paragraphs": [
+        "Wazakura comercializa dos variantes muy populares sobre la misma base de 220 mm: una rematada en espátula biselada y otra con un pequeño rastrillo de tres púas cortas. La espátula es la opción más polivalente para el mantenimiento semanal: sirve para compactar suavemente el borde de las placas de musgo tras colocarlas, alisar la capa superior de sustrato después de regar con fuerza y despegar costras de musgo viejo del nebari.",
+        "La versión con rastrillo trasero resulta muy útil en trasplantes de bonsáis Mame y Shohin (menos de 20 cm) donde un rastrillo grande de mano sería demasiado tosco. Sin embargo, para árboles medianos o grandes no sustituye a un rastrillo de raíces dedicado."
+      ],
+      "bullets": [
+        "Elige espátula plana si trabajas con musgo estético, abono sólido en bolas y limpieza general.",
+        "Elige mini rastrillo si cultivas mayoritariamente Shohin o Mame y desenredas cepellones pequeños.",
+        "Usa siempre el lado de la espátula —nunca la punta fina— para presionar tierra o raspar corteza."
+      ]
+    },
+    {
+      "id": "calidad-acero-y-alineacion",
+      "heading": "Por qué falla una pinza barata y qué ofrece el acero inoxidable japonés.",
+      "paragraphs": [
+        "En pinzas económicas de ferretería o kits genéricos de 10 herramientas, las dos patas suelen cruzar sus puntas cuando aprietas con fuerza media. Ese desalineamiento ocurre porque la chapa es demasiado fina y carece de temple en la zona del arco trasero.",
+        "Las Wazakura de 220 mm mantienen un perfil acanalado que aporta rigidez lateral sin endurecer la presión de cierre. Al estar fabricadas en acero inoxidable japonés, resisten el contacto constante con agua de riego, fertilizantes líquidos y taninos de la corteza sin manchar tus dedos ni oxidarse en ambientes húmedos."
+      ]
+    },
+    {
+      "id": "cuidado-y-limpieza-pinzas",
+      "heading": "Limpieza de resina y mantenimiento mínimo.",
+      "paragraphs": [
+        "Al limpiar acículas viejas de pino o brotes de enebro, la resina se acumula en las estrías interiores de la punta y hace que las pinzas se vuelvan pegajosas. Basta con pasar un algodón impregnado en alcohol isopropílico al 70 % cada pocas sesiones para devolverles el agarre de fábrica.",
+        "Evita usar las pinzas para hacer palanca sobre alambres gruesos o piedras volcánicas encajadas en el drenaje, ya que podrías abrir permanentemente la geometría de las puntas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu colección de bonsáis.",
+    "paragraphs": [
+      "Si buscas una sola pinza que dure años y cubra limpieza de copas, deshierbe y asentado de musgo, las Wazakura Inox 220 mm con espátula ofrecen el mejor equilibrio entre ergonomía, precisión de punta y durabilidad en Amazon.",
+      "Si tu presupuesto es ajustado, la TianBonsai de 210 mm cumple correctamente en tareas básicas de trasplante. Y si ya tienes espátula independiente y prefieres ligereza pura para trabajar en miniatura, las Ryuga rectas de 200 mm son una alternativa muy cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor punta recta o punta curva en unas pinzas de bonsái?",
+      "answer": "La punta recta es más precisa y transmite mejor la fuerza al arrancar malas hierbas profundas o acículas viejas. La punta ligeramente curva facilita rodear ramas traseras en copas muy cerradas, pero en el 90 % de tareas la recta de 220 mm resulta más intuitiva."
+    },
+    {
+      "question": "¿Puedo usar la espátula trasera para desenredar raíces en un trasplante?",
+      "answer": "Solo en ejemplares diminutos (Mame) o para despegar el borde de la maceta antes de extraer el cepellón. Para peinar raíces en árboles de más de 20 cm utiliza siempre un gancho o rastrillo de raíces específico."
+    },
+    {
+      "question": "¿Se oxidan las pinzas Wazakura si las dejo en la mesa del jardín?",
+      "answer": "El acero inoxidable resiste muy bien la intemperie, pero guardarlas bajo techo y secarlas tras trabajar con abonos salinos evitará manchas superficiales y alargará su aspecto impecable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

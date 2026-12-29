@@ -1,0 +1,132 @@
+{
+  "id": 90,
+  "slug": "pulgon-en-brotes-tiernos-bonsai-primavera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Pulgón en Brotes Tiernos de Bonsái: Control Ecológico y Preventivo",
+  "metaDescription": "Cómo eliminar y prevenir el pulgón verde y negro en brotes tiernos de bonsái en primavera con jabón potásico y aceite de neem sin quemar las hojas jóvenes.",
+  "primaryKeyword": "pulgon en bonsai tratamiento ecologico",
+  "secondaryKeywords": [
+    "pulgon en bonsai tratamiento ecologico",
+    "jabón potásico + aceite de neem",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Jabón Potásico + Aceite de Neem"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Control de Plagas",
+    "material": "Jabón potásico / Aceite de Neem",
+    "speciesFit": "Arces, Manzanos, Granados y Rosales",
+    "seasonality": "Primavera - Inicio de verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pulgón ataca los brotes tiernos primaverales del bonsái cuando sube la temperatura y hay exceso de nitrógeno, deformando las hojas jóvenes y atrayendo hormigas con su melaza. Para eliminarlo de forma ecológica, aplica primero un chorro fino de agua para desalojar colonias y pulveriza al atardecer jabón potásico combinado con aceite de neem cada 5–7 días, evitando el sol directo para no quemar brotes nuevos.",
+  "products": [
+    {
+      "name": "Kit Ecológico Jabón Potásico + Aceite de Neem Puro (Emulsionado)",
+      "badge": "Dúo Preventivo y Curativo",
+      "bestFor": "Controlar pulgones verdes, negros y pulgón lanígero en brotes primaverales sin dañar fauna auxiliar",
+      "materialSpec": "Sales potásicas vegetales + Azadiractina natural (Neem)",
+      "dimensionSpec": "Pack 2 x 500 ml / 1 L concentrado",
+      "originSpec": "Jardinería ecológica autorizada",
+      "useLevel": "Todos los niveles",
+      "priceRange": "16–26 € / USD",
+      "keySpecs": ["Acción doble contacto + sistémica suave", "Limpia la melaza pegajosa", "Seguro en terrazas domésticas"],
+      "pros": [
+        "El jabón potásico limpia la melaza y asfixia al contacto, mientras el aceite de neem corta la alimentación y muda de los pulgones restantes.",
+        "Respeta a las mariquitas y crisopas si se aplica al anochecer."
+      ],
+      "cons": [
+        "En brotes recién abiertos muy delicados de Arce japonés conviene usar dosis suaves y probar primero en una rama."
+      ],
+      "analysis": "La combinación de jabón potásico (que además actúa como emulsionante natural para mezclar el aceite en agua) y aceite de neem es el estándar ecológico más eficaz contra las explosiones de pulgón en primavera.",
+      "queryES": "jabon potasico aceite de neem kit plantas",
+      "queryUS": "potassium soap neem oil bonsai kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-pulgon-en-primavera",
+      "heading": "Por qué los brotes de abril y mayo atraen al pulgón (y qué papel juega el abono).",
+      "paragraphs": [
+        "Los pulgones (áfidos) buscan tejidos blandos ricos en aminoácidos y azúcares circulantes. Por eso rara vez atacan hojas viejas coriáceas y se concentran en las puntas recién abiertas de Arces, Granados, Manzanos (Malus), Espinos y Cerezos en primavera.",
+        "Un factor disparador muy frecuente es el exceso de fertilizante rico en nitrógeno a principios de primavera: genera brotes acuosos con pared celular fina que resultan irresistibles para la plaga. Además, las hembras de pulgón se reproducen por partenogénesis en días templados, multiplicando una colonia de diez individuos a cientos en menos de una semana."
+      ],
+      "table": {
+        "caption": "Tipos frecuentes de pulgón en bonsái y síntomas de alerta temprana",
+        "headers": ["Tipo de Pulgón", "Especies Más Propensas", "Síntoma Visible", "Nivel de Riesgo"],
+        "rows": [
+          ["Pulgón verde / amarillo", "Arce japonés, Granado, Rosal, Ciruelo", "Hojas jóvenes enrolladas y brotes pegajosos", "Medio (deforma brotación nueva)"],
+          ["Pulgón negro", "Evónimo, Viburno, Higuera, Cerezo", "Masas negras compactas en tallos tiernos", "Medio-alto (mucha melaza y hormigas)"],
+          ["Pulgón lanígero / de raíz", "Manzano, Pino (P. parviflora)", "Pelusa blanca algodonosa en grietas o acículas", "Alto (requiere constancia y limpieza)"]
+        ]
+      }
+    },
+    {
+      "id": "tratamiento-ecologico-sin-quemar-brotes",
+      "heading": "Cómo aplicar jabón potásico y neem sin quemar hojas tiernas.",
+      "paragraphs": [
+        "Las hojas recién desplegadas de un Acer palmatum o un Manzano son muy sensibles a cualquier aceite o jabón concentrado bajo el sol. Sigue esta secuencia suave para limpiar la plaga sin provocar necrosis en los bordes."
+      ],
+      "bullets": [
+        "1. Barrido físico previo: si las hojas aún son firmes, aplica un chorro suave pero dirigido de agua limpia o pasa un pincel suave para derribar la mayor parte de la colonia antes de pulverizar.",
+        "2. Mezcla templada al atardecer: diluye 10 ml de jabón potásico y 3–4 ml de aceite de neem por litro de agua reposada (nunca excedas la dosis en brotes muy tiernos).",
+        "3. Pulveriza al caer el sol cubriendo el envés de las hojas y las puntas de los brotes.",
+        "4. Repite a los 5–7 días durante dos semanas para cortar cualquier recolonización desde árboles vecinos."
+      ]
+    },
+    {
+      "id": "prevencion-hormigas-y-depredadores",
+      "heading": "Aliados naturales y control de hormigas en el banco de bonsáis.",
+      "paragraphs": [
+        "Al igual que ocurre con la cochinilla, las hormigas actúan como ganaderas del pulgón: lo protegen frente a mariquitas y sírfidos a cambio de su melaza dulce. Si ves hileras de hormigas subiendo por la maceta, coloca barreras o cebos fuera de la maceta para cortar su acceso."
+      ],
+      "callout": {
+        "label": "No mates a las mariquitas",
+        "text": "Si observas mariquitas adultas o sus larvas alargadas negras y naranjas sobre el bonsái, déjalas trabajar: una sola larva devora decenas de pulgones al día gratis."
+      }
+    },
+    {
+      "id": "ajuste-de-abono-y-pinzado",
+      "heading": "Cómo ajustar el abonado y el pinzado primaveral para frenar futuros brotes.",
+      "paragraphs": [
+        "Controlar el pulgón a medio plazo no depende solo de pulverizar productos, sino de manejar el vigor del bonsái de forma equilibrada. Si aplicas abonos líquidos minerales muy ricos en nitrógeno en marzo y abril, el árbol dispara entrenudos largos y blandos cargados de savia dulce que actúan como un imán para cualquier pulgón alado que pase por la terraza.",
+        "Opta por abonos orgánicos sólidos de liberación lenta (como Biogold o Hanagokoro) colocados cuando la primera brotación ya ha endurecido parcialmente, y realiza el pinzado habitual de las puntas demasiado tiernas: al eliminar los ápices más jugosos, reduces de golpe la zona favorita de alimentación de la plaga y mantienes la silueta compacta de la copa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El aceite de neem solo, sin jabón potásico, se mezcla bien con el agua?",
+      "answer": "No si es aceite de neem puro prensado en frío: flotará en la superficie. El jabón potásico actúa como emulsionante natural permitiendo que el neem se disperse de forma uniforme en todo el pulverizador."
+    },
+    {
+      "question": "¿Debo aclarar las hojas con agua al día siguiente de aplicar jabón potásico?",
+      "answer": "En especies de brote muy delicado como Arce japonés, dar una lluvia suave de agua limpia a la mañana siguiente (antes de que pegue el sol fuerte) ayuda a evitar marcas si te pasaste ligeramente de concentración."
+    },
+    {
+      "question": "¿Por qué mis hojas siguen arrugadas aunque ya no haya pulgones?",
+      "answer": "Las picaduras tempranas deforman irreversiblemente esas hojas concretas mientras crecían. Si el ápice vuelve a emitir hojas nuevas lisas y limpias, significa que el tratamiento ha funcionado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

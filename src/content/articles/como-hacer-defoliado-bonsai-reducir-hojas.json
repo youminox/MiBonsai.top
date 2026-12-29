@@ -1,0 +1,135 @@
+{
+  "id": 39,
+  "slug": "como-hacer-defoliado-bonsai-reducir-hojas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Defoliado Total y Parcial en Bonsáis: Cómo Reducir el Tamaño de Hoja",
+  "metaDescription": "Aprende cuándo y cómo hacer el defoliado total o parcial en bonsáis para reducir el tamaño de hoja y densificar la ramificación sin dañar el árbol.",
+  "primaryKeyword": "defoliado bonsai cuando hacerlo",
+  "secondaryKeywords": [
+    "defoliado bonsai cuando hacerlo",
+    "tianbonsai tijeras de pinzado 180 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "TianBonsai Tijeras de Pinzado 180 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Refinamiento Foliar",
+    "material": "Tijeras de Pinzado 180 mm",
+    "speciesFit": "Caducos y Ficus vigorosos",
+    "seasonality": "Final de primavera / Inicio verano"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El defoliado se realiza únicamente en árboles de hoja caduca o tropicales muy sanos al final de la primavera o inicio del verano, cuando la primera brotación ha madurado por completo. Consiste en cortar el limbo de las hojas dejando el peciolo intacto para forzar una segunda brotación con hojas hasta un 40 % más pequeñas y entrenudos más compactos.",
+  "products": [
+    {
+      "name": "TianBonsai Tijeras de Pinzado y Defoliado 180 mm (Acero Inox)",
+      "badge": "Precisión en Defoliado",
+      "bestFor": "Cortar cientos de peciolos de forma ágil y sin fatiga en la mano durante sesiones de defoliado",
+      "materialSpec": "Acero inoxidable aleado 4Cr13MoV",
+      "dimensionSpec": "180 mm · 105 g",
+      "originSpec": "Mecanizado de precisión TianBonsai",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "26–36 € / USD",
+      "keySpecs": ["Puntas estilizadas extrafinas", "Muelle suave sin holgura", "Resistente a savia húmeda"],
+      "pros": [
+        "Su peso ligero de 105 g evita calambres en los dedos al defoliar copas densas de Arce o Ficus.",
+        "El acero inoxidable no se mancha con el látex ni los taninos de los peciolos recién cortados."
+      ],
+      "cons": [
+        "Filo exclusivo para hojas y brotes blandos; no sirve para madera leñosa."
+      ],
+      "analysis": "Durante un defoliado completo en un bonsái mediano puedes llegar a realizar más de cuatrocientos cortes seguidos entre hojas apretadas. Las tijeras de pinzado de 180 mm de TianBonsai destacan por sus hojas largas y finas que permiten seccionar el limbo sin rozar las yemas axilares ocultas en la base del peciolo.",
+      "queryES": "tianbonsai tijeras pinzado bonsai 180mm",
+      "queryUS": "tianbonsai trimming scissors 180mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "objetivo-fisiologico-defoliado",
+      "heading": "Por qué funciona el defoliado y qué ocurre dentro del árbol.",
+      "paragraphs": [
+        "Cuando un árbol caduco o un Ficus pierde de golpe su masa foliar en pleno periodo de crecimiento, interpreta la pérdida como un evento crítico (similar a una plaga o granizada) y activa de inmediato las yemas durmientes situadas en las axilas de las hojas. Como esa segunda brotación ocurre ya con temperaturas cálidas y reservas limitadas respecto al empuje primaveral, el árbol produce hojas mucho más pequeñas y entrenudos notablemente más cortos.",
+        "Además de miniaturizar el tamaño foliar, el defoliado permite que la luz solar penetre hasta las ramas interiores que llevaban meses en sombra, evitando que el árbol las abandone y secando menos ramificación fina. También ofrece una oportunidad limpia para revisar la estructura y corregir algún alambre antes de que vuelva a vestirse de verde."
+      ]
+    },
+    {
+      "id": "defoliado-total-vs-parcial",
+      "heading": "Defoliado total, parcial o corte de media hoja: cuál aplicar.",
+      "paragraphs": [
+        "No siempre conviene retirar el 100 % de las hojas de un bonsái. En ejemplares jóvenes, árboles que fueron trasplantados esa misma primavera o especies sensibles como el Arce japonés en climas muy calurosos, el defoliado parcial resulta mucho más seguro. Consiste en eliminar solo las hojas más grandes de la zona apical y exterior, dejando intactas las hojas pequeñas de las ramas bajas débiles para que sigan atrayendo savia hacia abajo.",
+        "Otra variante muy utilizada en Ficus retusa, Ligustrum y especies de hoja grande es cortar cada hoja por la mitad (dejando la base del limbo unida al peciolo). Así el árbol reduce a la mitad su transpiración pero mantiene capacidad fotosintética suficiente mientras despiertan las yemas laterales."
+      ],
+      "table": {
+        "caption": "Guía de defoliado según especie y estado de vigor",
+        "headers": ["Especie", "Tipo de Defoliado Seguro", "Ventana Ideal", "Requisito Previo"],
+        "rows": [
+          ["Arce japonés (Acer palmatum)", "Parcial o total (solo muy sanos)", "Final de primavera (junio HN)", "Sin trasplante ese año; sombra tras corte"],
+          ["Arce tridente (Acer buergerianum)", "Total o parcial", "Inicio de verano", "Abonado sólido previo en primavera"],
+          ["Olmo chino (Ulmus parvifolia)", "Parcial o total", "Principio de verano", "Hojas maduras de color verde oscuro"],
+          ["Ficus retusa / benjamina", "Total o media hoja", "Pleno verano cálido", "Buena luz y humedad ambiental"],
+          ["Coníferas (Pinos, Enebros)", "NUNCA defoliar", "No aplica", "Morirían al no brotar de madera vieja igual"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-correcta-peciolo",
+      "heading": "La regla de oro: cortar la hoja y dejar el peciolo intacto.",
+      "paragraphs": [
+        "El error más peligroso al defoliar consiste en arrancar las hojas tirando hacia abajo con los dedos. Al arrancar el peciolo, casi siempre se desgarra la pequeña yema axilar que descansa justo en el ángulo entre el tallo y la base de la hoja, anulando el rebrote en ese nudo.",
+        "La técnica correcta exige cortar con tijera fina justo donde termina el tallo de la hoja (peciolo) y empieza la lámina verde. Ese pequeño muñón verde protege la yema durante unos días, se seca de forma natural y cae solo cuando la nueva yema empieza a empujar desde dentro."
+      ],
+      "callout": {
+        "label": "Riego post-defoliado",
+        "text": "Justo después de defoliar, el bonsái no tiene hojas para transpirar agua. Reduce la frecuencia de riego a la mitad durante 10–14 días y coloca el árbol en semisombra ventilada hasta que asomen los nuevos brotes."
+      }
+    },
+    {
+      "id": "preparacion-previa-y-errores",
+      "heading": "Cómo preparar el árbol antes y errores que comprometen su vida.",
+      "paragraphs": [
+        "El éxito de un defoliado se decide un mes antes de coger las tijeras. Un árbol que ha recibido abonado equilibrado durante toda la primavera acumula almidón suficiente en sus raíces y tronco para emitir una segunda brotación vigorosa. Si intentas defoliar un árbol hambriento, enfermo o recién trasplantado, puede sufrir muerte regresiva de ramas enteras.",
+        "Tras el defoliado, suspende el abono durante dos semanas hasta que las nuevas hojas empiecen a desplegarse, y protege el tronco desnudo del sol directo de mediodía en climas cálidos para evitar quemaduras en la corteza fina de arces y hayas."
+      ],
+      "bullets": [
+        "Jamás defolies coníferas (pinos, enebros, tejos) ni azaleas con esta técnica: las coníferas no reaccionan como los caducos.",
+        "No defolies dos veces seguidas en el mismo año salvo árboles tropicales extremadamente vigorosos en clima cálido.",
+        "Evita defoliar en otoño o al final del verano, ya que los nuevos brotes tiernos no lignificarán antes de las primeras heladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en volver a brotar un bonsái después del defoliado?",
+      "answer": "En condiciones de calor y buena salud, las yemas empiezan a hincharse entre 7 y 12 días después del corte, y en 3 a 4 semanas el árbol vuelve a estar cubierto de hojas nuevas más pequeñas."
+    },
+    {
+      "question": "¿Puedo defoliar un bonsái de Ficus que tengo en interior?",
+      "answer": "Solo si recibe muchísima luz natural junto a una ventana soleada o bajo iluminación LED específica y está brotando con fuerza. Un Ficus en rincón oscuro no tiene reservas para superar un defoliado total; en ese caso limita el trabajo a cortar hojas muy grandes por la mitad."
+    },
+    {
+      "question": "¿El tamaño reducido de hoja dura para siempre?",
+      "answer": "Dura el resto de esa temporada. Al año siguiente, el vigor primaveral volverá a producir hojas algo mayores, aunque la combinación de maceta pequeña, pinzado y defoliados periódicos reduce progresivamente el tamaño medio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 322,
+  "slug": "poda-drastica-tronco-olivos-ficus-chop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Poda Drástica de Tronco (Trunk Chop) en Olivos y Ficus Paso a Paso",
+  "metaDescription": "Guía práctica en español sobre poda drastica tronco bonsai chop: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "poda drastica tronco bonsai chop",
+  "secondaryKeywords": [
+    "poda drastica tronco bonsai chop",
+    "ars sierra plegable bonsái",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "ARS Sierra Plegable Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Formación de Prebonsái",
+    "material": "Sierra japonesa / Pasta selladora",
+    "speciesFit": "Olivo, Ficus, Olmo y Caducos",
+    "seasonality": "Final de invierno / Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La poda drástica de tronco o trunk chop consiste en cortar el tronco principal de un prebonsái vigoroso a baja altura para generar conicidad y provocar brotación trasera cerca de la base. Se ejecuta exclusivamente en árboles fuertes en pleno despertar vegetativo (final de invierno en Olivo, primavera cálida en Ficus) usando una sierra japonesa de diente fino en corte oblicuo, limpiando los bordes con cuchilla afilada y sellando con pasta cicatrizante.",
+  "products": [
+    {
+      "name": "ARS Sierra Plegable de Poda Fina para Bonsái (Acero Japonés)",
+      "badge": "Corte Limpio en Troncos",
+      "bestFor": "Seccionar troncos de 2 a 8 cm de diámetro sin desgarrar la corteza",
+      "materialSpec": "Acero japonés de alto carbono cromado",
+      "dimensionSpec": "Hoja 150–180 mm · Diente fino Turbocut",
+      "originSpec": "Fabricada en Sakai, Osaka, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "28–40 € / USD",
+      "keySpecs": ["Corte por tracción sin atascos", "Dientes templados por impulsos", "Plegado seguro"],
+      "pros": [
+        "Deja una superficie casi pulida que reduce el trabajo posterior de formón o podadora esférica.",
+        "La hoja estrecha entra en horquillas cerradas sin dañar ramas bajas que queremos conservar."
+      ],
+      "cons": [
+        "Corta únicamente al tirar hacia atrás; empujar con fuerza puede doblar la hoja fina."
+      ],
+      "analysis": "Intentar un trunk chop sobre un tronco de olivo de 4 cm con una podadora cóncava fuerza el pivote y astilla la madera. La sierra plegable ARS corta por tracción con una precisión quirúrgica gracias a sus dientes afilados en tres planos, preservando intacto el anillo del cambium alrededor de la herida para que el callo cicatricial arranque sin necrosis.",
+      "queryES": "ars sierra plegable bonsai poda fina",
+      "queryUS": "ars folding bonsai pruning saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-hacer-trunk-chop",
+      "heading": "Para qué sirve el trunk chop y qué árboles están listos para soportarlo.",
+      "paragraphs": [
+        "Muchos aficionados compran un plantón de vivero alto y recto con ramas solo en la punta y temen cortar por miedo a matar el árbol. Sin embargo, la conicidad natural de un bonsái —base ancha que se estrecha progresivamente hacia el ápice— casi siempre se construye en campo o maceta grande mediante uno o varios cortes drásticos de tronco.",
+        "La regla de oro antes de serrar es evaluar la salud radicular: nunca hagas una poda drástica en un árbol recién trasplantado, débil o con hojas amarillas. El ejemplar debe llevar al menos una temporada asentado, con raíces llenas de reservas listas para disparar yemas latentes en la corteza."
+      ],
+      "callout": {
+        "label": "Regla de altura del primer corte",
+        "text": "Calcula el diámetro actual de la base del tronco (nebari) y realiza el primer chop a una altura aproximada de 2 a 3 veces ese grosor, preferiblemente justo por encima de una rama baja lateral que hará de nuevo líder."
+      }
+    },
+    {
+      "id": "calendario-olivos-vs-ficus",
+      "heading": "Calendario exacto según especie: Olivo mediterráneo vs Ficus tropical.",
+      "paragraphs": [
+        "Aunque la técnica mecánica es similar, Olivos y Ficus responden a relojes térmicos diferentes. En el Olivo y el Acebuche, el momento óptimo llega a finales del invierno o inicio de la primavera, justo cuando las yemas empiezan a hincharse pero antes del calor fuerte.",
+        "En Ficus Retusa o Benjamina, cortar en pleno invierno frío puede provocar pudrición en el corte porque el árbol está semidormido. Espera a finales de primavera o principios de verano, cuando las noches superen los 16 °C y la savia circule con máxima presión."
+      ],
+      "table": {
+        "caption": "Calendario y estrategia de corte drástico por especie",
+        "headers": ["Especie", "Época Óptima", "Dejar Rama de Tira-Savia", "Tiempo hasta Rebrote"],
+        "rows": [
+          ["Olivo / Acebuche", "Final invierno – inicio primavera", "Recomendable, aunque brota incluso en tocón limpio", "3 a 6 semanas"],
+          ["Ficus Retusa / Microcarpa", "Mayo – Junio (noches >16 °C)", "Muy recomendable para acelerar cierre", "10 a 20 días"],
+          ["Olmo Chino / Caducos", "Final de invierno antes de brotar", "Sí, elegir rama fina bien situada", "2 a 3 semanas"]
+        ]
+      }
+    },
+    {
+      "id": "ejecucion-corte-oblicuo",
+      "heading": "Cómo hacer el corte biselado paso a paso para disimular la cicatriz.",
+      "paragraphs": [
+        "Nunca realices un corte completamente horizontal plano como un poste eléctrico: estanca agua de lluvia en el centro y crea una transición artificial imposible de disimular. Marca con tiza una línea diagonal en ángulo de 45 grados descendente hacia la parte trasera del árbol, dejando el punto más alto junto a la rama elegida como nuevo ápice.",
+        "Sujeta el tronco firmemente y sierra con pasadas suaves de tracción usando tu sierra ARS. Al terminar, repasa el borde perimetral de la corteza con un cuchillo de injertar bien afilado para eliminar fibras deshilachadas y aplica pasta cicatrizante japonesa solo sobre el anillo verde del cambium y el borde de la herida."
+      ],
+      "bullets": [
+        "Si el tronco es muy grueso (>4 cm), realiza primero un corte de descarga 5 cm más arriba para que el peso no desgarre la corteza al caer.",
+        "Coloca el árbol a pleno sol (o mucha luz cálida en Ficus) tras el corte para activar las yemas adventicias.",
+        "Reduce los riegos a la mitad inmediatamente después del chop: sin masa foliar, el árbol apenas transpira."
+      ]
+    },
+    {
+      "id": "cuidados-posteriores-rebrote",
+      "heading": "Selección de brotes tras el chop y construcción del nuevo ápice.",
+      "paragraphs": [
+        "Pasadas unas semanas verás surgir decenas de brotes diminutos alrededor del borde superior del corte y a lo largo del tronco. No los arranques todos de golpe; deja que crezcan unos centímetros para elegir los mejor situados según el diseño.",
+        "Selecciona un brote superior para alambrarlo hacia arriba como continuación sinuosa del tronco (nuevo ápice) y conserva uno o dos brotes más bajos en los lados exteriores para formar futuras ramas primarias, eliminando los que nacen exactamente en el frente o en la parte interior de las curvas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer un trunk chop sin dejar ni una sola hoja en el árbol?",
+      "answer": "En especies muy vigorosas y con grandes reservas como Olivo, Acebuche, Ficus o Higuera, es posible cortar a tocón limpio sin hojas si el árbol está sano. En coníferas como pinos o enebros está terminantemente prohibido: morirían de inmediato."
+    },
+    {
+      "question": "¿Qué hago con la parte superior que he cortado?",
+      "answer": "En Ficus y Olivo, ese tronco cortado puede aprovecharse como esqueje grueso en sustrato drenante (pomice y akadama) con calor de fondo, o bien puedes hacer un acodo aéreo previo antes de serrar para obtener dos árboles de uno."
+    },
+    {
+      "question": "¿Cuándo trasplanto un árbol al que le he hecho una poda drástica?",
+      "answer": "Nunca el mismo año del chop. Deja pasar una temporada completa para que recupere copa y raíces, y trasplanta al año siguiente, o bien trasplanta un año antes y ejecuta el chop cuando esté plenamente enraizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 243,
+  "slug": "cuidados-bonsai-higuera-ficus-carica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Higuera (Ficus carica): Reducción de Hoja",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai higuera ficus carica: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bons",
+  "primaryKeyword": "cuidados bonsai higuera ficus carica",
+  "secondaryKeywords": [
+    "cuidados bonsai higuera ficus carica",
+    "wazakura podadora cóncava 200 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Podadora Cóncava 200 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficus Caduco Exterior",
+    "material": "Poda Cóncava + Defoliado",
+    "speciesFit": "Ficus carica (Higuera común)",
+    "seasonality": "Primavera a Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A diferencia del Ficus retusa tropical de interior, la higuera común (Ficus carica) es un árbol caduco estrictamente de exterior que necesita frío invernal y pleno sol en verano. Su mayor reto en bonsái es reducir el tamaño natural de sus hojas palmeadas mediante defoliado selectivo a inicios de verano, cultivo en maceta ajustada con akadama y pómice, y podas limpias con podadora cóncava bien selladas para evitar retiradas de savia.",
+  "products": [
+    {
+      "name": "Wazakura Podadora Cóncava Japonesa 200 mm (Acero al Carbono S55C)",
+      "badge": "Corte Limpio en Madera Blanda",
+      "bestFor": "Eliminar ramas gruesas y tocones en higueras dejando una herida ovalada que cicatriza al ras",
+      "materialSpec": "Acero al carbono japonés S55C forjado en Sanjo",
+      "dimensionSpec": "200 mm · 190 g",
+      "originSpec": "Hecha en Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "46–64 € / USD",
+      "keySpecs": ["Corte cóncavo preciso", "Palanca óptima de 200 mm", "No aplasta tejidos blandos"],
+      "pros": [
+        "Su filo agudo corta la madera fibrosa y blanda de la higuera sin desgarrar la corteza fina grisácea.",
+        "Permite vaciar ligeramente el corte para que el callo cicatricial no deje abultamientos feos."
+      ],
+      "cons": [
+        "El látex blanco de la higuera se pega al acero: conviene limpiarlo con alcohol justo al terminar."
+      ],
+      "analysis": "La higuera común crece con rapidez y genera ramas gruesas en una sola temporada que hay que seleccionar con firmeza. Usar una podadora plana o tijera normal deja muñones que tardan años en disimularse o se pudren por la médula esponjosa del centro; la podadora cóncava Wazakura 200 mm realiza cortes limpios que la higuera cierra en tiempo récord si se sellan al momento.",
+      "queryES": "wazakura podadora concava 200mm bonsai",
+      "queryUS": "wazakura concave bonsai cutter 200mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ficus-carica-vs-retusa",
+      "heading": "Por qué la higuera común (Ficus carica) no es un bonsái de interior",
+      "paragraphs": [
+        "El nombre Ficus lleva a muchos aficionados novatos a meter la higuera dentro del salón junto a un Ficus retusa o benjamina. Es un error fatal: Ficus carica es un árbol caduco mediterráneo adaptado al sol abrasador del verano y al descanso frío del invierno. Si se mantiene en interior cálido todo el año, se debilita, atrae cochinilla algodonosa y muere por agotamiento.",
+        "Cultívala siempre al aire libre, protegiendo únicamente las raíces si las heladas invernales bajan de -5 °C, ya que la madera joven hidratada puede sufrir daños por hielo extremo."
+      ]
+    },
+    {
+      "id": "tecnica-reduccion-de-hoja-higuera",
+      "heading": "Cómo reducir el tamaño de la hoja de la higuera en tres temporadas",
+      "paragraphs": [
+        "En el suelo del campo una higuera despliega hojas enormes de veinte centímetros. Para lograr hojas proporcionales de cuatro a seis centímetros en maceta, la reducción nunca se consigue matando de hambre al árbol, sino multiplicando la ramificación y aplicando defoliado selectivo cuando el ejemplar está pletórico de fuerza.",
+        "A finales de mayo o principios de junio, cuando la primera brotación primaveral haya madurado y las hojas estén firmes, corta todas las hojas dejando un centímetro de peciolo (sin arrancar las yemas axilares). En dos o tres semanas brotará una segunda generación de hojas notablemente más pequeñas y con entrenudos más cortos."
+      ],
+      "table": {
+        "caption": "Calendario anual de manejo para Ficus carica en bonsái",
+        "headers": ["Estación", "Exposición y Riego", "Abonado", "Poda y Trabajo Clave"],
+        "rows": [
+          ["Primavera", "Pleno sol; riego diario al secar superficie", "Orgánico sólido equilibrado al abrir hojas", "Trasplante cada 2 años antes de brotar; pinzado a 2 hojas"],
+          ["Verano", "Sol directo o malla suave >38 °C; riego abundante", "Suspender 3 semanas antes/después de defoliar", "Defoliado total/parcial en junio; vigilar araña roja"],
+          ["Otoño", "Pleno sol para madurar madera", "Abono PK bajo en nitrógeno en septiembre", "Retirar hojas amarillas; poda ligera de limpieza"],
+          ["Invierno", "Exterior protegido si baja de -5 °C", "Ninguno", "Poda estructural fuerte en latencia + sellado de cortes"]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-latex-y-retirada-de-savia",
+      "heading": "Cuidado con la médula esponjosa, el látex y las podas gruesas",
+      "paragraphs": [
+        "Las ramas jóvenes de higuera tienen una médula central blanca muy blanda y llena de savia lechosa (látex). Si realizas una poda gruesa en pleno invierno y dejas el corte abierto al frío húmedo, la rama suele secarse uno o dos centímetros hacia atrás, abriendo una vía de entrada para hongos de madera.",
+        "Deja siempre un pequeño tocón de seguridad al podar ramas gruesas en invierno o realiza los cortes definitivos al ras con la podadora cóncava a finales de primavera cuando el árbol está activo, limpiando el látex con un paño húmedo y sellando inmediatamente con pasta cicatrizante japonesa. En pocos meses el borde verde del cambium formará un rollo vigoroso que cerrará la herida por completo."
+      ],
+      "callout": {
+        "label": "Precaución con el látex al podar",
+        "text": "La savia lechosa de Ficus carica es fototóxica e irritante para la piel y los ojos bajo el sol. Utiliza guantes finos al realizar defoliados largos y lávate bien las manos al terminar."
+      }
+    },
+    {
+      "id": "sustrato-y-errores-comunes-higuera",
+      "heading": "Sustrato ideal y errores frecuentes con higueras en maceta",
+      "paragraphs": [
+        "La higuera tolera casi cualquier suelo, pero en bonsái agradece una mezcla drenante de 60 % akadama y 40 % piedra pómez o grava volcánica. Evita estos fallos típicos:"
+      ],
+      "bullets": [
+        "Defoliar una higuera recién trasplantada o débil: puede secar ramas enteras por falta de reservas.",
+        "Dejar que produzca higos grandes en árboles en formación: los frutos consumen energía que debería ir a ramificar.",
+        "Alambrar con demasiada tensión en primavera: la corteza lisa de la higuera se marca en apenas cuatro semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reproducir un bonsái de higuera fácilmente por esqueje o acodo?",
+      "answer": "Sí, es una de las especies más agradecidas del mundo para acodo aéreo en primavera y esquejado de ramas gruesas leñosas en invierno, enraizando con enorme facilidad."
+    },
+    {
+      "question": "¿Por qué le salen manchas oscuras o polvo blanco en las hojas a final de verano?",
+      "answer": "Suelea ser roya de la higuera (pequeños puntos herrumbrosos) u oídio si está en zona sombría y húmeda. Dale más sol directo, aireación y retira las hojas afectadas antes de otoño."
+    },
+    {
+      "question": "¿A qué altura debo pinzar los brotes nuevos para conseguir buena ramificación?",
+      "answer": "Deja crecer el brote hasta 5 o 6 hojas y recórtalo dejando las 2 primeras hojas basales, orientando la última yema hacia el exterior del diseño."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

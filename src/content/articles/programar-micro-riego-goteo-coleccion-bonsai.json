@@ -1,0 +1,133 @@
+{
+  "id": 302,
+  "slug": "programar-micro-riego-goteo-coleccion-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cómo Instalar y Calibrar un Riego por Goteo para una Colección de Bonsáis",
+  "metaDescription": "Guía paso a paso para montar y calibrar un sistema de micro riego por goteo o microaspersión en tu colección de bonsáis: caudales, goteros autocompensantes y tiempos.",
+  "primaryKeyword": "como instalar riego goteo bonsai",
+  "secondaryKeywords": [
+    "como instalar riego goteo bonsai",
+    "gardena micro-drip vacaciones",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Gardena Micro-Drip Vacaciones"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Automatización de Riego",
+    "material": "Microtubo 4,6 mm + Goteros / Nebulizadores",
+    "speciesFit": "Colecciones en terraza y balcón",
+    "seasonality": "Verano y Vacaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar un micro riego en bonsáis exige adaptar el caudal al tamaño de cada maceta y usar sustratos drenantes minerales: un solo gotero puntual sobre akadama deja secas las esquinas del cepellón. Para colecciones en terraza o vacaciones, combina un programador diario o kit autónomo como Gardena Micro-Drip con goteros regulables (o microdifusores de 360°) colocados dos por maceta mediana, calibrando los minutos reales mediante prueba con vasos medidores.",
+  "products": [
+    {
+      "name": "Gardena Kit de Riego Automático para Vacaciones / Micro-Drip System",
+      "badge": "Sistema Fiable de Riego",
+      "bestFor": "Automatizar hasta 15–36 macetas de bonsái desde depósito con bomba o desde grifo exterior",
+      "materialSpec": "Bomba sumergible + distribuidores de caudal + microtubo 4,6 mm",
+      "dimensionSpec": "Configurable 15 a 36 salidas",
+      "originSpec": "Ingeniería alemana Gardena",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "55–95 € / USD",
+      "keySpecs": ["No requiere grifo si usas versión depósito", "Distribuidores diferenciados por caudal", "Montaje rápido sin herramientas"],
+      "pros": [
+        "La versión de depósito autónomo con bomba permite regar en balcones sin toma de agua ni riesgo de fuga continua de grifo.",
+        "Incluye tres tipos de distribuidores (15, 30 y 60 ml/min) para adaptar el agua a macetas Shohin y Chuhin."
+      ],
+      "cons": [
+        "Un solo gotero puntual por maceta grande no moja todo el perímetro; conviene poner dos salidas opuestas en árboles medianos."
+      ],
+      "analysis": "El sistema Micro-Drip de Gardena es el estándar más fiable en Amazon para sobrevivir a olas de calor de julio y agosto o ausencias de dos semanas. Al trabajar a baja presión controlada desde un bidón de 50 a 100 litros (o grifo con reductor de presión), evita averías por sobrepresión y permite duplicar goteros en las especies más sedientas.",
+      "queryES": "gardena kit riego vacaciones micro drip bonsai",
+      "queryUS": "gardena automatic watering system vacation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-goteo-en-bonsai",
+      "heading": "Por qué un gotero de jardín normal falla en macetas planas de bonsái.",
+      "paragraphs": [
+        "En una maceta profunda de geranios, el agua que cae en un solo punto se expande lateralmente a medida que desciende por la turba. En una maceta plana de bonsái llena de akadama y pómice de 3 a 5 mm, la gravedad manda: el agua cae casi en línea recta hacia el agujero de drenaje creando un cono húmedo de apenas 5 cm de diámetro y dejando el resto de las raíces completamente secas.",
+        "Por eso, calibrar un riego por goteo para bonsáis requiere resolver dos detalles: repartir el agua en superficie (usando 2 o 3 goteros por maceta ovalada o microaspersores de lluvia fina) y dividir la colección en grupos según su consumo real de agua."
+      ]
+    },
+    {
+      "id": "calibrado-por-tamano-maceta",
+      "heading": "Cómo calibrar caudales y tiempos según el tamaño de tus macetas.",
+      "paragraphs": [
+        "Nunca programes un riego automático a ojo el día antes de irte de viaje. Haz la instalación al menos diez días antes para observar cómo responde cada árbol y ajustar los minutos exactos hasta ver drenar agua por la base."
+      ],
+      "table": {
+        "caption": "Guía de diseño de salidas y duración orientativa en verano",
+        "headers": ["Tamaño de Bonsái / Maceta", "Salidas Recomendadas", "Caudal Sugerido", "Frecuencia Estival"],
+        "rows": [
+          ["Shohin (< 18 cm)", "1 microgotero centrado o microdifusor", "15 – 30 ml/min", "1–2 ciclos cortos (1–2 min)"],
+          ["Chuhin (20 – 35 cm)", "2 goteros opuestos a 5 cm del tronco", "30 – 60 ml/min cada uno", "2 ciclos diarios (amanecer y tarde)"],
+          ["Omono / Prebonsái grande", "3 goteros en triángulo o microaspersor", "60 ml/min o anillo goteo", "2 ciclos de 3–5 min"],
+          ["Coníferas en pómice puro", "1–2 goteros de bajo caudal", "15 – 30 ml/min", "1 ciclo matinal diario"]
+        ]
+      }
+    },
+    {
+      "id": "montaje-paso-a-paso",
+      "heading": "Montaje paso a paso para evitar pérdidas de presión y goteros obstruidos.",
+      "paragraphs": [
+        "Si conectas la línea a un grifo exterior, instala obligatoriamente un reductor de presión a 1,5 bares y un filtro de malla de 120 mesh antes del primer gotero. Las partículas de cal o arena taponan los microporos en cuestión de semanas.",
+        "Para instalaciones con depósito y bomba sumergible (como el kit de vacaciones Gardena), coloca el bidón a la sombra para que el agua no se recaliente a 40 °C al sol ni críe algas verdes que bloqueen la bomba. Además, eleva las puntas de los microtubos por encima del nivel máximo de agua del bidón cuando no haya válvulas antirretorno, evitando el efecto sifón que vaciaría todo el depósito de golpe."
+      ],
+      "callout": {
+        "label": "Prueba del vaso medidor",
+        "text": "Antes de fijar las estacas en las macetas, introduce varios goteros del principio y del final de la línea dentro de vasos de plástico durante 2 minutos exactos. Si los últimos goteros sueltan menos agua, cierra el circuito en anillo o usa goteros autocompensantes."
+      }
+    },
+    {
+      "id": "checklist-pre-vacaciones",
+      "heading": "Lista de comprobación antes de dejar la colección automatizada.",
+      "paragraphs": [
+        "Un sistema automático bien ajustado te da tranquilidad total, siempre que prepares también el entorno de los árboles frente al viento y al sol extremo."
+      ],
+      "bullets": [
+        "Traslada los bonsáis delicados (Arces, Azaleas, Olmos) bajo una malla de sombreo del 50 % para reducir la evaporación a la mitad.",
+        "Retira las pastillas de abono sólido fresco justo antes de marcharte si el goteo cae encima, para evitar quemaduras por concentración.",
+        "Comprueba que los agujeros de drenaje de todas las macetas escurren libremente y no hay platos debajo acumulando agua.",
+        "Calcula el volumen del depósito multiplicando el consumo diario total por los días de ausencia y añade un 25 % de margen de seguridad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor riego por goteo o microaspersión aérea para bonsáis?",
+      "answer": "En terrazas con varios árboles agrupados, los microaspersores de lluvia fina mojan toda la superficie del sustrato y refrescan el ambiente, aunque consumen más agua y mojan paredes. El goteo con 2 salidas por maceta es más limpio y preciso en balcones urbanos."
+    },
+    {
+      "question": "¿Qué hago si tengo bonsáis en sustrato orgánico junto a otros en akadama?",
+      "answer": "Pon goteros de menor caudal (15 ml/min) en las macetas que retienen más humedad y duplica el caudal en las de akadama y pómice para equilibrar el secado."
+    },
+    {
+      "question": "¿Cada cuánto hay que limpiar los goteros?",
+      "answer": "En zonas de agua dura conviene desmontar y sumergir los goteros en vinagre blanco diluido al 50 % una vez al inicio de cada verano para disolver incrustaciones de cal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 106,
+  "slug": "clorosis-ferrica-bonsai-quelato-hierro-ph",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Clorosis Férrica en Bonsáis: Cómo Corregir el pH y Aplicar Quelatos",
+  "metaDescription": "Cómo identificar y curar la clorosis férrica en bonsáis (hojas amarillas con nervios verdes): ajuste del pH del agua, quelato de hierro EDDHA y sustrato Kanuma.",
+  "primaryKeyword": "clorosis ferrica bonsai quelato hierro",
+  "secondaryKeywords": [
+    "clorosis ferrica bonsai quelato hierro",
+    "kanuma y quelato de hierro",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kanuma y Quelato de Hierro"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Nutrición y pH",
+    "material": "Quelato EDDHA + Kanuma",
+    "speciesFit": "Azalea, Arce, Gardenia y Cítricos",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La clorosis férrica se reconoce porque las hojas jóvenes (las de las puntas nuevas) se vuelven amarillas o verde pálido mientras sus nervios permanecen claramente marcados en verde oscuro. Rara vez ocurre por falta de hierro en la tierra, sino porque el agua de riego calcárea eleva el pH por encima de 7,0 y bloquea su absorción. Para corregirla aplica quelato de hierro EDDHA disuelto en el riego y acidifica el agua o trasplanta especies acidófilas en Kanuma pura.",
+  "products": [
+    {
+      "name": "Quelato de Hierro EDDHA Soluble para Bonsáis y Plantas Acidófilas (Sobre / Bote 100–500 g)",
+      "badge": "Acción Rápida",
+      "bestFor": "Desbloquear la absorción de hierro en aguas calcáreas (pH hasta 9) y reverdecer brotes",
+      "materialSpec": "Hierro quelatado al 6 % en forma EDDHA orto-orto de máxima estabilidad",
+      "dimensionSpec": "Polvo microgranulado rojo oscuro soluble",
+      "originSpec": "Uso agrícola / jardinería",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": ["Estable en suelos y aguas alcalinas", "Efecto visible en 10–15 días", "Dosis baja por litro"],
+      "pros": [
+        "A diferencia del sulfato de hierro común, el quelato EDDHA sigue disponible incluso con agua dura de grifo.",
+        "Un bote pequeño rinde para decenas de aplicaciones en macetas de bonsái."
+      ],
+      "cons": [
+        "Tiñe temporalmente de rojo oscuro el agua y puede manchar la cerámica blanca si salpica."
+      ],
+      "analysis": "Cuando un arce japonés o una azalea muestran clorosis férrica en pleno junio, añadir abono NPK normal no sirve de nada. El quelato de hierro tipo EDDHA (mucho más eficaz en aguas con cal que el EDTA) entrega hierro asimilable de inmediato para reactivar la producción de clorofila.",
+      "queryES": "quelato de hierro eddha plantas bonsai",
+      "queryUS": "chelated iron eddha fertilizer bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-distinguir-clorosis-de-falta-nitrogeno",
+      "heading": "Cómo distinguir la clorosis férrica del amarilleo normal o falta de nitrógeno.",
+      "paragraphs": [
+        "No todas las hojas amarillas indican falta de hierro. Cuando un árbol carece de nitrógeno o está mudando follaje viejo de forma natural, amarillean primero las hojas más antiguas e interiores de manera uniforme, incluyendo los nervios.",
+        "En la clorosis férrica ocurre exactamente al revés: los síntomas aparecen primero en los brotes más jóvenes y tiernos de las puntas. La lámina de la hoja se vuelve amarillo limón o casi blanca, pero la red de nervios finos sigue dibujada en verde intenso. Si no se corrige, los bordes acaban necrosándose y secándose."
+      ]
+    },
+    {
+      "id": "causas-ph-agua-y-asfixia-radicular",
+      "heading": "Por qué se bloquea el hierro: agua dura, pH alcalino o exceso de riego.",
+      "paragraphs": [
+        "En gran parte de España y Latinoamérica el agua corriente sale con bicarbonato cálcico abundante (pH entre 7,5 y 8,3). Con cada riego estival, esa cal va neutralizando la acidez natural del sustrato hasta bloquear químicamente el hierro, que deja de ser soluble aunque esté presente.",
+        "Otro desencadenante muy frecuente es el encharcamiento crónico en macetas con drenaje taponado: las raíces frías y sin oxígeno no pueden bombear hierro hacia la copa."
+      ],
+      "table": {
+        "caption": "Sensibilidad a la clorosis férrica y pH ideal según especie de bonsái",
+        "headers": ["Grupo de Especies", "Sensibilidad", "pH Óptimo Sustrato", "Solución Estructural"],
+        "rows": [
+          ["Azalea Satsuki, Gardenia, Camelia", "Muy alta", "4,5 – 5,5", "100 % Kanuma + agua blanda/lluvia"],
+          ["Arce japonés (Acer palmatum)", "Alta", "5,5 – 6,5", "Akadama + Pómice + control de cal"],
+          ["Cítricos, Granado, Manzano", "Media", "6,0 – 6,8", "Quelato EDDHA en primavera-verano"],
+          ["Olivo, Romero, Sabina", "Baja", "6,5 – 7,5", "Toleran bien aguas ligeramente calizas"]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-quelato-hierro-correctamente",
+      "heading": "Cómo dosificar y aplicar quelato de hierro EDDHA sin quemar raíces.",
+      "paragraphs": [
+        "Lee siempre la etiqueta del fabricante, pero como regla general en macetas de bonsái la dosis segura de quelato EDDHA al 6 % ronda entre 0,5 y 1 gramo por litro de agua (aproximadamente la punta de una cucharilla de café en una regadera de 2 litros). Riega previamente el sustrato con agua limpia para humedecer las raíces y aplica después la solución de quelato al atardecer.",
+        "Evita mojar las hojas con el caldo rojo oscuro si tu maceta o tronco son claros para no dejar manchas estéticas. Repite una segunda dosis a los 15 días si los brotes nuevos siguen pálidos; ten en cuenta que las hojas viejas muy amarillas rara vez recuperan el verde oscuro, pero las nuevas ya saldrán sanas."
+      ],
+      "callout": {
+        "label": "No confundas EDDHA con EDTA ni sulfato",
+        "text": "El quelato EDTA pierde eficacia por encima de pH 6,5 y el sulfato de hierro se precipita al instante en aguas duras. Para corregir clorosis en bonsáis regados con agua del grifo, busca siempre quelato EDDHA en la composición."
+      }
+    },
+    {
+      "id": "solucion-definitiva-agua-y-sustrato",
+      "heading": "Cómo evitar que la clorosis vuelva cada verano.",
+      "paragraphs": [
+        "Aplicar quelatos apaga el síntoma de forma rápida, pero la solución definitiva para que tus árboles crezcan fuertes pasa por mejorar la calidad del agua y la estructura del sustrato:"
+      ],
+      "bullets": [
+        "Recoge agua de lluvia en recipientes limpios o utiliza agua filtrada de ósmosis inversa para azaleas, arces japoneses y camelias.",
+        "Si solo dispones de agua caliza de grifo, puedes corregir el pH de la regadera con unas gotas de ácido cítrico o vinagre midiendo con tiras reactivas hasta bajar a pH 6,0.",
+        "En el próximo trasplante, sustituye el sustrato agotado por Akadama nueva (o Kanuma pura en acidófilas) para restaurar la capacidad de aireación radicular y evitar el encharcamiento frío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en hacer efecto el quelato de hierro en un bonsái?",
+      "answer": "En plena época de crecimiento (primavera o verano), empezarás a notar el reverdecimiento de los brotes jóvenes entre 10 y 15 días después de la primera aplicación."
+    },
+    {
+      "question": "¿Sirve enterrar clavos oxidados en la maceta del bonsái?",
+      "answer": "No. El óxido de hierro metálico es prácticamente insoluble para las raíces en sustratos neutros o alcalinos y además altera la estética y el equilibrio del cepellón."
+    },
+    {
+      "question": "¿Puedo mezclar el quelato de hierro con el abono líquido habitual?",
+      "answer": "Es preferible aplicarlo en un riego independiente separado por al menos 4 o 5 días del abonado NPK líquido para evitar interacciones salinas y asegurar su absorción limpia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 28,
+  "slug": "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Maceta Esmaltada vs Sin Esmaltar para Bonsái: Cuál Comprar",
+  "metaDescription": "Comparativa directa Cerámica Esmaltada Cobalto vs Gres Sin Esmaltar Yixing: analizamos durabilidad, resultados reales en bonsái y cuál comprar en Amazon.",
+  "primaryKeyword": "maceta bonsai esmaltada vs sin esmaltar",
+  "secondaryKeywords": [
+    "cerámica esmaltada cobalto",
+    "gres sin esmaltar yixing",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Cerámica Esmaltada Cobalto",
+    "Gres Sin Esmaltar Yixing"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Comparativa Cerámica",
+    "material": "Esmaltada vs Gres Yixing",
+    "speciesFit": "Caducos, Flor, Tropicales vs Coníferas",
+    "seasonality": "Elección para trasplante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La elección entre maceta esmaltada y sin esmaltar no es solo estética, sino también funcional: elige gres sin esmaltar (como Yixing o Tokoname) para coníferas (Pinos, Enebros) y árboles de corteza vieja que prefieren mayor aireación lateral, y elige cerámica esmaltada (cobalto, crema, celadón) para especies caducas, tropicales (Ficus, Carmona, Arce) y árboles de flor o fruto que agradecen retener algo más de humedad y contrastar sus hojas con el color del esmalte.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y estética entre macetas esmaltadas y gres sin esmaltar.",
+    "headers": ["Criterio", "Cerámica Esmaltada (Cobalto / Celadón)", "Gres Sin Esmaltar (Yixing Zisha)"],
+    "rows": [
+      ["Especies ideales", "Ficus, Arce japonés, Azalea, Manzano, Carmona", "Pino negro, Pino silvestre, Enebro, Olivo, Sabina"],
+      ["Porosidad y evaporación", "Sellada por vidrio (retiene más humedad)", "Microporosa (transpira ligeramente por paredes)"],
+      ["Estilo visual predominante", "Elegante, luminoso, femenino o estacional", "Sobrio, rústico, masculino y atemporal"],
+      ["Limpieza de cal y algas", "Muy fácil (un paño húmedo sobre el brillo)", "Requiere cepillo suave por textura mate"],
+      ["Envejecimiento / pátina", "Color inalterable con los años", "Gana pátina natural con sol, agua y tiempo"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maceta Ovalada / Rectangular Cerámica Esmaltada Cobalto",
+      "badge": "Ideal Caducos y Tropicales",
+      "bestFor": "Ficus retusa, Olmo chino, Arce japonés verde, Carmona y frutales en flor",
+      "materialSpec": "Gres esmaltado al horno (vitrificado exterior)",
+      "dimensionSpec": "18–26 cm · Ovalada o rectangular esquinas curvas",
+      "originSpec": "Cerámica Yixing / Estándar de exportación",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–34 € / USD",
+      "keySpecs": ["Interior sin esmaltar para agarre radicular", "Esmalte azul cobalto profundo", "Limpieza instantánea"],
+      "pros": [
+        "El azul cobalto crea un contraste espectacular tanto con el verde brillante del Ficus como con los rojos otoñales del Arce.",
+        "La capa vítrea reduce la evaporación lateral en balcones calurosos o interiores con calefacción.",
+        "Las manchas de cal o tierra se limpian en segundos con un trapo húmedo."
+      ],
+      "cons": [
+        "Un esmalte demasiado llamativo o brillante puede resultar artificial en pinos viejos o enebros con madera muerta.",
+        "Los esmaltes muy baratos de baja calidad pueden craquelar si sufren heladas severas."
+      ],
+      "analysis": "Es la opción más agradecida para el aficionado que empieza con un Ficus, una Carmona o un Olmo chino y quiere una maceta fácil de mantener limpia. El interior siempre debe permanecer sin esmaltar (áspero) para que la akadama y las raíces tengan agarre mecánico.",
+      "queryES": "maceta bonsai ceramica esmaltada azul cobalto",
+      "queryUS": "glazed cobalt blue bonsai pot"
+    },
+    {
+      "name": "Maceta Gres Sin Esmaltar Yixing (Tonos Tierra / Marrón)",
+      "badge": "Ideal Coníferas y Viejos",
+      "bestFor": "Pinos, Enebros, Sabinas, Olivos y caducos muy ancianos de corteza fisurada",
+      "materialSpec": "Arcilla Zisha horneada a alta temperatura",
+      "dimensionSpec": "20–28 cm · Rectangular o tambor",
+      "originSpec": "Yixing, China",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "22–38 € / USD",
+      "keySpecs": ["Acabado mate mineral", "Alta resistencia a heladas", "Pátina evolutiva"],
+      "pros": [
+        "Permite una ligera respiración microscópica de las paredes que encanta a las micorrizas de pinos y enebros.",
+        "Estéticamente respeta el protagonismo de la corteza y el nebari sin competir por la atención.",
+        "Envejece con elegancia año tras año."
+      ],
+      "cons": [
+        "Retiene algo menos de humedad en días de viento seco de julio que una esmaltada equivalente.",
+        "Las eflorescencias blancas de cal se notan más si riegas con agua muy dura."
+      ],
+      "analysis": "Cuando un bonsái alcanza madurez de tronco y ramas, la maceta sin esmaltar es el marco clásico insustituible para coníferas. Su sobriedad transmite serenidad y peso visual.",
+      "queryES": "maceta bonsai gres sin esmaltar yixing",
+      "queryUS": "unglazed yixing stoneware bonsai pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisiologica-en-las-raices",
+      "heading": "Más allá de la estética: cómo afecta el esmalte a la humedad del sustrato.",
+      "paragraphs": [
+        "Mucha gente cree que elegir entre esmaltada o sin esmaltar es un simple capricho de decoración, pero el acabado exterior cambia sutilmente el microclima de las raíces. Una maceta esmaltada está sellada por una capa de vidrio fundido: toda el agua que no absorbe el árbol solo puede salir por la superficie superior o por los agujeros de drenaje.",
+        "Por el contrario, una maceta de gres sin esmaltar mantiene una porosidad mínima que permite disipar calor y humedad suavemente por las paredes laterales. En especies sensibles al exceso de agua invernal como los Pinos o Enebros, esa ventilación extra es una ventaja; en tropicales sedientos dentro de un piso seco, el esmalte ayuda a espaciar un poco los riegos."
+      ],
+      "callout": {
+        "label": "Detalle técnico obligatorio en ambas",
+        "text": "Sea cual sea tu elección, comprueba que el interior de la maceta nunca esté esmaltado. Solo el exterior y el borde superior deben llevar esmalte; el interior rugoso evita que el cepellón gire suelto."
+      }
+    },
+    {
+      "id": "guia-rapida-combinacion-color-especie",
+      "heading": "Cómo combinar el color de la maceta con las estaciones de tu árbol.",
+      "paragraphs": [
+        "En el bonsái japonés existe una armonía cromática muy lógica basada en el color dominante del árbol durante su momento de máximo esplendor. Si tu árbol es un Arce palmatum que se vuelve rojo intenso en otoño, una maceta esmaltada verde celadón o azul cobalto crea un contraste complementario espectacular.",
+        "Si cultivas especies de flor blanca o rosa (Azalea, Manzano, Espino albar), los esmaltes crema, azul marino o verde musgo enmarcan los pétalos con delicadeza. En cambio, si el atractivo principal del árbol es su tronco retorcido, su madera muerta blanca o su follaje perenne oscuro, el marrón rojizo o gris antracita sin esmaltar es apuesta segura."
+      ],
+      "bullets": [
+        "Esmaltada Azul Cobalto / Verde: Ficus, Olmo chino, Arce japonés rojo, Granado en flor.",
+        "Esmaltada Crema / Blanca rota: Azaleas de flor roja o rosa, Cotoneaster con bayas rojas, Arce deshojo en primavera.",
+        "Sin esmaltar Marrón / Terracota oscura: Pino negro, Pino silvestre, Juniperus, Olivo, Encina."
+      ]
+    },
+    {
+      "id": "formas-y-bordes-asociados",
+      "heading": "Forma de la maceta: por qué las esmaltadas suelen ser ovaladas y las mate rectangulares.",
+      "paragraphs": [
+        "Además del acabado, fíjate en la geometría. Las macetas sin esmaltar suelen fabricarse en formatos rectangulares o cuadrados con esquinas marcadas que refuerzan la sensación de fuerza, edad y estabilidad de una conífera erguida.",
+        "Las macetas esmaltadas abundan en siluetas ovaladas, redondas o hexagonales con bordes suaves. Esta curvatura acompaña el movimiento fluido de las ramas de los árboles caducos y tropicales, suavizando el conjunto visual."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-comprar-macetas-baratas",
+      "heading": "Cuidado con las macetas decorativas sin drenaje real.",
+      "paragraphs": [
+        "Al buscar 'maceta esmaltada' en Amazon aparecen decenas de cuencos decorativos para suculentas con un único agujero diminuto de 6 mm o incluso sin agujero alguno. Esos recipientes son una trampa mortal para cualquier bonsái.",
+        "Una maceta de bonsái auténtica —esmaltada o sin esmaltar— debe tener al menos uno o dos agujeros amplios de drenaje (de 15 a 25 mm) y pies o patas en la base que la eleven unos milímetros sobre la mesa para que el aire circule por debajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: cuál añadir al carrito hoy",
+    "paragraphs": [
+      "Compra una maceta de cerámica esmaltada (azul cobalto, celadón o crema) si vas a trasplantar un Ficus, Carmona, Olmo chino, Arce japonés o cualquier especie de flor y fruto.",
+      "Compra una maceta de gres Yixing sin esmaltar si tu árbol es una conífera (Pino o Enebro), un Olivo de corteza vieja o un bonsái de estilo literati o cascada donde la sobriedad mineral lo es todo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un Arce japonés viejo en una maceta sin esmaltar?",
+      "answer": "Sí. Aunque los arces jóvenes lucen preciosos en macetas ovaladas esmaltadas crema o azul, los arces muy ancianos con corteza grisácea y nebari potente se muestran a menudo en macetas rectangulares o ovaladas sin esmaltar muy poco profundas."
+    },
+    {
+      "question": "¿Las macetas esmaltadas de Amazon aguantan las heladas del exterior?",
+      "answer": "Las de gres cocido a alta temperatura sí aguantan heladas moderadas siempre que el sustrato drene bien y no quede agua estancada dentro; las de cerámica porosa barata pueden descascarillarse con hielo fuerte."
+    },
+    {
+      "question": "¿De qué color debe ser la rejilla que va en los agujeros de drenaje?",
+      "answer": "Normalmente se usa malla plástica negra o marrón oscuro; queda totalmente oculta bajo la capa de sustrato drenante y evita que la akadama se escape por debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "cuando-y-como-trasplantar-un-bonsai-paso-a-paso",
+    "como-anclar-sujetar-bonsai-maceta-con-alambre",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

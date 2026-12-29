@@ -1,0 +1,135 @@
+{
+  "id": 288,
+  "slug": "como-usar-doble-alambre-ramas-rebeldes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Técnica del Doble Alambre Paralelo para Sujetar Ramas Rebeldes",
+  "metaDescription": "Guía práctica en español sobre como poner doble alambre bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como poner doble alambre bonsai",
+  "secondaryKeywords": [
+    "como poner doble alambre bonsai",
+    "pack 5 rollos alambre aluminio",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pack 5 Rollos Alambre Aluminio"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Modelado Avanzado",
+    "material": "Aluminio anodizado paralelo",
+    "speciesFit": "Pinos, enebros, olivos y caducos",
+    "seasonality": "Otoño / Invierno / Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica del doble alambre consiste en enrollar un segundo hilo metálico exactamente paralelo y pegado al primero (a 45 grados, sin cruzarse nunca) cuando un solo alambre no basta para sujetar una rama rebelde o cuando no dispones de un calibre más grueso. Dos alambres paralelos multiplican la rigidez estructural con menor presión puntual sobre la corteza que una barra metálica demasiado gruesa.",
+  "products": [
+    {
+      "name": "Pack 5 Rollos de Alambre de Aluminio Anodizado para Bonsái (1.0 a 3.0 mm)",
+      "badge": "Kit Multicalibre",
+      "bestFor": "Disponer siempre de calibres medios y finos para aplicar doble alambre paralelo en cualquier rama",
+      "materialSpec": "Aluminio anodizado marrón/negro maleable",
+      "dimensionSpec": "5 rollos (1.0, 1.5, 2.0, 2.5, 3.0 mm)",
+      "originSpec": "Estándar cultivo bonsái",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–28 € / USD",
+      "keySpecs": ["Cubre el 95% de ramas", "No se oxida ni mancha", "Fácil de enrollar en paralelo"],
+      "pros": [
+        "Te permite sumar rigidez usando dos hilos de 2.0 mm o 2.5 mm cuando un 3.5 mm sería demasiado rígido para enrollar.",
+        "Al ser anodizado oscuro queda discreto incluso con doble espiral."
+      ],
+      "cons": [
+        "En troncos muy gruesos de coníferas maduras puede seguir haciendo falta cobre recocido o tensores."
+      ],
+      "analysis": "Tener un pack escalonado de 1.0 a 3.0 mm te da total libertad para aplicar la técnica del doble alambre. Muchas veces, enrollar un aluminio de 4.0 mm alrededor de una rama fina termina partiéndola durante el propio enrollado; en cambio, dos vueltas paralelas de 2.0 mm o 2.5 mm se colocan con suavidad y ofrecen una sujeción sorprendente al doblar.",
+      "queryES": "pack 5 rollos alambre aluminio bonsai",
+      "queryUS": "bonsai training wire 5 sizes pack aluminum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-doble-alambre",
+      "heading": "Cuándo conviene usar doble alambre en lugar de un calibre más grueso",
+      "paragraphs": [
+        "La regla básica dice que el calibre del alambre debe ser aproximadamente un tercio del grosor de la rama a doblar. Sin embargo, en la práctica te encontrarás con ramas elásticas (como las de pino silvestre, olivo o buganvilla) que rebotan hacia su posición original incluso con el calibre teórico correcto.",
+        "En lugar de saltar a un alambre gigantesco que cuesta muchísimo enrollar sin aplastar yemas, el doble alambre paralelo resuelve el problema con elegancia. Resulta especialmente útil cuando tienes que bajar una rama gruesa en su base pero afinar la sujeción hacia la punta: puedes llevar los dos hilos juntos en el primer tercio de la rama y luego bifurcar uno hacia una rama secundaria."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica entre alambre único y doble alambre paralelo en aluminio",
+        "headers": ["Grosor de Rama", "Alambre Único Equivalente", "Alternativa Doble Alambre", "Ventaja del Doble Alambre"],
+        "rows": [
+          ["4 – 5 mm (elástica)", "2.5 mm único", "2 × 1.5 mm paralelos", "Mucho más fácil de enrollar sin dañar corteza"],
+          ["6 – 8 mm (semidura)", "3.0 – 3.5 mm único", "2 × 2.0 mm paralelos", "Menor riesgo de partir yemas laterales"],
+          ["9 – 12 mm (rebelde)", "4.0 – 4.5 mm único", "2 × 2.5 mm o 2 × 3.0 mm", "Ahorra esfuerzo en dedos y muñecas"],
+          ["Base gruesa + bifurcación", "3.0 mm + otro 1.5 mm", "2 × 2.0 mm (uno sigue a subrama)", "Anclaje limpio sin cruzar alambres"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-tecnica-paralela",
+      "heading": "Cómo enrollar el doble alambre paso a paso sin cruzar espirales",
+      "paragraphs": [
+        "La regla sagrada del alambrado sigue vigente: los alambres nunca deben cruzarse en forma de X sobre la corteza, porque en el punto de cruce estrangulan el flujo de savia y dejan una marca profunda en semanas."
+      ],
+      "bullets": [
+        "1. Ancla y enrolla el primer alambre en ángulo de 45 grados siguiendo la dirección de la curva que vas a dar.",
+        "2. Toma el segundo alambre (del mismo calibre o ligeramente más fino) y ánclalo justo pegado al inicio del primero, en el tronco o en la rama opuesta.",
+        "3. Enrolla el segundo hilo exactamente paralelo y pegado al borde del primero, manteniendo el mismo ángulo de 45 grados en cada vuelta.",
+        "4. Si ves que una rama secundaria nace justo en el camino, pasa ambos hilos por encima o por debajo de la axila juntos, y si lo necesitas deriva uno de los dos alambres hacia esa rama secundaria.",
+        "5. Para curvas muy cerradas hacia abajo, asegúrate de que ambos alambres pasen por la parte superior (exterior) de la curva justo en el punto de máxima tensión."
+      ],
+      "callout": {
+        "label": "Alternativa cuando ni el doble alambre basta",
+        "text": "Si estás doblando una rama vieja de más de 15 mm que sigue rebotando con doble aluminio de 3.0 mm, no añadas una tercera capa caótica de alambre: utiliza un tensor (alambre anclado a la base del tronco o al alambre de sujeción de la maceta) o pásate al cobre recocido."
+      }
+    },
+    {
+      "id": "errores-que-estropean-la-sujecion",
+      "heading": "Tres errores habituales al poner doble alambre",
+      "paragraphs": [
+        "El fallo más frecuente es dejar un hueco de separación irregular entre el primer y el segundo alambre; si no van juntos apoyándose lateralmente, trabajan por separado y pierden parte de la rigidez combinada. El segundo error es enrollar el segundo alambre en sentido contrario al primero, creando un enrejado en X que estrangula la rama en cuanto empieza a engrosar en primavera.",
+        "Por último, recuerda que al cubrir más superficie de corteza con dos hilos paralelos, conviene revisar el árbol cada dos o tres semanas en época de crecimiento activo para cortar el metal antes de que deje huella."
+      ]
+    },
+    {
+      "id": "como-retirar-doble-alambre-sin-danar",
+      "heading": "Cómo retirar el doble alambre con seguridad cuando la rama fija la postura",
+      "paragraphs": [
+        "Al llegar el momento de quitar el doble alambre, nunca intentes desenrollar ambos hilos a la vez tirando desde la punta: las dos espirales juntas ejercen mucha resistencia y pueden arrancar yemas o raspar la corteza de un tirón.",
+        "Utiliza un cortaalambres de punta roma y ve seccionando primero un alambre vuelta por vuelta en pequeños trozos, y después repite la operación con el segundo hilo. De este modo la rama libera la tensión de forma gradual y sin sufrir ningún daño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner doble alambre combinando dos grosores distintos, por ejemplo 2.5 mm y 1.5 mm?",
+      "answer": "Sí, es totalmente válido y muy práctico cuando quieres reforzar solo la base de una rama rebelde y luego continuar únicamente con el más fino hasta la punta."
+    },
+    {
+      "question": "¿Funciona también el doble alambre con cobre recocido?",
+      "answer": "Sí, de hecho los maestros japoneses utilizan habitualmente doble alambre de cobre paralelo en pinos negros y juníperos de madera muy dura para no tener que manipular varillas de cobre grueso difíciles de doblar."
+    },
+    {
+      "question": "¿Debo retirar ambos alambres a la vez o puedo quitar solo uno?",
+      "answer": "Si notas que la rama ya casi ha fijado su postura pero aún rebota un poco, puedes cortar uno de los dos alambres para aliviar presión y dejar el segundo un par de meses más, aunque lo habitual es retirarlos juntos si empiezan a marcar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

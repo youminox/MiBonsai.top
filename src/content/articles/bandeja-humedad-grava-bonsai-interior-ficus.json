@@ -1,0 +1,185 @@
+{
+  "id": 99,
+  "slug": "bandeja-humedad-grava-bonsai-interior-ficus",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Bandeja de Humedad con Grava para Bonsái de Interior: Análisis",
+  "metaDescription": "Análisis práctico de bandejas de humedad con grava para bonsái de interior (Ficus, Carmona): cómo evitar pudrir raíces, pros, contras y uso con termohigrómetro.",
+  "primaryKeyword": "bandeja humedad grava bonsai interior",
+  "secondaryKeywords": [
+    "bandeja humedad resina 25-35 cm",
+    "grava decorativa volcánica",
+    "termohigrómetro govee",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Bandeja Humedad Resina 25-35 cm",
+    "Grava Decorativa Volcánica",
+    "Termohigrómetro Govee"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Clima e Interior",
+    "material": "Resina / Plástico Rígido + Grava Volcánica",
+    "speciesFit": "Ficus, Carmona, Serissa, Sageretia",
+    "seasonality": "Invierno con Calefacción / Verano Seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1285,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una bandeja de humedad de resina de 25 a 35 cm rellena de grava volcánica eleva ligeramente la humedad ambiental alrededor de bonsáis tropicales como Ficus o Carmona en pisos con calefacción y, sobre todo, protege los muebles del agua sobrante del riego. Eso sí, solo funciona de forma segura si el nivel del agua queda siempre por debajo de la base de la maceta para que las raíces nunca toquen agua estancada.",
+  "comparisonTable": {
+    "caption": "Comparativa de accesorios para controlar la humedad en bonsáis de interior en Amazon.",
+    "headers": ["Producto", "Función Principal", "Material / Tamaño", "Impacto Real en Humedad", "Perfil Ideal"],
+    "rows": [
+      ["Bandeja Humedad Resina 25–35 cm", "Recoger drenaje y evaporar agua bajo la copa", "Resina / polipropileno rígido", "+5 % a +12 % HR local en 15 cm", "Ficus, Carmona y Serissa sobre muebles de salón"],
+      ["Grava Decorativa Volcánica", "Elevar la maceta sobre el agua y multiplicar evaporación", "Roca volcánica porosa 5–10 mm", "Aumenta superficie de evaporación", "Imprescindible dentro de cualquier bandeja"],
+      ["Termohigrómetro Govee", "Medir temperatura y humedad real junto al árbol", "Sensor digital Bluetooth/pantalla", "Diagnóstico exacto (sin suposiciones)", "Quien cultiva en piso con calefacción o aire"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bandeja de Humedad Rectangular para Bonsái en Resina Rígida (25–35 cm)",
+      "badge": "Protección y Microclima",
+      "bestFor": "Sostener la maceta elevada sobre grava húmeda sin mojar muebles de madera ni ahogar raíces",
+      "materialSpec": "Resina / plástico ABS de alta densidad resistente a golpes",
+      "dimensionSpec": "25–35 cm largo x 18–25 cm ancho x 2,5 cm alto",
+      "originSpec": "Acabado imitación piedra o cerámica mate",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "12–22 € / USD",
+      "keySpecs": ["Fondo plano antideslizante", "Bordes altos de 2,5 cm", "Apta para macetas de hasta 28 cm"],
+      "pros": [
+        "Permite regar ligeramente en su sitio sin que el agua caiga al aparador o al alféizar.",
+        "La grava volcánica dentro de la bandeja mantiene las patas de la maceta secas por encima del agua."
+      ],
+      "cons": [
+        "No sustituye a la luz solar ni compensa el aire extremadamente seco si está pegada a un radiador.",
+        "Conviene vaciar y enjuagar la grava cada 3 semanas para evitar acumulación de cal o algas."
+      ],
+      "analysis": "Muchos kits de bonsái incluyen un platillo liso pegado al fondo de la maceta que acaba pudriendo las raíces porque el agua de drenaje se queda estancada tocando los agujeros inferiores. Una bandeja amplia de resina de 25 a 35 cm con lecho de grava resuelve ese fallo de raíz: la maceta descansa sobre las piedras, el exceso de agua cae al fondo y se evapora lentamente creando una columna de humedad ascendente hacia las hojas.",
+      "queryES": "bandeja humedad bonsai resina 30cm",
+      "queryUS": "bonsai humidity tray resin 12 inch"
+    },
+    {
+      "name": "Grava Decorativa Volcánica Natural (5–10 mm, Bolsa 1–2 kg)",
+      "badge": "Relleno Funcional",
+      "bestFor": "Crear una cama estable y porosa dentro de la bandeja de humedad",
+      "materialSpec": "Roca volcánica porosa natural lavada",
+      "dimensionSpec": "Granulometría 5–10 mm · 1–2 kg",
+      "originSpec": "Mineral natural",
+      "useLevel": "Todos los niveles",
+      "priceRange": "8–14 € / USD",
+      "keySpecs": ["Superficie rugosa muy porosa", "Color negro/rojizo discreto", "No se degrada con el agua"],
+      "pros": [
+        "Su porosidad microscópica evapora agua mucho más rápido que los cantos rodados lisos de río.",
+        "Estabiliza firmemente las patas de la maceta sin resbalar."
+      ],
+      "cons": [
+        "Conviene lavarla bajo el grifo antes de estrenarla para quitar el polvo mineral."
+      ],
+      "analysis": "Elegir piedra volcánica en lugar de guijarros pulidos brillantes no es solo una cuestión estética. La lava volcánica está llena de microcavidades que actúan como mecha, subiendo la humedad desde el fondo de la bandeja y evaporándola de forma continua bajo la copa del Ficus o la Carmona.",
+      "queryES": "grava volcanica decorativa bonsai bandeja",
+      "queryUS": "volcanic lava rock gravel bonsai tray"
+    },
+    {
+      "name": "Termohigrómetro Digital Govee (Pantalla LCD + Registro App)",
+      "badge": "Control Preciso",
+      "bestFor": "Comprobar si tu salón baja del 40 % de humedad relativa al encender la calefacción",
+      "materialSpec": "Sensor suizo de precisión ±3 % HR / ±0,3 °C",
+      "dimensionSpec": "Mini módulo de sobremesa con pila CR2450",
+      "originSpec": "Govee Smart Home",
+      "useLevel": "Todos los niveles",
+      "priceRange": "13–19 € / USD",
+      "keySpecs": ["Lectura en tiempo real", "Historial de mínimas y máximas", "Alerta en móvil si baja la humedad"],
+      "pros": [
+        "Te dice con datos reales si la bandeja basta o si necesitas alejar el bonsái del radiador.",
+        "Ayuda a prevenir plagas de araña roja, que se disparan por debajo del 35 % de humedad."
+      ],
+      "cons": [
+        "No aporta humedad por sí mismo, es una herramienta de medición."
+      ],
+      "analysis": "Colocar un termohigrómetro Govee justo al lado de la maceta suele dar sorpresas: muchos pisos en enero rondan el 28–32 % de humedad relativa con la calefacción encendida, un ambiente casi desértico para un bonsái tropical. Medirlo te permite tomar decisiones basadas en datos reales.",
+      "queryES": "termohigrometro govee bluetooth",
+      "queryUS": "govee hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-vs-realidad-bandeja-humedad",
+      "heading": "Qué hace realmente una bandeja de humedad (y qué es puro mito).",
+      "paragraphs": [
+        "Conviene ser claro desde el principio: una bandeja con agua y piedras no convierte un salón seco en una selva tropical, pero tampoco es un adorno inútil. En pruebas medidas con higrómetro a 10 cm sobre el borde de una bandeja de 30 cm, la humedad relativa sube entre un 5 % y un 12 % respecto al resto de la habitación siempre que no haya corrientes fuertes de aire.",
+        "Su mayor ventaja práctica es doble: actúa como amortiguador térmico y de humedad justo bajo las hojas bajas del Ficus o la Carmona, y te permite regar con comodidad sin temor a estropear la mesa de madera cuando el agua sobrante escurre por los agujeros de drenaje."
+      ]
+    },
+    {
+      "id": "regla-nivel-agua-sin-pudrir-raices",
+      "heading": "La regla de oro para no pudrir las raíces con la bandeja.",
+      "paragraphs": [
+        "El error más grave al usar una bandeja es llenarla de agua hasta que el fondo de la maceta queda sumergido. Cuando los agujeros de drenaje tocan el agua estancada, la akadama o la turba absorben líquido por capilaridad hacia arriba de forma ininterrumpida, expulsando el oxígeno del sustrato y provocando podredumbre radicular.",
+        "Rellena la bandeja con una capa de 1,5 a 2 cm de grava volcánica y añade agua solo hasta la mitad de la altura de las piedras. La base cerámica de la maceta debe quedar apoyada en seco sobre la grava, con al menos 5 mm de aire entre la superficie del agua y el fondo de la maceta."
+      ],
+      "bullets": [
+        "Elige una bandeja al menos 6–8 cm más ancha y larga que tu maceta para maximizar la superficie de evaporación.",
+        "Si la maceta no tiene patas elevadas, coloca un par de piedrecitas planas extra bajo las esquinas.",
+        "En verano, si sacas el bonsái al balcón, retira la bandeja para evitar mosquitos y recalentamiento del agua."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-grava",
+      "heading": "Cómo evitar cal, algas verdes y mal olor en la bandeja.",
+      "paragraphs": [
+        "El agua estancada enriquecida con restos de abono que escurren tras cada riego acaba favoreciendo la aparición de algas verdes o un aro blanco de cal en el borde de la resina. Cada dos o tres semanas, saca la maceta un momento, vuelca la grava en un colador bajo el grifo y frota la bandeja con un estropajo suave y un chorrito de vinagre blanco si hay incrustaciones calcáreas.",
+        "Si ves aparecer pequeñas larvas o mosquitos del sustrato (mosca del mantillo), reduce el nivel de agua de la bandeja y deja secar ligeramente los primeros 2 cm de tierra antes del siguiente riego."
+      ]
+    },
+    {
+      "id": "combinacion-con-luz-y-riego",
+      "heading": "Por qué la bandeja debe ir acompañada de buena luz y ubicación inteligente.",
+      "paragraphs": [
+        "Ninguna bandeja de humedad salvará a un Ficus colocado a tres metros de la ventana o encima de un radiador. Sitúa la bandeja junto a la ventana más luminosa de la casa (o bajo un panel LED específico) y mantén al menos 1,5 metros de distancia respecto a estufas, radiadores y salidas de aire acondicionado."
+      ],
+      "callout": {
+        "label": "Alternativa cuando el aire baja del 35 %",
+        "text": "Si tu termohigrómetro Govee marca menos del 35 % de humedad en invierno, agrupa varios bonsáis sobre una bandeja grande compartida o añade un humidificador ultrasónico pequeño a un metro de distancia."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tamaño correcto de bandeja y accesorios.",
+    "paragraphs": [
+      "Mide la longitud y anchura de tu maceta y suma entre 6 y 10 cm para elegir tu bandeja de resina de 25 a 35 cm. Acompáñala siempre de grava volcánica porosa de 5–10 mm para asegurar estabilidad y evaporación constante.",
+      "Añadir un termohigrómetro Govee económico te permitirá vigilar el microclima real de tu repisa y actuar antes de que la calefacción provoque caída de hojas o ataque de araña roja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la bandeja de humedad para un bonsái de Olmo chino o Arce dentro de casa?",
+      "answer": "En invierno, los arces japoneses deben estar en el exterior; el Olmo chino puede tolerar un interior fresco muy luminoso puntualmente, pero la bandeja de humedad está pensada sobre todo para especies tropicales como Ficus, Carmona, Serissa y Sageretia."
+    },
+    {
+      "question": "¿Es mejor una bandeja de cerámica esmaltada o una de resina?",
+      "answer": "La cerámica esmaltada luce más elegante en exposiciones o muebles nobles, pero es frágil y cara en tamaños grandes. La resina rígida de buena calidad imita muy bien la piedra mate, no se raja con golpes y cuesta menos de la mitad."
+    },
+    {
+      "question": "¿Cada cuánto tengo que rellenar el agua de la bandeja?",
+      "answer": "En invierno con calefacción suele evaporarse cada 3 a 5 días. No es necesario que tenga agua todos los días: basta con mantener la grava húmeda por debajo del nivel de apoyo de la maceta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": 293,
+  "slug": "como-conservar-sacos-akadama-evitar-heladas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Cómo Almacenar Sacos de Akadama para Evitar Que el Hielo la Pulverice",
+  "metaDescription": "Guía práctica en español sobre como guardar akadama sin que se deshaga: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como guardar akadama sin que se deshaga",
+  "secondaryKeywords": [
+    "como guardar akadama sin que se deshaga",
+    "akadama ibaraki hard quality 14l",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality 14L"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Almacenaje de Sustrato",
+    "material": "Arcilla volcánica seca y sellada",
+    "speciesFit": "Todos los sustratos minerales",
+    "seasonality": "Todo el año (crítico invierno)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para guardar sacos de akadama sin que se deshagan en polvo o barro, mantenlos completamente secos, elevados del suelo sobre un palé o estantería y protegidos de la lluvia, el sol directo y las heladas nocturnas. Cuando la akadama absorbe humedad ambiental y luego sufre una helada por debajo de 0 °C, el agua expandida dentro de sus microporos revienta el grano desde dentro y lo convierte en arcilla inservible.",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Doble Línea Roja (Saco 14L)",
+      "badge": "Mayor Resistencia",
+      "bestFor": "Conservar grano entero durante años tanto en maceta como en sacos sobrantes bien guardados",
+      "materialSpec": "Arcilla volcánica japonesa de Ibaraki de alta dureza",
+      "dimensionSpec": "Saco de 14 litros (~10 kg) · Grano 3–6 mm",
+      "originSpec": "Prefectura de Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "26–39 € / USD",
+      "keySpecs": ["Cocción superior Hard Quality", "Menor porcentaje de polvo inicial", "Resiste mejor ciclos térmicos"],
+      "pros": [
+        "Resiste mucho mejor el transporte y los cambios de humedad que las akadamas blandas sin marca.",
+        "El saco grueso original protege bien el contenido si se cierra herméticamente tras abrirlo."
+      ],
+      "cons": [
+        "Incluso la mejor akadama Hard Quality se degrada si queda húmeda bajo la lluvia y se congela a -4 °C."
+      ],
+      "analysis": "Ahorrar unos euros comprando akadama blanda de baja calidad suele salir caro porque la mitad del saco llega ya hecha polvo o se deshace al primer invierno. Elegir Ibaraki Hard Quality de doble línea roja te da un grano mucho más tenaz desde el inicio, y con un almacenamiento seco adecuado te durará intacto varias temporadas de trasplantes.",
+      "queryES": "akadama ibaraki hard quality doble linea roja 14l",
+      "queryUS": "ibaraki akadama hard quality 14l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hielo-destruye-akadama",
+      "heading": "Por qué el frío húmedo y el sol degradan la akadama dentro del saco",
+      "paragraphs": [
+        "La akadama no es una piedra ígnea sólida como la grava volcánica o el granito: es una arcilla porosa granular. Cuando dejas un saco abierto en un rincón del jardín o en una terraza descubierta, los granos absorben humedad de la lluvia, del rocío nocturno o de la condensación del suelo.",
+        "Si durante la noche la temperatura baja de 0 °C, el agua atrapada en los microporos de cada grano se congela y aumenta de volumen alrededor de un 9%. Esa microexplosión interna fractura el grano en varios trozos. Al repetirse el ciclo diez veces en enero, cuando vayas a trasplantar en marzo te encontrarás un saco lleno de polvo fino inservible. Por otro lado, dejar los sacos plásticos a pleno sol en verano reseca y cuartea el plástico original, dejando entrar humedad en otoño."
+      ],
+      "table": {
+        "caption": "Condiciones de almacenamiento y vida útil estimada del saco abierto",
+        "headers": ["Lugar de Almacenaje", "Estado del Saco", "Riesgo de Pulverización", "Duración Segura"],
+        "rows": [
+          ["Trastero / Garaje interior seco", "Cerrado con pinza o en bidón hermético", "Nulo", "Indefinida (>5 años)"],
+          ["Balcón techado sobre estantería", "Doble bolsa cerrada lejos de lluvia", "Muy bajo (vigilar condensación)", "2 a 3 años"],
+          ["Terraza descubierta en el suelo", "Saco original abierto o mal doblado", "Muy alto (lluvia + helada)", "Se degrada en 1 invierno"],
+          ["Bidón plástico opaco con tapa", "Akadama ya tamizada y seca", "Nulo", "Indefinida; lista para usar"]
+        ]
+      }
+    },
+    {
+      "id": "metodo-ideal-guardar-sobrante",
+      "heading": "El truco de los contenedores herméticos y el tamizado previo",
+      "paragraphs": [
+        "Si trasplantas pocos árboles al año y te sobra más de medio saco de 14 litros en primavera, la mejor costumbre es tamizar la akadama sobrante en seco y guardarla ya clasificada por granulometrías dentro de cubos o bidones de plástico opaco con tapa hermética (como los cubos de pintura limpios o cajas organizadoras con cierre de clip).",
+        "Al separarla en seco dentro de un recipiente rígido evitas que el peso de otros trastos aplaste el saco y machaque los granos por fricción, y además el próximo año solo tendrás que abrir el cubo y coger directamente la medida exacta que necesites sin perder tiempo tamizando de nuevo."
+      ],
+      "callout": {
+        "label": "No la guardes húmeda bajo ningún concepto",
+        "text": "Si por accidente se ha mojado parte de la akadama antes de guardarla, extiéndela sobre una lona al sol durante un día seco hasta que recupere su color marrón claro y esté totalmente seca al tacto antes de cerrar el cubo."
+      }
+    },
+    {
+      "id": "que-hacer-con-akadama-deshecha",
+      "heading": "Qué hacer si ya se te ha deshecho un saco y tienes mucho polvo",
+      "paragraphs": [
+        "Si abres un saco olvidado del invierno pasado y ves bastante polvo en el fondo, no tires todo el saco a la basura. Pásalo por un tamiz triple de acero inoxidable: todo grano entero superior a 2 mm que no se deshaga al apretarlo suavemente entre los dedos sigue siendo perfectamente válido para tus bonsáis.",
+        "El polvo fino descartado (menor de 2 mm) no sirve para macetas de bonsái porque tapona el drenaje, pero puedes aprovecharlo mezclándolo al 20% con sustrato universal para macetas normales de jardín, huerto urbano o plantas de balcón, donde mejora la retención de humedad sin estorbar."
+      ]
+    },
+    {
+      "id": "como-revisar-calidad-antes-de-usar",
+      "heading": "La prueba del apretón: cómo saber si la akadama guardada sigue apta",
+      "paragraphs": [
+        "Antes de trasplantar un árbol valioso con akadama almacenada del año anterior, coge cuatro o cinco granos entre el pulgar y el índice y aprieta con firmeza moderada. Un grano sano de Ibaraki Hard Quality resistirá la presión sin romperse o solo cederá si haces mucha fuerza, partiéndose en fragmentos duros.",
+        "Si el grano se desmorona al instante en barro blando entre los dedos o al sumergirlo 10 minutos en un vaso de agua se convierte en papilla, esa partida ha sufrido heladas húmedas y conviene relegarla a plantas de jardín o semilleros de entrenamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los sacos de akadama nuevos traen microagujeros de fábrica?",
+      "answer": "Sí, muchos sacos japoneses llevan pequeños orificios de ventilación para que no estallen en el transporte aéreo o marítimo. Por eso no debes dejarlos nunca directamente sobre tierra húmeda o bajo la lluvia aunque estén sin abrir."
+    },
+    {
+      "question": "¿La Kiryuzuna y la Pómice también se rompen si se hielan en el saco?",
+      "answer": "No les afecta igual. Tanto la pómice como la kiryuzuna son minerales volcánicos duros que resisten las heladas muchísimo mejor que la akadama, aunque guardarlas secas y cubiertas también evita que acumulen algas o suciedad."
+    },
+    {
+      "question": "¿Caduca la akadama si la guardo cinco años en un armario seco?",
+      "answer": "No caduca jamás. Al ser una arcilla mineral inerte, mientras permanezca seca y sin aplastarse conserva intactas sus propiedades físicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

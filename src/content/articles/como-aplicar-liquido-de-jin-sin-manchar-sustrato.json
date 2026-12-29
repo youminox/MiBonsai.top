@@ -1,0 +1,133 @@
+{
+  "id": 301,
+  "slug": "como-aplicar-liquido-de-jin-sin-manchar-sustrato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Cómo Aplicar Líquido de Jin en Madera Muerta Protegiendo el Sustrato",
+  "metaDescription": "Guía segura para aplicar líquido de jin (polisulfuro de calcio) en la madera muerta de tu bonsái sin quemar raíces, manchar la akadama ni decolorar la maceta.",
+  "primaryKeyword": "como aplicar liquido de jin bonsai",
+  "secondaryKeywords": [
+    "como aplicar liquido de jin bonsai",
+    "líquido de jin 250 ml",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Líquido de Jin 250 ml"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Madera Muerta",
+    "material": "Polisulfuro de calcio",
+    "speciesFit": "Enebros, Sabinas, Pinos y Olivos",
+    "seasonality": "Otoño / Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El líquido de jin (polisulfuro de calcio) blanquea y conserva la madera muerta frente a hongos, pero es muy alcalino y caústico para raíces y micorrizas. Antes de aplicarlo con pincel fino sobre la madera húmeda y limpia, cubre toda la superficie del sustrato y el nebari con film transparente o plástico grueso bien ajustado al tronco, y trabaja siempre al aire libre con guantes y gafas.",
+  "products": [
+    {
+      "name": "Líquido de Jin Concentrado para Bonsái 250 ml (Polisulfuro de Calcio)",
+      "badge": "Protector Madera Muerta",
+      "bestFor": "Blanquear y endurecer jins y sharis en enebros, sabinas, pinos y olivos",
+      "materialSpec": "Solución concentrada de polisulfuro cálcico",
+      "dimensionSpec": "Envase opaco de 250 ml",
+      "originSpec": "Formulación fitosanitaria tradicional",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "12–22 € / USD",
+      "keySpecs": ["Blanqueado mineral natural", "Acción antifúngica duradera", "Apto también como tratamiento invernal diluido"],
+      "pros": [
+        "Sella las fibras de la madera descortezada evitando que se pudra con el riego diario.",
+        "Permite graduar la intensidad del blanco según la dilución con agua o aplicando dos capas suaves."
+      ],
+      "cons": [
+        "Emite un olor fuerte a huevo podrido (azufre) y mancha irreversiblemente ropa, cerámica porosa y metales."
+      ],
+      "analysis": "Un frasco de 250 ml de líquido de jin rinde para decenas de árboles si se conserva bien cerrado y alejado de la luz solar. Aplicado correctamente una vez al año tras limpiar la madera vieja con cepillo de latón, transforma la madera amarillenta recién tallada en un blanco hueso mate de aspecto envejecido.",
+      "queryES": "liquido de jin bonsai 250ml",
+      "queryUS": "lime sulfur bonsai jin liquid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-madera-y-proteccion",
+      "heading": "Preparación previa: por qué debes proteger el sustrato, el nebari y la maceta.",
+      "paragraphs": [
+        "El polisulfuro de calcio tiene un pH extremadamente alcalino cercano a 11. Si una gota gotea sobre la akadama, quema los pelos absorbentes superficiales, altera bruscamente el pH del cepellón y destruye las micorrizas de pinos y enebros. Además, sobre macetas sin esmaltar o piedra porosa deja manchas amarillentas casi imposibles de quitar.",
+        "Antes de destapar el bote, envuelve toda la boca de la maceta y la base del tronco con film plástico transparente o una bolsa recortada, sellando la unión alrededor del cuello de raíces con cinta de carrocero. Si tienes musgo decorativo en la superficie, retíralo o tápalo por completo con papel absorbente húmedo debajo del plástico."
+      ]
+    },
+    {
+      "id": "pasos-aplicacion-pincel",
+      "heading": "Cómo aplicarlo paso a paso para lograr un blanco natural y no pintura plástica.",
+      "paragraphs": [
+        "El fallo estético más habitual es dar una capa espesa de líquido puro sobre madera seca, obteniendo un blanco tiza artificial que salta a la vista. La técnica profesional busca que la madera absorba el producto de manera uniforme en las grietas y vetas.",
+        "Primero cepilla el jin o el shari con un cepillo de cerdas de nailon o latón suave para quitar polvo y madera blanda. Después humedece ligeramente la madera muerta con agua limpia usando un pincel (solo humedecer, sin chorrear) y espera cinco minutos. Moja un pincel sintético viejo en el líquido de jin puro o diluido 1:1 en agua y extiende trazos finos siguiendo la veta natural, evitando tocar la línea viva del cambium."
+      ],
+      "table": {
+        "caption": "Diluciones y frecuencia según el objetivo del tratamiento",
+        "headers": ["Aplicación", "Dilución con Agua", "Época Recomendada", "Resultado Esperado"],
+        "rows": [
+          ["Madera muerta recién tallada (Jin/Shari)", "Puro o 2:1 (líquido:agua)", "Otoño / Invierno", "Blanqueado intenso y sellado antifúngico"],
+          ["Mantenimiento anual de madera vieja", "1:1 o 1:2", "Final de invierno", "Tono hueso suave sin efecto tiza"],
+          ["Efecto envejecido con tinta china", "Puro + gota mínima de tinta aparte", "Invierno seco", "Contraste grisáceo realista en vetas"],
+          ["Tratamiento invernal de corteza (caducos)", "1:20 a 1:30", "Reposo invernal sin yemas abiertas", "Control de huevos de ácaros, cochinilla y hongos"]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-y-limpieza-post",
+      "heading": "Seguridad personal y protocolo de secado tras pintar.",
+      "paragraphs": [
+        "Trabaja siempre en exterior o en un balcón muy ventilado; los vapores sulfurosos irritan garganta y ojos en habitaciones cerradas. Ponte guantes de nitrilo y gafas protectoras para evitar salpicaduras al sacudir el pincel."
+      ],
+      "callout": {
+        "label": "No riegues de inmediato",
+        "text": "Una vez aplicado el líquido de jin, deja secar el árbol a la sombra durante al menos 24 horas sin mojar la madera. Si riegas o llueve antes de tiempo, el producto aún fresco escurrirá hacia la tierra y teñirá la corteza viva."
+      }
+    },
+    {
+      "id": "errores-frecuentes-jin",
+      "heading": "Cuatro errores que estropean la madera muerta y la corteza.",
+      "paragraphs": [
+        "Respetar los límites entre la madera muerta y la vena viva de savia garantiza que el árbol siga cicatrizando el borde del shari sin retiradas de corteza."
+      ],
+      "bullets": [
+        "Aplicarlo a pleno sol de verano: el calor seca el líquido al instante en superficie sin dejar que penetre en las fibras.",
+        "Pintar con el pincel empapado encima de la línea verde del cambium, quemando la corteza viva adyacente.",
+        "Usar pinceles de pelo natural caros: el polisulfuro quema y endurece las cerdas animales en una sola sesión; usa pinceles sintéticos económicos.",
+        "Guardar el bote en un estante transparente al sol: la luz descompone el azufre y hace que pierda su capacidad blanqueadora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el líquido de jin se ve amarillo o naranja recién puesto?",
+      "answer": "Es completamente normal. El polisulfuro de calcio tiene un tono ámbar rojizo en líquido; al reaccionar con el oxígeno y secarse durante 12 a 24 horas, vira progresivamente hacia el blanco hueso característico."
+    },
+    {
+      "question": "¿Cuánto tarda en desaparecer el olor a azufre?",
+      "answer": "Al aire libre el olor intenso desaparece en pocas horas tras el secado completo, aunque si llueve o pulverizas agua sobre la madera durante la primera semana puede notarse un leve rastro sulfuroso."
+    },
+    {
+      "question": "¿Se puede aplicar en árboles caducos como Olivos o Arces?",
+      "answer": "En Olivo y Boj queda espectacular y protege su madera dura durante años. En Arces u otras frondosas de madera blanda se usa poco porque su madera muerta tiende a pudrirse con rapidez aunque se trate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

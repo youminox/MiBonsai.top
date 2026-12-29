@@ -1,0 +1,133 @@
+{
+  "id": 306,
+  "slug": "quemadura-por-exceso-abono-lavado-raices-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Cómo Salvar un Bonsái Quemado por Exceso de Fertilizante Químico",
+  "metaDescription": "Protocolo de urgencia para salvar un bonsái con quemadura por exceso de abono químico: síntomas en hojas, lavado profundo de raíces paso a paso y cuidados de recuperación.",
+  "primaryKeyword": "exceso de abono bonsai lavado raices",
+  "secondaryKeywords": [
+    "exceso de abono bonsai lavado raices",
+    "regadera cuello largo roseta latón",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Regadera Cuello Largo Roseta Latón"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Rescate y Fitosanidad",
+    "material": "Lavado de sales / Agua blanda",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Urgencia todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si has aplicado más abono químico del debido y las puntas de las hojas se vuelven marrones o negras en pocas horas, actúa de inmediato realizando un lavado profundo de sales: riega de forma continua y abundante con agua blanda o de lluvia usando una regadera de roseta fina durante 5 a 10 minutos para expulsar los fertilizantes por el drenaje, retira restos sólidos y pasa el árbol a sombra total sin abonar durante seis semanas.",
+  "products": [
+    {
+      "name": "Regadera de Cuello Largo con Roseta Fina de Latón (4 Litros)",
+      "badge": "Esencial para Lavado de Sales",
+      "bestFor": "Realizar lavados prolongados de sustrato sin deslavar la akadama ni dañar raíces débiles",
+      "materialSpec": "Depósito de 4 L + flor microperforada de latón",
+      "dimensionSpec": "Capacidad 4 litros · Cuello largo",
+      "originSpec": "Diseño japonés para bonsái",
+      "useLevel": "Todos los niveles",
+      "priceRange": "26–44 € / USD",
+      "keySpecs": ["Lluvia suave de alto caudal", "Gran capacidad para lavados profundos", "Roseta desmontable"],
+      "pros": [
+        "Los 4 litros de capacidad permiten enjuagar el cepellón de forma continua sin cavar hoyos en la superficie.",
+        "La presión suave evita desenterrar las raicillas finas mientras arrastra el exceso de sales minerales hacia el fondo."
+      ],
+      "cons": [
+        "Llena pesa algo más de 4 kg, aunque se maneja cómodamente sujetándola por el asa trasera."
+      ],
+      "analysis": "En un rescate por sobrefertilización necesitas pasar varias veces el volumen de la maceta en agua limpia sin destruir la estructura física del sustrato. Una regadera de 4 litros con roseta fina de latón ofrece el equilibrio perfecto entre caudal abundante para diluir sales y delicadeza en el impacto sobre el sustrato.",
+      "queryES": "regadera cuello largo bonsai 4 litros roseta laton",
+      "queryUS": "4 liter bonsai watering can brass rose"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-quemadura-osmotica",
+      "heading": "Por qué el exceso de abono químico seca un bonsái aunque la tierra esté mojada.",
+      "paragraphs": [
+        "Los fertilizantes líquidos minerales y granulados de síntesis están formulados con sales solubles de rápida absorción. Cuando se aplica una dosis excesiva —o se abona sobre un sustrato completamente seco— la concentración de sales en el agua de la maceta supera a la del interior de las raíces.",
+        "Por pura física osmótica, en lugar de absorber agua, las raíces sufren el proceso inverso: el sustrato salino extrae el agua de las células radiculares, deshidratando y quemando los pelos absorbentes en cuestión de horas. Es lo que se conoce como quemadura osmótica o estrés salino agudo."
+      ]
+    },
+    {
+      "id": "sintomas-quemadura-fertilizante",
+      "heading": "Cómo confirmar que el daño es por fertilizante y no por falta de agua.",
+      "paragraphs": [
+        "Las hojas quemadas por exceso de abono muestran un patrón característico que suele aparecer entre 24 y 72 horas después de la aplicación."
+      ],
+      "table": {
+        "caption": "Síntomas típicos de sobrefertilización en bonsái",
+        "headers": ["Parte del Árbol", "Señal de Alerta", "Diferencia frente a Sequía"],
+        "rows": [
+          ["Puntas y márgenes foliares", "Secos, negros o marrón rojizo con borde neto", "En sequía toda la hoja se ablanda y cae uniforme"],
+          ["Brotes tiernos nuevos", "Se enroscan, marchitan y oscurecen rápido", "En sequía simplemente cuelgan lánguidos antes de secarse"],
+          ["Superficie del sustrato", "Costra blanca salina o cristalitos visibles", "Superficie pálida y polvorienta sin sales"],
+          ["Olor del cepellón", "Olor químico o amoniacal intenso", "Olor neutro a tierra seca"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-lavado-paso-a-paso",
+      "heading": "Protocolo de lavado de raíces en 4 pasos para frenar el daño.",
+      "paragraphs": [
+        "La rapidez de respuesta marca la diferencia entre perder solo unas hojas o perder el árbol entero. Si acabas de darte cuenta del error de dosificación, ejecuta este lavado el mismo día."
+      ],
+      "callout": {
+        "label": "Regla de los 3 volúmenes",
+        "text": "Para lavar eficazmente un sustrato saturado de sales, haz pasar por la maceta un volumen de agua equivalente al menos a tres o cuatro veces la capacidad de la maceta, dejando escurrir entre pasada y pasada."
+      },
+      "bullets": [
+        "Retira de inmediato cualquier resto de abono sólido granulado, bolitas azules o bastoncillos de la superficie del sustrato.",
+        "Lleva la maceta al fregadero o jardín y aplica pasadas lentas y abundantes con agua blanda (idealmente de lluvia, destilada o reposada baja en cal) hasta que el agua salga totalmente transparente por el drenaje.",
+        "Si el sustrato está muy compactado y el agua no baja rápido, sumerge la maceta 5 minutos en agua limpia, sácala para que drene por completo y repite dos veces para diluir las sales internas.",
+        "Coloca el bonsái en sombra luminosa protegida del viento seco y NO vuelvas a abonar absolutamente nada hasta que pasen 45 días y veas brotes nuevos sanos."
+      ]
+    },
+    {
+      "id": "prevencion-abonado-seguro",
+      "heading": "Cómo abonar sin volver a quemar raíces nunca más.",
+      "paragraphs": [
+        "Para evitar sustos futuros, riega siempre con agua sola antes de aplicar cualquier abono líquido mineral, y utiliza por defecto la mitad de la dosis recomendada por el fabricante en árboles delicados como Arces japoneses y Azaleas Satsuki. Mejor dosis suaves frecuentes o abonos orgánicos sólidos de liberación lenta que choques químicos concentrados.",
+        "Ten especial cuidado durante los meses de julio y agosto cuando las temperaturas superan los 34 °C: el agua se evapora rápido de la maceta y concentra cualquier sal disuelta alrededor de las raicillas más jóvenes. En esa época suspende los fertilizantes químicos solubles y apóyate únicamente en riegos limpios y sombra parcial si es necesario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo trasplantar de urgencia el bonsái quemado por abono?",
+      "answer": "Solo si usaste un fertilizante granulado de liberación prolongada mezclado dentro de la tierra que sigue soltando sales al regar, o si el sustrato está totalmente encharcado en barro. Si fue abono líquido, un lavado profundo sin tocar las raíces evita añadir el estrés del trasplante."
+    },
+    {
+      "question": "¿Sirve aplicar aminoácidos o HB-101 justo después del lavado?",
+      "answer": "Espera dos o tres días tras el lavado para que el cepellón recupere aireación, y entonces puedes aplicar un bioestimulante suave sin NPK como HB-101 o extracto de algas muy diluido para ayudar a la recuperación."
+    },
+    {
+      "question": "¿Debo podar las hojas con puntas quemadas?",
+      "answer": "No defolies el árbol estresado. Deja que conserve toda la parte verde funcional de sus hojas para seguir haciendo fotosíntesis; ya caerán o se recortarán cuando brote con fuerza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

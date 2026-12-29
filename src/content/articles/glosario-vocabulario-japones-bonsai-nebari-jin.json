@@ -1,0 +1,141 @@
+{
+  "id": 68,
+  "slug": "glosario-vocabulario-japones-bonsai-nebari-jin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Vocabulario Japonés de Bonsái Esencial: Nebari, Tachiagari, Jin y Shari",
+  "metaDescription": "Guía práctica en español sobre diccionario vocabulario japones bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "diccionario vocabulario japones bonsai",
+  "secondaryKeywords": [
+    "diccionario vocabulario japones bonsai",
+    "técnicas del bonsái (john naka)",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Técnicas del Bonsái (John Naka)"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Terminología Técnica",
+    "material": "Glosario japonés-español",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Consulta todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vocabulario japonés del bonsái nombra con precisión cada parte estructural y técnica del árbol: Nebari designa la base de raíces radiales superficiales; Tachiagari es el primer tramo del tronco hasta la primera rama; Jin es una rama pelada de madera muerta; y Shari es una zona descortezada a lo largo del tronco vivo. Dominar estos términos facilita entender libros, fichas de cultivo y demostraciones profesionales.",
+  "products": [
+    {
+      "name": "Técnicas del Bonsái (Volumen I y II, John Yoshio Naka) en Español",
+      "badge": "Biblia Clásica del Bonsái",
+      "bestFor": "Profundizar en diseño, anatomía del árbol, madera muerta y terminología tradicional japonesa",
+      "materialSpec": "Obra clásica ilustrada con dibujos anatómicos a mano por el maestro",
+      "dimensionSpec": "Edición técnica de referencia en español",
+      "originSpec": "Escrito por el gran maestro nisei John Y. Naka",
+      "useLevel": "Intermedio a avanzado",
+      "priceRange": "32–55 € / USD",
+      "keySpecs": [
+        "Explica todos los estilos clásicos y sus reglas de proporción",
+        "Ilustraciones paso a paso de jin, shari y alambrado",
+        "Referencia histórica vigente en clubes de todo el mundo"
+      ],
+      "pros": [
+        "Sus diagramas claros hacen comprensibles conceptos complejos como el flujo visual, el equilibrio asimétrico y la profundidad.",
+        "Incluye glosario tradicional y principios aplicables a cualquier especie."
+      ],
+      "cons": [
+        "Algunas recomendaciones de sustratos de su época han sido actualizadas por la akadama moderna."
+      ],
+      "analysis": "Leer cualquier libro serio de bonsái sin conocer términos como nebari, sashieda o moyogi resulta frustrante. La obra de John Naka sigue siendo el manual definitivo para interiorizar la terminología japonesa ligada directamente al dibujo de cada rama y al porqué estético de cada técnica.",
+      "queryES": "tecnicas del bonsai john naka",
+      "queryUS": "bonsai techniques john naka"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-arbol-terminos",
+      "heading": "Términos anatómicos fundamentales: de las raíces al ápice.",
+      "paragraphs": [
+        "En japonés, cada zona del bonsái recibe un nombre distinto porque cumple un papel visual y fisiológico concreto. Cuando un maestro evalúa un árbol en un taller, recorre siempre su anatomía de abajo hacia arriba.",
+        "El Nebari es la corona de raíces superficiales que se abren en estrella y anclan visualmente el tronco al sustrato. Justo encima nace el Tachiagari, el tramo inicial del tronco que va desde el suelo hasta la primera rama; debe mostrar fuerza, movimiento y buena conicidad (Kokejun). La primera rama principal se llama Sashieda (o Ichi-no-eda) y marca la dirección dominante del diseño, mientras que las ramas traseras encargadas de dar profundidad tridimensional reciben el nombre de Ura-eda. Finalmente, el ápice o copa superior se denomina Jushin."
+      ]
+    },
+    {
+      "id": "madera-muerta-y-estilos",
+      "heading": "Madera muerta (Jin, Shari, Sabamiki) y estilos clásicos más nombrados.",
+      "paragraphs": [
+        "Las coníferas de montaña como pinos y enebros suelen exhibir madera muerta blanqueada por el sol y la intemperie. Diferenciar correctamente sus nombres evita confusiones al leer guías de tallado o aplicación de líquido de jin."
+      ],
+      "table": {
+        "caption": "Glosario rápido de términos japoneses imprescindibles en bonsái",
+        "headers": ["Término Japonés", "Significado Técnico", "En Qué Árboles Aparece", "Importancia Práctica"],
+        "rows": [
+          ["Nebari", "Raíces superficiales radiales visibles", "Todas las especies", "Define estabilidad visual y frente"],
+          ["Tachiagari", "Tramo inicial del tronco hasta 1.ª rama", "Todas las especies", "Debe verse limpio y cónico"],
+          ["Jin", "Rama muerta descortezada y blanqueada", "Pinos, enebros, tejos", "Evoca vejez y clima extremo"],
+          ["Shari", "Vena de madera muerta a lo largo del tronco", "Coníferas y olivos", "Acentúa el movimiento junto a vena viva"],
+          ["Mekiri / Metsumi", "Poda de velas / pinzado de brotes", "Pinos y caducifolios", "Equilibra vigor y reduce tamaño de hoja"],
+          ["Yamadori", "Árbol recolectado de la naturaleza (con permiso)", "Pinos, sabinas, olivos", "Material maduro con carácter único"]
+        ]
+      }
+    },
+    {
+      "id": "estilos-basicos-que-debes-conocer",
+      "heading": "Los cinco estilos básicos que aparecen en cualquier etiqueta o ficha.",
+      "paragraphs": [
+        "Además de las partes del árbol, los cinco estilos tradicionales japoneses describen la inclinación general del tronco y la dirección del crecimiento. Chokkan es el estilo recto formal, vertical y con ramificación equilibrada; Moyogi es el recto informal con curvas suaves en S donde el ápice vuelve sobre la base; y Shakan define al tronco inclinado por el viento dominante o la búsqueda de luz.",
+        "Cuando el tronco cuelga claramente por debajo del fondo de la maceta se denomina Kengai (cascada) o Han-kengai (semicascada si no baja del borde inferior de la cerámica). Por último, Hokidachi (estilo escoba) agrupa a caducifolios como el Olmo o el Zelkova con tronco recto que se abre en abanico simétrico, mientras que Bunjingi (literati) representa árboles altos, delgados, de curvas sutiles y sin ramas bajas inspirados en la pintura china clásica."
+      ],
+      "callout": {
+        "label": "No confundas Bankan con Moyogi",
+        "text": "Aunque ambos tienen curvas, Moyogi muestra curvas naturales suaves y equilibradas, mientras que Bankan describe troncos extremadamente retorcidos sobre sí mismos en bucles cerrados."
+      }
+    },
+    {
+      "id": "tecnicas-y-materiales-cotidianos",
+      "heading": "Palabras japonesas de cultivo diario que verás en sacos y herramientas.",
+      "paragraphs": [
+        "Incluso al comprar sustratos o tijeras por internet encontrarás términos japoneses que describen propiedades físicas muy concretas."
+      ],
+      "bullets": [
+        "Akadama: arcilla volcánica granular japonesa ('tierra roja en bolas') base de la mayoría de mezclas.",
+        "Kiryuzuna: arena volcánica ferrosa muy dura ideal para pinos y coníferas que exigen drenaje extremo.",
+        "Kanuma: tierra ácida amarillenta imprescindible para azaleas Satsuki y especies acidófilas.",
+        "Kusamono y Shitakusa: pequeñas plantas herbáceas o helechos en macetas minúsculas que acompañan al bonsái en exposiciones.",
+        "Tokonoma: hornacina tradicional japonesa donde se expone un bonsái junto a un pergamino (kakemono) y una planta de acento.",
+        "Kakei / Suiban: bandejas poco profundas sin agujeros de drenaje empleadas en la exposición de piedras paisaje (suiseki) o composiciones acuáticas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar nombres japoneses para practicar bonsái?",
+      "answer": "No es obligatorio para cultivar bien tu árbol, pero conocer los 15 o 20 términos básicos te abre la puerta a entender cualquier libro técnico, vídeo de demostración o catálogo de herramientas sin malentendidos."
+    },
+    {
+      "question": "¿Cuál es la diferencia exacta entre Jin y Shari?",
+      "answer": "Un Jin es siempre una rama (o el ápice) seca y pelada de corteza; un Shari es una franja de madera muerta tallada a lo largo del propio tronco vivo, dejando una vena viva paralela que alimenta la copa."
+    },
+    {
+      "question": "¿Qué significa 'Satsuki' en las azaleas bonsái?",
+      "answer": "En japonés tradicional, Satsuki significa 'quinto mes' (mayo) y hace referencia a la época en que florecen abundantemente las variedades de Rhododendron indicum cultivadas como bonsái."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

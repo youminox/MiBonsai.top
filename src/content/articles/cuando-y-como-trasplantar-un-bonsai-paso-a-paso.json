@@ -1,0 +1,134 @@
+{
+  "id": 51,
+  "slug": "cuando-y-como-trasplantar-un-bonsai-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cuándo y Cómo Trasplantar un Bonsái Paso a Paso sin Estrés",
+  "metaDescription": "Guía paso a paso para trasplantar un bonsái sin estrés: cuándo es la época exacta según especie, preparación de maceta, poda de raíces, anclaje y post-cuidado.",
+  "primaryKeyword": "cuando y como trasplantar un bonsai",
+  "secondaryKeywords": [
+    "cuando y como trasplantar un bonsai",
+    "wazakura rastrillo de raíces 3 púas",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Rastrillo de Raíces 3 Púas"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante y Raíces",
+    "material": "Rastrillo Raíces Wazakura",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Final invierno / Primavera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El trasplante de un bonsái se realiza cada 2 a 4 años cuando el árbol empieza a despertar de su reposo (final de invierno en caducos, primavera cálida en tropicales como Ficus). Nunca trasplantes en pleno verano ni en invierno helado: peina las raíces radialmente con un rastrillo de tres púas, recorta máximo un tercio del cepellón, ancla el tronco con alambre y rellena con sustrato mineral tamizado.",
+  "products": [
+    {
+      "name": "Wazakura Rastrillo de Raíces 3 Púas con Espátula (Acero Japonés)",
+      "badge": "Herramienta Trasplante",
+      "bestFor": "Desenredar cepellones compactados sin romper las raicillas finas y compactar sustrato nuevo",
+      "materialSpec": "Acero al carbono forjado en Japón",
+      "dimensionSpec": "220 mm · Doble cabezal (rastrillo + espátula)",
+      "originSpec": "Sanjo, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–34 € / USD",
+      "keySpecs": ["3 púas curvas resistentes", "Espátula trasera de presión", "Mango ergonómico firme"],
+      "pros": [
+        "Las tres púas penetran entre raíces apelmazadas siguiendo su sentido natural sin desgarrar el cuello del tronco.",
+        "La espátula del extremo opuesto sirve para separar el cepellón pegado a las paredes de la maceta antes de extraerlo."
+      ],
+      "cons": [
+        "Secar bien la humedad de la tierra tras el trasplante para evitar óxido en las púas de acero."
+      ],
+      "analysis": "Intentar desenredar un cepellón duro tirando con los dedos suele arrancar las raicillas absorbentes más valiosas. El rastrillo japonés de 3 púas de Wazakura peina radialmente desde el tronco hacia afuera con control total, dejando las raíces listas para el recorte limpio.",
+      "queryES": "wazakura rastrillo raices bonsai 3 puas",
+      "queryUS": "wazakura bonsai root rake 3 prong"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-trasplantar-y-senales",
+      "heading": "Cómo saber que tu bonsái pide trasplante y cuándo hacerlo.",
+      "paragraphs": [
+        "No trasplantes por capricho cada primavera si el árbol no lo necesita. Un bonsái joven en crecimiento rápido suele requerir trasplante cada dos años, mientras que ejemplares maduros o coníferas lentas pueden esperar tres o cuatro años. Las tres señales inequívocas de que ha llegado el momento son: raíces saliendo por los agujeros inferiores, el cepellón entero levantándose como un bloque fuera de la maceta al empujarlo, y agua que tarda en infiltrarse porque el sustrato se ha vuelto compacto.",
+        "El momento biológico perfecto dura apenas dos o tres semanas al año: en caducos de exterior (Arce, Olmo, Granado) es justo cuando las yemas se hinchan y muestran color antes de abrir las hojas; en tropicales (Ficus, Carmona) es al final de la primavera con noches templadas; y en coníferas (Pinos, Enebros) al inicio de la primavera cuando las puntas de las raíces blancas empiezan a alargar."
+      ],
+      "table": {
+        "caption": "Ventana óptima y frecuencia de trasplante según grupo de especie",
+        "headers": ["Grupo de Especie", "Época Exacta", "Frecuencia Media", "Límite Seguro de Poda de Raíz"],
+        "rows": [
+          ["Caducos (Arce, Olmo, Haya)", "Final invierno (yemas hinchadas)", "Cada 2 – 3 años", "Hasta 30–35 % del cepellón"],
+          ["Tropicales (Ficus, Carmona)", "Final primavera / inicio verano", "Cada 2 – 3 años", "Hasta 25–30 % (dejar raíces finas)"],
+          ["Coníferas (Pino, Enebro)", "Inicio de primavera", "Cada 3 – 5 años", "Máximo 20–25 % (respetar micorrizas)"],
+          ["Azalea Satsuki", "Justo tras terminar la floración", "Cada 2 – 3 años", "Peinar sin dañar el cepellón fino"]
+        ]
+      }
+    },
+    {
+      "id": "preparar-maceta-rejillas-anclaje",
+      "heading": "Preparación previa de la maceta antes de sacar el árbol.",
+      "paragraphs": [
+        "Antes de tocar el árbol, deja la maceta limpia completamente preparada sobre la mesa para que las raíces expuestas al aire pasen el menor tiempo posible fuera de tierra. Coloca rejillas plásticas sobre los agujeros de drenaje sujetas con clips de alambre de aluminio de 1.5 mm para que el sustrato no se escape.",
+        "Pasa después dos trozos largos de alambre de aluminio anodizado (1.5 a 2.5 mm según peso del árbol) por los orificios de anclaje de la base y déjalos colgando hacia afuera. Termina extendiendo una capa de drenaje de 1 a 2 cm con grano grueso en el fondo y un pequeño montículo central de sustrato tamizado donde apoyará la base del tronco."
+      ]
+    },
+    {
+      "id": "peinado-recorte-y-palillado",
+      "heading": "Paso a paso: peinado, recorte de raíces, anclaje y palillado.",
+      "paragraphs": [
+        "Pasa una espátula alrededor del borde interior de la maceta vieja para despegar las raíces y extrae el árbol con suavidad. Con el sustrato casi seco (nunca recién regado ni hecho barro), utiliza el rastrillo de tres púas peinando desde el centro del tronco hacia el exterior para soltar la tierra vieja y desenredar las raíces largas que daban vueltas en espiral.",
+        "Recorta con tijeras limpias de raíces las que crecen directamente hacia abajo bajo el tronco (raíz pivotante) y reduce alrededor de un tercio de las raíces largas perimetrales, conservando el máximo posible de raicillas finas jóvenes cerca del tronco. Sienta el bonsái sobre el montículo preparado, cruza los alambres de anclaje sobre el cepellón y apriétalos con alicates hasta que puedas levantar la maceta cogiendo el árbol por el tronco sin que baile ni un milímetro."
+      ],
+      "callout": {
+        "label": "La importancia del palillado",
+        "text": "Al rellenar con akadama seca alrededor de las raíces, introduce un palillo de bambú haciendo movimientos suaves en zigzag para empujar los granos entre los huecos ocultos bajo el tronco. Si quedan bolsas de aire sin rellenar, esas raíces se secarán."
+      }
+    },
+    {
+      "id": "cuidados-post-trasplante",
+      "heading": "Cuidados críticos durante las 4 semanas posteriores al trasplante.",
+      "paragraphs": [
+        "Una vez completado el relleno y el palillado, riega a fondo en doble pasada con regadera de roseta fina hasta que el agua salga transparente por debajo. Coloca el bonsái en un lugar protegido del viento fuerte, de las heladas nocturnas y del sol directo intenso durante tres a cuatro semanas mientras las raíces cicatrizan y emiten pelos absorbentes nuevos.",
+        "Suspende por completo cualquier abono químico u orgánico durante al menos un mes tras el trasplante: fertilizar sobre raíces recién cortadas puede quemar los extremos tiernos y frenar la recuperación. Solo cuando observes brotes nuevos creciendo con claridad podrás devolver el árbol a su ubicación habitual de sol y reanudar el abonado."
+      ],
+      "bullets": [
+        "Ten un pulverizador de agua a mano mientras trabajas las raíces para rociarlas cada pocos minutos si el ambiente está seco.",
+        "No trasplantes un árbol enfermo o muy débil recortando raíces; en ese caso haz solo un falso trasplante sin tocar el cepellón a una maceta más amplia con akadama alrededor.",
+        "Evita alambrar ramas o hacer podas drásticas en la misma semana en que recortas raíces, salvo en caducos muy vigorosos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo trasplantar un bonsái recién comprado en verano?",
+      "answer": "Si el árbol está en apuros en pleno verano, realiza únicamente un falso trasplante: sácalo sin deshacer el cepellón y colócalo en una maceta algo mayor rellenando los bordes con akadama y pómice. Espera a la primavera siguiente para limpiar y podar raíces."
+    },
+    {
+      "question": "¿Es obligatorio atar el bonsái con alambre a la maceta?",
+      "answer": "Sí, es imprescindible. Si el viento o el riego mueven ligeramente el tronco, los micropelos absorbentes nuevos que apenas miden milímetros se rompen continuamente y el árbol tarda meses en agarrar."
+    },
+    {
+      "question": "¿Sirve el polvo de enraizamiento (hormonas) al trasplantar?",
+      "answer": "En especies sanas no es necesario, aunque aplicar un bioestimulante radicular suave (como algas marinas o aminoácidos líquidos en el primer riego) ayuda a reducir el estrés tras el corte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

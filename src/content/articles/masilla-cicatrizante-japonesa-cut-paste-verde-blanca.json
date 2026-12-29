@@ -1,0 +1,185 @@
+{
+  "id": 105,
+  "slug": "masilla-cicatrizante-japonesa-cut-paste-verde-blanca",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Masilla Cicatrizante Japonesa Cut Paste (Verde y Blanca): Análisis",
+  "metaDescription": "Análisis de la masilla cicatrizante japonesa Cut Paste (tapa verde para caducos y tapa blanca para coníferas): cómo aplicarla, pros, contras y frente a Kiyonal.",
+  "primaryKeyword": "masilla cicatrizante cut paste bonsai",
+  "secondaryKeywords": [
+    "cut paste tapa verde 160 g",
+    "cut paste tapa blanca 190 g",
+    "pasta kiyonal 100 g",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Cut Paste Tapa Verde 160 g",
+    "Cut Paste Tapa Blanca 190 g",
+    "Pasta Kiyonal 100 g"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cicatrización y Poda",
+    "material": "Masilla Moldeable Japonesa",
+    "speciesFit": "Caducos (Verde) y Coníferas (Blanca)",
+    "seasonality": "Tras Poda Gruesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La masilla japonesa Cut Paste (envase de tapa verde de 160 g para caducos y tapa blanca de 190 g para coníferas) es el sellador tradicional más cómodo para cubrir cortes gruesos de poda en bonsái sin manchar la corteza. A diferencia de la pasta líquida Kiyonal, que forma una película brillante permanente tipo látex, Cut Paste se moldea con los dedos mojados como plastilina densa, protege el cambium de la desecación y se desprende limpia cuando el callo cicatricial ha cerrado la herida.",
+  "comparisonTable": {
+    "caption": "Comparativa de pastas y masillas cicatrizantes japonesas en Amazon.",
+    "headers": ["Producto", "Formato / Textura", "Especies Recomendadas", "Acabado Visual", "Facilidad de Retirada"],
+    "rows": [
+      ["Cut Paste Tapa Verde 160 g", "Masilla sólida moldeable", "Arces, Olmos, Ficus, Frutales (caducos)", "Gris/beige mate discreto", "Se despega sola al cerrar el callo"],
+      ["Cut Paste Tapa Blanca 190 g", "Masilla resinosa más pegajosa", "Pinos, Enebros, Sabinas (coníferas)", "Crema/gris mate", "Muy adherente sobre resina"],
+      ["Pasta Kiyonal 100 g (Tubo)", "Pasta cremosa líquida en tubo", "Todo tipo de especies (cortes finos)", "Película marrón brillante", "Permanece adherida hasta desgastarse"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Masilla Cicatrizante Japonesa Cut Paste Tapa Verde 160 g (Caducos)",
+      "badge": "Estándar Caducos",
+      "bestFor": "Sellar cortes de poda de más de 5–8 mm en arces, olmos, granados, ficus y caducos",
+      "materialSpec": "Masilla selladora japonesa a base de resinas y agentes cicatrizantes suaves",
+      "dimensionSpec": "Bote 160 g · Rinde decenas de podas",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Principiante a Coleccionista",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": ["No gotea ni mancha corteza", "Mantiene húmedo el borde del cambium", "Larga conservación en bote cerrado"],
+      "pros": [
+        "Permite formar un botón plano exactamente del tamaño del corte sin escurrirse por el tronco.",
+        "Protege el anillo de crecimiento frente al viento seco y las heladas tardías.",
+        "Cuando el árbol cierra la herida, la masilla se levanta limpiamente sin dejar cercos brillantes."
+      ],
+      "cons": [
+        "En invierno muy frío se vuelve algo dura y hay que amasarla unos segundos entre los dedos.",
+        "No se adhiere bien si el corte está mojado por savia abundante o lluvia."
+      ],
+      "analysis": "Quien prueba Cut Paste Tapa Verde tras haber usado mastic asfáltico negro de jardinería o colas espesas entiende enseguida por qué los viveros japoneses no la cambian. En cortes cóncavos realizados con podadora sobre Acer palmatum o Zelkova, el mayor enemigo es la retracción de la corteza en los bordes de la herida. Cut Paste sella el perímetro herméticamente, mantiene la humedad natural del cambium y favorece un rodillo de callo uniforme y plano.",
+      "queryES": "masilla cicatrizante bonsai cut paste verde 160g",
+      "queryUS": "japanese bonsai cut paste green lid 160g"
+    },
+    {
+      "name": "Masilla Cicatrizante Japonesa Cut Paste Tapa Blanca 190 g (Coníferas)",
+      "badge": "Específico Pinos",
+      "bestFor": "Sellar podas en pinos, enebros y sabinas donde la resina natural dificulta el pegado",
+      "materialSpec": "Masilla japonesa enriquecida de mayor adherencia",
+      "dimensionSpec": "Bote 190 g",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "19–28 € / USD",
+      "keySpecs": ["Adherencia reforzada en resina", "Color discreto en corteza rugosa", "Frena el sangrado excesivo"],
+      "pros": [
+        "Se agarra mucho mejor que la tapa verde sobre madera resinosa de Pinus thunbergii o Juniperus.",
+        "Aísla la herida del ataque de insectos perforadores atraídos por el olor a resina."
+      ],
+      "cons": [
+        "Es más pegajosa en los dedos si olvidas humedecerlos antes de moldearla."
+      ],
+      "analysis": "Aunque los pinos producen su propia resina protectora, cuando haces un corte grande en una rama de sacrificio o limpias un tocón viejo conviene sellar los bordes para evitar que la corteza se retire hacia atrás. La versión de Tapa Blanca de 190 g tiene una formulación más adherente pensada exactamente para ese tipo de madera.",
+      "queryES": "cut paste tapa blanca bonsai 190g",
+      "queryUS": "japanese bonsai cut paste white lid 190g"
+    },
+    {
+      "name": "Pasta Cicatrizante Kiyonal 100 g (Tubo)",
+      "badge": "Alternativa Líquida",
+      "bestFor": "Cortes pequeños (3–8 mm), heridas alargadas de shari o zonas estrechas entre ramas",
+      "materialSpec": "Pasta acrílica selladora en tubo con boquilla",
+      "dimensionSpec": "Tubo 100 g",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–20 € / USD",
+      "keySpecs": ["Aplicación directa sin amasar", "Secado rápido impermeable", "Ideal para cortes pequeños"],
+      "pros": [
+        "Muy rápida de aplicar en decenas de cortes finos de pinzado estructural.",
+        "No se cae por golpes accidentales ni con riegos fuertes."
+      ],
+      "cons": [
+        "Deja una película oscura brillante que tarda meses en desaparecer y resulta menos estética en exposiciones."
+      ],
+      "analysis": "Kiyonal es el complemento perfecto de Cut Paste, no su rival excluyente. Para heridas gruesas de más de 1 cm en troncos visibles, Cut Paste queda más natural y facilita una cicatrización más limpia; para cortes medianos escondidos entre ramas finas, el tubo de Kiyonal es mucho más ágil.",
+      "queryES": "pasta cicatrizante kiyonal bonsai 100g",
+      "queryUS": "kiyonal bonsai wound sealant 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tapa-verde-vs-blanca",
+      "heading": "Tapa Verde vs Tapa Blanca: qué cambia realmente entre ambos botes.",
+      "paragraphs": [
+        "La confusión más habitual al comprar Cut Paste en Amazon es pensar que verde y blanca son idénticas salvo por el color del tapón. Aunque ambas comparten el formato de masilla sólida grisácea, la Tapa Verde (160 g) está formulada específicamente para frondosas y caducos: es algo más suave, menos pegajosa y pensada para retirarse fácilmente cuando el callo de un arce o un olmo empuja desde los bordes.",
+        "La Tapa Blanca (190 g), en cambio, está diseñada para coníferas (pinos, enebros, tejos). Su textura es ligeramente más adhesiva y tenaz para pegarse sobre cortes que exudan resina y permanecer sellando la madera durante más tiempo, ya que las coníferas cicatrizan más lento que los caducos."
+      ]
+    },
+    {
+      "id": "como-aplicar-cut-paste-sin-que-caiga",
+      "heading": "El truco de los dedos húmedos para aplicarla en 10 segundos.",
+      "paragraphs": [
+        "Si intentas coger un trozo de Cut Paste con los dedos secos, se te pegará a la piel antes que al árbol. El truco de los viveros japoneses es tan sencillo como tener un vasito con agua al lado: moja la yema del pulgar y del índice antes de pellizcar una bolita de masilla del bote.",
+        "Amasa la bolita tres segundos para darle calor, colócala sobre el corte limpio y seco de la rama y presiónala con el dedo húmedo desde el centro hacia los bordes, extendiéndola apenas 1 mm por encima del anillo verde del cambium. Al secarse la humedad superficial, quedará firmemente pegada al árbol y tus dedos saldrán limpios."
+      ],
+      "bullets": [
+        "El corte debe estar completamente seco: si el árbol llora savia (arces en marzo o vides), espera a que pare o aplica primero una gota de líquido secante.",
+        "No pongas una bola gorda de 1 cm de grosor: basta una lámina fina de 1,5–2 mm que cubra toda la madera expuesta.",
+        "En cortes muy grandes (>3 cm), puedes sellar solo el anillo exterior del cambium o cubrir el centro con papel de aluminio antes de la masilla."
+      ]
+    },
+    {
+      "id": "cuando-usar-masilla-y-cuando-no",
+      "heading": "En qué cortes merece la pena sellar y cuándo puedes ahorrar producto.",
+      "paragraphs": [
+        "No hace falta gastar masilla en cada ramita fina de 2 mm que pinzas en verano; esas heridas minúsculas cierran solas en semanas. Reserva Cut Paste para cortes estructurales de más de 5–6 mm, heridas producidas al retirar una rama gruesa con podadora cóncava o cortes de raíces importantes durante el trasplante."
+      ],
+      "callout": {
+        "label": "Conservación del bote durante años",
+        "text": "Cierra siempre la tapa a presión inmediatamente después de usarla y guarda el bote en un lugar fresco alejado del sol directo. Si la superficie superior se endurece tras un año, retira esa fina costra: el interior seguirá blando."
+      }
+    },
+    {
+      "id": "errores-frecuentes-cicatrizacion",
+      "heading": "Errores que frenan la cicatrización aunque uses la mejor masilla.",
+      "paragraphs": [
+        "Ninguna pasta hace milagros si el corte inicial está mal hecho. Si dejas un tocón sobresaliendo o los bordes de la corteza quedan machacados por unas tijeras sin filo, el árbol no podrá envolver la herida. Repasa siempre el perímetro del corte con un cuchillo de injertos muy afilado (o la punta de una podadora esférica limpia) antes de aplicar Cut Paste."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según las especies de tu colección.",
+    "paragraphs": [
+      "Si tienes principalmente Arces, Olmos, Ficus, Granados o Manzanos, compra Cut Paste Tapa Verde 160 g: es la más limpia y fácil de trabajar. Si cultivas sobre todo Pinos, Enebros y Sabinas, elige Cut Paste Tapa Blanca 190 g.",
+      "Si quieres rapidez absoluta en cortes pequeños y medianos escondidos dentro de la copa, añade un tubo de Pasta Kiyonal 100 g como complemento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Cut Paste Tapa Verde en un pino si es la única que tengo?",
+      "answer": "Sí puedes usarla de forma puntual, pero asegúrate de limpiar cualquier gota de resina fresca del borde del corte antes de aplicarla para que no se despegue con el sol."
+    },
+    {
+      "question": "¿Cuándo debo quitar la masilla Cut Paste de la herida?",
+      "answer": "No hace falta quitarla manualmente; conforme el labio cicatricial crece hacia el centro, va empujando la masilla hacia afuera. Solo retírala si quieres revisar que no haya quedado humedad atrapada tras un invierno muy lluvioso."
+    },
+    {
+      "question": "¿Caduca la masilla japonesa Cut Paste?",
+      "answer": "Bien cerrada en un armario fresco dura perfectamente de 3 a 5 años sin perder propiedades selladoras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+    "que-grosor-calibre-alambre-elegir-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": 245,
+  "slug": "frecuencia-trasplante-bonsai-joven-vs-maduro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cada Cuántos Años Trasplantar un Bonsái Joven frente a un Ejemplar Maduro",
+  "metaDescription": "Guía práctica en español sobre cada cuantos anos trasplantar bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bons",
+  "primaryKeyword": "cada cuantos anos trasplantar bonsai",
+  "secondaryKeywords": [
+    "cada cuantos anos trasplantar bonsai",
+    "akadama ibaraki hard quality",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calendario de Trasplante",
+    "material": "Akadama Hard Quality",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La frecuencia de trasplante de un bonsái depende de su edad, especie y velocidad de crecimiento: un ejemplar joven en formación o una frondosa vigorosa (Arce, Olmo, Ficus) necesita trasplante cada 1 a 2 años para renovar raíces y evitar compactación, mientras que un bonsái maduro o una conífera establecida (Pino, Enebro) se trasplanta cada 3 a 5 años utilizando sustratos minerales resistentes como Akadama Ibaraki Hard Quality.",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Doble Línea Roja (14 L, Grano 3–6 mm)",
+      "badge": "Estándar de Larga Duración",
+      "bestFor": "Espaciar los trasplantes hasta 3–5 años en árboles maduros sin que el grano se deshaga en barro",
+      "materialSpec": "Arcilla volcánica japonesa horneada de alta dureza",
+      "dimensionSpec": "Saco 14 L · Granulometría media 3–6 mm",
+      "originSpec": "Prefectura de Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–42 € / USD",
+      "keySpecs": ["Resiste ciclos de helada", "Cambia de color al secar", "Estructura porosa duradera"],
+      "pros": [
+        "Su mayor resistencia mecánica evita que las raíces se asfixien entre trasplantes largos en pinos y arces maduros.",
+        "Permite controlar visualmente la humedad de la maceta al instante."
+      ],
+      "cons": [
+        "Requiere tamizado previo para retirar el polvo residual del transporte."
+      ],
+      "analysis": "La diferencia entre tener que trasplantar cada año por emergencia o poder respetar ciclos naturales de tres a cuatro años reside en la dureza del sustrato. La Akadama Ibaraki Hard Quality mantiene intactos sus poros durante varias temporadas, permitiendo que los ejemplares maduros desarrollen ramificación fina sin sufrir estrés radicular continuo.",
+      "queryES": "akadama ibaraki hard quality doble linea roja 14l",
+      "queryUS": "ibaraki hard quality akadama bonsai soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-frecuencia-con-edad",
+      "heading": "Por qué un bonsái joven pide trasplante antes que un árbol maduro",
+      "paragraphs": [
+        "Un árbol joven en fase de desarrollo emite raíces gruesas y rápidas buscando crecer en volumen. En apenas doce o dieciocho meses llena por completo una maceta de bonsái con un cordón denso de raíces que dan vueltas alrededor de las paredes internas, agotando el espacio y empujando el tronco hacia arriba.",
+        "En cambio, un bonsái maduro ya estabilizado y sometido a pinzado continuo crece mucho más despacio. Sus raíces son finas, fibrosas y equilibradas con el tamaño de la copa; trasplantarlo cada año sin necesidad frenaría su envejecimiento y le impediría consolidar ramificación terciaria fina."
+      ]
+    },
+    {
+      "id": "tabla-frecuencias-por-especie-y-edad",
+      "heading": "Intervalos orientativos según especie y grado de madurez",
+      "paragraphs": [
+        "Nunca trasplantes siguiendo un calendario ciego sin observar el árbol, pero utiliza esta referencia como punto de partida fiable para planificar tus primaveras:"
+      ],
+      "table": {
+        "caption": "Frecuencia recomendada de trasplante según especie y etapa del bonsái",
+        "headers": ["Especie / Grupo", "Árbol Joven (Formación)", "Árbol Maduro (Refinado)", "Señal Visual de Alerta"],
+        "rows": [
+          ["Olmo chino, Arce, Manzano", "Cada 1–2 años", "Cada 2–3 años", "Raíces saliendo por el drenaje o brotes débiles"],
+          ["Ficus retusa y Tropicales", "Cada 1–2 años", "Cada 3 años", "El cepellón se levanta por encima del labio de la maceta"],
+          ["Pinos (Negro, Silvestre)", "Cada 2–3 años", "Cada 4–5 años", "Agua tarda en bajar y acículas amarillean"],
+          ["Enebros (Juniperus) y Olivo", "Cada 2–3 años", "Cada 3–5 años", "Sustrato deshecho en barro y pérdida de vigor"]
+        ]
+      }
+    },
+    {
+      "id": "cuatro-senales-para-trasplantar-ya",
+      "heading": "Las 4 señales físicas que confirman que toca trasplantar esta primavera",
+      "paragraphs": [
+        "Más allá de los años transcurridos, el propio árbol y la maceta te avisan con claridad cuando el espacio radicular se ha agotado:"
+      ],
+      "bullets": [
+        "El agua de riego se queda estancada en la superficie varios segundos antes de bajar o resbala por los bordes sin penetrar.",
+        "El cepellón de raíces empuja literalmente el árbol hacia arriba formando un montículo duro sobre el borde cerámico.",
+        "Asoman raíces gruesas enrolladas por los agujeros inferiores de drenaje.",
+        "La akadama superficial ha perdido su forma granulada y se ha convertido en una pasta arcillosa compacta."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de sacar el árbol",
+        "text": "Si un bonsái está enfermo, deshidratado o acaba de sufrir una defoliación accidental, no lo trasplantes salvo pudrición extrema de raíces. Un trasplante consume reservas y exige un árbol mínimamente sano para cicatrizar."
+      }
+    },
+    {
+      "id": "trasplante-parcial-en-ejemplares-antiguos",
+      "heading": "Qué cambia en la poda de raíces de un ejemplar maduro",
+      "paragraphs": [
+        "En un árbol joven puedes renovar prácticamente todo el sustrato y recortar hasta un 40–50 % de la masa radicular para construir un nebari plano y radial. En un bonsái maduro de más de veinte años, especialmente en coníferas, la intervención debe ser mucho más conservadora: recorta únicamente entre un 15 % y un 25 % de las raíces exteriores y sustituye el sustrato degradado por Akadama Hard Quality nueva.",
+        "De hecho, en ejemplares centenarios o muy delicados (como viejos pinos blancos japoneses o hayas maduras), muchos maestros optan por el trasplante por sectores: renuevan primero la mitad derecha del sustrato y esperan dos años antes de limpiar la mitad izquierda. De este modo, el árbol nunca pierde más de un tercio de su red absorbente activa de golpe y mantiene intacta su colonia de micorrizas naturales.",
+        "Tras cualquier trasplante, tanto en ejemplares jóvenes como en árboles maduros, fija firmemente el tronco con alambre de anclaje a la maceta, protege el árbol del viento seco y el sol intenso durante dos semanas y no apliques abono hasta ver brotes nuevos activos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo trasplantar en otoño en lugar de primavera?",
+      "answer": "En climas mediterráneos suaves sin heladas tempranas, muchas especies toleran un trasplante otoñal ligero al caer la hoja (septiembre-octubre), pero la primavera justo al hincharse las yemas sigue siendo la ventana más segura para la mayoría de aficionados."
+    },
+    {
+      "question": "¿Qué pasa si dejo pasar 5 años sin trasplantar un arce o un olmo?",
+      "answer": "Las raíces llenarán la maceta formando un bloque impenetrable donde no entra agua ni oxígeno. El árbol empezará a secar ramitas finas interiores y sufrirá carencias graves en verano."
+    },
+    {
+      "question": "¿Hay que cambiar a una maceta más grande en cada trasplante?",
+      "answer": "No. Si el árbol ya tiene el tamaño final deseado, vuelve a la misma maceta después de podar el borde del cepellón y renovar el sustrato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

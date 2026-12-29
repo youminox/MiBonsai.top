@@ -1,0 +1,134 @@
+{
+  "id": 48,
+  "slug": "por-que-tamizar-polvo-sustrato-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Por Qué Hay Que Tamizar el Polvo de la Akadama Antes de Trasplantar",
+  "metaDescription": "Descubre por qué es obligatorio tamizar el polvo de la akadama y sustratos antes de trasplantar un bonsái y cómo usar un tamiz triple de mallas.",
+  "primaryKeyword": "por que tamizar akadama bonsai",
+  "secondaryKeywords": [
+    "por que tamizar akadama bonsai",
+    "tamiz triple acero inoxidable wazakura",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Tamiz Triple Acero Inoxidable Wazakura"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Preparación Sustratos",
+    "material": "Tamiz Acero Inoxidable",
+    "speciesFit": "Akadama, Pómice, Kiryuzuna",
+    "seasonality": "Antes de cada trasplante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tamizar el sustrato antes de trasplantar elimina el polvo fino generado por el roce de los sacos durante el transporte y separa el grano en tamaños homogéneos. Si no tamizas la akadama, ese polvo desciende con los primeros riegos hasta el fondo de la maceta formando una capa impermeable de barro que tapona el drenaje y asfixia las raíces nuevas.",
+  "products": [
+    {
+      "name": "Tamiz Triple de Acero Inoxidable para Bonsái Wazakura (3 Mallas Intercambiables)",
+      "badge": "Herramienta Clave",
+      "bestFor": "Separar polvo fino, grano shohin, grano medio y grava de drenaje en segundos sin oxidarse",
+      "materialSpec": "Acero inoxidable de grado alimentario",
+      "dimensionSpec": "Diámetro 21–30 cm · Mallas 1 / 3 / 5 mm aprox.",
+      "originSpec": "Diseño japonés Wazakura",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–34 € / USD",
+      "keySpecs": ["3 rejillas intercambiables", "Aro inoxidable rígido", "Limpieza rápida en seco"],
+      "pros": [
+        "Permite aprovechar hasta el último grano útil del saco clasificándolo por tamaño según el árbol que vayas a trasplantar.",
+        "El acero inoxidable no se oxida si trabajas en exterior o lavas las mallas tras la jornada."
+      ],
+      "cons": [
+        "Tamiza siempre el sustrato completamente seco; si está húmedo, el polvo se pega a las rejillas."
+      ],
+      "analysis": "Muchos aficionados compran akadama cara y luego la vierten directamente del saco a la maceta, anulando la mitad de su efecto drenante por culpa del polvo acumulado en el fondo. Este tamiz triple de Wazakura convierte la preparación del sustrato en una tarea rápida y limpia que garantiza aireación homogénea.",
+      "queryES": "tamiz sustrato bonsai acero inoxidable 3 mallas",
+      "queryUS": "stainless steel bonsai soil sifter 3 screens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "efecto-cemento-polvo-akadama",
+      "heading": "El efecto cemento en el fondo de la maceta cuando no tamizas.",
+      "paragraphs": [
+        "Cuando un saco de akadama, pómice o kiryuzuna viaja miles de kilómetros apilado en palés, el rozamiento constante entre los granos produce entre un 10 % y un 20 % de polvo fino en su interior. Si vuelcas esa mezcla sin cribar dentro de la maceta del bonsái, los primeros tres o cuatro riegos arrastran todo ese polvo por gravedad hacia la base.",
+        "Al llegar al fondo, la mezcla de agua y arcilla pulverizada crea una pasta densa similar al cemento fresco que sella la rejilla de drenaje y rellena los huecos de aire entre las partículas gruesas. El resultado es un cepellón encharcado abajo y seco arriba, el escenario perfecto para la pudrición radicular."
+      ]
+    },
+    {
+      "id": "homogeneidad-tamano-grano",
+      "heading": "Por qué separar por tamaños mejora el riego y el enraizamiento.",
+      "paragraphs": [
+        "Además de eliminar el polvo inferior a 1–1.5 mm, tamizar con un juego de tres mallas permite clasificar el sustrato en fracciones uniformes. Cuando todos los granos de una misma capa miden aproximadamente lo mismo (por ejemplo, 3 a 5 mm), los espacios de aire entre ellos son regulares y el agua baja en un frente uniforme mojando todo el cepellón por igual.",
+        "Por el contrario, mezclar grano grueso de 8 mm con grano muy fino de 1 mm hace que las partículas pequeñas rellenen los huecos de las grandes, reduciendo drásticamente la porosidad total del sustrato."
+      ],
+      "table": {
+        "caption": "Uso práctico de cada fracción obtenida con un tamiz triple",
+        "headers": ["Fracción de Tamizado", "Malla Aproximada", "Dónde Usarla", "Qué Hacer con Ella"],
+        "rows": [
+          ["Polvo fino", "< 1 – 1.5 mm", "Descartar de la maceta", "Usar en jardín o semilleros mezclada con turba"],
+          ["Grano fino (Shohin)", "1.5 – 3 mm", "Capa superficial y árboles Mame/Shohin", "Ideal para asentar musgo y raíces finas"],
+          ["Grano medio (Estándar)", "3 – 5 mm", "Cuerpo principal del cepellón", "Mezcla base para la mayoría de bonsáis"],
+          ["Grano grueso (Fondo)", "> 5 – 7 mm", "Capa de drenaje de 1–2 cm en la base", "Colocar sobre la rejilla antes de anclar"]
+        ]
+      }
+    },
+    {
+      "id": "como-tamizar-correctamente",
+      "heading": "Técnica rápida para tamizar un saco sin levantar nubes de polvo.",
+      "paragraphs": [
+        "Tamiza siempre al aire libre o en un balcón ventilado usando el sustrato completamente seco: si la akadama está húmeda por lluvia o condensación, el polvo húmedo se apelmaza y tapona la malla en segundos. No llenes el tamiz hasta arriba; echa dos o tres paladas pequeñas cada vez y realiza movimientos circulares suaves sin sacudir con violencia para no machacar los granos de akadama contra el metal.",
+        "Empieza por la malla más fina (1.5 mm) para retirar todo el polvo de desecho, y pasa lo que queda arriba por la malla mediana (3–5 mm) si necesitas separar grano fino para árboles pequeños y grano grueso para la base de macetas profundas."
+      ],
+      "callout": {
+        "label": "Ahorro en cada saco",
+        "text": "Guarda el grano grueso separado en la malla superior dentro de un cubo aparte: tendrás capa de drenaje gratuita para todos tus trasplantes de primavera sin comprar grava extra."
+      }
+    },
+    {
+      "id": "primer-riego-tras-tamizar",
+      "heading": "El primer riego tras el trasplante: la prueba del agua limpia.",
+      "paragraphs": [
+        "Incluso después de tamizar cuidadosamente en seco, sobre la superficie de cada grano queda una película microscópica de polvillo adherido. Por eso, nada más terminar de trasplantar y fijar el árbol, debes regar abundantemente con regadera de roseta fina hasta observar que el agua que sale por los agujeros inferiores —inicialmente turbia y lechosa— se vuelve completamente transparente.",
+        "Si ves que el agua tarda apenas un par de segundos en atravesar toda la maceta y sale limpia, sabrás con certeza que el tamizado ha funcionado y que tu bonsái disfrutará de una oxigenación excelente durante los próximos años."
+      ],
+      "bullets": [
+        "Si tienes pocos árboles y trabajas en piso, ponte una mascarilla básica antipolvo al tamizar akadama seca.",
+        "No tires el polvo fino de akadama: mezclado con humus sirve para semilleros o macetas de plantas ornamentales convencionales.",
+        "Limpia las rejillas del tamiz golpeándolas suavemente de canto o con un cepillo seco al terminar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es necesario tamizar también la piedra pómez, grava volcánica y kiryuzuna?",
+      "answer": "Sí, absolutamente. Todos los áridos minerales en saco generan polvo fino por fricción durante el transporte. En el caso de la grava volcánica o pómice, además de tamizar en seco conviene darles un enjuague rápido con agua antes de usarlos."
+    },
+    {
+      "question": "¿Puedo usar un colador de cocina como alternativa al tamiz de bonsái?",
+      "answer": "Un colador metálico de cocina sirve en una emergencia para retirar el polvo más fino en trasplantes de un solo árbol pequeño, pero sus orificios no permiten clasificar fracciones de 3 mm o 5 mm y su malla blanda suele deformarse con el peso de la grava."
+    },
+    {
+      "question": "¿Qué hago con el fondo de un saco de akadama donde solo queda polvo?",
+      "answer": "Nunca lo metas en la maceta del bonsái. Mézclalo con tierra de jardín normal para macetas de terraza o úsalo como enmienda mineral en el huerto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

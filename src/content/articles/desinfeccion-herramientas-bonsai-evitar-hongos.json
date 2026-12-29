@@ -1,0 +1,134 @@
+{
+  "id": 320,
+  "slug": "desinfeccion-herramientas-bonsai-evitar-hongos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Desinfectar Tijeras y Podadoras entre Árboles para Evitar Virus",
+  "metaDescription": "Guía práctica en español sobre desinfectar tijeras bonsai hongos: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis",
+  "primaryKeyword": "desinfectar tijeras bonsai hongos",
+  "secondaryKeywords": [
+    "desinfectar tijeras bonsai hongos",
+    "wazakura piedra sabitori",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Piedra Sabitori"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Higiene y Mantenimiento",
+    "material": "Alcohol 70 % / Goma Sabitori",
+    "speciesFit": "Todas las especies",
+    "seasonality": "En cada sesión de poda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desinfectar tijeras y podadoras de bonsái entre árboles sin dañar el acero, limpia primero los restos de savia y resina con una goma abrasiva Sabitori humedecida, aplica alcohol isopropílico al 70 % sobre ambas hojas durante 30 segundos y seca por completo con papel limpio. Evita sumergir acero al carbono en lejía o flambearlo con mechero, ya que la lejía corroe el metal y el fuego destempla el filo.",
+  "products": [
+    {
+      "name": "Wazakura Piedra Limpiadora Sabitori y Aceite de Camelia (Set Mantenimiento)",
+      "badge": "Esencial de Limpieza",
+      "bestFor": "Retirar savia pegajosa y óxido incipiente antes de desinfectar y engrasar",
+      "materialSpec": "Goma abrasiva japonesa grano fino/medio + aceite vegetal",
+      "dimensionSpec": "Bloque 65 × 40 × 9 mm",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–24 € / USD",
+      "keySpecs": ["Elimina resina sin rayar biseles", "Compatible carbono S58C e inox", "Larga duración"],
+      "pros": [
+        "Arranca la película orgánica donde se refugian esporas de hongos antes de aplicar el desinfectante.",
+        "Permite recuperar tijeras oscurecidas por la savia tánica de robles, arces y encinas en segundos."
+      ],
+      "cons": [
+        "No desinfecta por sí sola: es el paso mecánico previo al alcohol al 70 %."
+      ],
+      "analysis": "Un error habitual es pulverizar alcohol directamente sobre cuchillas cubiertas de resina de pino o savia seca: el biocida no penetra la costra orgánica y las esporas sobreviven debajo. Pasar la goma Sabitori de Wazakura con unas gotas de agua deja el metal desnudo y liso en treinta segundos, permitiendo que la desinfección posterior sea realmente efectiva y sin corrosión.",
+      "queryES": "wazakura sabitori limpiador herramientas bonsai",
+      "queryUS": "wazakura sabitori rust eraser bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-desinfectar-entre-arboles",
+      "heading": "Qué enfermedades se transmiten con unas tijeras sucias en la colección.",
+      "paragraphs": [
+        "Cada corte sobre una rama verde abre directamente los vasos conductores del xilema y el floema. Si acabas de podar un árbol debilitado o portador asintomático de patógenos y pasas al siguiente ejemplar con la misma hoja manchada de savia, inoculas esporas y bacterias directamente en el torrente vascular.",
+        "Entre los problemas más frecuentes transmitidos por herramientas sin higienizar en bonsái destacan la verticilosis en arces japoneses (Verticillium dahliae), el chancro cortical en olmos y coníferas, el fuego bacteriano en rosáceas como manzanos o cotoneaster, y virus foliares que provocan mosaicos y deformaciones irreversibles."
+      ],
+      "callout": {
+        "label": "Regla de oro de vivero",
+        "text": "Poda siempre tus árboles sanos y vigorosos al principio de la sesión y deja para el final cualquier ejemplar con síntomas sospechosos, hojas amarillas localizadas o ramas secas."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso",
+      "heading": "Protocolo rápido de 3 pasos entre árbol y árbol (y al terminar la jornada).",
+      "paragraphs": [
+        "Desinfectar no tiene por qué ralentizar una tarde de pinzado. Basta con tener en la mesa un pulverizador pequeño con alcohol isopropílico al 70 %, papel absorbente desechable y tu bloque Sabitori junto a un recipiente con agua.",
+        "Primero, retira mecánicamente la savia adherida frotando la hoja con papel o con la piedra Sabitori húmeda si trabajas resinosas. Segundo, pulveriza alcohol al 70 % cubriendo ambas caras del filo y la zona del pivote, dejando actuar al menos 30 segundos al aire para que rompa las membranas de hongos y bacterias. Tercero, seca con papel limpio; si terminaste la sesión y usas acero al carbono, añade una gota de aceite de camelia."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de desinfección y su efecto sobre el acero",
+        "headers": ["Método", "Eficacia Patógenos", "Riesgo para el Acero", "Recomendación MiBonsai"],
+        "rows": [
+          ["Alcohol isopropílico 70 %", "Alta (hongos, bacterias, varios virus)", "Ninguno si se seca tras 30 s", "Método principal recomendado"],
+          ["Alcohol etílico 70 % (farmacia)", "Alta (mejor al 70 % que al 96 %)", "Muy bajo con secado posterior", "Alternativa válida y económica"],
+          ["Lejía diluida (1:9)", "Muy alta (esporas resistentes)", "Corrosión severa en carbono", "Solo casos extremos en acero inox + enjuague inmediato"],
+          ["Fuego directo / mechero", "Alta", "Destempla y arruina el filo", "Prohibido en herramientas buenas"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-70-y-no-96",
+      "heading": "Por qué el alcohol al 70 % desinfecta mejor que el alcohol puro al 96 %.",
+      "paragraphs": [
+        "A menudo se piensa que cuanto mayor es la graduación del alcohol, más desinfecta. En microbiología ocurre justo lo contrario: el alcohol al 96 % coagula instantáneamente las proteínas externas de la espora o bacteria creando una coraza protectora que impide que el producto penetre al interior, y además se evapora demasiado rápido.",
+        "La mezcla al 70 % contiene suficiente agua para retrasar la evaporación y atravesar la pared celular, desnaturalizando las proteínas internas del patógeno durante esos 30 segundos de contacto. Si solo tienes alcohol de 96° en casa, rebájalo con agua destilada en proporción aproximada de 7 partes de alcohol por 3 de agua."
+      ],
+      "bullets": [
+        "No reutilices el mismo paño sucio para limpiar diez herramientas distintas: usa papel desechable o trapos lavables por árbol.",
+        "Desinfecta también los rastrillos de raíces y palillos de bambú tras trasplantar árboles con podredumbre radicular.",
+        "Limpia el interior del pivote donde se acumula polvo de madera mezclado con savia."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-filos",
+      "heading": "Tres errores que arruinan las tijeras al intentar desinfectarlas.",
+      "paragraphs": [
+        "El primer error es dejar las podadoras sumergidas en un vaso con lejía doméstica durante varios minutos. El hipoclorito sódico pica el acero al carbono S58C en cuestión de minutos dejando cráteres microscópicos de óxido en el bisel.",
+        "El segundo error es pasar la llama de un soplete o mechero por el filo: el acero japonés pierde su dureza de temple por encima de 200 °C y queda blando para siempre. El tercero es guardar la herramienta todavía húmeda de alcohol o agua dentro de una funda cerrada, acelerando la oxidación nocturna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo desinfectar las tijeras entre cada rama o solo al cambiar de árbol?",
+      "answer": "En árboles sanos basta con desinfectar al cambiar de un árbol a otro. Sin embargo, si estás cortando una rama enferma con chancro o sospecha de verticilosis dentro del mismo ejemplar, desinfecta tras cada corte de tejido afectado para no llevar esporas a las zonas sanas."
+    },
+    {
+      "question": "¿Sirve el vinagre o el agua oxigenada para desinfectar herramientas de bonsái?",
+      "answer": "El agua oxigenada y el vinagre tienen acción corrosiva o ácida sobre el acero al carbono si se dejan actuar y son menos eficaces frente a ciertos hongos leñosos que el alcohol al 70 %. El alcohol isopropílico al 70 % es más rápido, limpio y seguro para el filo."
+    },
+    {
+      "question": "¿La piedra Sabitori raya las hojas de las tijeras?",
+      "answer": "La goma Sabitori de grano fino/medio deja un satinado muy suave sin comer acero ni alterar el ángulo de corte, siempre que la pases plana sobre la superficie tras humedecerla con agua y sin ejercer presión excesiva sobre el vértice del bisel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

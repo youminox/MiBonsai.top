@@ -1,0 +1,133 @@
+{
+  "id": 78,
+  "slug": "cuidados-bonsai-enebro-junipero-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Enebro (Juniperus): Por Qué Muere en Interior",
+  "metaDescription": "Guía esencial de cuidados del bonsái enebro (Juniperus procumbens y chinensis): por qué muere en interior, riego, sustrato drenante, pinzado y ejemplares en Amazon.",
+  "primaryKeyword": "cuidados bonsai enebro junipero",
+  "secondaryKeywords": [
+    "cuidados bonsai enebro junipero",
+    "brussel's green mound juniper",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Brussel's Green Mound Juniper"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies de Exterior",
+    "material": "Sol directo / Sustrato drenante",
+    "speciesFit": "Juniperus procumbens / chinensis",
+    "seasonality": "Todo el año en exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái enebro (Juniperus) muere inevitablemente en interior porque es una conífera de clima templado que necesita sol directo exterior, aire fresco y reposo invernal frío para completar su ciclo biológico. Dentro de casa, la falta de radiación UV y la calefacción lo debilitan en silencio durante semanas: cuando sus acículas se vuelven amarillas y quebradizas, el árbol suele llevar muerto más de un mes.",
+  "products": [
+    {
+      "name": "Brussel's Bonsai Green Mound Juniper (Enebro Procumbens) en Maceta",
+      "badge": "Ejemplar Clásico de Exterior",
+      "bestFor": "Aficionados con balcón o jardín soleado que buscan una conífera resistente y fácil de modelar",
+      "materialSpec": "Juniperus procumbens 'Nana' · Maceta cerámica esmaltada",
+      "dimensionSpec": "Edad aproximada 4–6 años · Altura 15–22 cm",
+      "originSpec": "Cultivo especializado en vivero exterior",
+      "useLevel": "Principiante (solo en exterior)",
+      "priceRange": "34–55 € / USD",
+      "keySpecs": ["Follaje verde azulado compacto", "Ramas muy flexibles al alambre", "Gran tolerancia al frío invernal"],
+      "pros": [
+        "Su tronco sinuoso y ramas flexibles permiten practicar alambrado y estilos cascada desde el primer año.",
+        "Soporta heladas ligeras y pleno sol una vez aclimatado."
+      ],
+      "cons": [
+        "Si se coloca dentro de casa lejos de luz solar directa, muere irremediablemente en pocas semanas."
+      ],
+      "analysis": "El Juniperus procumbens 'Nana' de Brussel's es uno de los bonsáis más vendidos en Amazon USA y mercados internacionales por su estética clásica inmediata. La clave absoluta para disfrutarlo durante décadas es sacarlo al balcón, terraza o alféizar exterior desde el primer día y respetar su drenaje.",
+      "queryES": "bonsai enebro junipero exterior natural",
+      "queryUS": "brussel's green mound juniper bonsai tree"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-muere-junipero-interior",
+      "heading": "La trampa mortal del enebro: por qué parece verde cuando ya está muriendo.",
+      "paragraphs": [
+        "Gran parte de los enebros vendidos en grandes superficies o regalos de oficina acaban secos por un fenómeno biológico engañoso. A diferencia de un Ficus o un Arce que tiran las hojas en pocos días cuando algo va mal, las escamas y acículas resinosas del Juniperus mantienen su color verde durante cuatro a seis semanas después de que el sistema radicular y el cambium hayan colapsado.",
+        "Dentro de un salón doméstico, incluso junto a una ventana luminosa, el cristal filtra buena parte de la radiación útil y la temperatura constante impide la latencia invernal. El árbol consume sus reservas de almidón intentando respirar sin fotosintetizar suficiente energía y, cuando finalmente ves tonos grisáceos o marrones crujientes, ya no hay savia circulando bajo la corteza."
+      ]
+    },
+    {
+      "id": "ubicacion-riego-y-sustrato",
+      "heading": "Sol, aire y sustrato drenante: las tres reglas básicas del Juniperus.",
+      "paragraphs": [
+        "El enebro prospera en exteriores abiertos con al menos 4 a 6 horas de sol directo al día y buena circulación de viento. En climas mediterráneos o continentales con veranos por encima de 35 °C conviene proteger únicamente la maceta del sol de la tarde para no cocer las raíces, manteniendo la copa luminosa.",
+        "En cuanto al riego, el Juniperus detesta tener los pies encharcados de forma continua. Espera a que la capa superficial del sustrato empiece a secarse ligeramente antes de volver a regar a fondo, y aprovecha los atardeceres cálidos de verano para mojar suavemente el follaje, ya que los enebros absorben parte de la humedad ambiental por las escamas y así mantienes a raya la araña roja."
+      ],
+      "table": {
+        "caption": "Calendario estacional de cuidados para bonsái Enebro (Juniperus)",
+        "headers": ["Estación", "Ubicación y Sol", "Riego y Abonado", "Trabajos Permitidos"],
+        "rows": [
+          ["Primavera", "Pleno sol exterior", "Riego moderado; abono orgánico sólido", "Trasplante (inicio primavera) y pinzado suave"],
+          ["Verano", "Sol de mañana; semisombra si >35 °C", "Riego diario + pulverizar follaje al anochecer", "Retirar alambre que se clave; vigilar araña roja"],
+          ["Otoño", "Pleno sol para endurecer brotes", "Reducir riego; abono bajo en nitrógeno", "Mejor época para alambrado estructural y poda"],
+          ["Invierno", "Exterior frío (proteger maceta si < -5 °C)", "Espaciar riegos (sustrato apenas húmedo)", "Reposo invernal; no podar drásticamente"]
+        ]
+      }
+    },
+    {
+      "id": "pinzado-correcto-y-errores",
+      "heading": "Cómo pinzar un enebro sin provocar brotación juvenil punzante.",
+      "paragraphs": [
+        "Un error clásico en el mantenimiento del Juniperus chinensis (Itoigawa o Kishu) es recortar las almohadillas verdes con tijera como si fuera un seto de jardín. Al cortar por la mitad las escamas verdes, las puntas se oxidan formando bordes marrones feos y el árbol responde emitiendo acículas largas y pinchudas (follaje juvenil de estrés)."
+      ],
+      "bullets": [
+        "Pinza los brotes tiernos alargados sujetando la base con una mano y tirando suavemente o cortando justo por la unión del brote nuevo, nunca atravesando la escama.",
+        "No defolies ni elimines más del 30 % del verde total en una sola sesión: el enebro almacena su fuerza en el follaje, no tanto en el tronco como los caducos.",
+        "Usa sustratos muy aireados (por ejemplo 50 % akadama + 30 % pómice + 20 % kiryuzuna o volcánica) al trasplantar cada 3–4 años."
+      ],
+      "callout": {
+        "label": "Prueba rápida de vida",
+        "text": "Si dudas si una rama de enebro está seca, raspa suavemente con la uña un milímetro de corteza en la base: si aparece tejido verde húmedo sigue viva; si es marrón seco, está muerta."
+      }
+    },
+    {
+      "id": "plagas-comunes-enebro",
+      "heading": "Plagas habituales en el Juniperus: araña roja y cochinilla en exterior.",
+      "paragraphs": [
+        "Aunque el enebro es una conífera muy resistente al aire libre, los veranos secos y calurosos favorecen la aparición de araña roja entre sus escamas densas. Notarás que el verde intenso se apaga hacia un tono grisáceo apagado con motitas amarillas diminutas.",
+        "Para comprobarlo rápido, coloca un folio blanco bajo una rama sospechosa y sacúdela con un golpe seco: si caen puntitos diminutos que caminan al instante, toca aplicar un acaricida específico o jabón potásico al anochecer y aumentar la humedad foliar vespertina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter mi bonsái enebro dentro de casa en invierno si nieva?",
+      "answer": "No lo metas en una habitación con calefacción. El enebro resiste perfectamente heladas suaves en exterior; solo si bajan de -5 °C durante varios días conviene proteger la maceta con mantillo, corteza o meterlo temporalmente en un garaje luminoso sin calefacción."
+    },
+    {
+      "question": "¿Por qué le salen agujas largas y pinchudas a mi Juniperus?",
+      "answer": "Es el follaje juvenil de defensa, habitual tras podas demasiado agresivas, trasplantes recientes o falta de luz solar. Cuando el árbol recupere vigor al sol y reduzcas los cortes traumáticos, volverá a emitir escamas maduras y compactas."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se trasplanta un bonsái de enebro?",
+      "answer": "Los ejemplares jóvenes se trasplantan cada 2 o 3 años y los enebros maduros cada 4 o 5 años al final del invierno, manteniendo siempre al menos la mitad del cepellón activo sin lavar las raíces por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

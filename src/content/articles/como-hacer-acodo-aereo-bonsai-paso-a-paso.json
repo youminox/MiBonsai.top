@@ -1,0 +1,133 @@
+{
+  "id": 314,
+  "slug": "como-hacer-acodo-aereo-bonsai-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cómo Hacer un Acodo Aéreo en Bonsái para Obtener un Tronco Grueso",
+  "metaDescription": "Guía paso a paso para hacer un acodo aéreo en bonsái (Arce, Ficus, Olmo, Granado): época exacta, anillado de corteza, musgo sphagnum y separación segura.",
+  "primaryKeyword": "acodo aereo bonsai paso a paso",
+  "secondaryKeywords": [
+    "acodo aereo bonsai paso a paso",
+    "besgrow spagmoss musgo sphagnum",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Besgrow Spagmoss Musgo Sphagnum"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Propagación Avanzada",
+    "material": "Musgo Sphagnum + Hormona",
+    "speciesFit": "Arces, Ficus, Olmos y Frutales",
+    "seasonality": "Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acodo aéreo permite convertir una rama gruesa y bien ramificada de un árbol adulto en un nuevo bonsái con nebari radial en una sola temporada. Consiste en retirar un anillo completo de corteza y cambium en primavera, aplicar hormona enraizante en el borde superior, envolver la zona con musgo sphagnum húmedo (como Besgrow Spagmoss) dentro de plástico transparente y separar la nueva planta cuando el paquete esté lleno de raíces.",
+  "products": [
+    {
+      "name": "Besgrow Spagmoss Musgo Sphagnum de Nueva Zelanda (100 g / 150 g)",
+      "badge": "Estándar para Acodos",
+      "bestFor": "Envolver acodos aéreos manteniendo humedad esponjosa y aireación durante meses sin pudrir",
+      "materialSpec": "Musgo Sphagnum cristatum natural de fibra larga",
+      "dimensionSpec": "Bloque prensado 100 g (rinde varios litros hidratado)",
+      "originSpec": "Nueva Zelanda",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "15–26 € / USD",
+      "keySpecs": ["Fibras largas fáciles de atar", "Antifúngico natural", "Retiene 20 veces su peso en agua"],
+      "pros": [
+        "Sus fibras largas no se deshacen ni escurren barro al apretar el paquete alrededor de una rama vertical o inclinada.",
+        "Mantiene una mezcla perfecta de agua y oxígeno durante 8 a 14 semanas sin apelmazarse."
+      ],
+      "cons": [
+        "Debe hidratarse por completo y escurrirse con fuerza antes de colocarlo para evitar exceso de agua estancada."
+      ],
+      "analysis": "El fracaso habitual de los acodos hechos con turba o fibra de coco suelta es la pudrición del anillo por falta de aireación o el secado desigual. Besgrow Spagmoss es el musgo preferido de los bonsaístas avanzados porque sus hebras largas abrazan el tronco de forma uniforme, protegen las raíces nuevas de hongos y permiten ver fácilmente el crecimiento radicular a través del plástico.",
+      "queryES": "besgrow spagmoss musgo sphagnum bonsai",
+      "queryUS": "besgrow spagmoss sphagnum moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamento-biologico-acodo",
+      "heading": "Cómo funciona el acodo aéreo y por qué consigue troncos maduros en meses.",
+      "paragraphs": [
+        "A diferencia de un esqueje —que se corta de la planta madre y debe sobrevivir con sus escasas reservas mientras fabrica raíces—, un acodo aéreo sigue conectado al xilema central del árbol. Eso significa que el árbol continúa bombeando agua y minerales hacia arriba para mantener las hojas vivas y vigorosas.",
+        "Al retirar un anillo completo de corteza exterior y floema, bloqueamos el camino de bajada de los azúcares y auxinas producidos por las hojas. Esas sustancias se acumulan justo en el borde superior del corte, formando un callo que se transforma rápidamente en un abanico radial de raíces nuevas si encuentra oscuridad y humedad."
+      ]
+    },
+    {
+      "id": "paso-a-paso-acodo-perfecto",
+      "heading": "Paso a paso para ejecutar un acodo aéreo sin fallos ni puentes de corteza.",
+      "paragraphs": [
+        "El momento óptimo es mediados o finales de primavera, cuando el árbol ya ha desplegado sus primeras hojas maduras de la temporada y está produciendo savia elaborada a pleno rendimiento. Si lo haces demasiado pronto en invierno, el árbol aún no tiene hojas para alimentar las raíces nuevas.",
+        "Con una navaja limpia muy afilada, haz dos cortes circulares paralelos alrededor de la rama separados por una distancia equivalente a 1,5 o 2 veces el diámetro de esa rama. Retira toda la tira de corteza y raspa suavemente la capa verde húmeda del cambium hasta ver la madera blanca dura debajo; si dejas un solo hilillo de cambium intacto, el árbol cicatrizará un puente y no echará raíces."
+      ],
+      "table": {
+        "caption": "Tiempos orientativos de enraizado en acodo aéreo según especie",
+        "headers": ["Especie", "Época de Inicio", "Tiempo hasta Separar", "Dificultad"],
+        "rows": [
+          ["Ficus Retusa / Benjamina", "Primavera / Verano", "4 a 6 semanas", "Muy fácil"],
+          ["Arce japonés / Tridente", "Mediados de primavera", "8 a 12 semanas", "Fácil – Media"],
+          ["Olmo chino / Zelkova", "Primavera", "6 a 10 semanas", "Fácil"],
+          ["Granado / Manzano / Crataegus", "Primavera", "8 a 14 semanas", "Media"],
+          ["Pinos y Enebros", "Final primavera", "6 a 12 meses (a veces 2 temporadas)", "Alta (no recomendada para inicio)"]
+        ]
+      }
+    },
+    {
+      "id": "envoltura-sphagnum-y-separacion",
+      "heading": "Cómo envolver el musgo sphagnum y cuándo separar el nuevo bonsái.",
+      "paragraphs": [
+        "Aplica hormona enraizante únicamente en el labio superior del anillo (es de donde saldrán las raíces). Rodea la zona con un puñado generoso de musgo sphagnum previamente hidratado y escurrido hasta que no gotea. Envuelve todo con plástico transparente bien cerrado arriba y abajo con bridas o cinta aislante, y cubre el exterior con papel de aluminio para mantener oscuridad y evitar que el sol recueza el musgo."
+      ],
+      "callout": {
+        "label": "No lo separes antes de tiempo",
+        "text": "Levanta el papel de aluminio cada 3 semanas para mirar a través del plástico transparente. No cortes el acodo cuando veas solo dos o tres raíces blancas finas: espera a que el paquete esté densamente colonizado por raíces que empiezan a tornarse marrón claro o crema firme."
+      }
+    },
+    {
+      "id": "cuidados-post-separacion",
+      "heading": "Qué hacer el día que cortas el acodo del árbol madre.",
+      "paragraphs": [
+        "Al separar el acodo con una sierra fina justo por debajo del nuevo cepellón, el nuevo árbol pierde de golpe el suministro de agua del tronco viejo."
+      ],
+      "bullets": [
+        "No desenredes ni arranques el musgo sphagnum del centro en el primer plantado; rompe raíces nuevas muy frágiles.",
+        "Plántalo en una maceta de entrenamiento amplia con pómice o akadama drenante y ancla firmemente el tronco con alambre.",
+        "Reduce ligeramente el follaje si tiene demasiadas hojas grandes y mantenlo en sombra luminosa protegida del viento durante cuatro semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor cubrir el acodo con plástico transparente o negro?",
+      "answer": "Lo ideal es plástico transparente por dentro para poder revisar el avance de las raíces sin abrir el paquete, cubierto por fuera con papel de aluminio o plástico negro que bloquee la luz y refleje el calor."
+    },
+    {
+      "question": "¿Qué hago si el musgo del acodo se seca a mitad de verano?",
+      "answer": "Si notas el paquete ligero y seco al tacto, inyecta agua limpia lentamente con una jeringuilla gruesa a través del plástico en varios puntos hasta rehidratar el sphagnum."
+    },
+    {
+      "question": "¿Sirve el acodo aéreo para corregir un nebari feo o raíces en espiral?",
+      "answer": "Sí, es uno de sus mejores usos en bonsái: puedes acodar justo por encima de un defecto grave de raíces en un tronco viejo y obtener un nebari radial perfecto en una sola temporada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

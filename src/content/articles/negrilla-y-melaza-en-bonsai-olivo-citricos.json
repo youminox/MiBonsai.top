@@ -1,0 +1,133 @@
+{
+  "id": 146,
+  "slug": "negrilla-y-melaza-en-bonsai-olivo-citricos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Negrilla y Hojas Pegajosas en Bonsáis de Olivo y Cítricos: Solución",
+  "metaDescription": "Guía práctica en español sobre negrilla hojas pegajosas bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "negrilla hojas pegajosas bonsai",
+  "secondaryKeywords": [
+    "negrilla hojas pegajosas bonsai",
+    "jabón potásico concentrado",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Jabón Potásico Concentrado"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sanidad Vegetal",
+    "material": "Jabón potásico + Control chupadores",
+    "speciesFit": "Olivo, Acebuche, Cítricos y Ficus",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hojas pegajosas cubiertas de un hollín negro llamado negrilla (fumagina) no son una enfermedad primaria del árbol, sino el resultado de una plaga de insectos chupadores —cochinilla algodonosa, cochinilla de caparazón, pulgón o mosca blanca— que excretan melaza azucarada sobre la que crece el hongo negro. Para solucionarlo debes lavar primero las hojas y ramas con jabón potásico concentrado para disolver la melaza y asfixiar la plaga, y después mejorar la aireación y el sol.",
+  "products": [
+    {
+      "name": "Jabón Potásico Concentrado Ecológico para Plantas y Bonsái",
+      "badge": "Tratamiento Base",
+      "bestFor": "Disolver la melaza pegajosa, ablandar la negrilla y eliminar pulgón, mosca blanca y cochinilla joven",
+      "materialSpec": "Sales potásicas de ácidos grasos vegetales (40–50 %)",
+      "dimensionSpec": "Envase 500 ml – 1 litro",
+      "originSpec": "Apto para agricultura ecológica",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": ["Sin plazo de seguridad", "Desengrasa el hollín negro", "Biodegradable e inocuo para raíces"],
+      "pros": [
+        "Cumple doble función: actúa como insecticida de contacto y como limpiador suave que despega la negrilla de las hojas.",
+        "Totalmente seguro para aplicar en balcones urbanos o terrazas domésticas."
+      ],
+      "cons": [
+        "No tiene efecto residual: requiere repetir la aplicación cada 5–7 días hasta cortar el ciclo de los huevos."
+      ],
+      "analysis": "A diferencia de los fungicidas sistémicos —que son inútiles frente a la negrilla si no eliminas antes el insecto que produce el azúcar—, el jabón potásico ataca la raíz del problema. Emulsiona la melaza adherida en el haz de las hojas de olivo o limonero y reblandece el caparazón ceroso de las ninfas de cochinilla.",
+      "queryES": "jabon potasico concentrado plantas ecologico",
+      "queryUS": "potassium soap insecticidal spray plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-melaza-y-negrilla",
+      "heading": "El binomio insecto + hongo: por qué un fungicida solo no sirve de nada.",
+      "paragraphs": [
+        "Cuando tocas las hojas de tu bonsái de olivo, acebuche, naranjo o ficus y notas un brillo pegajoso similar al barniz, estás tocando melaza: savia rica en azúcares que excretan insectos chupadores tras perforar los vasos de la planta. Al cabo de pocos días, las esporas ambientales del hongo saprófito Capnodium (conocido como negrilla o fumagina) colonizan esa capa dulce y forman una costra negra parecida al hollín.",
+        "La negrilla no penetra dentro del tejido de la hoja, pero sí actúa como una pantalla opaca que bloquea la luz solar, frena la fotosíntesis y debilita progresivamente el árbol. Tratar solo con un fungicida de cobre deja la melaza intacta y al insecto vivo, por lo que el hollín reaparecerá en una semana."
+      ],
+      "table": {
+        "caption": "Identificación rápida de la plaga causante de la melaza en bonsáis",
+        "headers": ["Plaga Responsable", "Aspecto Visual", "Dónde se Esconde", "Acción Recomendada"],
+        "rows": [
+          ["Cochinilla algodonosa", "Motas blancas pegajosas", "Axilas de hojas y horquillas", "Jabón potásico + bastoncillo con alcohol"],
+          ["Cochinilla de caparazón (lapa)", "Escudos marrones duros pegados", "Tronco, ramas jóvenes y nervio central", "Retirar manual + jabón potásico + aceite neem"],
+          ["Pulgón verde o negro", "Colonias en puntas de brotes", "Brotes tiernos de primavera", "Jabón potásico cada 5 días"],
+          ["Mosca blanca", "Minúsculas polillas blancas al agitar", "Envés de las hojas de cítricos", "Jabón potásico al atardecer + trampas amarillas"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-limpieza-jabon-potasico",
+      "heading": "Protocolo paso a paso para limpiar la hoja y erradicar la plaga.",
+      "paragraphs": [
+        "Para recuperar un olivo o cítrico afectado, mezcla el jabón potásico concentrado con agua blanda o de lluvia siguiendo la dosis del fabricante (habitualmente 10–15 ml por litro; el agua muy dura con mucha cal corta el jabón y resta eficacia). Pulveriza generosamente al caer la tarde mojando tanto el haz como el envés de las hojas y todas las ramas.",
+        "Deja actuar el jabón unos quince minutos para que reblandezca la costra negra y la melaza, y después aclara suavemente con agua limpia o pasa un paño húmedo por las hojas más grandes (en cítricos y ficus) para devolverles el brillo verde. En cochinillas de caparazón duro, combina el lavado con un repaso manual usando un cepillo de dientes viejo o un bastoncillo mojado en alcohol."
+      ],
+      "callout": {
+        "label": "Vigila a las hormigas",
+        "text": "Si ves hileras de hormigas subiendo por el tronco de tu bonsái, casi seguro están cuidando una colonia de pulgón o cochinilla para alimentarse de su melaza. Cortar el paso a las hormigas acelera el fin de la plaga."
+      }
+    },
+    {
+      "id": "prevencion-luz-y-poda-aireacion",
+      "heading": "Cómo evitar que vuelva a aparecer cada verano.",
+      "paragraphs": [
+        "Las cochinillas y la negrilla adoran las copas demasiado cerradas, la sombra estancada y los excesos de abono nitrogenado que generan brotes muy tiernos y ricos en savia dulce. Aclarar las ramas interiores sobrantes y situar los olivos y cítricos en un lugar bien ventilado y soleado reduce drásticamente las recaídas."
+      ],
+      "bullets": [
+        "No apliques jabón potásico ni aceites a pleno sol de mediodía porque puedes provocar quemaduras en las hojas.",
+        "Repite el tratamiento 3 veces con intervalos de 5 a 7 días para eliminar los insectos nacidos de huevos que eclosionen después.",
+        "Aísla temporalmente el bonsái afectado del resto de tu colección hasta confirmar que no quedan ninfas activas."
+      ]
+    },
+    {
+      "id": "cuando-recurrir-aceite-parafina-invierno",
+      "heading": "Tratamiento de invierno con aceite de parafina contra formas hibernantes.",
+      "paragraphs": [
+        "Si tu olivo o cítrico sufrió un ataque severo de cochinilla y negrilla durante el verano, es muy probable que queden huevos o hembras protegidas bajo la corteza agrietada del tronco esperando la primavera siguiente. Realizar un único tratamiento preventivo al final del invierno con aceite parafínico hortícola emulsionado sella las grietas y asfixia las puestas antes de la brotación.",
+        "Aplica el tratamiento en un día templado sin riesgo de heladas ni sol fuerte, cubriendo bien las horquillas de ramas principales y la base del tronco. Combinar este repaso invernal con la limpieza estival mediante jabón potásico rompe por completo el ciclo anual de la plaga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El hongo negro de la negrilla puede matar directamente a mi bonsái de olivo?",
+      "answer": "No invade los vasos internos como otros hongos, pero si cubre la mayoría de las hojas durante meses impide la fotosíntesis y debilita gravemente el árbol, mientras la plaga chupadora le roba la savia."
+    },
+    {
+      "question": "¿Puedo usar jabón lavavajillas de cocina en lugar de jabón potásico?",
+      "answer": "No es recomendable. Los detergentes domésticos llevan desengrasantes sintéticos y perfumes que eliminan la cutícula cerosa protectora de las hojas y pueden quemar los brotes tiernos."
+    },
+    {
+      "question": "¿Sirve mezclar jabón potásico con aceite de neem?",
+      "answer": "Sí, de hecho el jabón potásico actúa como emulsionante natural del aceite de neem y potencia su adherencia sobre el caparazón de cochinillas y pulgones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

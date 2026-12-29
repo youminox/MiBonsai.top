@@ -1,0 +1,190 @@
+{
+  "id": 200,
+  "slug": "soporte-madera-expositor-bonsai-shohin-mame",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Soportes y Mesas de Madera Expositoras para Bonsái Shohin",
+  "metaDescription": "Análisis técnico de Mesa Expositora Madera Shohin: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Bandeja Jiita Madera en Amazon.",
+  "primaryKeyword": "soporte madera expositor bonsai shohin",
+  "secondaryKeywords": [
+    "mesa expositora madera shohin",
+    "bandeja jiita madera",
+    "estantería escalera bonsái",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mesa Expositora Madera Shohin",
+    "Bandeja Jiita Madera",
+    "Estantería Escalera Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Exposición y Tokonoma",
+    "material": "Madera noble / Bambú / Paulownia",
+    "speciesFit": "Mame, Shohin y Plantas de Acento",
+    "seasonality": "Exposiciones, fotografía y hogar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mesa expositora de madera (shoku) eleva visualmente el bonsái Shohin o Mame, separa la maceta de la superficie de apoyo y crea un marco armónico que realza el nebari y la caída de las ramas. Para composiciones de dos o tres piezas en Amazon, las mesas rectangulares bajas de madera oscura o bambú tratado ofrecen la mejor relación entre estabilidad y estética, mientras que las bandejas jiita funcionan para plantas de acento y cascadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de mesas expositoras Shohin, bandejas Jiita y estanterías escalera en Amazon.",
+    "headers": ["Tipo de Soporte", "Material Habitual", "Altura Aproximada", "Capacidad", "Uso Estético Principal"],
+    "rows": [
+      ["Mesa Expositora Madera Shohin", "Madera oscura / palisandro / bambú", "8 a 15 cm", "1 Shohin protagonista", "Exposición formal, fotografía y estilo Moyogi/Chokkan"],
+      ["Bandeja Jiita de Madera", "Lámina fina de madera barnizada", "1 a 2 cm", "1 planta de acento o Mame", "Acompañamiento (kusamono) o suiseki"],
+      ["Estantería Escalera Bonsái", "Bambú o madera de pino tratada", "35 a 75 cm (varios niveles)", "3 a 7 Shohin / Mame", "Colección diaria en balcón luminoso o exposición grupal"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mesa Expositora de Madera Tallada para Bonsái Shohin (Estilo Clásico)",
+      "badge": "Estética Tradicional",
+      "bestFor": "Presentar un Shohin protagonista o un árbol mediano en fotografías y exposiciones",
+      "materialSpec": "Madera maciza teñida / bambú oscuro barnizado",
+      "dimensionSpec": "Aprox. 25–32 × 18–22 × 10 cm",
+      "originSpec": "Artesanía asiática",
+      "useLevel": "Principiante a Coleccionista",
+      "priceRange": "28–55 € / USD",
+      "keySpecs": ["Patas curvas con refuerzo", "Acabado satinado oscuro", "Borde perimetral biselado"],
+      "pros": [
+        "Enmarca el bonsái elevándolo del plano de la mesa, mejorando al instante la presencia del nebari.",
+        "El tono oscuro cálido contrasta muy bien con macetas esmaltadas en azul, crema o rojo óxido.",
+        "Soporta sin flexar macetas cerámicas húmedas de hasta 8–10 kg."
+      ],
+      "cons": [
+        "No está pensada para dejarla a la intemperie bajo lluvia o riego diario directo.",
+        "El barniz brillante en modelos económicos puede reflejar demasiado si haces fotos con flash."
+      ],
+      "analysis": "Elevar un bonsái Shohin apenas diez centímetros sobre una mesa expositora cambia por completo la percepción de escala: el árbol deja de parecer una maceta pequeña sobre un mueble y pasa a ocupar su propio escenario arquitectónico. Los modelos rectangulares bajos con patas ligeramente arqueadas son los más versátiles, ya que combinan tanto con macetas ovaladas como rectangulares de gres sin robar protagonismo al árbol.",
+      "queryES": "mesa expositora madera bonsai shohin",
+      "queryUS": "wooden bonsai display stand table shohin"
+    },
+    {
+      "name": "Bandeja Jiita de Madera Plana para Planta de Acento y Mame",
+      "badge": "Complemento Kusamono",
+      "bestFor": "Acompañar al bonsái principal sosteniendo una planta de acento (kusamono) o un Mame",
+      "materialSpec": "Madera laminar natural con vetas vistas",
+      "dimensionSpec": "Aprox. 18–25 × 12–16 × 1,5 cm",
+      "originSpec": "Estilo tradicional japonés",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "16–32 € / USD",
+      "keySpecs": ["Perfil ultrabajo elegante", "Borde orgánico o recto", "Ligera y fácil de guardar"],
+      "pros": [
+        "Crea la diferencia de altura reglamentaria respecto al árbol principal que va sobre mesa alta.",
+        "Ideal para proteger mesas de salón de la humedad residual de una maceta pequeña."
+      ],
+      "cons": [
+        "Si se moja continuamente sin secarse, puede alabearse ligeramente con el tiempo."
+      ],
+      "analysis": "En la presentación tradicional japonesa nunca se colocan dos macetas a la misma altura ni directamente sobre el mantel sin soporte. La jiita —una tabla plana de madera noble— es la pareja natural de la mesa Shohin para presentar un pequeño helecho, musgo o hierba de acento junto al bonsái protagonista.",
+      "queryES": "bandeja jiita madera bonsai",
+      "queryUS": "jiita wooden bonsai display board"
+    },
+    {
+      "name": "Estantería Escalera de Bambú/Madera Multi-Nivel para Shohin y Mame",
+      "badge": "Mejor para Colecciones",
+      "bestFor": "Agrupar 4 a 7 bonsáis miniatura en un rincón luminoso o montar un display Shohin",
+      "materialSpec": "Bambú carbonizado resistente a la humedad",
+      "dimensionSpec": "Varios peldaños · aprox. 45–60 cm ancho",
+      "originSpec": "Fabricación estándar",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–42 € / USD",
+      "keySpecs": ["Aprovecha altura junto a ventanas", "Escalonado que mejora la luz", "Montaje sencillo"],
+      "pros": [
+        "Permite que varios Mame y Shohin reciban luz sin darse sombra unos a otros.",
+        "El bambú tratado tolera salpicaduras de riego mucho mejor que las mesas lacadas de exposición."
+      ],
+      "cons": [
+        "Estética más informal que un display tradicional japonés de piezas sueltas."
+      ],
+      "analysis": "Quien colecciona bonsáis Mame y Shohin sabe lo rápido que se llena la repisa de la ventana o el banco de la terraza. Una estantería escalera de bambú resuelve el espacio vertical, mantiene los árboles ordenados a distintas alturas y resiste mucho mejor el uso diario con regadera.",
+      "queryES": "estanteria escalera madera bonsai shohin",
+      "queryUS": "bamboo tiered bonsai plant stand shohin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "proporcion-mesa-maceta",
+      "heading": "La regla de proporción entre el tamaño de la maceta y la mesa expositora.",
+      "paragraphs": [
+        "El error estético más común al comprar una mesa de madera para bonsái es elegirla demasiado justa o exageradamente grande. Si las patas de la maceta quedan pegadas al borde de la tabla, el conjunto transmite inestabilidad visual; si sobra media mesa vacía a cada lado, el árbol parece diminuto y perdido.",
+        "Como guía clásica, la superficie útil de la mesa expositora debe ser entre un 20 % y un 35 % más ancha que la maceta. Por ejemplo, para una maceta Shohin de 15 cm de ancho, busca una mesa cuya tapa mida entre 19 y 22 cm."
+      ]
+    },
+    {
+      "id": "altura-segun-estilo-arbol",
+      "heading": "Qué altura de soporte elegir según el estilo de tu bonsái.",
+      "paragraphs": [
+        "La altura del soporte debe compensar el movimiento del árbol. Un bonsái en estilo vertical formal (Chokkan) o vertical informal (Moyogi) luce muy equilibrado sobre mesas bajas de 6 a 10 cm o incluso sobre una tabla jiita gruesa.",
+        "En cambio, un árbol en estilo cascada (Kengai) o semicascada (Han-Kengai), cuyas ramas caen por debajo de la base de la maceta, necesita obligatoriamente una mesa alta y estrecha (de 20 a 35 cm) para que el ápice colgante nunca toque la superficie inferior."
+      ],
+      "table": {
+        "caption": "Combinación recomendada de soporte según estilo y tamaño de maceta",
+        "headers": ["Estilo del Bonsái", "Altura de Mesa Ideal", "Forma Recomendada", "Color / Acabado"],
+        "rows": [
+          ["Moyogi / Chokkan Shohin", "6 a 12 cm", "Rectangular o con patas curvas", "Marrón oscuro / palisandro"],
+          ["Cascada / Semicascada", "18 a 32 cm", "Alta cuadrada o hexagonal estrecha", "Madera oscura satinada"],
+          ["Bosque / Roca / Laja", "1,5 a 4 cm (Jiita)", "Tabla plana orgánica o recta", "Natural veta vista"],
+          ["Planta de acento (Kusamono)", "1 a 2 cm (Jiita)", "Tabla pequeña o disco de madera", "Contraste suave con el árbol"]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-madera-humedad",
+      "heading": "Cómo evitar que el riego y la humedad arruinen tus mesas de madera.",
+      "paragraphs": [
+        "Las mesas expositoras lacadas o barnizadas no son muebles de cultivo para dejar todo el año bajo la manguera. El agua estancada bajo las patas cerámicas acaba levantando el barniz y dejando cercos blanquecinos difíciles de quitar.",
+        "Utiliza tus mesas nobles únicamente en momentos de exposición, fotografía o cuando metas un árbol puntualmente al salón durante dos o tres días. Antes de apoyar la maceta encima, seca bien la base cerámica con un paño absorbente y coloca si es necesario unos topes de fieltro mínimos bajo las patas."
+      ],
+      "bullets": [
+        "Nunca riegues el bonsái directamente encima de una mesa expositora de madera barnizada.",
+        "Limpia el polvo con un paño de microfibra seco y nutre la madera cada año con cera natural de abeja.",
+        "Para uso diario en exterior húmedo, elige estanterías de bambú carbonizado o listones tratados."
+      ]
+    },
+    {
+      "id": "fotografia-bonsai-en-casa",
+      "heading": "Truco rápido para fotografiar tus bonsáis como en una exposición.",
+      "paragraphs": [
+        "Si quieres documentar la evolución de tus Shohin cada temporada, montar un pequeño rincón fotográfico en casa lleva dos minutos: coloca una cartulina o tela lisa gris claro detrás, sitúa tu mesa expositora de madera encima de una mesa firme y dispara a la altura exacta del punto medio del tronco.",
+        "El contraste entre la madera cálida de la mesa, la cerámica y la corteza del árbol transforma por completo la calidad de tus fotos."
+      ],
+      "callout": {
+        "label": "Evita los reflejos",
+        "text": "Si compras una mesa expositora con barniz muy brillante, evita iluminarla con foco directo desde arriba; usa luz lateral difusa de una ventana para que la tapa luzca sedosa."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué soporte de madera comprar primero según tu colección",
+    "paragraphs": [
+      "Si solo tienes uno o dos Shohin favoritos que quieres destacar en fotos o sobre una estantería interior, empieza por una mesa expositora rectangular baja de unos 25–30 cm de largo. Es el comodín que sirve prácticamente para cualquier estilo vertical o inclinado.",
+      "Si coleccionas varios Mame y buscas aprovechar el espacio junto a una ventana luminosa o en un balcón cubierto, una estantería escalera de bambú te resolverá el día a día, pudiendo añadir después una bandeja jiita económica para presentar acompañamientos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar una mesa expositora de madera en la terraza todo el año?",
+      "answer": "No es recomendable en mesas expositoras finas de interior porque el sol y la lluvia agrietan las uniones y levantan el barniz. Para exterior continuo usa bancos de cedro, pino tratado o aluminio."
+    },
+    {
+      "question": "¿Sirven las mesas Shohin para un bonsái en estilo cascada?",
+      "answer": "Solo si el árbol es muy pequeño o si la mesa es de formato alto (20–30 cm). Si la rama colgante baja por debajo de las patas de la maceta, una mesa baja de 8 cm hará que toque el suelo."
+    },
+    {
+      "question": "¿Cómo quito un cerco blanco de humedad en una mesa barnizada?",
+      "answer": "Frota suavemente en el sentido de la veta con un paño apenas humedecido en aceite mineral o cera de abeja, o aplica calor suave con secador a distancia media para evaporar la humedad atrapada en el barniz."
+    }
+  ]
+}

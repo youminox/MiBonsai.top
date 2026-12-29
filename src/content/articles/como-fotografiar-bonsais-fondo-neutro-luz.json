@@ -1,0 +1,134 @@
+{
+  "id": 140,
+  "slug": "como-fotografiar-bonsais-fondo-neutro-luz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Cómo Fotografiar tus Bonsáis en Casa con Fondo Neutro y Luz Natural",
+  "metaDescription": "Guía práctica en español sobre como fotografiar bonsais en casa: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como fotografiar bonsais en casa",
+  "secondaryKeywords": [
+    "como fotografiar bonsais en casa",
+    "soporte madera expositor bonsái",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Soporte Madera Expositor Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Exposición y Registro",
+    "material": "Mesa / Fondo neutro / Luz difusa",
+    "speciesFit": "Todos los estilos",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fotografiar un bonsái en casa con aspecto profesional no necesitas una cámara réflex cara: coloca el árbol sobre una mesa con un soporte o jiita de madera a la altura de tus ojos, sitúa detrás una cartulina o tela mate gris neutro o negra a un metro de distancia, dispara bajo luz natural suave (día nublado o sombra abierta) y usa el zoom 2x o 3x de tu móvil desde más lejos para evitar deformar la perspectiva.",
+  "products": [
+    {
+      "name": "Soporte Expositor de Madera para Bonsái (Mesa / Jiita)",
+      "badge": "Presentación Limpia",
+      "bestFor": "Elevar la maceta en fotografías de estudio casero y separar el árbol de la superficie de la mesa",
+      "materialSpec": "Madera maciza barnizada estilo tradicional japonés",
+      "dimensionSpec": "Longitudes de 25 a 45 cm según tamaño de maceta",
+      "originSpec": "Inspiración japonesa",
+      "useLevel": "Todos los niveles",
+      "priceRange": "22–48 € / USD",
+      "keySpecs": ["Aporta base visual estable", "Realza el peso de la maceta", "Acabado oscuro mate o satinado"],
+      "pros": [
+        "Separa visualmente la maceta del mantel o la mesa, dando al bonsái presencia de exposición.",
+        "Permite nivelar la foto con líneas rectas claras para encuadrar sin inclinaciones."
+      ],
+      "cons": [
+        "Evita elegir soportes más estrechos que la maceta o acabados muy brillantes que reflejen la ventana."
+      ],
+      "analysis": "Un error clásico al fotografiar un bonsái recién trasplantado es apoyarlo directamente sobre el banco sucio o sobre baldosas con juntas visibles. Añadir un soporte de madera o una tabla jiita ligeramente más ancha que la maceta ordena de inmediato la composición y aporta ese aire clásico de los álbumes de exposición japoneses.",
+      "queryES": "soporte madera expositor bonsai mesa",
+      "queryUS": "wooden bonsai display stand table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-altura-cámara-y-zoom",
+      "heading": "El ángulo que hace parecer pequeño o monumental a tu bonsái.",
+      "paragraphs": [
+        "El noventa por ciento de las fotos de bonsáis hechas con teléfono móvil fracasan por un motivo físico simple: se disparan de pie desde arriba con la lente gran angular principal (1x). Ese ángulo aplasta el árbol contra la mesa, oculta el movimiento del tronco bajo la copa y hace que el borde trasero de la maceta parezca gigante.",
+        "Para devolverle escala de árbol centenario, baja la cámara hasta que la lente quede exactamente a la altura de la línea superior de la maceta o del primer tercio inferior del tronco. Da dos pasos atrás y activa el teleobjetivo 2x o 3x del móvil; al alejarte y usar una focal más larga, las proporciones entre nebari, tronco y ápice se corrigen de golpe y el fondo queda suavemente desenfocado."
+      ],
+      "table": {
+        "caption": "Ajustes rápidos de cámara y móvil para fotografiar bonsáis sin equipo de estudio",
+        "headers": ["Parámetro", "Error Habitual", "Ajuste Recomendado", "Efecto en la Foto"],
+        "rows": [
+          ["Altura de lente", "Desde arriba en picado", "Altura del borde de la maceta", "Devuelve porte monumental al tronco"],
+          ["Lente / Distancia", "Gran angular 1x muy cerca", "Teleobjetivo 2x–3x a 1,5 metros", "Elimina deformación de la maceta"],
+          ["Iluminación", "Sol directo de mediodía o flash", "Sombra abierta o ventana lateral", "Textura real en corteza sin sombras duras"],
+          ["Fondo", "Pared de ladrillo o plantas detrás", "Tela/cartulina mate gris o negra a 1 m", "Aísla por completo la silueta de las ramas"]
+        ]
+      }
+    },
+    {
+      "id": "fondo-neutro-luz-natural",
+      "heading": "Cómo montar un fondo neutro sin brillos en cinco minutos.",
+      "paragraphs": [
+        "No pegues el bonsái contra el fondo. Si dejas apenas diez centímetros entre la copa y la tela, las ramas proyectarán sombras molestas y verás todas las arrugas del tejido. Separa el fondo entre 80 y 120 centímetros por detrás de la mesa para que quede fuera de foco y oscuro por caída natural de luz.",
+        "El gris medio mate y el negro mate son los fondos más agradecidos: el negro hace brillar los arces rojos en otoño y las flores blancas de manzano o azalea, mientras que el gris neutro conserva muy bien el detalle en coníferas de corteza oscura y maderas muertas (jin y shari) sin empastar los bordes."
+      ],
+      "callout": {
+        "label": "Truco del reflector blanco",
+        "text": "Si iluminas desde una ventana lateral y el lado opuesto del tronco queda muy oscuro, apoya una simple cartulina blanca o un parasol de coche en el lado contrario para rebotar luz suave hacia las sombras."
+      }
+    },
+    {
+      "id": "preparacion-arbol-antes-disparo",
+      "heading": "Lista de revisión estética antes de pulsar el disparador.",
+      "paragraphs": [
+        "Las fotografías amplifican cualquier detalle descuidado que pasa desapercibido en el jardín. Dedicar tres minutos a limpiar el ejemplar antes de la sesión evita tener que repetir las fotos o depender de retoques digitales."
+      ],
+      "bullets": [
+        "Pasa un cepillo suave seco por la maceta y limpia restos de cal o abono en el borde cerámico.",
+        "Retira hojas secas atrapadas en las axilas, malas hierbas del musgo y cestas de abono visibles.",
+        "Humedece ligeramente la tierra y el musgo con un pulverizador justo antes de disparar para dar contraste oscuro al suelo.",
+        "Comprueba que el frente elegido coincide con la dirección de la foto y no asoman puntas de alambre cortadas."
+      ]
+    },
+    {
+      "id": "edicion-minima-sin-artificialidad",
+      "heading": "Ajustes básicos en el móvil para un resultado fiel y natural.",
+      "paragraphs": [
+        "El objetivo de fotografiar un bonsái es documentar su evolución real y mostrar sus proporciones sin engaños digitales. Evita los filtros agresivos de saturación que convierten el verde pino en verde neón fosforescente o oscurecen tanto las sombras que borran la textura de la corteza vieja.",
+        "Limítate a enderezar el horizonte usando el borde recto del soporte de madera como guía, recorta el sobrante de tela a los lados manteniendo algo de aire por encima del ápice y ajusta ligeramente la exposición si el fondo negro ha engañado al fotómetro del teléfono aclarando demasiado el tronco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor fotografiar los bonsáis en exterior o dentro de casa?",
+      "answer": "En exterior bajo un porche o en sombra abierta en un día nublado suele obtenerse la luz más fiel y envolvente. Si disparas en interior, colócate cerca de una ventana grande sin sol directo y apaga las lámparas amarillas del techo para no mezclar temperaturas de color."
+    },
+    {
+      "question": "¿Qué color de fondo queda mejor para bonsáis de hoja verde?",
+      "answer": "Un fondo gris pizarra o gris neutro mate funciona con prácticamente todas las especies verdes, ya que aporta contraste suficiente sin endurecer tanto los bordes como el negro puro."
+    },
+    {
+      "question": "¿Conviene usar el modo Retrato del móvil para desenfocar el fondo?",
+      "answer": "En bonsáis suele fallar: el algoritmo confunde los huecos entre ramitas finas con el fondo y borra partes de la copa. Es mucho mejor usar el modo Foto normal con el zoom 2x o 3x y alejar físicamente el fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

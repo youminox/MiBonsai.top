@@ -1,0 +1,128 @@
+{
+  "id": 278,
+  "slug": "cuidados-bonsai-cotoneaster-bayas-rojas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Cotoneaster: Flores Blancas y Bayas Rojas",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai cotoneaster: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai cotoneaster",
+  "secondaryKeywords": [
+    "cuidados bonsai cotoneaster",
+    "wazakura tijeras satsuki 180 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Tijeras Satsuki 180 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies de Fruto",
+    "material": "Exterior · Sol directo",
+    "speciesFit": "Cotoneaster horizontalis / microphyllus",
+    "seasonality": "Flor mayo · Bayas otoño-invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Cotoneaster es una especie de exterior extremadamente agradecida que exige sol directo (con sombra ligera solo en olas de calor extremas), riego abundante sin encharcar y poda cuidadosa respetando los brotes cortos donde nacen sus flores blancas en primavera. Si pinzas indiscriminadamente toda la copa en abril, eliminarás la floración y te quedarás sin sus características bayas rojas en otoño e invierno.",
+  "products": [
+    {
+      "name": "Wazakura Tijeras Satsuki Acero S58C 180 mm",
+      "badge": "Poda de Ramificación",
+      "bestFor": "Seleccionar brotes largos sin cortar por error las ramitas cortas portadoras de flor y baya",
+      "materialSpec": "Acero al carbono japonés S58C",
+      "dimensionSpec": "180 mm · Puntas estrechas",
+      "originSpec": "Sanjo, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "32–44 € / USD",
+      "keySpecs": ["Punta fina de alta visibilidad", "Corte limpio en madera semidura", "Ligera para pinzado selectivo"],
+      "pros": [
+        "Su punta estrecha permite recortar únicamente los chupones largos dejando intactos los espolones florales.",
+        "Evita desgarros en la corteza fina del Cotoneaster."
+      ],
+      "cons": [
+        "Secar y aceitar tras podar para evitar oxidación por la humedad del riego."
+      ],
+      "analysis": "El Cotoneaster emite brotes largos en forma de espina de pescado que se enmarañan rápidamente. Con unas tijeras de hoja estrecha como las Wazakura Satsuki de 180 mm puedes entrar entre las ramas arqueadas para acortar brotes vigorosos sin llevarte por delante los racimos de flores blancas que darán frutos en otoño.",
+      "queryES": "wazakura tijeras satsuki 180mm bonsai",
+      "queryUS": "wazakura satsuki bonsai scissors 180mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-luz-y-frio",
+      "heading": "Ubicación exterior, sol directo y resistencia al frío invernal",
+      "paragraphs": [
+        "El Cotoneaster (especialmente Cotoneaster horizontalis y Cotoneaster microphyllus) es un arbusto de exterior puro que nunca prospera dentro de casa. Necesita el frío del invierno para descansar y estimular la inducción floral de la primavera siguiente, llegando a tolerar heladas moderadas hasta -5 °C si protegemos la maceta del viento seco.",
+        "En primavera y otoño agradece pleno sol todo el día para compactar el tamaño de su hoja diminuta y madurar madera corta. En verano, en terrazas muy calurosas por encima de 34 °C, agradece malla de sombreo al mediodía para que las bayas verdes en formación no se arruguen por golpe de calor."
+      ]
+    },
+    {
+      "id": "calendario-riego-abono-floracion",
+      "heading": "Calendario anual de riego, abonado y floración para lograr más bayas",
+      "paragraphs": [
+        "La clave para obtener un árbol cubierto de frutos rojos es equilibrar el nitrógeno primaveral y reforzar el fósforo y el potasio desde finales de verano. Si abusas del nitrógeno en abril, el árbol disparará ramas largas sin flores."
+      ],
+      "table": {
+        "caption": "Calendario de cuidados del bonsái Cotoneaster",
+        "headers": ["Estación", "Riego", "Abonado", "Poda y Trabajos Clave"],
+        "rows": [
+          ["Primavera (Mar–May)", "Diario; no dejar secar en floración", "Orgánico suave tras cuajar fruto", "No pinzar hasta que caigan los pétalos"],
+          ["Verano (Jun–Ago)", "1–2 veces al día en calor intenso", "Equilibrado cada 4–5 semanas", "Acortar brotes largos a 2–3 hojas"],
+          ["Otoño (Sep–Nov)", "Cada 2 días según lluvia", "Alto en Fósforo/Potasio (PK)", "Limpieza de hojas secas; lucir bayas"],
+          ["Invierno (Dic–Feb)", "Espaciado, evitar helada húmeda", "Sin abono", "Poda estructural y trasplante tardío"]
+        ]
+      }
+    },
+    {
+      "id": "como-podar-sin-perder-frutos",
+      "heading": "Cómo podar y alambrar el Cotoneaster sin perder las flores ni las bayas",
+      "paragraphs": [
+        "El Cotoneaster florece en madera del año anterior y en brotes cortos laterales. Si realizas una poda drástica en marzo o abril dejándolo en perfil perfecto, cortarás casi todas las yemas florales. La técnica correcta consiste en hacer la poda fuerte de estructura a finales de invierno (solo ramas mal ubicadas), dejar florecer en mayo y realizar el pinzado de silueta en junio y julio sobre los brotes largos no florales.",
+        "Al alambrar, ten en cuenta que sus ramas son bastante quebradizas cuando envejecen y su corteza es fina. Utiliza alambre de aluminio anodizado de calibre ajustado, dobla con suavidad y retira el alambre en 6 a 8 semanas porque engrosa rápido en primavera."
+      ],
+      "callout": {
+        "label": "Polinización manual en balcones cerrados",
+        "text": "Si vives en un piso alto donde apenas llegan abejas o insectos polinizadores en mayo, pasa suavemente un pincel seco limpio de flor en flor a mediodía durante dos días seguidos; multiplicarás el cuajado de bayas rojas."
+      }
+    },
+    {
+      "id": "trasplante-sustrato-y-plagas",
+      "heading": "Sustrato ideal, trasplante y plagas más frecuentes",
+      "paragraphs": [
+        "Trasplanta los ejemplares jóvenes cada 2 años y los maduros cada 3 o 4 años a finales del invierno, justo cuando las yemas empiezan a hincharse. El Cotoneaster desarrolla una cabellera radicular vigorosa que agradece una mezcla drenante pero con buena retención, como 75% Akadama Hard Quality y 25% Pómice o Kiryuzuna de grano 3–5 mm.",
+        "En cuanto a plagas, vigila el pulgón verde en los brotes tiernos de mayo y la araña roja si el verano es muy seco. Ambos se previenen fácilmente con buena ventilación, pulverizaciones de agua en tardes calurosas (fuera de floración) y jabón potásico preventivo al inicio de la brotación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Cotoneaster se ha quedado sin hojas en invierno?",
+      "answer": "Es completamente normal en Cotoneaster horizontalis, que es caduco o semicaduco según el clima. En invierno pierde casi todo el follaje dejando a la vista la estructura en espina de pescado y las bayas rojas, que aguantan semanas en las ramas."
+    },
+    {
+      "question": "¿Debo quitar las bayas en invierno para que no se debilite el árbol?",
+      "answer": "Si el árbol está sano y fuerte, puedes disfrutar de las bayas hasta enero o febrero sin problema. Solo conviene retirarlas antes de tiempo si el bonsái está débil, recién trasplantado o recuperándose de una plaga, para que no gaste reservas en madurar semillas."
+    },
+    {
+      "question": "¿Se puede reproducir fácilmente por esqueje o acodo?",
+      "answer": "Sí, el Cotoneaster enraíza con mucha facilidad mediante esquejes semileñosos a finales de primavera o verano usando hormonas de enraizamiento y sustrato de akadama fina con pómice."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

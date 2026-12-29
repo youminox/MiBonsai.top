@@ -1,0 +1,129 @@
+{
+  "id": 189,
+  "slug": "cuando-usar-podadora-esferica-vaciadora-tronco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cuándo Usar la Vaciadora Esférica (Knob Cutter) en Ramas Gruesas",
+  "metaDescription": "Guía práctica en español sobre como usar podadora esferica bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como usar podadora esferica bonsai",
+  "secondaryKeywords": [
+    "como usar podadora esferica bonsai",
+    "wazakura podadora esférica 210 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Podadora Esférica 210 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda Estructural",
+    "material": "Acero al carbono S55C / Inox",
+    "speciesFit": "Caducos, Olivos y Coníferas",
+    "seasonality": "Poda estructural de invierno/verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La vaciadora esférica (knob cutter) se utiliza para excavar tocones gruesos, eliminar nudos abultados y rebajar callos cicatriciales que sobresalen del tronco, nunca para podar brotes finos diarios. Su boca redondeada extrae un pequeño cuenco cóncavo en el corazón de la herida de modo que, al cerrarse el anillo de corteza nueva, la cicatriz quede completamente nivelada y sin protuberancias.",
+  "products": [
+    {
+      "name": "Wazakura Podadora Vaciadora Esférica 210 mm (Acero Japonés S55C)",
+      "badge": "Forja Japonesa",
+      "bestFor": "Vaciar tocones tras usar serrucho y corregir bultos de cicatrización antiguos en troncos",
+      "materialSpec": "Acero al carbono japonés S55C forjado en Sanjo",
+      "dimensionSpec": "210 mm · 230 g",
+      "originSpec": "Fabricación artesanal en Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "46–62 € / USD",
+      "keySpecs": ["Boca esférica de ataque profundo", "Gran palanca de 210 mm", "Filo templado de alta tenacidad"],
+      "pros": [
+        "La mordaza esférica muerde madera dura en pequeños bocados controlados sin astillar el contorno.",
+        "Su peso y longitud dan suficiente brazo de palanca para tocones gruesos de arce, olmo o carpe."
+      ],
+      "cons": [
+        "No sustituye a la podadora cóncava recta para ramas laterales finas de 4 a 8 mm."
+      ],
+      "analysis": "La vaciadora esférica de 210 mm de Wazakura aporta la rigidez necesaria para trabajar sobre maderas densas sin que las puntas se crucen o pierdan alineación. Es la herramienta definitiva cuando pasas de limpiar brotes jóvenes a corregir cicatrices viejas o diseñar troncos de prebonsái.",
+      "queryES": "wazakura podadora esferica 210mm bonsai",
+      "queryUS": "wazakura knob cutter 210mm bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-concava-esferica",
+      "heading": "Diferencia real entre podadora cóncava y vaciadora esférica.",
+      "paragraphs": [
+        "Muchos aficionados dudan sobre si necesitan una vaciadora esférica cuando ya tienen una podadora cóncava recta. Aunque ambas buscan mejorar la estética del tronco, atacan problemas distintos: la cóncava recta corta una rama lateral de una sola vez dejando una incisión en V poco profunda.",
+        "La vaciadora esférica, en cambio, tiene dos mordazas semiesféricas enfrentadas que actúan como una gubia doble. No está pensada para cortar una rama larga de un golpe, sino para ir mordiendo en pequeños bocados la madera residual hasta crear un hueco esférico limpio por debajo de la línea de la corteza."
+      ]
+    },
+    {
+      "id": "tres-situaciones-uso",
+      "heading": "Los tres trabajos donde la vaciadora esférica es insustituible.",
+      "paragraphs": [
+        "El primer escenario es justo después de cortar una rama gruesa (de 15 a 30 mm) con un serrucho japonés. El serrucho siempre deja un disco plano al ras que, al cicatrizar, formaría un anillo abultado. Con la vaciadora esférica ahuecas el centro de ese disco unos milímetros para dirigir el cierre hacia adentro.",
+        "El segundo uso habitual es rebajar callos antiguos mal cicatrizados en árboles comprados en vivero, y el tercero consiste en vaciar la base de tocones muertos en caducos antes de sellar con pasta."
+      ],
+      "table": {
+        "caption": "Cuándo elegir vaciadora esférica frente a otras herramientas de corte",
+        "headers": ["Trabajo en el Tronco", "Herramienta Principal", "Papel de la Vaciadora Esférica"],
+        "rows": [
+          ["Rama fina de 3 a 8 mm", "Podadora cóncava recta", "No usar (excesiva)"],
+          ["Rama gruesa >15 mm", "Serrucho japonés primero", "Vaciar el centro del tocón tras serrar"],
+          ["Bulto viejo de poda anterior", "Vaciadora esférica", "Rebajar en capas hasta nivelar con el tronco"],
+          ["Raíz gruesa en trasplante", "Cortarraíces / Podadora", "Solo si es madera limpia sin tierra"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-bocados-pequenos",
+      "heading": "Técnica segura: muerde poco a poco y protege el borde del cambium.",
+      "paragraphs": [
+        "El error más peligroso con la vaciadora esférica es intentar arrancar un trozo enorme de madera de un solo apretón. Además de poder partir el filo si la madera está muy seca, corres el riesgo de desgarrar el anillo verde del cambium alrededor del agujero.",
+        "Trabaja siempre desde el centro de la herida hacia afuera, dando pequeños mordiscos de pocos milímetros y retirando viruta a viruta. Mantén la línea perimetral de corteza intacta y limpia; si ves fibras levantadas en el borde, remátalas con un cuchillo de injertos muy afilado antes de aplicar pasta cicatrizante."
+      ],
+      "callout": {
+        "label": "Cuidado con las raíces",
+        "text": "Nunca uses una vaciadora esférica de precisión para cortar raíces llenas de akadama o arena: los granos minerales mellaron en segundos el filo templado."
+      }
+    },
+    {
+      "id": "mantenimiento-filo-esferico",
+      "heading": "Limpieza y conservación de las mordazas curvas.",
+      "paragraphs": [
+        "Al trabajar sobre madera interna húmeda y savia abundante, las caras internas de la boca esférica acumulan residuos rápidamente. Limpia la herramienta con un paño humedecido en alcohol tras cada sesión.",
+        "Si el modelo es de acero al carbono como la Wazakura S55C, aplica una película mínima de aceite de camelia en el interior de la cazoleta y en el eje central para evitar la oxidación. Comprueba también que el tope metálico entre los mangos esté intacto para impedir que los filos curvos choquen entre sí al cerrar con fuerza.",
+        "Para prolongar la vida del remache central, guarda la vaciadora siempre cerrada dentro de un rollo de lona encerada o estuche individual, nunca suelta rozando contra otras herramientas de acero."
+      ],
+      "bullets": [
+        "Ejecuta siempre varios mordiscos pequeños desde el centro hacia el borde, nunca un corte único forzado.",
+        "Deja intacto el anillo exterior de corteza verde para que el callo cierre de manera uniforme.",
+        "Repasa con cuchillo de injertos si queda alguna fibra levantada en el perímetro antes de aplicar Kiyonal o Cut Paste.",
+        "Evita usar la vaciadora esférica sobre madera seca y dura de jin antiguo: usa gubias o alicate de jin."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si solo puedo comprar una podadora al principio, cuál elijo?",
+      "answer": "Empieza siempre por la podadora cóncava recta de 200–205 mm. Es mucho más versátil para el día a día. La vaciadora esférica es la segunda compra lógica cuando trabajes troncos gruesos o prebonsáis de vivero."
+    },
+    {
+      "question": "¿Puedo usar la vaciadora esférica en coníferas para crear madera muerta?",
+      "answer": "Para trabajos de Jin y Shari es mejor usar alicates específicos de madera muerta y gubias, ya que la vaciadora esférica deja huecos redondeados artificiales si no se trabajan luego las vetas."
+    },
+    {
+      "question": "¿Cómo se afila una vaciadora esférica?",
+      "answer": "Por su geometría curva requiere limas diamantadas cilíndricas o piedras perfiladas muy finas por la cara exterior, manteniendo siempre el ángulo original de fábrica."
+    }
+  ]
+}

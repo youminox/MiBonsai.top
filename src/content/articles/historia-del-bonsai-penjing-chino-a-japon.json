@@ -1,0 +1,133 @@
+{
+  "id": 76,
+  "slug": "historia-del-bonsai-penjing-chino-a-japon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Historia del Bonsái: Del Antiguo Penjing Chino al Arte Japonés Moderno",
+  "metaDescription": "Recorrido histórico del bonsái: desde los paisajes en bandeja penjing de la dinastía Tang en China hasta su refinamiento estético en Japón y expansión global.",
+  "primaryKeyword": "historia del bonsai origen penjing",
+  "secondaryKeywords": [
+    "historia del bonsai origen penjing",
+    "el libro del bonsái (peter warren dk)",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "El Libro del Bonsái (Peter Warren DK)"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Historia y Cultura",
+    "material": "Lectura y formación técnica",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái no nació en Japón, sino en China hace más de mil trescientos años bajo el nombre de Penjing (paisaje en bandeja). Durante la dinastía Tang y Song, monjes y eruditos chinos cultivaron árboles enanos y rocas en recipientes planos; monjes budistas zen lo introdujeron en Japón en el periodo Kamakura, donde se simplificó hacia la estética asimétrica y minimalista del bonsái actual.",
+  "products": [
+    {
+      "name": "El Libro del Bonsái — Peter Warren (Editorial DK en Español)",
+      "badge": "Lectura Recomendada",
+      "bestFor": "Comprender tanto la estética tradicional japonesa como las técnicas modernas paso a paso con fotografía clara",
+      "materialSpec": "Tapa dura ilustrada · Edición en español",
+      "dimensionSpec": "224 páginas a todo color",
+      "originSpec": "Peter Warren (aprendiz en Japón con Kunio Kobayashi)",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "22–30 € / USD",
+      "keySpecs": ["Más de 100 fichas de especies", "Explicación visual de estilos clásicos", "Guías estacionales de poda y alambrado"],
+      "pros": [
+        "Escrito por un maestro occidental formado directamente en el vivero Shunkaen de Tokio, uniendo rigor japonés y claridad didáctica.",
+        "Fotografías secuenciales muy útiles para entender proporciones, diseño y evolución."
+      ],
+      "cons": [
+        "No profundiza en técnicas avanzadas de injerto o madera muerta extrema."
+      ],
+      "analysis": "Entender de dónde vienen las reglas visuales del bonsái —por qué se busca asimetría, triángulos escalenos y espacio negativo— resulta mucho más sencillo cuando se combina contexto histórico con un manual bien ilustrado. El libro de Peter Warren es hoy la puerta de entrada más equilibrada en español.",
+      "queryES": "el libro del bonsai peter warren dk espanol",
+      "queryUS": "bonsai book peter warren dk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-chino-penjing",
+      "heading": "El nacimiento del Penjing en la China imperial y su simbolismo taoísta.",
+      "paragraphs": [
+        "Las primeras evidencias documentadas de árboles miniaturizados en recipientes proceden de China. En la tumba del príncipe Zhanghuai (dinastía Tang, año 706 d. C.), unos murales muestran sirvientes portando bandejas poco profundas con pequeños árboles retorcidos y rocas ornamentales. En aquel entonces se conocía como Pun-sai o Penjing, literalmente 'paisaje en bandeja'.",
+        "Para los eruditos y médicos taoístas chinos, concentrar la fuerza de una montaña o un bosque ancestral en una maceta tenía un valor espiritual y terapéutico: permitía contemplar la armonía de la naturaleza dentro del hogar. A diferencia del enfoque japonés posterior, el Penjing clásico solía incorporar figurillas de cerámica, puentes, agua y composiciones teatrales de rocas muy expresivas."
+      ]
+    },
+    {
+      "id": "llegada-a-japon-y-zen",
+      "heading": "Cómo el budismo Zen transformó el Penjing en el Bonsái japonés.",
+      "paragraphs": [
+        "Entre los siglos XII y XIV (periodo Kamakura), embajadores imperiales y monjes budistas zen viajaron entre China y Japón llevando consigo rollos de pintura, cerámica y los primeros árboles en bandeja. El pergamino Saigyō Monogatari Emaki, fechado en 1195, ya representa árboles enanos cultivados en macetas sobre mesas de madera.",
+        "Bajo la influencia de la estética Wabi-sabi y la disciplina Zen, los artesanos japoneses depuraron el concepto eliminando figurillas y adornos accesorios para centrar toda la atención en un único árbol (o un grupo sobrio) que evocara la edad, el viento y la serenidad en estado puro. De la pronunciación japonesa de los caracteres chinos 'pen-zai' surgió la palabra 'bon-sai' (árbol en bandeja)."
+      ],
+      "table": {
+        "caption": "Evolución histórica comparada entre Penjing chino y Bonsái japonés",
+        "headers": ["Rasgo Distintivo", "Penjing Clásico (China)", "Bonsái Tradicional (Japón)"],
+        "rows": [
+          ["Época de origen", "Dinastías Tang y Song (siglos VII–XIII)", "Periodo Kamakura y Edo (siglos XII–XIX)"],
+          ["Enfoque estético", "Paisaje narrativo con rocas, agua y figuras", "Sobriedad, asimetría y protagonismo del árbol"],
+          ["Modelado histórico", "Poda direccional y atado con fibras/alambre", "Poda + alambrado sistemático con cobre/aluminio"],
+          ["Espacio de exposición", "Patios y jardines literatos", "Tokonoma interior acompañado de Kusamono"]
+        ]
+      }
+    },
+    {
+      "id": "democratizacion-siglo-xix-y-occidente",
+      "heading": "De arte aristocrático a afición mundial en los siglos XIX y XX.",
+      "paragraphs": [
+        "Durante siglos, el bonsái estuvo reservado a samuráis, monjes y familias acomodadas. Fue en el periodo Meiji (finales del siglo XIX) cuando el gobierno japonés promovió el bonsái como arte nacional representativo en las exposiciones internacionales de París y Londres, despertando la fascinación europea y norteamericana.",
+        "Tras la Segunda Guerra Mundial, maestros como Saburo Kato, Masahiko Kimura y John Naka (en Estados Unidos) estandarizaron las técnicas modernas de cultivo, el uso de sustratos volcánicos como la akadama de Ibaraki y la enseñanza abierta en clubes internacionales. Hoy el bonsái se adapta con éxito a especies autóctonas de todo el mundo: olivos y encinas en el Mediterráneo, ficus y jaboticabas en Latinoamérica o coníferas de alta montaña en Norteamérica."
+      ],
+      "callout": {
+        "label": "Dato curioso de taller",
+        "text": "El pino blanco japonés conocido como 'Yamaki Pine', donado por Japón a Estados Unidos en 1976, fue plantado hacia 1625 y sobrevivió a la explosión de Hiroshima a menos de 3 kilómetros del epicentro."
+      }
+    },
+    {
+      "id": "lecciones-para-tu-cultivo-hoy",
+      "heading": "Qué podemos aplicar de esta historia a nuestros árboles actuales.",
+      "paragraphs": [
+        "Conocer la diferencia entre el Penjing y el bonsái japonés nos libera de dogmas rígidos. No hace falta limitarse a importar pinos japoneses caros: el espíritu original del bonsái consiste en observar cómo crecen los árboles viejos de tu propio entorno natural —sea un olivo retorcido por la brisa marina o un arce de bosque— y traducir esa emoción a una maceta proporcionada."
+      ],
+      "bullets": [
+        "Respeta la fisiología de cada especie: nunca fuerces un árbol de exterior a vivir dentro de casa por mera estética.",
+        "Combina técnica (buen sustrato drenante, poda limpia) con paciencia: la verdadera corteza madura no se fabrica en dos meses.",
+        "Aprende las proporciones básicas en manuales contrastados antes de realizar podas drásticas irreversibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre Penjing y Bonsái?",
+      "answer": "Ambos términos comparten los mismos caracteres escritos originales, pero hoy Penjing designa principalmente al arte chino que incluye paisajes completos con rocas escarpadas, musgo y a veces figuras en miniatura, mientras que Bonsái se refiere a la tradición japonesa centrada en la silueta austera y natural del árbol."
+    },
+    {
+      "question": "¿Los árboles bonsái son especies genéticamente enanas?",
+      "answer": "No. Un bonsái es un árbol o arbusto normal cuya altura se mantiene reducida mediante poda de raíces, poda aérea, control del riego y cultivo en maceta poco profunda. Si plantas un bonsái en el suelo del jardín, crecerá hasta alcanzar el tamaño completo de su especie."
+    },
+    {
+      "question": "¿Cuánto puede vivir un bonsái bien cuidado?",
+      "answer": "Igual o más que su equivalente en la naturaleza, ya que recibe sustrato renovado, protección contra plagas y podas sanitarias. Existen ejemplares documentados en colecciones japonesas con más de 400 a 800 años de edad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

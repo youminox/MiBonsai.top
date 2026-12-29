@@ -1,0 +1,133 @@
+{
+  "id": 47,
+  "slug": "que-es-la-akadama-y-por-que-es-imprescindible",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Qué Es la Akadama Japonesa y Por Qué Salva las Raíces de tu Bonsái",
+  "metaDescription": "Descubre qué es la akadama japonesa, cómo funciona su doble porosidad, por qué cambia de color al secarse y cómo elegir grano fino, medio o grueso.",
+  "primaryKeyword": "que es la akadama bonsai",
+  "secondaryKeywords": [
+    "que es la akadama bonsai",
+    "akadama ibaraki hard quality",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos Minerales",
+    "material": "Arcilla Volcánica Ibaraki",
+    "speciesFit": "Casi todas las especies",
+    "seasonality": "Trasplantes de primavera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La akadama es un granulado de arcilla volcánica de origen japonés horneado a baja temperatura que combina drenaje rápido entre sus granos con retención de agua y nutrientes en sus microporos internos. Además, cambia de marrón oscuro a ocre claro al perder humedad, funcionando como un indicador visual exacto para saber cuándo regar sin pudrir las raíces.",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Doble Línea Roja (14L · 3–6 mm)",
+      "badge": "Estándar Japonés",
+      "bestFor": "Trasplantar bonsáis medianos y grandes garantizando aireación radicular durante 2 a 4 años",
+      "materialSpec": "Arcilla volcánica natural de Ibaraki",
+      "dimensionSpec": "Saco 14 litros · Grano medio (3–6 mm)",
+      "originSpec": "Prefectura de Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": ["Doble horneado mayor dureza", "pH neutro-ácido 6.2–6.8", "Indicador visual de humedad"],
+      "pros": [
+        "La versión Hard Quality (doble línea roja) resiste las heladas invernales y riegos frecuentes sin convertirse en lodo en un año.",
+        "Obliga a las raíces a ramificarse en cabellera fina alrededor de cada grano poroso."
+      ],
+      "cons": [
+        "Su peso de envío encarece ligeramente el saco frente a sustratos locales de pómice o lava."
+      ],
+      "analysis": "No todas las akadamas del mercado ofrecen la misma resistencia mecánica. Las bolsas económicas de calidad blanda se deshacen en pocos meses y taponan el drenaje. La Ibaraki Hard Quality mantiene su estructura granular firme durante varios ciclos de riego, asegurando oxígeno constante en el cepellón.",
+      "queryES": "akadama ibaraki hard quality bonsai",
+      "queryUS": "ibaraki akadama bonsai soil hard quality"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tierra-normal-mata-bonsais",
+      "heading": "Por qué la tierra universal de maceta asfixia a un bonsái.",
+      "paragraphs": [
+        "En una maceta profunda de jardín, la gravedad ayuda a evacuar el exceso de agua hacia abajo dejando aire en la zona superior. En una bandeja plana de bonsái de apenas cuatro o cinco centímetros de altura, esa columna de drenaje desaparece y la turba orgánica o tierra negra se comporta como una esponja empapada que expulsa todo el oxígeno.",
+        "Sin oxígeno disponible alrededor de las raíces, la planta no puede respirar ni absorber nutrientes y las bacterias anaeróbicas pudren las raicillas absorbentes en cuestión de semanas. La akadama resuelve este problema físico gracias a su doble porosidad: entre los granos duros quedan huecos llenos de aire tras cada riego, mientras que el interior de cada partícula absorbe humedad limpia y cationes de fertilizante."
+      ]
+    },
+    {
+      "id": "propiedades-unicas-akadama",
+      "heading": "Las 3 propiedades que hacen insustituible a la akadama.",
+      "paragraphs": [
+        "La primera ventaja práctica es su cambio cromático inmediato: recién regada, la akadama se vuelve marrón chocolate oscuro; a medida que las raíces consumen el agua y el aire vuelve a entrar en los poros, el grano se aclara hasta adquirir un tono ocre arena. Para quien empieza, este aviso visual elimina las dudas sobre cuándo volver a regar.",
+        "La segunda ventaja es su capacidad de intercambio catiónico (CIC), superior a la de gravas inertes como el sílice o el cuarzo. La akadama retiene temporalmente calcio, magnesio, potasio y amonio procedentes del abono para liberarlos gradualmente hacia la raíz. La tercera es su resistencia física justa: las puntas de las raíces nuevas atraviesan y dividen ligeramente los granos blandos al crecer, multiplicando la densidad de raicillas finas."
+      ],
+      "table": {
+        "caption": "Guía de granulometría de akadama según el tamaño del bonsái",
+        "headers": ["Granulometría", "Diámetro de Grano", "Uso Recomendado", "Duración Estructura"],
+        "rows": [
+          ["Shohin / Fina (S)", "1 – 3 mm", "Bonsáis Mame/Shohin (<20 cm) y capa superficial", "1,5 – 2 años"],
+          ["Media (M)", "3 – 6 mm", "Uso general en Chuhin (20–50 cm) y mezclas", "2 – 3 años"],
+          ["Gruesa (L)", "6 – 10 mm", "Capa de drenaje inferior y árboles Omono grandes", "3 – 4 años"]
+        ]
+      }
+    },
+    {
+      "id": "calidad-dura-vs-blanda-y-tamizado",
+      "heading": "Akadama Hard Quality vs estándar y el papel de las mezclas.",
+      "paragraphs": [
+        "Al comprar akadama conviene fijarse en la dureza del horneado. Las calidades blandas económicas absorben agua rápido pero se desmoronan pronto bajo las heladas de invierno o el peso del árbol, volviendo a compactar el fondo de la maceta. La calidad Hard Quality (identificada habitualmente con doble franja roja en el saco japonés de Ibaraki) soporta mucho mejor la compresión y las lluvias intensas.",
+        "Aunque algunos maestros cultivan arces jóvenes en 100 % akadama, en la mayoría de climas conviene mezclarla con un 20 % a 40 % de áridos volcánicos que no se descomponen nunca, como piedra pómez (pómice), grava volcánica roja o kiryuzuna (ideal para pinos y enebros). Así se mantiene un esqueleto drenante permanente incluso cuando la akadama empieza a envejecer."
+      ],
+      "callout": {
+        "label": "Excepción acidófila",
+        "text": "Para Azaleas Satsuki y rododendros en maceta, la akadama resulta algo neutra con el tiempo; sustitúyela por Kanuma pura (gránulo amarillo muy ácido, pH 4.5–5.5) para evitar hojas amarillas por falta de hierro."
+      }
+    },
+    {
+      "id": "cuando-reemplazar-akadama",
+      "heading": "Cómo saber cuándo se ha agotado la akadama de tu maceta.",
+      "paragraphs": [
+        "Ninguna akadama es eterna. Con el paso de los trasplantes y los ciclos de hielo y calor, las partículas acaban perdiendo su forma redondeada y se convierten en polvo fino en el fondo de la maceta. Cuando notes que al regar el agua forma un charco en la superficie y tarda más de diez segundos en desaparecer, o al palpar notes una textura fangosa y compacta, ha llegado el momento de programar el siguiente trasplante.",
+        "Recuerda siempre tamizar la akadama seca antes de guardarla o usarla para retirar el polvo generado durante el transporte en saco; de lo contrario estarás metiendo barro directamente dentro de la maceta nueva."
+      ],
+      "bullets": [
+        "Almacena los sacos sobrantes de akadama en un lugar seco y protegido de la lluvia y heladas para que el grano no estalle antes de usarlo.",
+        "En climas muy secos y ventosos, añadir un 10 % de fibra de coco o turba gruesa a la akadama reduce el estrés hídrico veraniego.",
+        "Nunca utilices akadama de segunda mano reciclada de un trasplante viejo: ya ha perdido su porosidad y puede contener patógenos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar akadama pura al 100 % para todos mis bonsáis?",
+      "answer": "Funciona bien en caducos como Arces, Olmos y Ficus si renuevas el sustrato cada 2 años, pero en coníferas (pinos, enebros) y especies mediterráneas (olivos) es muy recomendable mezclarla con al menos 30–50 % de kiryuzuna o pómice para maximizar el drenaje."
+    },
+    {
+      "question": "¿Qué diferencia hay entre akadama y pómice o grava volcánica?",
+      "answer": "La akadama es arcilla cocida que retiene más agua, nutrientes y se degrada en 2–4 años; el pómice y la grava volcánica son rocas inalterables que nunca se deshacen y aportan aireación permanente a la mezcla."
+    },
+    {
+      "question": "¿Se puede usar akadama para esquejes o semillas de bonsái?",
+      "answer": "Sí, la akadama de grano fino (1–3 mm) es excelente para enraizar esquejes y germinar semillas limpias de hongos porque mantiene humedad constante con cero encharcamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

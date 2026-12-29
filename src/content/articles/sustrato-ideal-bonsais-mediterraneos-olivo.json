@@ -1,0 +1,133 @@
+{
+  "id": 237,
+  "slug": "sustrato-ideal-bonsais-mediterraneos-olivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Sustrato Drenante para Bonsáis Mediterráneos: Olivo, Granado y Romero",
+  "metaDescription": "Guía práctica en español sobre sustrato ideal bonsai olivo mediterraneo: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus ",
+  "primaryKeyword": "sustrato ideal bonsai olivo mediterraneo",
+  "secondaryKeywords": [
+    "sustrato ideal bonsai olivo mediterraneo",
+    "piedra pómez + grava volcánica",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Piedra Pómez + Grava Volcánica"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mezclas de Sustrato",
+    "material": "Pómice + Grava Volcánica",
+    "speciesFit": "Olea europaea, Punica granatum, Rosmarinus",
+    "seasonality": "Trasplante de Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sustrato ideal para bonsáis mediterráneos como el olivo, el acebuche, el granado y el romero debe priorizar el drenaje rápido y la oxigenación constante de las raíces frente a la retención excesiva de agua. La mezcla más fiable y duradera combina un 50 % de piedra pómez (pómice) o grava volcánica con un 50 % de akadama de grano duro, elevando la proporción volcánica al 70 % en climas húmedos o romeros sensibles a la podredumbre.",
+  "products": [
+    {
+      "name": "Mezcla Mineral Piedra Pómez + Grava Volcánica Tamizada para Bonsái (3–6 mm)",
+      "badge": "Base Drenante Mediterránea",
+      "bestFor": "Airear las raíces de Olivo, Acebuche, Romero y Lentisco evitando asfixia radicular en invierno",
+      "materialSpec": "Pumice natural porosa + lapilli volcánico neutro (granulometría 3–6 mm)",
+      "dimensionSpec": "Saco 10 L – 20 L",
+      "originSpec": "Canteras volcánicas seleccionadas",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–29 € / USD",
+      "keySpecs": ["No se deshace con los años", "Máxima aireación radicular", "pH estable neutro"],
+      "pros": [
+        "Mantiene la estructura porosa intacta incluso en inviernos lluviosos sin convertirse en barro.",
+        "La piedra pómez retiene humedad dentro de sus microporos mientras deja circular oxígeno entre los granos."
+      ],
+      "cons": [
+        "Exige riego más atento en olas de calor de julio y abonado orgánico regular al carecer de nutrientes propios."
+      ],
+      "analysis": "A diferencia de los arces japoneses que agradecen akadama pura o mayor humedad, las especies mediterráneas están adaptadas a suelos pedregosos calizos o silíceos donde el agua jamás se estanca. Incorporar piedra pómez y grava volcánica como base estructural evita la muerte súbita de raíces finas durante los otoños húmedos.",
+      "queryES": "piedra pomez grava volcanica bonsai 3-6mm",
+      "queryUS": "pumice lava rock bonsai soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mediterraneos-odian-encharcamiento",
+      "heading": "Por qué el olivo y el romero fracasan en tierra universal o akadama vieja",
+      "paragraphs": [
+        "En la cuenca mediterránea, olivos, acebuches, algarrobos y romeros hunden sus raíces entre grietas de roca caliza y laderas pedregosas bañadas por sol intenso. Sus raíces evolucionaron para aprovechar lluvias breves y secarse con rapidez entre precipitaciones gracias a una aireación constante.",
+        "Cuando se plantan en macetas planas con turba negra, fibra de coco compactada o akadama degradada tras cuatro años sin trasplantar, el exceso de humedad invernal asfixia los pelos absorbentes. El primer síntoma en un olivo no es inmediato: las hojas se vuelven verde grisáceo apagado, se enrollan hacia dentro y terminan cayendo secas aunque la tierra esté empapada."
+      ]
+    },
+    {
+      "id": "proporciones-exactas-por-especie",
+      "heading": "Proporciones exactas de mezcla para Olivo, Granado y Romero",
+      "paragraphs": [
+        "Aunque comparten origen climático, no los tres consumen agua al mismo ritmo. El granado (Punica granatum) tiene hojas finas caducas y bebe mucha más agua en verano que un olivo de hoja coriácea cerosa o un romero leñoso.",
+        "Ajusta la proporción de akadama frente a piedra pómez y grava volcánica siguiendo esta tabla práctica:"
+      ],
+      "table": {
+        "caption": "Recetas de sustrato mineral para bonsáis mediterráneos según especie",
+        "headers": ["Especie", "Piedra Pómez / Volcánica", "Akadama Hard Quality", "Grano Recomendado", "Observación Clave"],
+        "rows": [
+          ["Olivo / Acebuche (Olea)", "50 % Pómice o Volcánica", "50 % Akadama", "3–6 mm", "Tolera 60–70 % pómice en zonas muy lluviosas"],
+          ["Granado (Punica granatum)", "30 % Pómice / Volcánica", "70 % Akadama", "3–5 mm", "Necesita algo más de retención en julio-agosto"],
+          ["Romero (Rosmarinus)", "70 % Pómice + Grava", "30 % Akadama", "3–5 mm", "Drenaje extremo; cero turba o se pudre el cuello"],
+          ["Algarrobo / Lentisco", "60 % Pómice / Kiryuzuna", "40 % Akadama", "4–6 mm", "Raíces sensibles a podredumbre invernal"]
+        ]
+      }
+    },
+    {
+      "id": "tamizado-y-anclaje-primaveral",
+      "heading": "Cuándo trasplantar y cómo fijar el cepellón en grano grueso",
+      "paragraphs": [
+        "Los bonsáis mediterráneos se trasplantan en plena primavera, algo más tarde que los arces: espera a mediados de abril o mayo cuando las temperaturas nocturnas superen los 10–12 °C y veas actividad clara de brotación nueva. En el caso del olivo y el acebuche recuperado de campo (yamadori), una mezcla de piedra pómez pura al 100 % durante los dos primeros años dispara la emisión de raíces nuevas blancas y gruesas sin riesgo de pudrición.",
+        "Tamiza siempre tanto la piedra pómez como la grava volcánica para eliminar el polvo gris antes de usarlas, y sujeta firmemente el tronco con alambre de anclaje a través de los agujeros de la maceta para que el árbol no cabecee en un sustrato suelto. En ejemplares con nebari ancho y raíces gruesas, palilla con paciencia cada hueco bajo la base del tronco hasta notar que el grano ofrece resistencia firme."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua en granados y olivos",
+        "text": "El olivo tolera perfectamente aguas ligeramente alcalinas o calizas, pero el granado agradece un aporte ocasional de quelato de hierro si notas las hojas jóvenes amarillas con nervios verdes."
+      }
+    },
+    {
+      "id": "errores-habituales-sustrato-mediterraneo",
+      "heading": "Errores frecuentes al mezclar sustratos para árboles de sol",
+      "paragraphs": [
+        "Incluso usando buenos materiales minerales, ten en cuenta estos fallos comunes:"
+      ],
+      "bullets": [
+        "Añadir arena fina de río o playa: los granos diminutos rellenan los huecos entre la pómez y convierten la mezcla en hormigón impermeable.",
+        "Mezclar turba de jardín en romeros: retiene agua fría junto al cuello del tronco y provoca muerte súbita en invierno.",
+        "Usar grano demasiado grande (8–10 mm) en macetas pequeñas: las raíces quedan colgando en huecos vacíos y se deshidratan entre riegos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar grava volcánica de jardinería o pómice de acuario para mi olivo?",
+      "answer": "Sí, siempre que sea piedra volcánica o pómice natural sin colorantes ni resinas, la laves con agua para quitar el polvo y la tamices en un calibre uniforme entre 3 y 6 mm."
+    },
+    {
+      "question": "¿Cada cuántos años hay que trasplantar un olivo en mezcla con 50 % de pómez?",
+      "answer": "Al degradarse mucho menos que la akadama pura, un olivo maduro en mezcla volcánica puede aguantar perfectamente de 3 a 4 años entre trasplantes."
+    },
+    {
+      "question": "¿Por qué el romero necesita incluso más drenaje que el olivo?",
+      "answer": "El romero tiene raíces muy finas propensas a hongos vasculares (Phytophthora) si permanecen húmedas con calor o frío; por eso un 70 % de piedra pómez y grava volcánica le da una supervivencia muy superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": 181,
+  "slug": "como-usar-podadora-concava-cicatrizacion-plana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Usar la Podadora Cóncava para Evitar Bultos de Cicatrización",
+  "metaDescription": "Guía práctica en español sobre como usar podadora concava bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como usar podadora concava bonsai",
+  "secondaryKeywords": [
+    "como usar podadora concava bonsai",
+    "tianbonsai podadora cóncava master 205 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "TianBonsai Podadora Cóncava Master 205 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Técnica de Poda",
+    "material": "Acero forjado / Inoxidable",
+    "speciesFit": "Caducos, Tropicales y Coníferas",
+    "seasonality": "Primavera, Otoño e Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar la podadora cóncava sin dejar bultos antiestéticos, coloca las mordazas paralelas al eje vertical del tronco (nunca horizontales) y realiza un corte limpio y ligeramente hundido en forma de almendra vertical. El cambium cerrará la herida de izquierda a derecha formando un callo plano al ras de la corteza, en lugar de abultarse hacia afuera como ocurre al podar con tijeras planas.",
+  "products": [
+    {
+      "name": "TianBonsai Podadora Cóncava Serie Master 205 mm (4Cr13MoV)",
+      "badge": "Recomendada para Cicatrización Plana",
+      "bestFor": "Eliminar ramas de 4 a 12 mm dejando incisiones limpias y al ras en todo tipo de especies",
+      "materialSpec": "Acero inoxidable aleado 4Cr13MoV (HRC55)",
+      "dimensionSpec": "205 mm · 215 g",
+      "originSpec": "Mecanizado de precisión",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "38–52 € / USD",
+      "keySpecs": ["Boca cóncava recta afilada", "Tope protector de cierre", "Alta resistencia a la corrosión"],
+      "pros": [
+        "Su filo templado corta madera dura de olivo, olmo y arce sin mellar las cuchillas.",
+        "La curvatura de las mordazas ahueca el centro del corte justo lo necesario para que el callo quede nivelado."
+      ],
+      "cons": [
+        "Requiere aplicar pasta cicatrizante en cortes superiores a 6 mm en especies de savia sensible."
+      ],
+      "analysis": "La podadora cóncava Master de 205 mm de TianBonsai ofrece el ángulo de ataque y la rigidez torsional adecuados para ejecutar cortes verticales limpios en una sola presión. Al no oxidarse con la savia húmeda, mantiene el encuentro milimétrico de sus mordazas temporada tras temporada.",
+      "queryES": "tianbonsai podadora concava master 205mm",
+      "queryUS": "tianbonsai master grade concave cutter 205mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-bultos",
+      "heading": "Por qué las tijeras normales dejan tocones y bultos en el tronco.",
+      "paragraphs": [
+        "Cuando cortas una rama lateral con unas tijeras rectas de jardinería o incluso con tijeras de pinzado, siempre queda un pequeño collarín de madera sobresaliendo unos milímetros sobre la línea del tronco. Al activarse el crecimiento en primavera, el árbol genera tejido cicatricial (callo) alrededor de ese muñón y acaba formando un abultamiento redondo que rompe la conicidad natural.",
+        "La podadora cóncava soluciona este problema gracias a la geometría curva de sus dos cuchillas. Al cerrar, no solo corta al ras, sino que excava una ligera concavidad en el punto de inserción. Cuando los bordes del cambium avanzan para sellar la herida, ese espacio hundido absorbe el volumen del nuevo tejido y el tronco recupera una superficie continua."
+      ]
+    },
+    {
+      "id": "orientacion-correcta-corte",
+      "heading": "La regla de oro: posición vertical frente a posición horizontal.",
+      "paragraphs": [
+        "El error más habitual al estrenar una podadora cóncava es agarrarla en horizontal para cortar una rama que sale hacia un lado. Un corte horizontal interrumpe más vasos conductores de savia en paralelo al suelo y tarda mucho más en cerrar, además de acumular agua de lluvia en el borde inferior.",
+        "Coloca siempre la herramienta en vertical, alineando la abertura de las mordazas con el flujo ascendente del tronco. De ese modo, la herida adopta forma de óvalo estrecho o almendra alargada: el flujo de savia lateral rodea la incisión sin obstáculos y empuja el callo desde ambos lados hacia el centro con mucha mayor rapidez."
+      ],
+      "table": {
+        "caption": "Guía rápida de corte según el grosor de la rama y la especie",
+        "headers": ["Diámetro de Rama", "Técnica Recomendada", "Uso de Pasta Cicatrizante", "Tiempo Estimado de Cierre"],
+        "rows": [
+          ["Menos de 4 mm", "Tijera de poda fina al ras", "Opcional en exteriores", "1 temporada"],
+          ["4 a 10 mm", "Podadora cóncava en vertical", "Recomendado en caducos y arces", "1 a 2 temporadas"],
+          ["10 a 16 mm", "Corte en dos pasos (serrucho + cóncava)", "Obligatorio (Kiyonal o Cut Paste)", "2 a 3 temporadas"],
+          ["Más de 16 mm", "Serrucho + vaciado con esférica + bisturí", "Obligatorio tras repasar bordes", "3 o más temporadas"]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-dos-pasos",
+      "heading": "Técnica en dos pasos para ramas gruesas sin astillar la corteza.",
+      "paragraphs": [
+        "Si intentas eliminar de un solo bocado una rama de 12 mm cargada de follaje, el peso de la propia rama puede desgarrar una tira de corteza hacia abajo justo antes de que las cuchillas terminen de juntarse. Además, forzar el filo sobre un diámetro límite acaba desalineando el remache de la herramienta.",
+        "Para trabajar con seguridad, corta primero la rama dejando un tocón de dos centímetros con tijeras gruesas o serrucho japonés. Una vez aligerado el peso, posiciona la podadora cóncava en vertical sobre la base del tocón y realiza el corte definitivo de limpieza. En maderas muy duras como el olivo o el acebuche, muerde primero un tercio del diámetro, gira ligeramente sin hacer palanca lateral y completa el cierre."
+      ],
+      "callout": {
+        "label": "Nunca hagas palanca",
+        "text": "Aprieta los mangos en línea recta sin retorcer la muñeca ni balancear la herramienta de lado a lado mientras las cuchillas están clavadas en la madera; ese gesto es la causa principal de mellas en el filo."
+      }
+    },
+    {
+      "id": "cuidados-posteriores-herida",
+      "heading": "Acabado de bordes, desinfección y sellado tras el corte.",
+      "paragraphs": [
+        "En especies de corteza delicada como el Acer palmatum, el haya o la higuera, conviene repasar el perímetro ovalado del corte con un cuchillo de injertar bien afilado si notas cualquier fibra aplastada en el borde. Un borde limpio acelera la formación del anillo cicatricial.",
+        "Acto seguido, sella la herida con pasta cicatrizante japonesa (líquida tipo Kiyonal o masilla moldeable Cut Paste) en cortes superiores a 5 mm para evitar la desecación del borde del cambium y la entrada de hongos. Antes de pasar al siguiente árbol, limpia las mordazas con alcohol isopropílico para no transmitir patógenos ni acumular resina pegajosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre podadora cóncava recta y vaciadora esférica?",
+      "answer": "La cóncava recta deja una incisión plana o ligeramente ovalada ideal para ramas finas y medianas hasta 12 mm. La vaciadora esférica tiene boca redonda para excavar un hueco más profundo en ramas gruesas o tocones viejos."
+    },
+    {
+      "question": "¿Se puede usar la podadora cóncava para cortar alambre?",
+      "answer": "Nunca. El alambre de aluminio o cobre, incluso fino, mella de inmediato el filo templado de una podadora cóncava diseñada exclusivamente para madera viva. Usa siempre un cortaalambres específico."
+    },
+    {
+      "question": "¿En qué época del año cicatriza mejor un corte con cóncava?",
+      "answer": "En caducos, las podas estructurales importantes se hacen a finales de invierno justo antes de que hinchen las yemas, o en pleno verano cuando el flujo de savia es alto; evita podar ramas gruesas en pleno otoño húmedo."
+    }
+  ]
+}

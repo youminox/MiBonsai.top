@@ -1,0 +1,134 @@
+{
+  "id": 45,
+  "slug": "cuidados-bonsai-olivo-olea-europaea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Olivo y Acebuche: Sol Directo, Poda y Riego",
+  "metaDescription": "Guía de cuidados del bonsái Olivo (Olea europaea) y Acebuche: sol pleno, riego espaciado, sustrato volcánico drenante, poda de brotación y trasplante.",
+  "primaryKeyword": "cuidados bonsai olivo",
+  "secondaryKeywords": [
+    "cuidados bonsai olivo",
+    "mistral bonsai olivo mediterráneo",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mistral Bonsai Olivo Mediterráneo"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Perenne Mediterráneo",
+    "speciesFit": "Olea europaea / Acebuche",
+    "seasonality": "Exterior a pleno sol"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái de Olivo (Olea europaea) y su variedad silvestre Acebuche necesitan cultivo estrictamente en exterior a pleno sol todo el año, riegos espaciados dejando airear el sustrato entre pasadas y un suelo muy drenante con grava volcánica o pómice. Tolera muy bien las podas drásticas en primavera y las temperaturas cálidas, pero no vive en interiores cerrados.",
+  "products": [
+    {
+      "name": "Mistral Bonsai Olivo Mediterráneo Natural (Olea europaea)",
+      "badge": "Rústico Todo Terreno",
+      "bestFor": "Cultivadores de terrazas y balcones soleados que buscan un árbol indestructible al sol y sequía moderada",
+      "materialSpec": "Olea europaea cultivada en maceta cerámica",
+      "dimensionSpec": "Maceta 16–22 cm · 7–10 años aprox.",
+      "originSpec": "Vivero Mistral Bonsai (Tarragona, España)",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "36–54 € / USD",
+      "keySpecs": ["Corteza rugosa madura", "Soporta pleno sol mediterráneo", "Rebrota de tronco viejo"],
+      "pros": [
+        "Resiste olas de calor estivales donde otras especies como Arces o Azaleas sufrirían quemaduras graves.",
+        "Su madera dura y resistente permite trabajar zonas de madera muerta (Jin y Shari) con gran realismo."
+      ],
+      "cons": [
+        "No es apto para interior: sin sol directo diario alarga brotes débiles y acaba enfermando."
+      ],
+      "analysis": "El Olivo mediterráneo de Mistral Bonsai es una apuesta segura para terrazas orientadas al sur o al oeste. Su enorme capacidad de rebrote desde madera vieja permite corregir diseños con facilidad y disfrutar de un tronco de aspecto milenario desde los primeros años de cultivo.",
+      "queryES": "mistral bonsai olivo mediterraneo",
+      "queryUS": "olive tree bonsai live olea europaea"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sol-pleno-y-clima-olivo",
+      "heading": "Sol pleno todo el año: el requisito innegociable del Olivo.",
+      "paragraphs": [
+        "El Olivo y el Acebuche (Olea europaea var. sylvestris, apreciado por su hoja aún más pequeña y compacta) son árboles de sol intenso. Cuantas más horas de radiación solar directa reciban al día, más cortos serán sus entrenudos, más pequeñas sus hojas verde plateadas y más vigorosa su respuesta a la poda.",
+        "En invierno soporta bien el frío moderado hasta -2 °C o -4 °C sin despeinarse, ya que es un árbol perenne mediterráneo. Únicamente en zonas de heladas continentales severas por debajo de -6 °C conviene resguardar la maceta bajo un porche luminoso o invernadero frío para proteger las raíces del hielo."
+      ]
+    },
+    {
+      "id": "riego-y-sustrato-volcanico",
+      "heading": "Riego controlado y sustrato mineral muy drenante.",
+      "paragraphs": [
+        "El mayor enemigo del Olivo en maceta no es la sequía, sino el exceso de agua en un suelo compacto. Las raíces del Olivo necesitan abundante oxígeno entre riego y riego; deja que la superficie del sustrato se seque claramente durante un par de centímetros antes de volver a regar en profundidad.",
+        "En el trasplante —que se realiza en primavera cuando las temperaturas nocturnas ya son suaves, cada 3 o 4 años en ejemplares maduros— el Olivo agradece mezclas muy abiertas y minerales: 50 % akadama + 50 % grava volcánica o pómice (o kiryuzuna). Esta proporción evita cualquier pudrición radicular durante lluvias prolongadas de otoño o invierno."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre Olivo cultivado y Acebuche silvestre",
+        "headers": ["Característica", "Olivo (Olea europaea)", "Acebuche (O. europaea sylvestris)"],
+        "rows": [
+          ["Tamaño de hoja", "Mediana-larga (3–5 cm)", "Muy pequeña y redondeada (1–2 cm)"],
+          ["Velocidad de brotación", "Alta y vigorosa", "Media-alta, entrenudos más cortos"],
+          ["Tolerancia a poda fuerte", "Excelente", "Excelente (brota de tronco viejo)"],
+          ["Uso en bonsái", "Ideal Chuhin y Omono", "Codiciado para Shohin y refinamiento"]
+        ]
+      }
+    },
+    {
+      "id": "poda-y-alambrado-olivo",
+      "heading": "Poda de formación, pinzado y alambrado en madera firme.",
+      "paragraphs": [
+        "La madera del Olivo es densa y dura, pero sus brotes jóvenes se dejan trabajar con comodidad. La poda estructural importante se realiza al inicio de la primavera antes de que arranque el crecimiento fuerte: puedes acortar ramas largas sin miedo porque el Olivo emite innumerables brotes adventicios incluso sobre troncos gruesos sin hojas.",
+        "Durante la primavera y el verano, pinza los brotes nuevos cuando hayan sacado cinco o seis pares de hojas, cortando a uno o dos pares según el vigor de cada zona. Para alambrar ramas semileñosas usa alambre de aluminio anodizado grueso o cobre, protegiendo la corteza si vas a forzar curvas pronunciadas."
+      ],
+      "callout": {
+        "label": "Fuerza en la base",
+        "text": "El Olivo tiende a emitir muchos chupones verticales en la base del tronco (sierpes) y cerca de cortes antiguos. Retíralos con los dedos nada más asomar para que no roben energía a la copa principal."
+      }
+    },
+    {
+      "id": "plagas-y-abonado-olivo",
+      "heading": "Abonado moderado y control de cochinilla y negrilla.",
+      "paragraphs": [
+        "El Olivo no es un árbol glotón: un exceso de nitrógeno dispara ramas larguísimas de entrenudos desproporcionados y hojas grandes. Abona de forma equilibrada en primavera y principios de otoño con pellets orgánicos o abono líquido a mitad de dosis en verano si el calor es extremo.",
+        "Su plaga más habitual es la cochinilla de caparazón (caparreta) pegada a los tallos y al envés de las hojas, que excreta melaza y favorece la aparición del hongo negro llamado negrilla. Mantener la copa aireada mediante aclareo de ramas interiores y aplicar jabón potásico o aceite mineral de invierno mantiene el árbol limpio."
+      ],
+      "bullets": [
+        "Nunca encierres un bonsái de Olivo en el salón de casa: necesita viento, sol directo y diferencia térmica día-noche.",
+        "Al trasplantar, no laves por completo el cepellón de un Olivo maduro de golpe; respeta parte de las raíces fibrosas sanas.",
+        "Sella siempre los cortes grandes en madera de Olivo para evitar que la corteza se retire alrededor de la herida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a mi bonsái de Olivo se le caen las hojas verdes?",
+      "answer": "Casi siempre ocurre por tenerlo en interior falto de luz solar directa o por un exceso de riego que ha comenzado a pudrir las raíces en un sustrato poco drenante."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se trasplanta un bonsái de Olivo?",
+      "answer": "En ejemplares jóvenes cada 2 o 3 años; en olivos maduros con tronco grueso puede espaciarse a cada 3 o 4 años en primavera, usando sustrato volcánico muy poroso."
+    },
+    {
+      "question": "¿El bonsái de Olivo da aceitunas?",
+      "answer": "Sí, los ejemplares maduros que reciben mucho sol y no sufren pinzados constantes en primavera pueden florecer en mayo-junio y producir pequeñas aceitunas ornamentales, aunque si priorizas el diseño suele retirarse parte del fruto para no agotar ramas finas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

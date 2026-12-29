@@ -1,0 +1,123 @@
+{
+  "id": 183,
+  "slug": "grava-volcanica-lapilli-drenaje-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Grava Volcánica (Lapilli) en Mezclas de Bonsái: Aireación y Drenaje",
+  "metaDescription": "Guía práctica en español sobre grava volcanica bonsai drenaje: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "grava volcanica bonsai drenaje",
+  "secondaryKeywords": [
+    "grava volcanica bonsai drenaje",
+    "grava volcánica roja 3-6 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Grava Volcánica Roja 3-6 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos Minerales",
+    "material": "Escoria volcánica porosa (Lapilli)",
+    "speciesFit": "Coníferas, Olivos, Caducos y Tropicales",
+    "seasonality": "Trasplantes de primavera y otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La grava volcánica (lapilli o puzolana) es el componente estructural que impide que la mezcla de bonsái se compacte con el paso de los años. Gracias a su dureza vítrea y su porosidad abierta, crea canales permanentes de oxígeno entre los granos de akadama, acelera el drenaje del exceso de agua y obliga a las raíces a ramificarse en lugar de girar en espiral.",
+  "products": [
+    {
+      "name": "Grava Volcánica Roja Cribada 3–6 mm para Bonsái y Cactus (10–20 L)",
+      "badge": "Base Drenante Estructural",
+      "bestFor": "Componer mezclas drenantes junto a akadama y pomice, o formar la capa inferior de drenaje",
+      "materialSpec": "Piedra volcánica natural lavada y cribada",
+      "dimensionSpec": "Granulometría 3 a 6 mm",
+      "originSpec": "Origen volcánico europeo / canario",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–26 € / USD",
+      "keySpecs": ["No se deshace con las heladas", "pH neutro estable", "Aristas rugosas que ramifican raíces"],
+      "pros": [
+        "Estructura indestructible: mantiene intacta la aireación incluso cuando la akadama empieza a degradarse.",
+        "Su peso específico aporta estabilidad extra en macetas bajas expuestas al viento."
+      ],
+      "cons": [
+        "Retiene poca agua por sí sola, por lo que casi nunca debe usarse al 100 % salvo en climas muy lluviosos."
+      ],
+      "analysis": "Contar con un saco de grava volcánica cribada entre 3 y 6 mm es la forma más económica y segura de elevar la calidad de cualquier sustrato de bonsái. Al mezclarse con akadama dura o sustrato orgánico tamizado, garantiza que el agua sobrante escurra en segundos y evita la temida pudrición radicular durante el invierno.",
+      "queryES": "grava volcanica roja 3-6 mm bonsai",
+      "queryUS": "lava rock bonsai soil 3-6 mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-aporta-lapilli-sustrato",
+      "heading": "Por qué el lapilli volcánico mejora cualquier mezcla con akadama.",
+      "paragraphs": [
+        "La akadama japonesa es excelente para retener agua y nutrientes dentro de sus microgranos de arcilla, pero con los riegos, el crecimiento de las raíces y los ciclos de helada y deshielo termina deshaciéndose en barro al cabo de dos o tres años. Cuando eso ocurre, el cepellón pierde aire y las raíces finas se asfixian.",
+        "Al incorporar grava volcánica en la mezcla, introduces partículas minerales que jamás se disuelven ni se aplastan bajo el peso del árbol. Cada grano de lapilli presenta microcavidades superficiales donde se alojan agua y aire, mientras sus aristas angulosas dividen las raíces gruesas al chocar contra ellas, multiplicando la cabellera radicular fina."
+      ]
+    },
+    {
+      "id": "proporciones-segun-especie",
+      "heading": "Proporciones exactas de grava volcánica según especie y clima.",
+      "paragraphs": [
+        "La cantidad ideal de lapilli depende tanto de la especie que cultivas como de la humedad ambiental de tu zona. En coníferas mediterráneas y árboles de secano como el olivo o el romero, la proporción volcánica sube para reproducir suelos pedregosos bien drenados. En caducos de hoja ancha como el arce japonés, se reduce para que el cepellón conserve más frescor entre riegos.",
+        "También conviene ajustar la fórmula según tu clima: en ciudades costeras húmedas o muy lluviosas puedes aumentar un 10 % la grava volcánica, mientras que en terrazas secas y ventosas de verano es preferible apoyarse más en akadama y pomice."
+      ],
+      "table": {
+        "caption": "Mezclas recomendadas con grava volcánica (lapilli) por grupo de especies",
+        "headers": ["Grupo de Árbol", "Akadama", "Grava Volcánica", "Pomice / Kiryuzuna", "Objetivo de la Mezcla"],
+        "rows": [
+          ["Pinos y Enebros", "30 %", "40 %", "30 % Kiryuzuna", "Drenaje rápido y máxima oxigenación"],
+          ["Olivos, Acebuches y Granados", "40 %", "40 %", "20 % Pomice", "Evitar encharcamientos invernales"],
+          ["Olmos, Arces y Caducos", "60 %", "20 %", "20 % Pomice", "Equilibrio entre humedad y aire"],
+          ["Ficus y Portulacaria (Interior)", "50 %", "30 %", "20 % Pomice", "Secado limpio sin pudrir raíces carnosas"]
+        ]
+      }
+    },
+    {
+      "id": "capa-drenaje-y-lavado",
+      "heading": "Uso como capa de drenaje en el fondo y limpieza previa obligatoria.",
+      "paragraphs": [
+        "Además de formar parte de la mezcla principal, la grava volcánica de calibre ligeramente más grueso (5 a 8 mm) resulta perfecta para crear una fina capa de drenaje de un centímetro en el fondo de macetas profundas, cubriendo justo las rejillas de los agujeros de salida.",
+        "Antes de usar cualquier saco comercial, tamiza el material para descartar el polvo fino de trituración y acláralo con agua limpia si ves restos rojizos en suspensión. Ese polvo seco, si se mezcla en la maceta, acaba bajando hacia el fondo con los primeros riegos y sella los poros que precisamente querías mantener abiertos."
+      ],
+      "callout": {
+        "label": "Roja o negra: ¿hay diferencia?",
+        "text": "A nivel físico y químico funcionan prácticamente igual. La grava volcánica roja suele ser algo más ligera y porosa por su contenido en hierro oxidado, mientras que la negra (basáltica) es ligeramente más densa y oscura."
+      }
+    },
+    {
+      "id": "errores-frecuentes-volcanica",
+      "heading": "Errores comunes al trabajar con sustratos volcánicos.",
+      "paragraphs": [
+        "El fallo más habitual consiste en comprar grava decorativa de acuario o árido de construcción triturado pensando que equivale al lapilli. Los cantos rodados de río no tienen porosidad interna ni aristas rugosas; no retienen humedad ni estimulan la ramificación radicular.",
+        "Otro error frecuente es usar grava de grano demasiado grande (10 a 15 mm) en macetas pequeñas de menos de 20 cm. Un grano desproporcionado deja huecos enormes donde las raíces se secan al aire y dificulta fijar el árbol con el alambre de anclaje.",
+        "Por último, recuerda que la grava volcánica no aporta nutrientes propios y su capacidad de intercambio catiónico es baja comparada con la akadama. Si aumentas mucho su porcentaje en la mezcla, compensa con un abonado orgánico o líquido regular durante toda la temporada de crecimiento activo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La grava volcánica altera el pH del sustrato de mi bonsái?",
+      "answer": "No. El lapilli volcánico es prácticamente neutro (pH cercano a 6,5–7,0) y químicamente inerte, por lo que no alcaliniza el agua ni bloquea la absorción de hierro."
+    },
+    {
+      "question": "¿Se puede reutilizar la grava volcánica después de un trasplante?",
+      "answer": "Sí. A diferencia de la akadama, la grava volcánica no se degrada. Si trasplantas un árbol sano, puedes tamizarla, lavarla bien con agua a presión y secarla al sol para reutilizarla en otro proyecto."
+    },
+    {
+      "question": "¿Sirve para azaleas Satsuki en lugar de Kanuma?",
+      "answer": "Puedes añadir hasta un 20 % de lapilli fino para mejorar el drenaje en zonas muy húmedas, pero la base principal de una azalea debe seguir siendo Kanuma ácida para evitar clorosis férrica."
+    }
+  ]
+}

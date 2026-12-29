@@ -1,0 +1,195 @@
+{
+  "id": 79,
+  "slug": "kiryuzuna-japonesa-sustrato-coniferas-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Kiryuzuna Japonesa Grano Medio para Pinos y Coníferas: Análisis",
+  "metaDescription": "Análisis técnico de Kiryuzuna japonesa 16L y 5L para pinos, sabinas y enebros: dureza férrica, drenaje, pros, contras y comparativa frente a Akadama y Pómice.",
+  "primaryKeyword": "kiryuzuna sustrato bonsai coniferas",
+  "secondaryKeywords": [
+    "kiryuzuna japonesa 16l / 5l",
+    "akadama ibaraki hard quality",
+    "piedra pómez 3-6 mm",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kiryuzuna Japonesa 16L / 5L",
+    "Akadama Ibaraki Hard Quality",
+    "Piedra Pómez 3-6 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos y Drenaje",
+    "material": "Arena volcánica férrica japonesa",
+    "speciesFit": "Pinos, Enebros y Sabinas",
+    "seasonality": "Trasplante de coníferas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kiryuzuna japonesa (en sacos de 5 L o 16 L) es una grava volcánica rica en óxidos de hierro procedente de la región de Kiryu que aporta aireación extrema y longevidad estructural de hasta 6–10 años. Mezclada al 30–50 % con Akadama Hard Quality, es el estándar de oro en Amazon para pinos, sabinas y enebros sensibles al exceso de humedad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Kiryuzuna frente a Akadama Ibaraki y Piedra Pómice en Amazon.",
+    "headers": ["Sustrato", "Origen y Composición", "Dureza / Durabilidad", "Retención Hídrica", "Uso Principal en Coníferas"],
+    "rows": [
+      ["Kiryuzuna Japonesa (3–6 mm)", "Roca volcánica férrica de Kiryu, Japón", "Muy alta (5 – 10 años)", "Baja-media", "Base drenante y aporte mineral para Pinos y Sabinas"],
+      ["Akadama Ibaraki Hard Quality", "Arcilla volcánica horneada de Ibaraki", "Media (2 – 4 años)", "Alta (porosidad interna)", "Base principal retentiva en mezclas equilibradas"],
+      ["Piedra Pómice 3–6 mm", "Roca volcánica ligera multicelular", "Alta (> 10 años)", "Media", "Estimular raicillas finas y sustituir parte de la kiryuzuna"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kiryuzuna Japonesa Grano Medio 3–6 mm (Saco 16 L / Bolsa 5 L)",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Coníferas (Pinus thunbergii, P. parviflora, P. sylvestris, Juniperus) que exigen drenaje impecable",
+      "materialSpec": "Roca sedimentaria-volcánica natural rica en hierro (pH ~6.0–6.5)",
+      "dimensionSpec": "Grano medio 3–6 mm · Formatos de 5 L y 16 L",
+      "originSpec": "Prefectura de Gunma (Kiryu), Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "18–44 € / USD",
+      "keySpecs": ["Alta resistencia al deshielo invernal", "Color ocre-óxido distintivo", "Aporta hierro asimilable"],
+      "pros": [
+        "No se deshace en barro con las heladas ni tras años de riego intensivo, permitiendo espaciar el trasplante de pinos maduros a 4–5 años.",
+        "Su pH ligeramente ácido y su riqueza en hierro favorecen el verde intenso de las acículas y el desarrollo de micorrizas beneficiosas.",
+        "Su peso específico aporta estabilidad extra en macetas planas frente al viento."
+      ],
+      "cons": [
+        "Demasiado drenante si se usa al 100 % en climas secos de verano sin riegos muy frecuentes.",
+        "El saco original de 16 L trae polvo mineral fino en la base que obliga a tamizar antes de usar."
+      ],
+      "analysis": "En los viveros japoneses dedicados a coníferas casi nunca verás un pino plantado únicamente en akadama pura: tras el tercer invierno, la akadama empieza a deshacerse y retiene demasiada agua fría. Añadir entre un 30 % y un 50 % de Kiryuzuna garantiza que los canales de aire permanezcan intactos durante todo el ciclo de cinco años entre trasplantes.",
+      "queryES": "kiryuzuna japonesa bonsai 16l 5l",
+      "queryUS": "kiryuzuna bonsai soil japan"
+    },
+    {
+      "name": "Akadama Ibaraki Hard Quality (Doble Línea Roja)",
+      "badge": "Compañera Indispensable",
+      "bestFor": "Mezclar al 50–70 % con Kiryuzuna para aportar retención controlada e indicador visual de riego",
+      "materialSpec": "Arcilla volcánica granulada de Ibaraki",
+      "dimensionSpec": "Grano 3–6 mm · Saco 14–16 L",
+      "originSpec": "Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–42 € / USD",
+      "keySpecs": ["Cambio de tono al secar", "Alta capacidad de intercambio catiónico", "Grano duro seleccionado"],
+      "pros": [
+        "Retiene agua y abono en la justa medida para que las raíces de pino no se deshidraten en julio.",
+        "Permite saber al instante cuándo regar por el contraste de color."
+      ],
+      "cons": [
+        "Menor vida útil estructural que la kiryuzuna en climas con heladas frecuentes."
+      ],
+      "analysis": "La combinación clásica 70 % Akadama Hard Quality + 30 % Kiryuzuna (o 50/50 en zonas lluviosas) es la receta maestra para prácticamente cualquier conífera cultivada en maceta de bonsái.",
+      "queryES": "akadama ibaraki hard quality doble linea roja",
+      "queryUS": "akadama hard quality bonsai soil"
+    },
+    {
+      "name": "Piedra Pómice Volcánica 3–6 mm Cribada",
+      "badge": "Alternativa Económica Ligera",
+      "bestFor": "Aligerar macetas grandes o sustituir parcialmente la kiryuzuna con menor coste",
+      "materialSpec": "Pómice volcánica porosa",
+      "dimensionSpec": "Grano 3–6 mm · 5 L a 15 L",
+      "originSpec": "Origen volcánico",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–26 € / USD",
+      "keySpecs": ["Peso muy ligero", "Porosidad interna abierta", "Indestructible con el tiempo"],
+      "pros": [
+        "Mucho más económica por litro y fácil de encontrar en Amazon.",
+        "Alivia el peso en árboles Omono grandes."
+      ],
+      "cons": [
+        "No aporta el hierro natural de la kiryuzuna y tiende a flotar si inundas la maceta."
+      ],
+      "analysis": "Cuando no hay presupuesto para importar sacos completos de Kiryuzuna o trabajas ejemplares grandes de jardín, la piedra pómice cumple la misma función mecánica de aireación a largo plazo.",
+      "queryES": "piedra pomez 3-6mm bonsai",
+      "queryUS": "pumice bonsai soil 3-6mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-unica-kiryuzuna",
+      "heading": "Qué es exactamente la Kiryuzuna y por qué aman su textura las micorrizas.",
+      "paragraphs": [
+        "La Kiryuzuna no es una arcilla horneada como la akadama, sino una arena volcánica consolidada naturalmente rica en óxidos de hierro y silicatos. Sus granos son angulosos, duros al tacto y presentan una superficie rugosa microscópica que retiene humedad justa en las hendiduras sin volverse fangosa.",
+        "En pinos negros, pinos blancos (Pinus parviflora) y silvestres, la presencia de esa estructura áspera y muy oxigenada favorece la colonización rápida de micorrizas —los hongos simbióticos blancos que recubren las raicillas finas y multiplican la absorción de fósforo y agua."
+      ]
+    },
+    {
+      "id": "recetas-proporcion-kiryuzuna",
+      "heading": "Proporciones recomendadas de Kiryuzuna según especie y clima.",
+      "paragraphs": [
+        "Usar Kiryuzuna al 100 % solo tiene sentido en climas extremadamente lluviosos o en pinos recién recolectados en fase de recuperación. Para la mayoría de terrazas en España y Latinoamérica, funciona mejor integrada con akadama de grano medio."
+      ],
+      "table": {
+        "caption": "Mezclas probadas con Kiryuzuna japonesa según clima y conífera",
+        "headers": ["Especie / Situación", "Clima Húmedo / Atlántico", "Clima Seco / Mediterráneo", "Frecuencia de Trasplante"],
+        "rows": [
+          ["Pino Negro y Pino Silvestre", "50 % Akadama + 50 % Kiryuzuna", "70 % Akadama + 30 % Kiryuzuna", "Cada 3 – 4 años"],
+          ["Pino Blanco Japonés (Goyomatsu)", "40 % Akadama + 40 % Kiryuzuna + 20 % Pómice", "60 % Akadama + 40 % Kiryuzuna", "Cada 4 – 5 años"],
+          ["Enebro / Sabina (Juniperus)", "50 % Akadama + 30 % Kiryuzuna + 20 % Lava", "70 % Akadama + 30 % Kiryuzuna", "Cada 3 – 4 años"],
+          ["Caducos (Arce, Olmo, Carpe)", "No necesaria (máx. 10–15 %)", "Mejor 70 % Akadama + 30 % Pómice", "Cada 1 – 2 años"]
+        ]
+      }
+    },
+    {
+      "id": "tamizado-y-uso-en-trasplante",
+      "heading": "Cómo preparar la Kiryuzuna antes del trasplante para evitar polvo.",
+      "paragraphs": [
+        "Al ser una roca natural extraída de cantera y envasada en sacos, el roce durante el transporte marítimo desde Japón genera una fracción de arena fina y polvo ferruginoso. Si viertes el saco directo en la maceta, ese polvo bajará al fondo con el primer riego y sellará las mallas de drenaje."
+      ],
+      "bullets": [
+        "Pasa la Kiryuzuna por un tamiz de malla de 2 mm en seco antes de mezclarla con la akadama.",
+        "Puedes usar una capa fina de Kiryuzuna pura de grano grueso (5–8 mm) en el fondo de la maceta como capa base de drenaje rápido.",
+        "Al terminar el trasplante, riega hasta que el agua salga cristalina por debajo para arrastrar cualquier resto de polvo adherido."
+      ],
+      "callout": {
+        "label": "Formato 5 L vs 16 L",
+        "text": "Un saco de 16 L suele costar menos del doble que dos bolsas de 5 L. Si tienes más de tres coníferas o vas a trasplantar un pino grande, el saco de 16 L es mucho más rentable y no caduca almacenado en seco."
+      }
+    },
+    {
+      "id": "diferencia-visual-kiryuzuna-y-akadama",
+      "heading": "Cómo distinguir visualmente la Kiryuzuna auténtica y cuándo reponerla.",
+      "paragraphs": [
+        "La Kiryuzuna japonesa auténtica presenta tonos variados que van del ocre amarillento al marrón rojizo con reflejos ferruginosos y aristas irregulares, a diferencia de la akadama que tiene bolitas más uniformes de arcilla grisácea o marrón mate. Al frotar un grano seco de kiryuzuna entre los dedos, notarás que no se deshace en polvo con facilidad.",
+        "Cuando trasplantes un pino pasados cuatro o cinco años, buena parte de los granos de kiryuzuna seguirán enteros; aun así, conviene sustituir la mezcla completa por sustrato nuevo limpio para eliminar acumulaciones de sales de abono y renovar los canales radiculares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Cuándo merece la pena comprar Kiryuzuna japonesa?",
+    "paragraphs": [
+      "Si cultivas pinos, sabinas o enebros en maceta de bonsái, incorporar Kiryuzuna japonesa a tu mezcla es una de las mejores decisiones técnicas que puedes tomar para evitar la pudrición invernal y alargar la vida útil del sustrato hasta cuatro o cinco años.",
+      "Si únicamente tienes árboles caducos o tropicales como Ficus, Olmos y Arces, no necesitas gastar dinero en Kiryuzuna: una combinación de Akadama Ibaraki Hard Quality con un 25–30 % de piedra pómice ofrece mayor retención hídrica y mejores resultados para especies de hoja ancha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar Kiryuzuna sola sin akadama para un pino?",
+      "answer": "Se puede en regiones muy húmedas o con riego automático frecuente, pero en balcones soleados de verano se seca demasiado rápido y obliga a regar dos o tres veces al día. Mezclarla con un 50–70 % de akadama da resultados mucho más equilibrados."
+    },
+    {
+      "question": "¿La Kiryuzuna sirve para Azaleas Satsuki?",
+      "answer": "No como sustrato principal. Aunque la kiryuzuna es ligeramente ácida, las Azaleas Satsuki necesitan Kanuma japonesa pura (o con un pequeño porcentaje de pómice) por su altísima acidez y su textura esponjosa adaptada a raíces fibrosas muy finas."
+    },
+    {
+      "question": "¿Caduca la Kiryuzuna si la guardo en el saco abierto varios años?",
+      "answer": "No caduca ni pierde propiedades mientras la mantengas seca y cerrada para evitar que se llene de semillas de malas hierbas o suciedad exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "que-es-la-akadama-y-por-que-es-imprescindible",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

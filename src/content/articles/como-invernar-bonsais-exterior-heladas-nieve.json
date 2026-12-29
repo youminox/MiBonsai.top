@@ -1,0 +1,127 @@
+{
+  "id": 187,
+  "slug": "como-invernar-bonsais-exterior-heladas-nieve",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cómo Invernar Bonsáis de Exterior Bajo Heladas sin Congelar Raíces",
+  "metaDescription": "Guía práctica en español sobre como proteger bonsai heladas invierno: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como proteger bonsai heladas invierno",
+  "secondaryKeywords": [
+    "como proteger bonsai heladas invierno",
+    "mini invernadero y manta térmica",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mini Invernadero y Manta Térmica"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Clima y Protección",
+    "material": "Manta térmica / Mulching",
+    "speciesFit": "Caducos, Coníferas y Mediterráneos",
+    "seasonality": "Noviembre a Marzo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger un bonsái de exterior frente a las heladas sin perder la dormancia, nunca lo metas dentro de una casa con calefacción: protege únicamente el cepellón y las raíces bajando las macetas al suelo junto a un muro orientado al sur o cubriéndolas con corteza de pino, paja o un mini invernadero ventilado con manta térmica cuando el termómetro caiga por debajo de -2 °C.",
+  "products": [
+    {
+      "name": "Mini Invernadero de Balcón con Funda PVC y Manta Térmica Transpirable",
+      "badge": "Protección Antiheladas",
+      "bestFor": "Resguardar macetas pequeñas de viento helado y escarcha nocturna en balcones o terrazas",
+      "materialSpec": "Estructura tubular metálica + PVC transparente / tejido TNT",
+      "dimensionSpec": "Estantería 3–4 baldas (aprox. 69×49×155 cm)",
+      "originSpec": "Estándar jardinería exterior",
+      "useLevel": "Todos los niveles",
+      "priceRange": "32–55 € / USD",
+      "keySpecs": ["Puerta enrollable para ventilar", "Frena el viento seco helado", "Mantiene 3–5 °C extra"],
+      "pros": [
+        "Evita la deshidratación por viento frío que mata más ramas que la propia temperatura baja.",
+        "Permite aprovechar la luz diurna mientras amortigua las heladas nocturnas."
+      ],
+      "cons": [
+        "Exige abrir la cremallera durante las mañanas soleadas para evitar efecto horno por encima de 18 °C."
+      ],
+      "analysis": "Un mini invernadero de terraza con cremallera frontal combinado con manta térmica de polipropileno ofrece el equilibrio perfecto para especies sensibles como el Olivo, el Granado o el Arce japonés en maceta pequeña. Protege las raíces del congelamiento súbito sin interrumpir el frío necesario para la brotación primaveral.",
+      "queryES": "mini invernadero terraza manta termica plantas",
+      "queryUS": "mini greenhouse balcony frost cover plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hielo-mata-en-maceta",
+      "heading": "Por qué un árbol aguanta -10 °C en el bosque y se congela a -3 °C en maceta.",
+      "paragraphs": [
+        "Un roble, un arce o un pino plantado en tierra firme tiene sus raíces protegidas por un volumen inmenso de suelo que actúa como aislante térmico y rara vez baja de cero grados a veinte centímetros de profundidad. En cambio, en una bandeja cerámica de cuatro centímetros de espesor expuesta al aire por los cuatro costados, el cepellón se congela en bloque en una sola noche.",
+        "Cuando el agua retenida en la akadama se convierte en hielo, se expande y rompe mecánicamente los pelos radiculares finos. Además, si al día siguiente sale el sol y el viento seca las hojas perennes mientras las raíces siguen bloqueadas en hielo, el árbol sufre deshidratación invernal."
+      ]
+    },
+    {
+      "id": "metodos-proteccion-escalonados",
+      "heading": "Niveles de protección según temperatura mínima de tu zona.",
+      "paragraphs": [
+        "No todas las especies requieren las mismas medidas. Los pinos silvestres, hayas y enebros necesitan sentir el frío para acumular horas de reposo; taparlos en exceso en climas suaves provoca brotaciones prematuras y débiles en febrero.",
+        "Adapta el resguardo a la mínima nocturna real de tu terraza usando tres escalones sencillos: bajar del banco al suelo, enterrar o acolchar las macetas en cajones con corteza o usar invernadero frío ventilado."
+      ],
+      "table": {
+        "caption": "Protocolo de invernada por rango de temperatura mínima nocturna",
+        "headers": ["Temperatura Mínima", "Riesgo Principal", "Especies Sensibles", "Medida Recomendada"],
+        "rows": [
+          ["+2 °C a -2 °C", "Viento frío seco", "Ficus (meter dentro), Olivo joven, Olmo chino", "Bajar al suelo junto a pared resguardada"],
+          ["-2 °C a -6 °C", "Congelación de bordes de maceta", "Arce japonés, Granado, Azalea, Shohin", "Cubrir macetas con corteza/hojas o invernadero frío"],
+          ["Menos de -6 °C", "Bloque de hielo total y rotura maceta", "Todas las especies en maceta fina", "Invernadero frío + manta térmica + caja aislante"]
+        ]
+      }
+    },
+    {
+      "id": "reglas-riego-invernal",
+      "heading": "Cómo regar en invierno sin provocar hongos ni bloques de hielo.",
+      "paragraphs": [
+        "En invierno el árbol consume muchísima menos agua, pero nunca debe secarse por completo. El momento correcto para regar en días fríos es siempre al mediodía, cuando la temperatura supera los 4 o 5 °C, para dar tiempo a que el exceso escurra por completo antes de que vuelva a helar al anochecer.",
+        "Si una mañana encuentras el sustrato congelado, no intentes descongelarlo echando agua caliente ni templada: ese choque térmico daña las células de las raíces. Espera a que el aire del mediodía ablande el sustrato de forma natural."
+      ],
+      "bullets": [
+        "Agrupa todas las macetas en el suelo, lejos del viento del norte.",
+        "Rodea las macetas con viruta de madera, corteza de pino o grava seca dentro de una bandeja amplia.",
+        "En días de sol con el invernadero cerrado, abre las cremalleras al mediodía para renovar el aire.",
+        "Retira la nieve acumulada sobre las ramas finas de caducos para que su peso no las quiebre."
+      ],
+      "callout": {
+        "label": "Error fatal frecuente",
+        "text": "Meter un arce japonés o un pino dentro del salón con calefacción a 21 °C interrumpe su reposo invernal, lo fuerza a brotar sin luz suficiente y suele acabar con la muerte del árbol en pocos meses."
+      }
+    },
+    {
+      "id": "cuando-sacar-en-primavera",
+      "heading": "Despertar primaveral: cuidado con las heladas tardías de marzo.",
+      "paragraphs": [
+        "A finales de febrero o principios de marzo las yemas empiezan a hincharse. Ese es el momento más delicado de todo el año: una yema verde recién abierta es diez veces más vulnerable al hielo que una yema cerrada en enero.",
+        "Mantén la manta térmica a mano durante las primeras semanas de primavera para cubrir de forma puntual tus arces y frutales si el parte meteorológico anuncia una helada tardía nocturna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El bonsái de Olmo chino aguanta las heladas en exterior?",
+      "answer": "Un Olmo chino adulto soporta heladas ligeras hasta -2 o -3 °C si la maceta está protegida del viento, pero por debajo de -4 °C conviene resguardarlo en un invernadero frío o garaje luminoso sin calefacción."
+    },
+    {
+      "question": "¿Se puede romper una maceta cerámica por el hielo?",
+      "answer": "Sí, especialmente si el sustrato está encharcado o la cerámica es de baja cocción y porosa. Usar mezclas muy drenantes como akadama con grava volcánica reduce la expansión del hielo."
+    },
+    {
+      "question": "¿Qué hago con un Ficus o Carmona en invierno?",
+      "answer": "Los árboles tropicales no toleran temperaturas por debajo de 8–10 °C. Debes meterlos dentro de casa junto a una ventana muy luminosa o bajo lámpara LED de cultivo, lejos de radiadores."
+    }
+  ]
+}

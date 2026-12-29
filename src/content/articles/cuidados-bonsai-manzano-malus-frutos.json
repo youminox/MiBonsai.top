@@ -1,0 +1,133 @@
+{
+  "id": 142,
+  "slug": "cuidados-bonsai-manzano-malus-frutos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Manzano (Malus): Polinización y Mini Frutos",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai manzano malus: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai manzano malus",
+  "secondaryKeywords": [
+    "cuidados bonsai manzano malus",
+    "aceite de neem ecológico",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Aceite de Neem Ecológico"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies de Fruto",
+    "material": "Exterior / Frío invernal",
+    "speciesFit": "Malus halliana, cerasifera y sylvestris",
+    "seasonality": "Floración abril · Fruto otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái manzano (Malus halliana, Malus cerasifera o Malus sylvestris) es un árbol caduco de exterior estricto que necesita horas de frío invernal para florecer en primavera y dar sus características manzanitas ornamentales en otoño. Requiere sol directo salvo en olas de calor, riego abundante en floración y cuajado, aclareo de frutos para no agotar el árbol y vigilancia preventiva contra pulgón y oídio usando aceite de neem ecológico fuera de la etapa de flor abierta.",
+  "products": [
+    {
+      "name": "Aceite de Neem Ecológico Prensado en Frío para Bonsái",
+      "badge": "Preventivo Clave",
+      "bestFor": "Proteger brotes tiernos de manzano frente a pulgón verde, araña roja y ácaros",
+      "materialSpec": "Azadiractina natural emulsionable",
+      "dimensionSpec": "Bote concentrado 250 ml – 500 ml",
+      "originSpec": "Extracto vegetal ecológico",
+      "useLevel": "Todos los niveles",
+      "priceRange": "11–19 € / USD",
+      "keySpecs": ["Respeta abejas si se aplica sin flores", "Actúa por ingestión y contacto", "Compatible con jabón potásico"],
+      "pros": [
+        "Controla con eficacia las colonias de pulgón que deforman los brotes primaverales del Malus.",
+        "Degrada de forma natural sin dejar residuos tóxicos persistentes en el sustrato."
+      ],
+      "cons": [
+        "No debe pulverizarse sobre flores abiertas ni a pleno sol para evitar quemar pétalos o ahuyentar polinizadores."
+      ],
+      "analysis": "Los manzanos en maceta son especialmente atractivos para el pulgón lanígero y el pulgón verde en cuanto asoman las hojas tiernas tras la floración. Aplicar un tratamiento preventivo con aceite de neem diluido al atardecer cada quince días durante mayo y junio mantiene la copa limpia sin recurrir a insecticidas químicos agresivos.",
+      "queryES": "aceite de neem ecologico bonsai plantas",
+      "queryUS": "organic cold pressed neem oil bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-riego-y-sustrato-malus",
+      "heading": "Ubicación al sol, frío invernal y sustrato que no encharque.",
+      "paragraphs": [
+        "El manzano bonsái no sobrevive dentro de casa. Como todo frutal caduco templado, necesita pasar el invierno al aire libre para acumular horas de frío (por debajo de 7 °C), requisito biológico indispensable para romper la latencia de sus yemas florales. Durante la primavera y el otoño agradece el sol pleno directo para acortar entrenudos y madurar la madera; únicamente en julio y agosto, si las temperaturas superan los 33 °C, conviene filtrar las horas centrales bajo malla del 50 %.",
+        "En cuanto al riego, el Malus consume mucha agua desde que abre las flores hasta que engorda los frutos. No dejes que el cepellón se seque por completo en verano porque abortará las manzanas o quemará las puntas foliares. Una mezcla de 70 % Akadama y 30 % Pómice o grava volcánica ofrece la retención justa con excelente drenaje invernal."
+      ],
+      "table": {
+        "caption": "Calendario anual de trabajos clave en el bonsái manzano (Malus)",
+        "headers": ["Estación", "Riego y Luz", "Abono", "Trabajos Principales"],
+        "rows": [
+          ["Invierno", "Espaciado; proteger heladas <-4 °C", "Sin abono", "Poda estructural respetando dardos florales"],
+          ["Primavera", "Abundante sin mojar flores", "Orgánico tras caer pétalos", "Polinización manual y pinzado de brotes largos"],
+          ["Verano", "Diario; semisombra >33 °C", "Pausar en calor extremo", "Aclareo de frutos y control de pulgón"],
+          ["Otoño", "Moderado; sol para color", "Alto en P y K (sin exceso N)", "Disfrute de frutos y retirada de hojas caídas"]
+        ]
+      }
+    },
+    {
+      "id": "como-polinizar-y-aclarar-frutos",
+      "heading": "Cómo asegurar la polinización y cuántas manzanas dejar en el árbol.",
+      "paragraphs": [
+        "Si cultivas tu Malus en un balcón urbano alto donde apenas suben abejas, es frecuente que el árbol se llene de flores blancas o rosadas en abril y no cuaje ni una sola manzana. Puedes solucionarlo fácilmente con un pincel pequeño de pelo suave: pasa la punta por el polen amarillo de varias flores a mediodía y frótala suavemente sobre el estigma central de las demás, idealmente cruzando polen de otro manzano cercano si dispones de dos variedades.",
+        "Una vez cuajados los pequeños frutos del tamaño de un guisante en mayo, resiste la tentación de dejarlos todos. Un racimo excesivo roba tanta energía que el bonsái no formará yemas de flor para el año siguiente e incluso puede secar ramas enteras. Deja un único fruto por ramillete (eliminando los laterales con tijera fina) y retira todas las manzanas en otoño antes de las primeras heladas para que el árbol descanse."
+      ],
+      "callout": {
+        "label": "Cuidado al podar en invierno",
+        "text": "Las yemas florales del manzano son más gordas y redondeadas que las de madera y nacen en ramitas cortas llamadas dardos. Si recortas todas las puntas en invierno, dejarás el árbol sin flor esa primavera."
+      }
+    },
+    {
+      "id": "plagas-y-errores-frecuentes",
+      "heading": "Pulgón, oídio y los errores que debilitan al manzano en maceta.",
+      "paragraphs": [
+        "Además del pulgón en brotes jóvenes, los manzanos son sensibles al oídio (un polvo blanco harinoso sobre hojas nuevas en primaveras húmedas) y al chancro en heridas mal selladas. Mantener buena ventilación entre ramas, no mojar el follaje al anochecer y sellar los cortes de poda gruesos con pasta cicatrizante japonesa mantiene alejados los hongos."
+      ],
+      "bullets": [
+        "Evita alambrar con fuerza ramas jóvenes en primavera: la corteza del manzano engorda rápido y se marca con facilidad.",
+        "No trasplantes todos los años si el árbol va a dar fruto; trasplanta cada 2–3 años al hinchar las yemas y ese año elimina todas las flores para priorizar raíces.",
+        "En otoño barre las hojas y frutos caídos de la maceta para no hibernar esporas de hongos."
+      ]
+    },
+    {
+      "id": "formacion-ramas-y-alambrado-malus",
+      "heading": "Diseño, poda de formación y cuidado con el alambre en el manzano.",
+      "paragraphs": [
+        "El manzano bonsái agradece siluetas abiertas y ligeramente redondeadas que permitan el paso de la luz solar hasta el interior de la copa, condición indispensable para que los dardos florales maduren cada verano. En lugar de formar nubes planas muy compactas como en un enebro, busca una estructura natural de árbol frutal viejo con ramas bien espaciadas.",
+        "Cuando necesites corregir el ángulo de una rama joven, utiliza alambre de aluminio anodizado recubierto y vigila la corteza cada tres semanas durante el crecimiento primaveral. Al engordar rápido, el alambre se clava con facilidad dejando cicatrices espirales que tardan años en disimularse sobre la piel lisa del Malus."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi bonsái manzano echó hojas pero no dio ni una flor?",
+      "answer": "Las dos causas más habituales son haberlo tenido dentro de casa en invierno (sin horas de frío necesarias) o haber podado todas las ramitas cortas florales al final del invierno."
+    },
+    {
+      "question": "¿Son comestibles las manzanitas de un bonsái Malus?",
+      "answer": "Las variedades ornamentales como Malus halliana o cerasifera no son tóxicas, pero sus frutos miden apenas 1 o 2 cm y resultan muy ácidos y astringentes; su valor es puramente ornamental."
+    },
+    {
+      "question": "¿Cuándo es el mejor momento para trasplantar un bonsái manzano?",
+      "answer": "Al final del invierno o inicio de la primavera, justo cuando las yemas comienzan a hincharse y antes de que abran las primeras flores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

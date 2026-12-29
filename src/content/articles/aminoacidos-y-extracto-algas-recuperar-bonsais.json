@@ -1,0 +1,134 @@
+{
+  "id": 315,
+  "slug": "aminoacidos-y-extracto-algas-recuperar-bonsais",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Aminoácidos y Extracto de Algas para Recuperar Bonsáis tras Olas de Calor",
+  "metaDescription": "Cómo usar aminoácidos libres y extracto de algas Ascophyllum nodosum para recuperar bonsáis estresados por olas de calor, heladas o trasplantes sin quemar raíces.",
+  "primaryKeyword": "aminoacidos algas bonsai recuperacion",
+  "secondaryKeywords": [
+    "aminoacidos algas bonsai recuperacion",
+    "lombrico bonsái aminoácidos",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Aminoácidos"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Bioestimulación",
+    "material": "L-Aminoácidos + Ascophyllum nodosum",
+    "speciesFit": "Caducos, Tropicales y Coníferas",
+    "seasonality": "Verano y Post-Estrés"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante una ola de calor por encima de 36 °C, el bonsái cierra sus estomas y gasta energía extra para sobrevivir en lugar de fabricar proteínas. Aplicar aminoácidos libres de rápida asimilación combinados con extracto de algas marinas (Ascophyllum nodosum) aporta ladrillos celulares listos para usar sin exigir esfuerzo fotosintético ni aportar sales minerales que quemen las raíces. Úsalos diluidos al atardecer en riego o vía foliar.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Aminoácidos y Extracto de Algas Bioestimulante (250 ml / 1 L)",
+      "badge": "Recuperación Anti-Estrés",
+      "bestFor": "Reactivar bonsáis debilitados por golpes de calor, granizo, sequía puntual o trasplantes",
+      "materialSpec": "L-aminoácidos libres de hidrólisis + extracto de algas marinas",
+      "dimensionSpec": "Botella 250 ml / 1 litro",
+      "originSpec": "Formulación agrícola española",
+      "useLevel": "Todos los niveles",
+      "priceRange": "13–24 € / USD",
+      "keySpecs": ["Asimilación foliar y radicular rápida", "Cero riesgo de quemadura osmótica", "Incluye citoquininas naturales de algas"],
+      "pros": [
+        "Ahorra al árbol el coste metabólico de sintetizar aminoácidos desde cero cuando está bloqueado por el calor.",
+        "El extracto de algas estimula la emisión de raicillas finas y mejora la turgencia de las hojas."
+      ],
+      "cons": [
+        "En aplicaciones foliares deja un ligero olor orgánico durante las primeras horas."
+      ],
+      "analysis": "La gama Lombrico específica para bonsái combina aminoácidos libres biológicamente activos con extracto de algas marinas. A diferencia de los abonos NPK líquidos —que deben suspenderse durante olas de calor extremas—, este bioestimulante se puede aplicar con seguridad al caer la tarde para frenar la defoliación por estrés térmico y acelerar la brotación de otoño.",
+      "queryES": "lombrico bonsai aminoacidos algas",
+      "queryUS": "seaweed extract amino acids bonsai fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suspender-abono-y-usar-aminoacidos",
+      "heading": "Por qué se retira el abono NPK en olas de calor pero sí funcionan los aminoácidos.",
+      "paragraphs": [
+        "Cuando las temperaturas superan los 35–38 °C varios días seguidos, los árboles cierran sus estomas para no morir deshidratados. Con los estomas cerrados, la fotosíntesis cae en picado y el bonsái entra en pausa metabólica. Si mantienes fertilizantes químicos o abono orgánico fresco concentrado en esas condiciones, las sales se acumulan en la maceta caliente y queman las raíces.",
+        "Los aminoácidos libres (L-alfa aminoácidos) actúan de otro modo: son moléculas orgánicas ya elaboradas que atraviesan la epidermis foliar y radicular con un gasto energético mínimo para el árbol, ayudando a reparar membranas dañadas y a regular la presión osmótica interna de las células."
+      ]
+    },
+    {
+      "id": "sinergia-con-algas-ascophyllum",
+      "heading": "Qué aporta el extracto de algas Ascophyllum nodosum al bonsái.",
+      "paragraphs": [
+        "Las algas pardas de aguas frías del Atlántico Norte (Ascophyllum nodosum) viven sometidas a ciclos diarios extremos de congelación, desecación y salinidad. Sus extractos son ricos en betaínas, manitol, oligoelementos y fitohormonas naturales (citoquininas y auxinas en equilibrio suave)."
+      ],
+      "table": {
+        "caption": "Comparativa de acción entre NPK convencional, Aminoácidos y Algas",
+        "headers": ["Producto", "Función Principal", "Uso en Ola de Calor (>35 °C)", "Vía Más Rápida"],
+        "rows": [
+          ["Abono NPK mineral", "Crecimiento vegetativo rápido", "Evitar (riesgo alto de quemadura)", "Radicular"],
+          ["L-Aminoácidos libres", "Reparación celular y ahorro energético", "Muy recomendable a dosis suaves", "Foliar al atardecer o riego"],
+          ["Extracto de algas", "Resistencia al estrés y micro-raíces", "Seguro y protector", "Riego y pulverización"],
+          ["Combinación Amino + Algas", "Recuperación integral post-estrés", "Óptima cada 10–15 días", "Alternar riego y foliar"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-aplicacion-verano",
+      "heading": "Cómo y cuándo aplicarlos tras un golpe de calor sin manchar hojas.",
+      "paragraphs": [
+        "Si un Arce japonés, un Olmo o una Azalea ha sufrido quemaduras en las puntas tras un fin de semana tórrido, lo primero es retirar el árbol a semisombra ventilada, hidratar bien el sustrato con agua limpia y esperar 24 horas a que las hojas recuperen algo de turgencia antes de bioestimular.",
+        "Prepara la mezcla con agua fresca a la dosis mínima recomendada (habitualmente 2 a 3 ml por litro) y aplícala siempre al anochecer, cuando ya no dé el sol directo sobre la copa. Si pulverizas vía foliar, moja bien el envés de las hojas, que es donde se concentran los estomas."
+      ],
+      "callout": {
+        "label": "Precaución con el cobre y el azufre",
+        "text": "Nunca mezcles aminoácidos en el mismo pulverizador con fungicidas de cobre o caldo bordelés, ya que los aminoácidos facilitan la penetración excesiva del cobre dentro de la hoja y pueden provocar fitotoxicidad."
+      }
+    },
+    {
+      "id": "otros-usos-utiles-ano",
+      "heading": "Otros momentos clave del año donde marcan la diferencia.",
+      "paragraphs": [
+        "Además del verano extremo, este dúo biológico resulta muy útil en otras situaciones de estrés controlado donde el árbol necesita reactivar su metabolismo sin sufrir sobrecargas salinas en la maceta.",
+        "En primavera, tras una helada tardía inesperada que haya quemado los primeros brotes tiernos de un Arce o un Olmo, una aplicación suave de aminoácidos con algas acelera la apertura de yemas latentes de reserva. Del mismo modo, cuando trasplantas un ejemplar débil y ves que pasan tres semanas sin actividad clara en la copa, alternar riegos con bioestimulante cada diez días aporta el empujón bioquímico necesario para emitir raíces blancas nuevas."
+      ],
+      "bullets": [
+        "Tras un granizo primaveral que haya rasgado hojas tiernas en caducos.",
+        "Dos semanas después de un trasplante fuerte, en cuanto empiezan a hincharse los primeros brotes.",
+        "Al salir de una helada tardía inesperada para ayudar a reactivar las yemas latentes.",
+        "Después de tratamientos fitosanitarios intensos contra plagas severas de araña roja o cochinilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los aminoácidos hacen que crezcan hojas demasiado grandes?",
+      "answer": "Usados puntualmente tras estrés no deforman el tamaño foliar; al contrario, ayudan a que el árbol brote equilibrado. Solo si se abusa semanalmente en primavera junto con abono nitrogenado alto pueden alargar algo los entrenudos."
+    },
+    {
+      "question": "¿Puedo usarlos en coníferas como pinos y sabinas?",
+      "answer": "Sí, especialmente por vía radicular tras un trasplante o una ola de calor seca. En pinos evita abusar de aplicaciones foliares continuas si tienen mucha cera en las acículas, ya que absorben mejor por la raíz."
+    },
+    {
+      "question": "¿Sustituyen al abono sólido japonés como Biogold?",
+      "answer": "No. Son un bioestimulante de apoyo y recuperación, no un fertilizante completo de base para nutrir el crecimiento anual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

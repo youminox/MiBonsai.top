@@ -1,0 +1,208 @@
+{
+  "id": 125,
+  "slug": "podadora-esferica-tianbonsai-205mm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-poda-bonsai",
+  "title": "TianBonsai Podadora Esférica 205 mm: Análisis Calidad-Precio",
+  "metaDescription": "Análisis técnico de TianBonsai Knob Cutter 205 mm: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Wazakura Knob Cutter 210 mm en Amazon España y USA/Latam.",
+  "primaryKeyword": "podadora esferica tianbonsai 205mm",
+  "secondaryKeywords": [
+    "tianbonsai knob cutter 205 mm",
+    "wazakura knob cutter 210 mm",
+    "ryuga vaciadora esférica",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "TianBonsai Knob Cutter 205 mm",
+    "Wazakura Knob Cutter 210 mm",
+    "Ryuga Vaciadora Esférica"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Forja y Cicatrización",
+    "material": "Acero aleado 4Cr13MoV / S58C",
+    "speciesFit": "Arces, Olmos, Ficus y Coníferas",
+    "seasonality": "Poda estructural"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La podadora esférica (Knob Cutter) TianBonsai de 205 mm —especialmente en su Serie Master de acero inoxidable 4Cr13MoV con dureza HRC55— ofrece la mejor relación calidad-precio en Amazon para eliminar muñones y nudos gruesos dejando una cavidad hemisférica limpia. Ese ahuecamiento controlado permite que el callo cicatricial de arces, olmos o ficus cierre por completo sin formar bultos antiestéticos.",
+  "comparisonTable": {
+    "caption": "Comparativa de podadoras esféricas (vaciadoras de nudos) disponibles en Amazon.",
+    "headers": ["Modelo", "Acero", "Longitud", "Tipo de Cavidad", "Perfil Ideal"],
+    "rows": [
+      ["TianBonsai Knob Cutter 205 mm", "Acero inoxidable 4Cr13MoV (HRC55)", "205 mm", "Semiredonda profunda de mordida limpia", "Mejor equilibrio dureza-precio y cero óxido"],
+      ["Wazakura Knob Cutter 210 mm", "Acero al carbono japonés S58C", "210 mm", "Esférica artesanal afilada a mano", "Puristas de la forja Made in Japan en carbono"],
+      ["Ryuga Vaciadora Esférica", "Acero inoxidable satinado", "205 mm", "Esférica estándar de ángulo versátil", "Alternativa sólida si buscas estética satinada"]
+    ]
+  },
+  "products": [
+    {
+      "name": "TianBonsai Podadora Esférica (Knob Cutter) Serie Master 205 mm",
+      "badge": "Protagonista · Mejor Calidad-Precio",
+      "bestFor": "Vaciar tocones antiguos, eliminar nudos abultados y rematar podas de ramas gruesas para cicatrización invisible",
+      "materialSpec": "Acero aleado inoxidable 4Cr13MoV templado a HRC55",
+      "dimensionSpec": "205 mm · 230 g · Boca de 16 mm",
+      "originSpec": "Mecanizado CNC + control TianBonsai",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "39–55 € / USD",
+      "keySpecs": [
+        "Cabezal hemisférico perfectamente simétrico",
+        "Acero inoxidable resistente a savia ácida y humedad",
+        "Tope de seguridad en el mango para evitar choque de filos"
+      ],
+      "pros": [
+        "Cierra con precisión milimétrica sin dejar escalón entre ambas hojas curvas.",
+        "El acero 4Cr13MoV soporta muy bien la presión lateral al morder madera dura de olivo o encina sin mellar el bisel.",
+        "Cuesta notablemente menos que los modelos japoneses equivalentes manteniendo tolerancias profesionales."
+      ],
+      "cons": [
+        "Su peso de 230 g se nota en trabajos largos sobre árboles Shohin muy pequeños (para ellos existe versión de 175 mm).",
+        "No debe usarse para cortar ramas de más de 15 mm de una sola mordida."
+      ],
+      "analysis": "La podadora esférica es la segunda gran herramienta de poda estructural después de la cóncava. Mientras la cóncava corta al ras en un plano alargado, la esférica TianBonsai de 205 mm muerde en forma de cuchara para extraer el corazón leñoso de un tocón o reducir un bulto de poda antigua. En pruebas prácticas sobre Acer buergerianum y Ficus Retusa, la Serie Master deja un hueco cóncavo tan limpio y libre de fibras desgarradas que, tras sellarlo con pasta cicatrizante Kiyonal, el labio del callo avanza de forma concéntrica y enrase el tronco en una o dos estaciones.",
+      "queryES": "tianbonsai podadora esferica 205mm master",
+      "queryUS": "tianbonsai master knob cutter 205mm"
+    },
+    {
+      "name": "Wazakura Podadora Esférica (Knob Cutter) 210 mm Acero S58C Made in Japan",
+      "badge": "Gama Forja Japonesa",
+      "bestFor": "Aficionados que prefieren el tacto y el filo extremo del acero al carbono forjado en Sanjo",
+      "materialSpec": "Acero al carbono japonés S58C",
+      "dimensionSpec": "210 mm · 240 g",
+      "originSpec": "Sanjo, Prefectura de Niigata, Japón",
+      "useLevel": "Avanzado y Coleccionista",
+      "priceRange": "55–78 € / USD",
+      "keySpecs": [
+        "Forja artesanal japonesa tradicional",
+        "Corte excepcionalmente dulce en madera verde",
+        "Ligeramente más larga (210 mm) para mayor palanca"
+      ],
+      "pros": [
+        "Sensación de corte más suave al entrar en maderas semiblandas de arces y pinos.",
+        "Fácil de reavivar el filo con piedra fina cónica."
+      ],
+      "cons": [
+        "Precio entre un 35 % y un 50 % superior al TianBonsai Master.",
+        "Se oxida si queda savia o humedad tras la jornada de poda."
+      ],
+      "analysis": "Si tu presupuesto permite ir directamente a forja japonesa, la Wazakura de 210 mm es una joya de taller. Su boca curva corta con una ligereza admirable, aunque exige disciplina de limpieza y aceite de camelia después de cada sesión.",
+      "queryES": "wazakura podadora esferica 210mm",
+      "queryUS": "wazakura bonsai knob cutter 210mm japan"
+    },
+    {
+      "name": "Ryuga Vaciadora Esférica Inox 205 mm",
+      "badge": "Alternativa Satinada",
+      "bestFor": "Usuarios que ya confían en el acabado mate de Ryuga y buscan durabilidad sin óxido",
+      "materialSpec": "Acero inoxidable japonés grado SUS",
+      "dimensionSpec": "205 mm · 215 g",
+      "originSpec": "Diseño japonés · Control Ryuga",
+      "useLevel": "Intermedio",
+      "priceRange": "42–58 € / USD",
+      "keySpecs": [
+        "Acabado satinado antideslizante",
+        "Buen ajuste de remache central",
+        "Cabezal compacto de fácil acceso"
+      ],
+      "pros": [
+        "Muy cómoda en mano gracias al perfil redondeado de sus mangos.",
+        "Cero problemas de corrosión en exterior."
+      ],
+      "cons": [
+        "Acero ligeramente menos duro que el 4Cr13MoV de TianBonsai Master frente a nudos muy secos."
+      ],
+      "analysis": "Ryuga mantiene un nivel de fabricación muy homogéneo en Amazon. Su vaciadora esférica de 205 mm rinde con total solvencia en podas de mantenimiento de caducos y coníferas medianas.",
+      "queryES": "ryuga podadora esferica bonsai",
+      "queryUS": "ryuga stainless bonsai knob cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-concava-vs-esferica",
+      "heading": "Podadora cóncava vs esférica: cuándo usar cada una sin estropear el filo.",
+      "paragraphs": [
+        "Muchos principiantes se preguntan si teniendo una podadora cóncava necesitan realmente una esférica. Aunque parecen primas hermanas, su geometría de corte resuelve problemas distintos. La podadora cóncava tiene mordazas rectas en ángulo que realizan un corte alargado ideal para eliminar ramas vivas desde la base.",
+        "La podadora esférica (Knob Cutter) tiene cuchillas curvas en forma de media luna que trabajan como una gubia cerrada. Está pensada para atacar frontalmente muñones secos que quedaron tras una poda vieja, rebajar callos abultados (esos 'chichones' feos en el tronco) o ahuecar ligeramente el centro de un corte grueso realizado previamente con sierra."
+      ]
+    },
+    {
+      "id": "tecnica-vaciado-limpio",
+      "heading": "Cómo usar la podadora esférica paso a paso para lograr cicatrices planas.",
+      "paragraphs": [
+        "El error más común con la podadora esférica es intentar arrancar un nudo duro de 2 cm de un solo apretón. Eso somete el pivote a demasiada carga y puede astillar la corteza inferior. Trabaja siempre en mordidas progresivas desde los bordes hacia el centro del tocón, girando ligeramente la herramienta en cada bocado como si tallaras una pequeña concavidad.",
+        "Una vez que el hueco queda 1 o 2 milímetros por debajo del nivel de la corteza sana circundante, repasa el borde del cambium con una cuchilla de injerto bien afilada y sella toda la cavidad con pasta cicatrizante. Al crecer, el nuevo tejido llenará ese pequeño cuenco y dejará el tronco liso."
+      ],
+      "table": {
+        "caption": "Guía de uso de la TianBonsai Esférica 205 mm según diámetro del corte",
+        "headers": ["Diámetro del Nudo / Rama", "Estrategia de Corte", "Profundidad de Ahuecado", "Sellado Posterior"],
+        "rows": [
+          ["Hasta 8 mm (madera verde)", "1–2 mordidas suaves centradas", "1 mm bajo corteza", "Pasta líquida tipo Kiyonal"],
+          ["8 – 15 mm (madera madura)", "3–4 mordidas periféricas en círculo", "1,5–2 mm en el centro", "Masilla sólida o pasta cicatrizante"],
+          ["> 15 mm (tocón grueso)", "Cortar primero con sierra japonesa y vaciar después con esférica", "2–3 mm en el núcleo", "Repasar borde con cúter + masilla completa"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-serie-master-4cr13mov",
+      "heading": "Por qué la Serie Master (4Cr13MoV) marca la diferencia frente a la gama básica.",
+      "paragraphs": [
+        "TianBonsai comercializa dos líneas principales en Amazon: su serie estándar (acero 3Cr13) y la Serie Master (acero 4Cr13MoV). En una tijera de pinzado fino la serie básica puede cumplir, pero en una podadora esférica la diferencia es crítica porque las puntas curvas soportan mucha presión puntual al morder nudos densos.",
+        "El mayor contenido en carbono, molibdeno y vanadio del acero 4Cr13MoV eleva la dureza a HRC55 y evita que los labios de la media luna se doblen hacia dentro o pierdan el cierre hermético tras una temporada podando olivos o granados."
+      ],
+      "callout": {
+        "label": "Regla de cuidado del filo",
+        "text": "Comprueba a contraluz que las dos medias lunas se tocan suavemente sin dejar rendijas abiertas. Nunca fuerces la podadora esférica girando la muñeca lateralmente mientras aprietas madera dura."
+      }
+    },
+    {
+      "id": "mantenimiento-y-almacenaje",
+      "heading": "Mantenimiento rápido para conservar el ajuste del pivote durante años.",
+      "paragraphs": [
+        "Aunque el acero 4Cr13MoV de TianBonsai es inoxidable, la savia pegajosa seca termina actuando como freno en el eje y obliga a apretar de más."
+      ],
+      "bullets": [
+        "Limpia los restos de resina y taninos con alcohol isopropílico al terminar la sesión de poda.",
+        "Aplica una gota de aceite ligero en el remache central dos veces al año.",
+        "Guárdala siempre cerrada con su funda o dentro de un rollo de herramientas para no golpear los filos curvos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué podadora esférica elegir según tu perfil.",
+    "paragraphs": [
+      "Para el 90 % de los aficionados intermedios y avanzados, la TianBonsai Podadora Esférica Serie Master de 205 mm es la compra más inteligente en Amazon: ofrece acero 4Cr13MoV duro, cero preocupaciones por el óxido y un precio muy competitivo frente a la importación japonesa.",
+      "Si coleccionas herramientas forjadas en Japón y disfrutas manteniendo el acero al carbono tradicional con aceite de camelia, la Wazakura de 210 mm S58C te dará ese extra de suavidad artesanal en madera verde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál compro primero: podadora cóncava o podadora esférica?",
+      "answer": "Compra primero la podadora cóncava de 200–205 mm, porque la usarás en el 80 % de los cortes de ramas. La podadora esférica es el complemento perfecto cuando ya realizas podas de diseño más gruesas o quieres corregir cicatrices abultadas."
+    },
+    {
+      "question": "¿Sirve la medida de 205 mm para bonsáis pequeños Shohin?",
+      "answer": "Sirve para el tronco principal si tienes espacio, pero si toda tu colección es Shohin o Mame de menos de 20 cm, te resultará mucho más cómoda una esférica compacta de 170–180 mm."
+    },
+    {
+      "question": "¿Cómo se afila una podadora esférica si pierde filo?",
+      "answer": "Debido a su forma curva, no sirve una piedra plana normal. Se utiliza una lima diamantada fina o piedra cilíndrica/cónica pasada suavemente solo por la cara biselada exterior respetando el ángulo original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

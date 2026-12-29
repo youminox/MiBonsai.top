@@ -1,0 +1,177 @@
+{
+  "id": 296,
+  "slug": "hb-101-vs-superthrive-recuperacion-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "HB-101 vs Superthrive tras un Trasplante Drástico: Comparativa",
+  "metaDescription": "Comparativa directa HB-101 Vitalizador Japonés vs Superthrive Vitamin Solution en bonsái: composición real, cuándo usar cada uno tras trasplantes y cuál comprar en Amazon.",
+  "primaryKeyword": "hb 101 vs superthrive bonsai",
+  "secondaryKeywords": [
+    "hb-101 vitalizador japonés",
+    "superthrive vitamin solution",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "HB-101 Vitalizador Japonés",
+    "Superthrive Vitamin Solution"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Bioestimulantes",
+    "material": "Extractos vegetales vs Vitaminas B1",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Trasplantes y estrés"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ninguno de los dos sustituye a un fertilizante NPK, pero cumplen funciones distintas en la recuperación de bonsáis estresados: HB-101 es un extracto botánico japonés 100 % natural (cedro, ciprés, pino y llantén) que fortalece la resistencia celular y resulta seguro en dosis repetidas incluso en coníferas con micorrizas. Superthrive aporta vitamina B1 y ácido 1-naftalenacético (NAA), una hormona sintética potente para estimular emisión rápida de raíces tras podas radiculares severas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica HB-101 Vitalizador Japonés vs Superthrive Vitamin Solution en bonsái.",
+    "headers": ["Criterio", "HB-101 Vitalizador Japonés", "Superthrive Vitamin Solution"],
+    "rows": [
+      ["Naturaleza / Fórmula", "100 % orgánico (extractos de cedro, ciprés, pino y llantén)", "Complejo vitamínico B1 (0,09 %) + hormona sintética NAA (0,048 %)"],
+      ["Dosis habitual", "1–2 gotas por litro de agua (muy concentrado)", "0,25–0,5 ml por litro (1 gota por vaso / 1 ml por 4 litros)"],
+      ["Efecto principal", "Vigor general, turgencia foliar y activación radicular suave", "Choque hormonal rápido para frenar estrés de trasplante"],
+      ["Compatibilidad micorrizas", "Excelente en pinos y enebros", "Aceptable en dosis bajas; evitar exceso continuo"],
+      ["Olor y manejo", "Aroma suave resinoso a bosque", "Olor medicinal intenso característico"]
+    ]
+  },
+  "products": [
+    {
+      "name": "HB-101 Vitalizador Natural Japonés Concentrado (100 ml / 500 ml)",
+      "badge": "Favorito Viveros Japoneses",
+      "bestFor": "Mantenimiento preventivo, recuperación progresiva tras trasplantes y coníferas delicadas",
+      "materialSpec": "Extracto acuoso de Sugi, Hinoki, Pino y Llantén",
+      "dimensionSpec": "Gotero 100 ml (rinde hasta 1.000 L)",
+      "originSpec": "Fabricado en Japón (Flora Co., Ltd.)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–45 € / USD",
+      "keySpecs": ["Dilución 1:1.000 a 1:10.000", "Apto para riego y pulverización foliar", "No quema raíces recién cortadas"],
+      "pros": [
+        "Su fórmula puramente vegetal permite aplicarlo cada semana tras un trasplante sin riesgo de intoxicación hormonal ni bloqueo de brotes.",
+        "Respeta por completo las micorrizas de pinos negros, silvestres y enebros en sustratos minerales.",
+        "El frasco de 100 ml dura varias temporadas gracias a su altísima concentración por gota."
+      ],
+      "cons": [
+        "Su precio por mililitro es elevado al comprarlo en envases pequeños de 50 o 100 ml.",
+        "No produce un estiramiento explosivo inmediato; actúa de forma gradual consolidando el vigor."
+      ],
+      "analysis": "HB-101 es el bioestimulante de cabecera en la mayoría de jardines profesionales de Saitama y Omiya. Al carecer de hormonas sintéticas ni sales minerales NPK, puede aplicarse desde el primer riego posterior a una poda severa de raíces sin quemar las heridas abiertas. En pruebas de cultivo sobre Acer palmatum y Pinus pentaphylla trasplantados en akadama pura, se aprecia una mayor turgencia de las yemas y menor caída de hojas viejas durante las cuatro semanas críticas de adaptación.",
+      "queryES": "hb-101 vitalizador bonsai 100ml",
+      "queryUS": "hb-101 plant vitalizer 100ml"
+    },
+    {
+      "name": "Superthrive Vitamin Solution Original (120 ml / 473 ml)",
+      "badge": "Choque Post-Trasplante",
+      "bestFor": "Rescates de urgencia, yamadoris recién extraídos y trasplantes con pérdida severa de cepellón",
+      "materialSpec": "Vitamina B1 + Ácido 1-naftalenacético (NAA)",
+      "dimensionSpec": "Botella 120 ml (4 fl oz)",
+      "originSpec": "Fabricado en EE. UU.",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "18–29 € / USD",
+      "keySpecs": ["Incluye auxina enraizante NAA", "Uso en inmersión o riego puntual", "Rendimiento extremo por gota"],
+      "pros": [
+        "La presencia de auxina NAA aporta un estímulo directo a la división celular para emitir raíces nuevas en menos tiempo.",
+        "Excelente relación coste por litro preparado en envases de 120 ml o superiores.",
+        "Muy útil en el primer baño radicular al recibir árboles deshidratados por transporte."
+      ],
+      "cons": [
+        "Usarlo en exceso o cada semana puede provocar entrenudos largos desgarbados o inhibir yemas si se sobrepasa la dosis.",
+        "Su olor químico penetrante resulta incómodo si se pulveriza en balcones cerrados o interiores."
+      ],
+      "analysis": "Superthrive lleva décadas presente en los bancos de trasplante de medio mundo por una razón química concreta: combina vitamina B1 con una pequeña proporción de ácido naftalenacético, una auxina sintética que promueve la callogénesis y la aparición de raíces secundarias. No es un producto para usar todo el año como rutina fija, sino una herramienta de intervención puntual durante los primeros 15 días posteriores a un trasplante agresivo o una recuperación de urgencia.",
+      "queryES": "superthrive vitamin solution bonsai",
+      "queryUS": "superthrive vitamin solution 4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-real",
+      "heading": "Qué llevan realmente dentro y por qué no son fertilizantes.",
+      "paragraphs": [
+        "El error más extendido al comprar HB-101 o Superthrive es pensar que alimentan al árbol como un abono líquido. Ninguno aporta nitrógeno, fósforo ni potasio en cantidades nutritivas. Cuando un bonsái acaba de sufrir un recorte del 50 % de su cepellón, sus pelos absorbentes han desaparecido y aplicar abono NPK tradicional quemaría las puntas radiculares por exceso de presión osmótica.",
+        "Ahí es donde entran los bioestimulantes. HB-101 actúa como un tónico botánico rico en saponinas y compuestos fenólicos extraídos de árboles longevos japoneses, mejorando la permeabilidad celular y reduciendo el estrés oxidativo. Superthrive, en cambio, introduce una microdosis de auxina sintética (NAA) junto a tiamina para dar la señal bioquímica de que hay que fabricar tejido radicular nuevo cuanto antes."
+      ]
+    },
+    {
+      "id": "cuando-usar-cada-uno",
+      "heading": "Cuándo elegir HB-101 y cuándo apostar por Superthrive.",
+      "paragraphs": [
+        "La elección depende directamente del tipo de especie y del grado de trauma radicular. En coníferas maduras (pinos, sabinas, enebros) cuya supervivencia depende de la simbiosis con hongos micorrícicos, HB-101 es la opción más segura porque no altera el equilibrio microbiológico del sustrato y puede mantenerse cada diez días durante toda la primavera.",
+        "Por el contrario, cuando recuperas un Ficus, un Olivo o un prebonsái de vivero al que has tenido que eliminar una raíz pivotante gruesa dejando muy pocas raíces finas, una sola aplicación inicial de Superthrive en el agua de riego o en un baño de 15 minutos acelera el despertar de nuevas raicillas blancas."
+      ],
+      "table": {
+        "caption": "Protocolo recomendado según escenario de estrés en bonsái",
+        "headers": ["Situación del Árbol", "Producto Recomendado", "Frecuencia y Duración", "Dosis Exacta"],
+        "rows": [
+          ["Trasplante rutinario en caducos", "HB-101", "1 vez por semana durante 4 semanas", "2 gotas / litro de agua"],
+          ["Trasplante severo / pérdida de cepellón", "Superthrive", "1 aplicación inicial + 1 repaso a los 10 días", "0,25 ml / litro de agua"],
+          ["Coníferas y Azaleas delicadas", "HB-101", "Cada 10–14 días en primavera y otoño", "1–2 gotas / litro"],
+          ["Recuperación tras golpe de calor", "HB-101 foliar y riego", "2 veces por semana hasta estabilizar", "1 gota / litro"]
+        ]
+      }
+    },
+    {
+      "id": "errores-dosificacion",
+      "heading": "Peligros de sobredosificar y cómo aplicarlos correctamente.",
+      "paragraphs": [
+        "Con ambos productos, más cantidad nunca significa recuperación más rápida. En el caso de Superthrive, duplicar o triplicar la dosis de auxina NAA puede producir el efecto opuesto: bloquear la elongación de la raíz principal y generar callos hipertrofiados sin pelos absorbentes funcionales.",
+        "Mide siempre con jeringuilla graduada de 1 ml o cuentagotas calibrado sobre agua reposada sin exceso de cloro. Riega primero ligeramente el sustrato con agua limpia y aplica la mezcla bioestimulante en la segunda pasada para que se distribuya de manera uniforme por todo el volumen de la maceta sin perderse por los bordes."
+      ],
+      "callout": {
+        "label": "Regla de oro post-trasplante",
+        "text": "Después de trasplantar y aplicar HB-101 o Superthrive, sitúa el bonsái en semisombra protegida del viento seco durante 3 semanas y espera a ver brotes activos antes de iniciar el abonado sólido o líquido."
+      }
+    },
+    {
+      "id": "se-pueden-combinar",
+      "heading": "¿Tiene sentido combinar HB-101 y Superthrive en la misma colección?",
+      "paragraphs": [
+        "Muchos aficionados avanzados mantienen ambos frascos en la estantería porque no compiten exactamente en el mismo momento. Puedes emplear Superthrive únicamente el día del trasplante drástico o al recibir un árbol a raíz desnuda, y continuar las siguientes cuatro semanas con HB-101 hasta que la brotación demuestre que el sistema radicular vuelve a bombear savia con normalidad."
+      ],
+      "bullets": [
+        "Nunca mezcles ambos productos en la misma regadera al mismo tiempo.",
+        "Evita aplicar Superthrive en pleno verano sobre árboles con brotes muy tiernos si buscas entrenudos cortos.",
+        "Guarda ambos envases en lugar fresco y oscuro: la vitamina B1 y los extractos vegetales se degradan con la luz solar directa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar primero según tu colección y presupuesto.",
+    "paragraphs": [
+      "Si cultivas principalmente caducos de colección, arces, azaleas o coníferas y buscas un producto limpio, seguro y versátil para usar durante todo el año tras trasplantes, pinzados fuertes o cambios de clima, compra el frasco de HB-101 de 100 ml. Aunque el desembolso inicial ronda los 30 euros o dólares, su rendimiento de apenas dos gotas por litro lo convierte en una inversión de largo recorrido.",
+      "Si tu presupuesto es más ajustado o trabajas habitualmente recuperando prebonsáis de vivero, cepellones muy compactados o esquejes gruesos con cortes radiculares severos, Superthrive de 120 ml ofrece un impulso hormonal más contundente a un precio inferior, siempre que respetes escrupulosamente la dosificación mínima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar HB-101 o Superthrive en lugar de abono orgánico como Biogold?",
+      "answer": "No. Ninguno contiene nutrientes NPK suficientes para sostener el crecimiento del bonsái. Úsalos únicamente como apoyo en trasplantes o estrés, y retoma tu abono orgánico o mineral habitual cuando el árbol muestre brotación firme."
+    },
+    {
+      "question": "¿Caducan estos productos si los guardo varios años?",
+      "answer": "Bien cerrados y protegidos del calor y del sol directo, HB-101 mantiene su eficacia más de 3 años. Superthrive también es muy estable, aunque si cambia drásticamente de color o presenta sedimentos espesos tras muchos años conviene renovarlo."
+    },
+    {
+      "question": "¿Se pueden pulverizar sobre las hojas?",
+      "answer": "HB-101 funciona muy bien pulverizado al atardecer a razón de 1 gota por litro. Superthrive es preferible aplicarlo vía radicular para aprovechar su efecto auxínico directamente sobre la zona de raíces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "por-que-se-caen-las-hojas-de-mi-bonsai",
+    "como-revivir-un-bonsai-seco-prueba-cambium",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

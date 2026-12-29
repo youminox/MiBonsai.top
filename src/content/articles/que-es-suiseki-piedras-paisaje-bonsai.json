@@ -1,0 +1,132 @@
+{
+  "id": 108,
+  "slug": "que-es-suiseki-piedras-paisaje-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Qué Es el Suiseki: El Arte de las Piedras Paisaje Junto al Bonsái",
+  "metaDescription": "Descubre qué es el suiseki (piedras paisaje japonesas), sus tipos principales (Toyama, Taki-ishi), cómo se exhiben sobre daiza o suiban y su papel junto al bonsái.",
+  "primaryKeyword": "que es suiseki piedras bonsai",
+  "secondaryKeywords": [
+    "que es suiseki piedras bonsai",
+    "accesorios exposición tokonoma",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Accesorios Exposición Tokonoma"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Estética y Tradición",
+    "material": "Piedra Natural + Daiza / Suiban",
+    "speciesFit": "Complemento de Exposición",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El suiseki es el arte japonés de contemplar piedras naturales esculpidas únicamente por el agua, el viento y el paso de los siglos que evocan montañas lejanas, cascadas, islas o cabañas sin haber sido talladas por la mano del hombre. En el mundo del bonsái, un suiseki montado sobre una base de madera tallada a medida (daiza) o una bandeja plana con arena y agua (suiban) acompaña al árbol dentro del tokonoma como elemento de acento estacional.",
+  "products": [
+    {
+      "name": "Bandeja Suiban Cerámica Plana / Accesorios de Exposición para Bonsái y Suiseki",
+      "badge": "Presentación Clásica",
+      "bestFor": "Exhibir piedras paisaje (suiseki) sobre cama de arena fina o acompañar bonsáis en tokonoma",
+      "materialSpec": "Cerámica gres sin agujeros de drenaje (formato suiban) o soporte de madera",
+      "dimensionSpec": "20–35 cm de longitud",
+      "originSpec": "Inspiración tradicional japonesa",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "22–45 € / USD",
+      "keySpecs": ["Sin orificios de drenaje para contener agua o arena", "Bordes bajos elegantes", "Tonos tierra neutros"],
+      "pros": [
+        "Permite presentar piedras de montaña o isla sin necesidad de tallar una daiza de madera compleja.",
+        "Aporta serenidad y contraste visual junto a un bonsái de pino o arce."
+      ],
+      "cons": [
+        "No sirve para plantar árboles directamente porque carece de agujeros de drenaje."
+      ],
+      "analysis": "Para iniciarse en el mundo del suiseki sin dominar aún la talla artesanal de bases de madera (daiza), una bandeja cerámica suiban rellena de arena de río tamizada o agua es la puerta de entrada tradicional más respetuosa y estética.",
+      "queryES": "bandeja suiban ceramica suiseki bonsai",
+      "queryUS": "ceramic suiban tray suiseki viewing stone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-autenticidad-suiseki",
+      "heading": "Qué convierte a una piedra cualquiera en un suiseki auténtico.",
+      "paragraphs": [
+        "No basta con recoger una roca bonita en un sendero de montaña para llamarla suiseki. La regla fundamental de esta disciplina —que significa literalmente piedra de agua— exige que la piedra sea 100 % natural, sin golpes de cincel, pulidos artificiales con máquina ni barnices brillantes. Solo se admite un corte plano en la base oculta (cuando es imprescindible para que asiente) y un cepillado paciente con cepillo de cerdas y manos durante años para sacar su pátina oscura (yoseki).",
+        "Un buen suiseki debe sugerir en lugar de copiar literalmente: una silueta que recuerda la cresta nevada de una montaña distante, un acantilado batido por el mar o una veta blanca vertical de cuarzo que evoca un salto de agua en mitad de un valle sombrío."
+      ]
+    },
+    {
+      "id": "principales-categorias-suiseki",
+      "heading": "Clasificación básica de las piedras paisaje (Yamagata, Taki y Biseki).",
+      "paragraphs": [
+        "Los coleccionistas japoneses clasifican los suiseki según el elemento natural que evocan y la textura de su roca. Las piedras más valoradas suelen ser oscuras, densas y de grano fino (como basalto, pizarra dura o jaspe) para transmitir antigüedad y solidez."
+      ],
+      "table": {
+        "caption": "Tipos principales de suiseki y su forma tradicional de exposición",
+        "headers": ["Nombre Japonés", "Qué Evoca", "Soporte Tradicional", "Estación Ideal Junto al Bonsái"],
+        "rows": [
+          ["Toyama-ishi", "Montaña lejana de perfil suave", "Suiban con arena fina o Daiza", "Otoño e Invierno"],
+          ["Taki-ishi", "Cascada (veta blanca vertical)", "Daiza oscura o Suiban con agua", "Verano (sensación de frescor)"],
+          ["Shimagata-ishi", "Isla solitaria emergiendo del mar", "Suiban obligatoriamente con agua", "Primavera y Verano"],
+          ["Kuzuya-ishi", "Cabaña de techo inclinado en montaña", "Daiza de madera noble tallada", "Otoño / Invierno"]
+        ]
+      }
+    },
+    {
+      "id": "relacion-entre-suiseki-y-bonsai",
+      "heading": "Cómo combinar un suiseki con un bonsái sin competir visualmente.",
+      "paragraphs": [
+        "En una exposición de tokonoma, el bonsái suele ser el protagonista principal y el suiseki actúa como elemento secundario en sustitución de la planta de acento (kusamono), aunque también existen exposiciones dedicadas exclusivamente a piedras.",
+        "La regla de armonía dicta que el suiseki debe ser notablemente más pequeño que el bonsái —generalmente no superar un tercio de su altura— y orientar su pendiente o caída hacia el árbol para cerrar el diálogo visual. Por ejemplo, un pino literati (Bunjin) alto y esbelto combina de maravilla con una piedra baja de montaña lejana (Toyama-ishi) situada en el extremo opuesto."
+      ],
+      "callout": {
+        "label": "Paciencia para lograr la pátina",
+        "text": "Nunca apliques aceite, cera ni laca sobre un suiseki para darle brillo artificial. En Japón, los aficionados acarician sus piedras con las palmas limpias y las dejan al rocío exterior para desarrollar una pátina mate natural llamada yoseki."
+      }
+    },
+    {
+      "id": "donde-buscar-y-como-empezar",
+      "heading": "Cómo empezar en el coleccionismo de suiseki desde cero.",
+      "paragraphs": [
+        "Cualquier excursión a un río de montaña o a una zona de pizarras y calizas erosionadas por la lluvia puede convertirse en una búsqueda fascinante si entrenas la mirada para detectar formas sugerentes a pequeña escala:"
+      ],
+      "bullets": [
+        "Busca piedras oscuras, duras y con base naturalmente plana o estable que sugieran escala grande vista desde arriba, como un macizo montañoso o un acantilado.",
+        "Descarta rocas quebradizas, calcáreas blancas que se deshacen o piedras con colores estridentes que distraigan la vista del bonsái.",
+        "Lávalas con agua y cepillo de nailon suave (nunca alambre metálico) y pruébalas sobre una bandeja suiban con arena fina de río o grava oscura tamizada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un suiseki dentro de la maceta del bonsái sobre la tierra?",
+      "answer": "No es lo habitual. Los suiseki se exhiben fuera de la maceta del árbol, sobre su propia base daiza o bandeja suiban, a un lado del bonsái. Las rocas que se incrustan dentro de la maceta pertenecen al estilo de bonsái sobre roca (Seki-joju o Ishitsuki)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una daiza y un suiban?",
+      "answer": "La daiza es una base de madera oscura tallada a medida para encajar exactamente en el contorno inferior de una piedra concreta; el suiban es una bandeja plana de cerámica sin agujeros de drenaje donde la piedra reposa sobre arena o agua."
+    },
+    {
+      "question": "¿Por qué algunas piedras de suiseki llevan agua en la bandeja?",
+      "answer": "El agua en el suiban oscurece la piedra realzando sus vetas minerales y representa visualmente el mar o un lago alrededor de islas y acantilados, aportando frescor en exposiciones de verano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

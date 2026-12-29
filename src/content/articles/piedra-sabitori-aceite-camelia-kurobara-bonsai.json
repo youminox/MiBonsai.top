@@ -1,0 +1,195 @@
+{
+  "id": 270,
+  "slug": "piedra-sabitori-aceite-camelia-kurobara-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Wazakura Piedra Sabitori y Aceite de Camelia Kurobara: Análisis",
+  "metaDescription": "Análisis técnico de Wazakura Sabitori Rust Eraser: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Kurobara Aceite de Camelia en Amazon ES.",
+  "primaryKeyword": "piedra sabitori aceite camelia bonsai",
+  "secondaryKeywords": [
+    "wazakura sabitori rust eraser",
+    "kurobara aceite de camelia 100%",
+    "wazakura kit limpieza",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Sabitori Rust Eraser",
+    "Kurobara Aceite de Camelia 100%",
+    "Wazakura Kit Limpieza"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mantenimiento de Acero",
+    "material": "Goma abrasiva + Aceite Tsubaki",
+    "speciesFit": "Herramientas S58C e Inox",
+    "seasonality": "Tras cada uso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pareja formada por la goma abrasiva Wazakura Sabitori (grano medio) y el aceite de camelia japonés Kurobara 100 % puro es el sistema de mantenimiento estándar en Japón para eliminar savia pegajosa, resina y óxido superficial de tus tijeras y podadoras sin rayar el bisel ni contaminar los cortes vivos del bonsái. Si aún no tienes ninguno de los dos, el Wazakura Kit de Limpieza reúne ambas piezas en un solo envío más económico que comprarlas sueltas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los productos de mantenimiento para herramientas de bonsái en Amazon.",
+    "headers": ["Producto", "Función Principal", "Composición", "Seguridad en Madera Viva", "Perfil Ideal"],
+    "rows": [
+      ["Wazakura Sabitori Rust Eraser", "Eliminar resina, savia y óxido", "Caucho sintético + carburo silicio", "Total (solo lavado posterior)", "Limpieza tras cada sesión de poda"],
+      ["Kurobara Aceite de Camelia 100%", "Proteger contra óxido y lubricar eje", "Aceite puro semilla Camellia japonica", "100 % atóxico vegetal", "Herramientas de acero al carbono S58C"],
+      ["Wazakura Kit Limpieza Completo", "Limpieza + protección completa", "Sabitori + Aceite + paño/cepillo", "Total", "Quien empieza su primer kit japonés"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Sabitori Rust Eraser — Goma Limpiadora de Óxido y Savia (Made in Japan)",
+      "badge": "Análisis Principal",
+      "bestFor": "Quitar resina incrustada de pino, savia oscura y manchas de óxido en acero S58C e inoxidable",
+      "materialSpec": "Matriz de goma flexible impregnada con grano abrasivo fino/medio",
+      "dimensionSpec": "65 × 40 × 9 mm aprox. · Peso 45 g",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "11–16 € / USD",
+      "keySpecs": ["Se usa como goma de borrar", "No mella el filo", "Larga duración"],
+      "pros": [
+        "Elimina en treinta segundos la savia negra de arces o la resina pegajosa de juníperos que ni el alcohol logra disolver sin frotar fuerte.",
+        "Al ser ligeramente elástica, se adapta a la curvatura de las podadoras cóncavas y esféricas sin dañar el ángulo del bisel.",
+        "Rinde decenas de limpiezas porque se desgasta muy poco a poco como una goma de borrar firme."
+      ],
+      "cons": [
+        "No sustituye a una piedra de afilar al agua cuando el filo está realmente mellado o romo.",
+        "En herramientas con acabado negro tradicional (kurouchi) conviene frotar solo la zona brillante del filo para no aclarar la pátina oscura."
+      ],
+      "analysis": "Quien compra unas buenas tijeras japonesas de acero al carbono suele asustarse al ver las primeras manchas naranjas o la costra negra de savia tras podar un pino o un ficus. Rascar con lija de ferretería o estropajo metálico raya el acero y abre microsurcos donde vuelve a agarrarse la humedad. El bloque Sabitori de Wazakura limpia por abrasión controlada y deja el metal satinado y suave en segundos.",
+      "queryES": "wazakura sabitori goma limpiadora oxido bonsai",
+      "queryUS": "wazakura sabitori rust eraser bonsai"
+    },
+    {
+      "name": "Kurobara Aceite de Camelia 100 % Puro Japonés (Tsubaki Oil — 100 ml)",
+      "badge": "Complemento Obligatorio",
+      "bestFor": "Sellar el acero al carbono contra la humedad ambiental y lubricar remaches sin manchar la corteza",
+      "materialSpec": "Aceite vegetal puro prensado de semillas de Camellia japonica",
+      "dimensionSpec": "Frasco cuentagotas 100 ml",
+      "originSpec": "Fabricado en Japón (Oshima / Kurobara)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "13–20 € / USD",
+      "keySpecs": ["No se enrancia ni se vuelve pegajoso", "Seguro para plantas (grado alimentario)", "Sin siliconas ni derivados del petróleo"],
+      "pros": [
+        "A diferencia del aceite de oliva o aceites minerales de motor, el aceite de camelia no se oxida en película pegajosa ni atrapa polvo.",
+        "Es completamente inofensivo para los tejidos vegetales vivos si queda una película microscópica al volver a podar.",
+        "Un frasco de 100 ml dura años aplicando apenas una o dos gotas por herramienta."
+      ],
+      "cons": [
+        "No limpia óxido ya formado: debes pasar primero la goma Sabitori antes de aplicar el aceite."
+      ],
+      "analysis": "El aceite de camelia Kurobara es un clásico centenario en Japón tanto para katanas y cuchillos de cocina como para herramientas de bonsái. Su baja viscosidad le permite penetrar en el remache central desplazando la humedad oculta y creando una barrera hidrofóbica invisible que evita que unas tijeras S58C se oxiden dentro del estuche.",
+      "queryES": "kurobara aceite camelia 100 japones",
+      "queryUS": "kurobara pure tsubaki camellia oil"
+    },
+    {
+      "name": "Wazakura Kit Completo de Limpieza y Mantenimiento (Sabitori + Aceite + Paño)",
+      "badge": "Mejor Compra Conjunta",
+      "bestFor": "Regalo o compra única al adquirir tus primeras herramientas de forja japonesa",
+      "materialSpec": "Sabitori + Aceite de camelia + gamuza / cepillo",
+      "dimensionSpec": "Estuche compacto de taller",
+      "originSpec": "Wazakura Japan",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–34 € / USD",
+      "keySpecs": ["Todo en uno compatible", "Ahorro frente a piezas sueltas", "Listo para llevar en el rollo"],
+      "pros": [
+        "Incluye exactamente lo necesario para el ritual de limpieza tras cada sesión de poda.",
+        "Suele salir más económico en Amazon que pedir el Sabitori y el aceite por separado."
+      ],
+      "cons": [
+        "El tamaño del frasco de aceite incluido en algunos kits es algo menor (50–60 ml) que la botella suelta de Kurobara 100 ml."
+      ],
+      "analysis": "Si estás equipando tu banco de trabajo desde cero junto con unas tijeras Wazakura o Kaneshin, elegir el kit combinado de Wazakura te asegura tener goma, aceite y paño desde el primer día en un formato ordenado.",
+      "queryES": "wazakura kit limpieza herramientas bonsai sabitori",
+      "queryUS": "wazakura bonsai tool cleaning kit sabitori"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-savia-destruye-herramientas",
+      "heading": "Por qué la savia ácida y la resina traban tus podadoras en semanas.",
+      "paragraphs": [
+        "Muchas personas creen que sus tijeras japonesas se estropearon por 'mal acero' cuando en realidad lo que ocurrió fue la acumulación química de savia vegetal. La savia de caducos y el látex de ficus son ligeramente ácidos y contienen azúcares y taninos que atacan la superficie del hierro en cuestión de horas, dejando manchas negras y picaduras.",
+        "En coníferas como pinos y enebros, la resina se mezcla con el polvo del sustrato en el pivote central actuando como un pegamento endurecido. Cuando intentas abrir unas tijeras pegadas por resina, fuerzas la mano, desalineas las hojas y acabas doblando las puntas."
+      ],
+      "callout": {
+        "label": "Truco con el Sabitori",
+        "text": "Moja ligeramente la punta de la goma Sabitori en agua limpia antes de frotar: desliza mucho más suave sobre el acero, evita polvo abrasivo seco y arranca la resina en la mitad de pasadas."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza",
+      "heading": "Ritual de limpieza en 90 segundos después de podar.",
+      "paragraphs": [
+        "No necesitas pasar media hora puliendo cada tarde. En cuanto termines de podar, pasa un paño o papel absorbente seco para retirar restos gruesos de hojas y tierra. Humedece la goma Wazakura Sabitori y frota suavemente ambas caras de las hojas siempre en dirección desde el pivote hacia la punta (nunca atravesando el filo perpendicularmente con fuerza para no redondearlo).",
+        "Seca por completo el acero con papel limpio, aplica una gota de aceite de camelia Kurobara en cada hoja y otra en el eje central, abre y cierra la herramienta cuatro veces para repartir el lubricante y retira el exceso con un paño limpio antes de guardarla en su funda."
+      ],
+      "table": {
+        "caption": "Frecuencia de mantenimiento según tipo de acero y uso",
+        "headers": ["Tipo de Acero", "Limpieza con Sabitori", "Aceite Kurobara", "Desinfección Alcohol 70 %"],
+        "rows": [
+          ["Acero al carbono (S58C / Yasuki)", "Tras cada sesión con savia", "Obligatorio tras cada uso", "Entre árboles distintos"],
+          ["Acero inoxidable (4Cr13MoV / SUS)", "Cuando haya resina o manchas", "Opcional en pivote mensual", "Entre árboles distintos"],
+          ["Sierras cromadas (ARS / Silky)", "Solo cepillo + disolvente suave", "Gota ligera en eje plegable", "Tras cortar madera enferma"]
+        ]
+      }
+    },
+    {
+      "id": "sabitori-vs-lija-y-kurobara-vs-wd40",
+      "heading": "Por qué evitar la lija de ferretería y el aceite multiusos WD-40.",
+      "paragraphs": [
+        "Es tentador coger un spray multiusos tipo 3-en-1 o WD-40 del garaje para engrasar las tijeras de bonsái. El problema es que los lubricantes derivados del petróleo son fitotóxicos: cuando vuelvas a cortar una yema tierna de arce o un brote de azalea, los residuos químicos del spray ennegrecen el borde del corte y matan el tejido vegetal adyacente.",
+        "El aceite de camelia Kurobara 100 % puro es de grado vegetal alimentario (de hecho, en Japón se usa tradicionalmente también para cuchillos de sushi), por lo que resulta totalmente inocuo para el cambium del árbol aunque quede una película finísima en la cuchilla."
+      ],
+      "bullets": [
+        "No uses estropajos metálicos ni lijas gruesas sobre el bisel afilado de las tijeras: perderán su ángulo de fábrica.",
+        "Si el óxido lleva años incrustado en una herramienta vieja, déjala diez minutos en un paño húmedo antes de trabajar con el Sabitori."
+      ]
+    },
+    {
+      "id": "cuando-afilar-despues-de-limpiar",
+      "heading": "Limpiar no es afilar: cuándo dar el siguiente paso con piedra al agua.",
+      "paragraphs": [
+        "A menudo, unas tijeras que parecen 'desafiladas' simplemente tienen una película pegajosa de resina en el borde que impide que las hojas deslicen. Pasar la goma Sabitori devuelve el corte limpio al instante en ocho de cada diez casos. Si tras dejarlas relucientes notas que siguen masticando peciolos finos, entonces sí ha llegado el momento de dar unas pasadas suaves con una piedra al agua de grano 1000/3000."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué opción elegir en Amazon.",
+    "paragraphs": [
+      "Si ya tienes lubricante vegetal o solo buscas quitar manchas de óxido y resina en herramientas inoxidables, compra únicamente la goma Wazakura Sabitori: por menos de 15 euros alargarás décadas la vida de tus tijeras.",
+      "Si utilizas herramientas japonesas de acero al carbono (Wazakura S58C, Kaneshin, Masakuni) o estás comprando tu equipo inicial, apuesta directamente por el Wazakura Kit de Limpieza o combina el Sabitori con el frasco de 100 ml de Aceite de Camelia Kurobara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La goma Sabitori sirve también para herramientas de acero inoxidable como TianBonsai o Ryuga?",
+      "answer": "Sí, es igual de eficaz para retirar la resina pegajosa de pinos y la savia oscura adherida al acero inoxidable 4Cr13MoV sin rayar su acabado satinado."
+    },
+    {
+      "question": "¿Se puede usar la piedra Sabitori sobre los dientes de una sierra japonesa?",
+      "answer": "No es recomendable frotar los dientes templados de una sierra con el bloque de goma porque puedes enganchar y romper el caucho o redondear las puntas. Limpia las sierras con alcohol isopropílico o limpiador de resina y un cepillo suave."
+    },
+    {
+      "question": "¿Cuánto dura el aceite de camelia Kurobara sin estropearse?",
+      "answer": "Al ser un aceite muy estable rico en ácido oleico y prácticamente libre de oxidación rápida, dura más de cinco años guardado a la sombra bien tapado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

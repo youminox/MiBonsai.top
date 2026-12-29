@@ -1,0 +1,133 @@
+{
+  "id": 251,
+  "slug": "capa-de-drenaje-fondo-maceta-bonsai-es-necesaria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Capa de Drenaje en el Fondo de la Maceta: Cuándo Es Obligatoria",
+  "metaDescription": "Guía práctica en español sobre capa drenaje fondo maceta bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "capa drenaje fondo maceta bonsai",
+  "secondaryKeywords": [
+    "capa drenaje fondo maceta bonsai",
+    "wazakura rejillas de drenaje",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Rejillas de Drenaje"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante y Sustrato",
+    "material": "Grava volcánica 5–8 mm + rejillas",
+    "speciesFit": "Todos los bonsáis en maceta",
+    "seasonality": "Época de trasplante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La capa de drenaje en el fondo de la maceta solo es obligatoria cuando utilizas macetas profundas de entrenamiento, cultivos con elevado porcentaje de materia orgánica o climas muy lluviosos donde existe riesgo real de encharcamiento. En macetas planas de bonsái (menos de 5 cm de profundidad) rellenas con sustrato mineral tamizado como akadama y pómice de grano uniforme, añadir una capa gruesa en el fondo reduce el volumen útil para las raíces finas y crea un nivel freático colgado que empeora el drenaje.",
+  "products": [
+    {
+      "name": "Wazakura Juego de Rejillas de Drenaje para Maceta Bonsái (Con Alambre de Fijación)",
+      "badge": "Esencial de Trasplante",
+      "bestFor": "Cubrir los orificios inferiores de la maceta para retener el sustrato mineral sin bloquear la salida del agua",
+      "materialSpec": "Polietileno rígido negro resistente a UV",
+      "dimensionSpec": "Varias medidas estándar (40–75 mm)",
+      "originSpec": "Importación japonesa Wazakura",
+      "useLevel": "Todos los niveles",
+      "priceRange": "11–16 € / USD",
+      "keySpecs": ["Malla cuadrada 3–4 mm", "Recortables a medida", "Incluye horquillas o paso de alambre"],
+      "pros": [
+        "Impiden que la capa inferior de grava o akadama escape por los agujeros de drenaje al regar.",
+        "Frenan la entrada de babosas, cochinillas subterráneas y lombrices desde la mesa de cultivo."
+      ],
+      "cons": [
+        "En macetas muy pequeñas tipo Mame conviene recortarlas con tijera para que queden perfectamente planas."
+      ],
+      "analysis": "Antes de decidir si pones capa de drenaje o no, el primer paso obligatorio en cualquier maceta de bonsái es instalar correctamente las rejillas sobre los agujeros inferiores. Las rejillas Wazakura tienen el paso de luz exacto para evacuar el agua al instante mientras retienen los gránulos de 3 a 6 mm en su sitio, y se fijan en segundos con un clip de aluminio de 1,5 mm.",
+      "queryES": "wazakura rejillas drenaje maceta bonsai",
+      "queryUS": "wazakura bonsai drainage mesh screens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-nivel-freatico",
+      "heading": "El mito de la grava en el fondo: qué es la tabla de agua colgada.",
+      "paragraphs": [
+        "Durante décadas se ha repetido en jardinería doméstica que poner piedras o arcilla expandida en el fondo de cualquier maceta mejora el drenaje. Sin embargo, la física del suelo demuestra justo lo contrario cuando cambias bruscamente de una capa fina a una capa gruesa: el agua desciende por capilaridad a través del sustrato fino y se detiene al llegar a la frontera con las piedras grandes hasta saturarse por completo.",
+        "Este fenómeno se conoce como tabla de agua colgada (perched water table). En una maceta plana de bonsái de apenas 4 o 5 centímetros de altura, perder 1,5 centímetros en una capa de grava gruesa no solo sube esa zona saturada más cerca de la superficie, sino que roba un 30 % del espacio vital donde deberían crecer las raicillas absorbentes."
+      ],
+      "callout": {
+        "label": "Dato físico clave",
+        "text": "Si toda la maceta usa un sustrato granular bien tamizado (akadama, pómice o kiryuzuna de 3–5 mm sin polvo), el agua atraviesa todo el perfil a la misma velocidad sin necesidad de capa inferior separada."
+      }
+    },
+    {
+      "id": "cuando-si-es-obligatoria",
+      "heading": "Los 4 casos en los que sí debes poner capa de drenaje gruesa.",
+      "paragraphs": [
+        "Aunque en macetas llanas con sustrato 100 % mineral tamizado es prescindible, hay escenarios concretos donde una capa de drenaje de 1 a 2 cm con grava volcánica, pómice grueso o akadama de grano grande (6–8 mm) marca la diferencia entre raíces sanas y podredumbre.",
+        "El primer caso son las macetas de entrenamiento profundas o coladores de más de 12 cm de alto, donde la columna de tierra pesa más y compacta la base. El segundo caso es cualquier mezcla que incluya más de un 20 % de turba, mantillo o humus de lombriz. También resulta obligatoria en especies de coníferas sensibles al exceso de humedad como pinos silvestres o sabinas cultivadas en regiones de lluvias persistentes."
+      ],
+      "table": {
+        "caption": "Guía de decisión: ¿capa de drenaje sí o no según tu montaje?",
+        "headers": ["Tipo de Maceta", "Sustrato Principal", "¿Capa de Drenaje?", "Material Recomendado"],
+        "rows": [
+          ["Maceta plana (< 6 cm)", "100% Akadama / Pómice tamizado", "No necesaria", "Solo rejilla Wazakura + mezcla homogénea"],
+          ["Maceta media (6–10 cm)", "Mezcla mineral + 10% orgánico", "Opcional (1 cm)", "Pómice o grava volcánica 5–7 mm"],
+          ["Maceta entrenamiento (> 12 cm)", "Sustrato con turba o fibra", "Sí, obligatoria (2 cm)", "Pómice grueso o kiryuzuna 6–9 mm"],
+          ["Maceta esmaltada con 1 solo agujero", "Cualquier sustrato", "Sí, recomendada", "Grava volcánica 5–8 mm en el fondo"]
+        ]
+      }
+    },
+    {
+      "id": "materiales-adecuados-y-prohibidos",
+      "heading": "Qué materiales usar en el fondo y cuáles evitar siempre.",
+      "paragraphs": [
+        "Si tu proyecto requiere capa de drenaje, utiliza exclusivamente minerales volcánicos estables, porosos y de pH neutro o ligeramente ácido: piedra pómez (pómice) de 5–8 mm, roca volcánica negra o roja lavada, o kiryuzuna gruesa para coníferas. Estos gránulos mantienen huecos de aire estables durante años sin deshacerse.",
+        "Evita por completo la arlita o arcilla expandida de bolas grandes (ocupa demasiado volumen y tiende a flotar al regar), los trozos de maceta rota (no aportan aireación interna) y el mármol blanco o grava caliza de acuario, que disparan el pH del sustrato y bloquean la absorción de hierro en arces y azaleas."
+      ]
+    },
+    {
+      "id": "instalacion-rejillas-paso-a-paso",
+      "heading": "Cómo montar las rejillas y el sustrato paso a paso en el trasplante.",
+      "paragraphs": [
+        "Una vez limpia la maceta vacía, coloca una rejilla de malla sobre cada agujero de drenaje dejando un solape de al menos 1 cm alrededor del borde. Corta un trozo de alambre de aluminio de 1,5 mm en forma de horquilla (como una U invertida), pásalo por dos cuadros de la rejilla y dobla las puntas hacia fuera por la parte inferior de la maceta para que quede tensa y no se mueva al introducir los palillos.",
+        "Antes de colocar el árbol, pasa primero los alambres de anclaje por los agujeros dedicados (o por la misma rejilla si la maceta es pequeña), añade una capa fina del sustrato elegido —o la capa de drenaje gruesa si corresponde— y crea un pequeño montículo central sobre el que asentarás el cepellón peinado."
+      ],
+      "bullets": [
+        "Tamiza siempre tu sustrato con cedazo de 2 mm antes de trasplantar: el polvo fino es el verdadero culpable del mal drenaje, no la ausencia de piedras en el fondo.",
+        "Comprueba tras el primer riego que el agua sale limpia y sin barro en menos de cinco segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar akadama de grano grueso como capa de drenaje?",
+      "answer": "Sí, muchos aficionados utilizan akadama de 6–8 mm en el fondo y grano de 3–5 mm arriba. Funciona bien durante dos o tres años, aunque para macetas que pasan más tiempo sin trasplantar (como coníferas cada 4–5 años) el pómice o la piedra volcánica son mejores porque nunca se deshacen en barro."
+    },
+    {
+      "question": "¿Qué pasa si mi maceta decorativa solo tiene un agujero central pequeño?",
+      "answer": "En macetas con un único orificio de drenaje de menos de 1,5 cm, conviene añadir una capa fina (1 cm) de pómice o grava volcánica de 5–6 mm en el fondo y aumentar ligeramente la proporción de pómice en toda la mezcla para compensar la menor evacuación lateral."
+    },
+    {
+      "question": "¿Sirve el mosquitero de plástico común en lugar de rejillas de bonsái?",
+      "answer": "Si la malla es demasiado fina (menos de 1,5 mm), el polvo del sustrato y las raíces finas la taponan con facilidad y bloquean el drenaje. Una rejilla específica de bonsái con cuadros de 3 a 4 mm permite evacuar el agua a chorro libre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 305,
+  "slug": "moho-blanco-sustrato-bonsai-vs-micorrizas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Moho Blanco en el Sustrato del Bonsái vs Micorrizas Beneficiosas",
+  "metaDescription": "Aprende a diferenciar el moho blanco saprófito sobre el abono orgánico de las micorrizas beneficiosas en las raíces de tu bonsái, y cuándo actuar.",
+  "primaryKeyword": "moho blanco tierra bonsai micorrizas",
+  "secondaryKeywords": [
+    "moho blanco tierra bonsai micorrizas",
+    "micorrizas en polvo para bonsái",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Micorrizas en Polvo para Bonsái"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Microbiología y Sustrato",
+    "material": "Hongos micorrícicos vs Saprófitos",
+    "speciesFit": "Pinos, Enebros y Frondosas",
+    "seasonality": "Primavera y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No todo lo blanco que aparece en la maceta es malo: la pelusa algodonosa superficial que crece sobre las bolas de abono orgánico (Biogold o Hanagokoro) suele ser un hongo saprófito inofensivo que descompone la materia orgánica, aunque indica exceso de humedad ambiental. En cambio, las micorrizas son filamentos blancos o cremosos adheridos directamente a las raíces vivas bajo tierra que multiplican la absorción de agua y fósforo.",
+  "products": [
+    {
+      "name": "Micorrizas en Polvo Solubles para Bonsái (Endo y Ectomicorrizas)",
+      "badge": "Inoculante Radicular",
+      "bestFor": "Inocular pinos, enebros y caducos durante el trasplante en sustrato mineral estéril",
+      "materialSpec": "Esporas de hongos simbióticos seleccionados",
+      "dimensionSpec": "Bote de 50–100 g",
+      "originSpec": "Formulación hortícola profesional",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "14–25 € / USD",
+      "keySpecs": ["Acelera recuperación post-trasplante", "Mejora absorción de fósforo y agua", "Compatible con akadama y pómice"],
+      "pros": [
+        "Repuebla rápidamente sustratos minerales inertes como pómice, akadama nueva y kiryuzuna donde no existe vida microbiana previa.",
+        "Fortalece la resistencia del bonsái frente a sequías puntuales y hongos patógenos de raíz."
+      ],
+      "cons": [
+        "El uso de fungicidas sistémicos agresivos en el riego puede destruir temporalmente la colonia de micorrizas."
+      ],
+      "analysis": "Cuando trasplantamos un pino o un arce a una mezcla mineral pura de akadama y kiryuzuna, el sustrato nuevo es prácticamente estéril. Espolvorear una fina capa de micorrizas en polvo directamente sobre las raíces húmedas antes de rellenar la maceta establece una simbiosis activa que acelera el agarre y mejora el vigor de la brotación.",
+      "queryES": "micorrizas en polvo bonsai trasplante",
+      "queryUS": "mycorrhizae powder bonsai transplant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferenciar-moho-de-micorrizas",
+      "heading": "Cómo distinguir a simple vista el moho superficial de las micorrizas.",
+      "paragraphs": [
+        "Ver filamentos blancos en el sustrato suele asustar a quien empieza, llevando muchas veces a aplicar fungicidas innecesarios que dañan la biología beneficiosa del árbol. La clave para identificarlos sin microscopio es observar dónde crecen, qué aspecto tienen y cómo huelen.",
+        "El moho saprófito superficial forma una pelusa aérea esponjosa —como algodón fino— encima de pellets de abono orgánico húmedos, cortezas o restos de hojas caídas en interiores poco ventilados. Las micorrizas reales viven dentro del sustrato, abrazando las raicillas activas con un micelio denso de color blanco o crema y un olor agradable a tierra húmeda de bosque."
+      ],
+      "table": {
+        "caption": "Diferencias visuales y biológicas en el sustrato del bonsái",
+        "headers": ["Rasgo", "Moho Blanco Superficial", "Micorrizas Beneficiosas", "Sales / Cal del Agua"],
+        "rows": [
+          ["Ubicación", "Encima de abono orgánico o superficie húmeda", "Envuelven raíces vivas bajo el sustrato", "Borde de la maceta y superficie seca"],
+          ["Textura", "Pelusa algodonosa blanda que se aplasta", "Red fibrosa firme pegada a la raíz", "Costra dura, áspera y quebradiza"],
+          ["Olor", "Humedad estancada o moho suave", "Olor limpio a bosque / setas frescas", "Sin olor"],
+          ["Efecto en el árbol", "Neutro (avisa de poca ventilación)", "Altamente beneficioso (simbiosis)", "Perjudicial si se acumula en exceso"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-sale-moho-en-abono",
+      "heading": "Por qué aparece moho blanco sobre el abono sólido y cómo evitarlo.",
+      "paragraphs": [
+        "Los abonos orgánicos sólidos de fermentación japonesa (como Biogold o Hanagokoro) funcionan precisamente gracias a microorganismos que descomponen las harinas vegetales y de pescado para liberar nutrientes. En primavera u otoño lluvioso, o dentro de casa con poca corriente de aire, los hongos saprófitos colonizan rápidamente las bolitas húmedas formando un velo blanco.",
+        "Ese hongo no ataca raíces vivas ni enferma el tronco, pero sí es un indicador claro de que falta ventilación o sobra humedad constante en la superficie. Retirar las bolas más mohosas, colocar el abono dentro de cestillos con tapa y mover el árbol a un punto más aireado suele resolver el problema en 48 horas sin necesidad de químicos."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua dura",
+        "text": "Si la mancha blanca no es pelusa sino una costra dura y rugosa en los bordes de la maceta y sobre las raíces superficiales, no es hongo ni micorriza: es acumulación de cal y sales de fertilizante. Aplica riegos profundos con agua blanda."
+      }
+    },
+    {
+      "id": "como-cuidar-micorrizas",
+      "heading": "Cómo proteger y multiplicar las micorrizas en tus bonsáis.",
+      "paragraphs": [
+        "En especies como pinos, hayas, robles y enebros, las micorrizas actúan como una extensión microscópica de su sistema radicular, multiplicando por diez la superficie capaz de absorber agua y fósforo."
+      ],
+      "bullets": [
+        "Durante el trasplante de coníferas, conserva un 20–30 % del sustrato viejo del centro del cepellón para trasladar parte de su colonia natural a la mezcla nueva.",
+        "Evita abusar de abonos químicos de síntesis con altísimo fósforo, ya que inhiben el desarrollo de los hongos micorrícicos.",
+        "No apliques fungicidas de amplio espectro en el agua de riego salvo ante una infección confirmada de raíz."
+      ]
+    },
+    {
+      "id": "como-aplicar-micorrizas-trasplante",
+      "heading": "Cómo inocular micorrizas correctamente durante el trasplante de primavera.",
+      "paragraphs": [
+        "Las esporas micorrícicas necesitan contacto físico directo con las raíces vivas para establecer la simbiosis; echarlas simplemente por encima de la tierra meses después apenas surte efecto porque quedan retenidas en los primeros milímetros.",
+        "Durante el trasplante, una vez limpio el cepellón y podadas las puntas dañadas, espolvorea una cucharadita de micorrizas en polvo directamente sobre las raicillas húmedas o mezcla el polvo con una pequeña cantidad de sustrato fino alrededor de la zona radicular. Riega suavemente con agua sin exceso de cloro y mantén el árbol en semisombra mientras las hifas colonizan el nuevo entorno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo tirar el abono Biogold si le sale pelusa blanca?",
+      "answer": "No es obligatorio tirarlo porque el hongo está ayudando a descomponerlo. Si te resulta antiestético en interior, retira la capa superficial o entiérralo ligeramente en cestillos portabonos."
+    },
+    {
+      "question": "¿Pueden las micorrizas enfermar a un bonsái de interior como un Ficus?",
+      "answer": "No. Las endomicorrizas son beneficiosas también para frondosas y tropicales, mejorando la tolerancia al estrés hídrico y al trasplante."
+    },
+    {
+      "question": "¿La canela en polvo elimina el moho blanco de la tierra?",
+      "answer": "Frena ligeramente los hongos superficiales en semilleros, pero en bonsáis establecidos es mucho más efectivo mejorar la ventilación, dar más sol y reducir la humedad superficial constante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

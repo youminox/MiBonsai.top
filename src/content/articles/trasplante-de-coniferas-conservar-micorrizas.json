@@ -1,0 +1,134 @@
+{
+  "id": 280,
+  "slug": "trasplante-de-coniferas-conservar-micorrizas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Trasplante Seguro de Pinos y Enebros Conservando sus Micorrizas",
+  "metaDescription": "Guía práctica en español sobre como trasplantar pino bonsai micorrizas: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como trasplantar pino bonsai micorrizas",
+  "secondaryKeywords": [
+    "como trasplantar pino bonsai micorrizas",
+    "kiryuzuna + micorrizas en polvo",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kiryuzuna + Micorrizas en Polvo"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante Coníferas",
+    "material": "Kiryuzuna y hongos micorrícicos",
+    "speciesFit": "Pinus thunbergii, P. sylvestris, Juniperus",
+    "seasonality": "Final invierno / Inicio otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para trasplantar un pino o enebro en bonsái sin provocar su muerte lenta, nunca dejes las raíces desnudas ni las laves con agua: elimina solo un tercio o la mitad del sustrato viejo conservando el núcleo central con sus hongos blancos (micorrizas). Planta en mezcla muy drenante con Kiryuzuna, espolvorea parte del sustrato viejo sano o inoculante micorrícico sobre las raíces nuevas y ancla el tronco firmemente con alambre.",
+  "products": [
+    {
+      "name": "Kiryuzuna Japonesa Tamizada + Inoculante de Micorrizas para Coníferas",
+      "badge": "Combo Vital Coníferas",
+      "bestFor": "Renovar el drenaje de pinos y juníperos estimulando la simbiosis fúngica en raíces nuevas",
+      "materialSpec": "Grava volcánica férrica Kiryu (3–6 mm) + esporas de micorrizas ecto/endo",
+      "dimensionSpec": "Saco Kiryuzuna 5–14 L + sobre inoculante 50–100 g",
+      "originSpec": "Japón (Kiryu) + Formulación biológica",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "28–44 € / USD",
+      "keySpecs": ["Grava dura indeformable", "Aporte natural de hierro", "Colonización rápida de raicillas"],
+      "pros": [
+        "La Kiryuzuna evita que el sustrato se encharque, condición indispensable para que respire el hongo micorrícico.",
+        "Añadir micorrizas en polvo acelera la recuperación de pinos recuperados o procedentes de tierra de vivero."
+      ],
+      "cons": [
+        "Los fungicidas sistémicos fuertes aplicados en riego pueden dañar el hongo beneficioso recién inoculado."
+      ],
+      "analysis": "En coníferas, el sustrato y la biología radicular forman un equipo indivisible. La Kiryuzuna mantiene abiertos los canales de oxígeno durante cuatro o cinco años, mientras que las micorrizas envuelven las puntas de las raíces blancas multiplicando hasta diez veces la capacidad del pino para absorber fósforo, agua y micronutrientes.",
+      "queryES": "kiryuzuna bonsai micorrizas polvo",
+      "queryUS": "kiryuzuna bonsai soil mycorrhizae powder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-micorrizas-en-pinos",
+      "heading": "Qué son las micorrizas (esas manchas blancas) y por qué no son una plaga",
+      "paragraphs": [
+        "Cuando sacas un pino sano de su maceta, es habitual ver telarañas o motas blancas algodonosas adheridas a las puntas de las raíces y entre los granos de akadama y kiryuzuna. Muchos principiantes se asustan pensando que es cochinilla algodonosa o un hongo patógeno y cometen el error fatal de lavar todo el cepellón con agua o aplicar fungicida.",
+        "Ese micelio blanco es la micorriza: una simbiosis natural entre el árbol y hongos beneficiosos del suelo. El pino entrega azúcares producidos en sus acículas al hongo, y el hongo extiende miles de hifas microscópicas por la maceta para extraer agua y minerales (sobre todo fósforo) que las raíces gruesas del pino no podrían captar solas. Sin micorrizas activas, un pino bonsái languidece y muere en pocos meses."
+      ]
+    },
+    {
+      "id": "reglas-oro-trasplante-coniferas",
+      "heading": "Reglas de oro del trasplante: cuánto sustrato quitar y en qué época",
+      "paragraphs": [
+        "A diferencia de un arce o un olmo, que toleran un peinado agresivo de raíces en primavera, las coníferas exigen prudencia. El mejor momento para trasplantar pinos (thunbergii, sylvestris, parviflora) y enebros es el final del invierno o inicio de primavera, justo cuando las yemas o velas empiezan a hincharse, o bien a finales de verano/inicio de otoño en climas templados sin heladas tempranas."
+      ],
+      "table": {
+        "caption": "Protocolo seguro de trasplante por grupo de conífera",
+        "headers": ["Especie", "Frecuencia", "Porcentaje Máximo de Limpieza", "Mezcla Recomendada"],
+        "rows": [
+          ["Pinus thunbergii / sylvestris", "Cada 4–5 años", "30% a 50% (conservar núcleo)", "50% Akadama + 50% Kiryuzuna"],
+          ["Pinus parviflora (Pino blanco)", "Cada 4–5 años", "30% a 40% (muy sensible)", "40% Akadama + 60% Kiryuzuna"],
+          ["Juniperus chinensis / sabina", "Cada 3–4 años", "40% a 60% por sectores", "60% Akadama + 40% Kiryuzuna"],
+          ["Taxus baccata (Tejo)", "Cada 3–4 años", "50% sin lavar raíz", "60% Akadama + 40% Pómice/Kiryu"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-conservar-hongos",
+      "heading": "Paso a paso para trasplantar conservando y multiplicando las micorrizas",
+      "paragraphs": [
+        "Trabaja siempre a la sombra y con un pulverizador a mano para humedecer ligeramente el aire alrededor de las raíces si tarda el proceso, pero sin empapar ni lavar la tierra adherida."
+      ],
+      "bullets": [
+        "1. Peina únicamente los bordes exteriores y el fondo del cepellón con un palillo de bambú o gancho romo, retirando entre un tercio y la mitad del sustrato agotado.",
+        "2. Guarda en un cuenco limpio un puñado del sustrato viejo que tenga abundante micelio blanco sano (sin olor a podrido).",
+        "3. Poda solo las raíces largas sin ramificación y las que crecen en espiral por el borde; respeta todas las puntas blancas y engrosamientos coralinos.",
+        "4. Coloca una capa drenante de Kiryuzuna gruesa en el fondo, espolvorea las micorrizas en polvo o el sustrato viejo guardado alrededor de las raíces activas y rellena con la mezcla nueva.",
+        "5. Aprieta firmemente los alambres de sujeción al tronco: si un pino baila con el viento, rompe sus conexiones fúngicas."
+      ],
+      "callout": {
+        "label": "No podes la copa y las raíces el mismo año",
+        "text": "En coníferas, trasplantar y hacer una poda fuerte o alambrado severo en la misma temporada multiplica el riesgo de colapso. Deja siempre al menos una estación completa de recuperación entre un trabajo fuerte de raíces y uno de copa."
+      }
+    },
+    {
+      "id": "cuidados-post-trasplante-pinos",
+      "heading": "Cuidados tras el trasplante: riego moderado y cero abono químico inicial",
+      "paragraphs": [
+        "Después del trasplante, riega a fondo con regadera de roseta fina hasta que el agua salga limpia, pero en los días siguientes no mantengas el sustrato constantemente empapado. Los hongos micorrícicos necesitan aire para respirar; deja que la capa superior aclare de color antes de volver a regar.",
+        "Espera de 4 a 6 semanas hasta ver que las velas se alargan con fuerza antes de colocar cestas de abono orgánico suave (como Biogold). Evita fertilizantes químicos ricos en fósforo soluble durante los primeros meses, ya que inhiben la colonización natural de las micorrizas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo distingo la micorriza buena de la cochinilla de raíz o un hongo malo?",
+      "answer": "La micorriza huele a bosque limpio y champiñón fresco, forma hebras finas entre granos de piedra y las raíces están firmes y claras. La cochinilla muestra insectos ovalados blanquecinos que dejan residuo pegajoso, y la pudrición huele a alcantarilla con raíces negras y blandas que se deshacen al tacto."
+    },
+    {
+      "question": "¿Qué hago si mi pino viene de vivero en turba negra y quiero pasarlo a Kiryuzuna?",
+      "answer": "Haz el cambio en dos trasplantes espaciados 2 años: primero limpia el 50% exterior en un lateral y el fondo rellenando con Akadama/Kiryuzuna, y dos años después elimina la otra mitad del barro viejo."
+    },
+    {
+      "question": "¿Los enebros tienen el mismo tipo de micorrizas visibles que los pinos?",
+      "answer": "Los enebros y sabinas forman principalmente endomicorrizas (internas en la raíz, menos visibles a simple vista que las ectomicorrizas blancas del pino), pero la regla de no lavar la raíz y conservar parte del cepellón central aplica exactamente igual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

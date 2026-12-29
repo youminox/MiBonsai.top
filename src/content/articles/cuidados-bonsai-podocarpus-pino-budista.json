@@ -1,0 +1,134 @@
+{
+  "id": 299,
+  "slug": "cuidados-bonsai-podocarpus-pino-budista",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Podocarpus (Pino Budista) en Interior y Terraza",
+  "metaDescription": "Guía completa de cuidados del bonsái Podocarpus macrophyllus o Pino Budista: ubicación interior o terraza, riego, pinzado de brotes, sustrato y trasplante.",
+  "primaryKeyword": "cuidados bonsai podocarpus",
+  "secondaryKeywords": [
+    "cuidados bonsai podocarpus",
+    "mistral bonsai podocarpus",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mistral Bonsai Podocarpus"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especie Perenne",
+    "material": "Podocarpus macrophyllus",
+    "speciesFit": "Interior luminoso / Terraza templada",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Podocarpus macrophyllus o Pino Budista es una conífera subtropical de hoja ancha y verde intenso muy resistente para principiantes. Crece mejor en exterior luminoso protegido de heladas fuertes (por encima de 0 °C) o en interior muy iluminado pegado a una ventana. Riégalo cuando la superficie de la akadama aclare, pínzalo con los dedos o tijera fina sin cortar hojas por la mitad y abónalo de primavera a otoño.",
+  "products": [
+    {
+      "name": "Mistral Bonsai Podocarpus Macrophyllus (Pino Budista Natural)",
+      "badge": "Ejemplar Recomendado",
+      "bestFor": "Aficionados que buscan un bonsái perenne robusto con aspecto de conífera clásica",
+      "materialSpec": "Árbol vivo en maceta cerámica esmaltada",
+      "dimensionSpec": "Altura aprox. 22–28 cm (maceta 15–18 cm)",
+      "originSpec": "Cultivo controlado en vivero Mistral Bonsai",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "34–55 € / USD",
+      "keySpecs": ["Hoja perenne lanceolada", "Tolera interior luminoso", "Madera flexible para alambrado"],
+      "pros": [
+        "Soporta mejor la luz interior y las variaciones de riego que otros pinos verdaderos como el Pinus thunbergii.",
+        "Llega bien enraizado y aclimatado al clima europeo desde viveros especializados."
+      ],
+      "cons": [
+        "No tolera heladas prolongadas por debajo de -2 °C ni corrientes secas directas de calefacción."
+      ],
+      "analysis": "El Podocarpus de Mistral Bonsai es una puerta de entrada excelente para quienes desean la estética de una conífera perenne sin las exigencias estrictas de exterior de un pino japonés. Sus hojas alargadas verde esmeralda mantienen el color todo el año y responden muy bien al alambrado suave con aluminio anodizado.",
+      "queryES": "mistral bonsai podocarpus pino budista",
+      "queryUS": "podocarpus macrophyllus live bonsai tree"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-ubicacion-podocarpus",
+      "heading": "Ubicación ideal: cuándo sacarlo a la terraza y cómo cuidarlo en interior.",
+      "paragraphs": [
+        "Aunque suele venderse como bonsái de interior, el Podocarpus macrophyllus es originario de zonas templado-subtropicales de China y Japón y agradece enormemente vivir al aire libre desde primavera hasta otoño. En una terraza o balcón con sol suave de mañana y semisombra en las horas centrales de julio, desarrolla hojas más cortas, entrenudos compactos y un tronco más vigoroso.",
+        "Si vives en una zona con inviernos fríos donde las heladas bajan de 0 °C, mételo dentro de casa o en un invernadero frío luminoso entre noviembre y marzo. Colócalo junto a la ventana más brillante disponible, lejos de radiadores, o apóyalo con una bombilla LED de espectro completo si la estancia es sombría."
+      ]
+    },
+    {
+      "id": "riego-abono-podocarpus",
+      "heading": "Pautas de riego y abonado para mantener sus hojas verde esmeralda.",
+      "paragraphs": [
+        "El Pino Budista prefiere un sustrato ligeramente húmedo pero muy aireado; detesta los encharcamientos continuos. Comprueba la capa superior cada dos días en primavera y a diario en verano: cuando notes la tierra casi seca al tacto, riega a fondo con doble pasada hasta que drene limpio por la base.",
+        "Para abonar, utiliza fertilizante orgánico sólido (como Biogold o Hanagokoro) desde abril hasta octubre, reduciendo en los meses de calor extremo por encima de 35 °C. Una carencia habitual en esta especie es la clorosis férrica cuando se riega con agua muy calcárea: si los brotes nuevos salen pálidos, añade quelato de hierro una vez al mes."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados del Podocarpus macrophyllus",
+        "headers": ["Estación", "Ubicación", "Riego", "Trabajo Principal"],
+        "rows": [
+          ["Primavera", "Exterior sol suave", "Cada 1–2 días", "Trasplante (cada 2–3 años) y pinzado inicial"],
+          ["Verano", "Exterior semisombra tarde", "Diario al amanecer", "Control de araña roja y riego constante"],
+          ["Otoño", "Exterior sol directo", "Cada 2–3 días", "Alambrado suave y último abono rico en PK"],
+          ["Invierno", "Interior luminoso / frío sin helada", "Cada 4–6 días", "Reposo ligero sin abonar ni podar fuerte"]
+        ]
+      }
+    },
+    {
+      "id": "poda-pinzado-alambrado",
+      "heading": "Cómo pinzar y alambrar el Podocarpus sin dejar puntas marrones.",
+      "paragraphs": [
+        "Un fallo estético muy común en el Pino Budista aparece al recortar las almohadillas con tijeras grandes cortando las hojas largas por la mitad: cada hoja seccionada se seca en el borde y queda marrón durante meses. En lugar de recortar a ciegas, espera a que el brote tierno verde claro abra sus hojas y pellizca con los dedos la yema central dejando únicamente dos o tres hojas enteras en la base.",
+        "Las ramas jóvenes son sorprendentemente flexibles y se dejan moldear muy bien con alambre de aluminio anodizado de 1.5 a 2.5 mm entre otoño e invierno. Vigila el alambre en primavera porque la corteza engrosa rápido y podría marcarse en cuatro meses."
+      ],
+      "callout": {
+        "label": "Precaución doméstica",
+        "text": "Todas las partes del Podocarpus macrophyllus (especialmente sus semillas y bayas si llega a fructificar) son ligeramente tóxicas si se ingieren; mantenlo fuera del alcance de perros, gatos y niños pequeños."
+      }
+    },
+    {
+      "id": "trasplante-sustrato-ideal",
+      "heading": "Sustrato y trasplante cada 2 o 3 años sin estrés.",
+      "paragraphs": [
+        "Al ser una conífera de raíces carnosas gruesas, el Podocarpus no tolera que le laves por completo todo el cepellón ni podas radiculares superiores al 30 % en una sola intervención."
+      ],
+      "bullets": [
+        "Trasplanta a mitad de primavera cuando las yemas apicales comiencen a hincharse.",
+        "Usa una mezcla drenante de 60 % akadama de grano medio y 40 % piedra pómez o kiryuzuna.",
+        "Conserva parte del sustrato antiguo en el centro del cepellón para no perder su flora radicular.",
+        "Ancla bien el tronco con alambre a los agujeros de la maceta para que el viento no mueva las raíces nuevas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se caen las hojas verdes de mi Podocarpus dentro de casa?",
+      "answer": "Suele deberse a falta brusca de luz natural o a un ambiente demasiado seco junto a radiadores. Acércalo a una ventana luminosa sin corrientes de aire caliente y revisa que el cepellón no esté encharcado."
+    },
+    {
+      "question": "¿Cuánto frío aguanta un Pino Budista en exterior?",
+      "answer": "Tolera descensos puntuales hasta 0 °C o -1 °C si el sustrato está protegido, pero con heladas continuas sus hojas se queman. En climas continentales fríos conviene resguardarlo en interior luminoso sin calefacción directa."
+    },
+    {
+      "question": "¿Se puede hacer bonsái a partir de un Podocarpus de jardín?",
+      "answer": "Sí, brota bastante bien desde madera vieja si tiene vigor previo, aunque conviene realizar la reducción de copa en dos fases respetando siempre ramas bajas con follaje activo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

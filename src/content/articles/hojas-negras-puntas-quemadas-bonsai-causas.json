@@ -1,0 +1,137 @@
+{
+  "id": 114,
+  "slug": "hojas-negras-puntas-quemadas-bonsai-causas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Hojas Negras o Puntas Quemadas en Bonsái: Viento Seco, Sales o Abono",
+  "metaDescription": "Guía práctica en español sobre puntas quemadas hojas negras bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "puntas quemadas hojas negras bonsai",
+  "secondaryKeywords": [
+    "puntas quemadas hojas negras bonsai",
+    "malla de sombreo 50% anti-uv",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Malla de Sombreo 50% Anti-UV"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Diagnóstico Fitosanitario",
+    "material": "Malla sombreo / Lavado de sales",
+    "speciesFit": "Arces, Ficus, Olmos y Frutales",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las puntas quemadas o manchas negras en las hojas de un bonsái responden casi siempre a tres causas distintas: deshidratación por viento cálido y sol directo (especialmente en arces japoneses), quemadura osmótica por exceso de abono o acumulación de sales en el sustrato, o pudrición radicular por encharcamiento prolongado. Observar si la mancha es seca y crujiente o blanda y húmeda permite aplicar el rescate exacto el mismo día.",
+  "products": [
+    {
+      "name": "Malla de Sombreo 50% Anti-UV Transpirable para Terraza y Jardín",
+      "badge": "Protección Solar y Viento",
+      "bestFor": "Frenar la quemadura foliar en Acer palmatum, hayas, carpes y brotes tiernos durante olas de calor",
+      "materialSpec": "Polietileno de alta densidad (HDPE) estabilizado contra rayos UV",
+      "dimensionSpec": "Cortes de 2x3 m o 3x4 m con ojales reforzados",
+      "originSpec": "Uso hortícola profesional",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–28 € / USD",
+      "keySpecs": [
+        "Bloqueo solar del 50 % sin ahogar la ventilación",
+        "Reduce la temperatura foliar entre 4 y 6 °C",
+        "Bordes reforzados para fijación rápida en pérgola o barandilla"
+      ],
+      "pros": [
+        "Permite que las especies de semisombra reciban luz filtrada constante sin achicharrar los bordes de las hojas.",
+        "Amortigua las rachas de viento seco caliente que deshidratan las yemas más rápidas que el riego."
+      ],
+      "cons": [
+        "No debe cubrir especies de pleno sol todo el día como pinos negros u olivos, salvo en olas de calor extremas de más de 38 °C."
+      ],
+      "analysis": "Instalar una malla de sombreo del 50 % sobre el banco de cultivo entre junio y septiembre marca la diferencia entre arces con bordes tostados en julio y ejemplares que conservan su follaje limpio hasta el color otoñal. A diferencia de los toldos de lona impermeable, su tejido microperforado deja pasar la lluvia y evita bolsas de aire caliente estancado alrededor de las macetas.",
+      "queryES": "malla de sombreo 50 anti uv jardin terraza",
+      "queryUS": "50 percent shade cloth uv resistant garden"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-diferencial-sintomas",
+      "heading": "Cómo distinguir si el problema es sol, exceso de abono o raíces podridas.",
+      "paragraphs": [
+        "Antes de aplicar fungicidas a ciegas o cambiar el riego sin criterio, examina dos hojas afectadas de cerca. El patrón visual y la textura del tejido muerto delatan el origen con mucha precisión. Cuando el margen y la punta de la hoja se vuelven marrones, secos y quebradizos mientras el centro permanece verde, estamos ante un fallo hídrico o térmico: la hoja pierde agua por transpiración más rápido de lo que las raíces pueden reponerla.",
+        "En cambio, si aparecen manchas negras blandas o acuosas en el centro del limbo o en hojas interiores sombreadas —a menudo acompañadas de caída de hojas verdes en Ficus o Carmona—, el problema suele residir bajo tierra por asfixia radicular, sustrato degradado en barro o infección fúngica secundaria."
+      ],
+      "table": {
+        "caption": "Tabla de diagnóstico rápido para puntas quemadas y hojas negras",
+        "headers": ["Aspecto de la Hoja", "Textura del Tejido", "Causa Más Probable", "Acción Inmediata"],
+        "rows": [
+          ["Puntas y bordes marrones en hojas expuestas", "Seca, crujiente, papelillo", "Golpe de sol + viento seco cálido", "Mover a semisombra o malla 50 % y aumentar humedad ambiental"],
+          ["Bordes quemados tras abonar (incluso en sombra)", "Seca con halo amarillento", "Exceso de fertilizante mineral o sales", "Lavado intensivo de sustrato con agua abundante"],
+          ["Manchas negras irregulares en hojas viejas e interiores", "Blanda, húmeda, olor terroso en maceta", "Encharcamiento y pudrición radicular", "Espaciar riegos, inclinar maceta y ventilar raíces"],
+          ["Puntos negros circulares con halo amarillo", "Necrótica delimitada", "Hongo foliar (antracnosis / alternaria)", "Retirar hojas caídas, evitar mojar copa y aplicar fungicida cúprico"]
+        ]
+      }
+    },
+    {
+      "id": "viento-seco-y-sol",
+      "heading": "El efecto secador del viento cálido en arces y frondosas de hoja fina.",
+      "paragraphs": [
+        "Muchos aficionados culpan únicamente al sol directo de las puntas tostadas en Acer palmatum, Zelkova o Liquidambar, pero el verdadero culpable en terrazas altas y balcones es el viento seco combinado con baja humedad relativa. Aunque la akadama de la maceta esté húmeda, una brisa cálida a 32 °C con humedad inferior al 35 % dispara la transpiración foliar por encima de la capacidad hidráulica de unas raíces contenidas en maceta plana.",
+        "La solución combina dos medidas físicas: colocar una malla de sombreo al 50 % durante las horas centrales (de 12:00 a 18:00) y crear un microclima cortavientos colocando un panel lateral de brezo o ubicando los árboles sensibles detrás de especies más rústicas."
+      ]
+    },
+    {
+      "id": "quemadura-sales-y-lavado",
+      "heading": "Quemadura osmótica por exceso de abono y cómo lavar el sustrato.",
+      "paragraphs": [
+        "Aplicar fertilizante líquido concentrado sobre un sustrato seco o doblar la dosis recomendada buscando un engorde rápido genera un choque osmótico inmediato. En lugar de absorber agua, las raíces sufren una inversión de presión y pierden humedad hacia la tierra cargada de sales minerales. El síntoma aparece en 48 a 72 horas en forma de puntas necrosadas en los brotes más tiernos.",
+        "Si sospechas de exceso de abono o usas agua de grifo muy calcárea sin deslavar, realiza un lavado profundo de sales: lleva el bonsái bajo un chorro suave de regadera con agua blanda o de lluvia durante tres minutos seguidos, dejando que el agua drene libremente por los agujeros inferiores. Suspende cualquier abonado durante al menos tres semanas hasta observar brotación limpia."
+      ],
+      "callout": {
+        "label": "Regla de oro al abonar",
+        "text": "Riega siempre con agua sola cinco minutos antes de aplicar cualquier abono líquido. Mojar las raíces previamente diluye el impacto salino y evita quemaduras en los pelos absorbentes."
+      }
+    },
+    {
+      "id": "recuperacion-y-prevencion",
+      "heading": "Qué hacer con las hojas ya quemadas y cómo evitar recaídas.",
+      "paragraphs": [
+        "Una vez que la punta de una hoja se ha necrosado, ese tejido no volverá a ponerse verde. No arranques todas las hojas afectadas de golpe, porque la parte verde restante sigue fabricando azúcares vitales para el árbol; limítate a recortar con tijera limpia únicamente las hojas que estén dañadas en más de un 70 % o muestren signos claros de hongo activo."
+      ],
+      "bullets": [
+        "No pulverices agua sobre las hojas a pleno sol de mediodía: las gotas no hacen efecto lupa grave, pero el choque térmico y las sales disueltas al evaporarse dejan manchas.",
+        "Revisa el drenaje en otoño: si el agua tarda más de cinco segundos en desaparecer por la superficie, planifica trasplante con akadama cribada.",
+        "Agrupa varias macetas sobre grava húmeda (sin tocar el agua) para elevar localmente la humedad del aire en verano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo cortar las puntas quemadas de las hojas con tijeras?",
+      "answer": "Solo por estética si tienes una visita o exposición puntual, recortando justo por la línea marrón sin invadir el tejido verde sano (si cortas lo verde, volverá a secarse otro milímetro). Para la salud del árbol es indiferente dejarlas hasta que caigan."
+    },
+    {
+      "question": "¿Las hojas negras en un Ficus significan que se está muriendo?",
+      "answer": "No necesariamente. En Ficus Retusa o Ginseng suelen indicar exceso de agua combinado con poca luz interior o corrientes de aire frío. Deja secar el sustrato un poco más entre riegos, acércalo a una ventana muy luminosa y brotará de nuevo."
+    },
+    {
+      "question": "¿El agua con mucha cal puede quemar las puntas de las hojas?",
+      "answer": "Sí, a medio plazo acumula carbonatos y sodio en la akadama que bloquean la absorción normal de agua y micronutrientes, generando necrosis marginal. Alternar riegos con agua de lluvia o filtrada previene el problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

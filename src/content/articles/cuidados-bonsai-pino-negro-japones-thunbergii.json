@@ -1,0 +1,134 @@
+{
+  "id": 70,
+  "slug": "cuidados-bonsai-pino-negro-japones-thunbergii",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Pino Negro Japonés (Pinus thunbergii)",
+  "metaDescription": "Guía práctica de cuidados del bonsái Pino Negro Japonés (Pinus thunbergii): pleno sol, sustrato Kiryuzuna, micorrizas, riego, abonado y calendario anual.",
+  "primaryKeyword": "cuidados bonsai pino negro japones",
+  "secondaryKeywords": [
+    "cuidados bonsai pino negro japones",
+    "kiryuzuna japonesa grano medio",
+    "cuidados bonsai espanol",
+    "pinus thunbergii bonsai riego sol"
+  ],
+  "amazonBrandsModels": [
+    "Kiryuzuna Japonesa Grano Medio"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Conífera Exterior",
+    "material": "Kiryuzuna + Akadama",
+    "speciesFit": "Pinus thunbergii",
+    "seasonality": "Exterior todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pino Negro Japonés (Pinus thunbergii) es un bonsái estrictamente de exterior a pleno sol directo que exige sustrato volcánico muy drenante (40 % Kiryuzuna, 40 % Akadama y 20 % Pómice), riegos espaciados dejando airear la capa superior y conservación estricta de sus micorrizas blancas. Soporta heladas moderadas hasta -8 °C, jamás tolera interiores cerrados y se refina con abonado orgánico sólido y corte de velas estival.",
+  "products": [
+    {
+      "name": "Kiryuzuna Japonesa Grano Medio (2–6 mm) para Pinos y Coníferas",
+      "badge": "Sustrato Clave Coníferas",
+      "bestFor": "Garantizar drenaje prolongado, pH ligeramente ácido y oxígeno constante en raíces de Pinus thunbergii",
+      "materialSpec": "Mineral volcánico japonés duro rico en hierro",
+      "dimensionSpec": "Grano medio 2–6 mm · Sacos 5L / 16L",
+      "originSpec": "Prefectura de Gunma, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "18–36 € / USD",
+      "keySpecs": ["No se descompone en barro", "Fomenta colonias de micorrizas", "Alta dureza estructural"],
+      "pros": [
+        "Mantiene la aireación entre 4 y 5 años, ideal para espaciar los trasplantes en pinos maduros.",
+        "Su contenido natural en hierro refuerza el color verde oscuro brillante de las acículas."
+      ],
+      "cons": [
+        "Requiere tamizado en seco antes de mezclar con Akadama y Pómice para descartar el polvo fino."
+      ],
+      "analysis": "En el cultivo de Pinus thunbergii, la supervivencia a largo plazo depende de evitar el encharcamiento invernal y preservar la simbiosis micorrícica. Incorporar un 40 % de Kiryuzuna japonesa en la mezcla asegura que el agua escurra en segundos tras cada riego y proporciona la estabilidad estructural que las raíces del pino exigen durante ciclos largos sin trasplante.",
+      "queryES": "kiryuzuna sustrato japones bonsai pinos",
+      "queryUS": "kiryuzuna bonsai soil japanese pine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-sol-y-ventilacion",
+      "heading": "Ubicación obligatoria: pleno sol directo, viento y reposo invernal.",
+      "paragraphs": [
+        "El Pino Negro Japonés (Kuromatsu en japonés) es el emblema clásico de fuerza y longevidad en el bonsái, pero también una de las especies más intolerantes con la falta de luz. Debe vivir todo el año al aire libre en una ubicación soleada con al menos 6 a 8 horas de sol directo diario y circulación constante de aire. Cultivado dentro de casa o en un patio umbrío, alarga en exceso sus acículas, pierde las ramas bajas interiores y sucumbe en menos de una temporada.",
+        "Tolera bien el frío invernal hasta unos -8 °C siempre que el cepellón no quede convertido en un bloque de hielo durante días consecutivos. En zonas de heladas continentales severas basta resguardar la maceta del viento helado sobre el suelo o en un invernadero frío sin calefacción, evitando en todo momento ambientes cálidos cerrados."
+      ]
+    },
+    {
+      "id": "riego-y-sustrato-micorrizas",
+      "heading": "Riego aireado, mezcla con Kiryuzuna y protección de las micorrizas.",
+      "paragraphs": [
+        "Las raíces de Pinus thunbergii viven en simbiosis directa con hongos beneficiosos llamados micorrizas, visibles al trasplantar como finos filamentos blancos de olor a bosque húmedo. Estos hongos amplían la capacidad de absorción de agua y fósforo del árbol, pero mueren con rapidez si el sustrato permanece encharcado sin oxígeno.",
+        "Por eso, riega a fondo únicamente cuando la capa superficial de la mezcla mineral se haya aclarado y secado ligeramente al tacto. En primavera y otoño suele bastar cada 2 o 3 días, mientras que en pleno verano soleado necesitará riego diario al amanecer. Evita pulverizar el follaje en noches frías y húmedas para prevenir hongos de acícula."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados del Pino Negro Japonés (Hemisferio Norte)",
+        "headers": ["Estación", "Riego", "Abonado", "Trabajos Principales"],
+        "rows": [
+          ["Primavera (Mar–May)", "Moderado a diario al brotar", "Orgánico sólido intenso (Biogold)", "Trasplante cada 3–5 años al hincharse las velas"],
+          ["Verano (Jun–Ago)", "Diario al amanecer, pleno sol", "Pausa tras corte de velas", "Mekiri en junio (solo sanos) y selección Mekaki en agosto"],
+          ["Otoño (Sep–Nov)", "Cada 2–3 días", "Orgánico sólido moderado", "Limpieza de acículas viejas (Momiage) y alambrado estructural"],
+          ["Invierno (Dic–Feb)", "Espaciado (cada 5–7 días)", "Sin abono", "Podas estructurales y alambrado con cobre o aluminio grueso"]
+        ]
+      }
+    },
+    {
+      "id": "trasplante-y-poda-segura",
+      "heading": "Trasplante cada 3 a 5 años y control del vigor con abono orgánico.",
+      "paragraphs": [
+        "Al contrario que los caducos rápidos como el Olmo chino, el Pino Negro Japonés odia las manipulaciones frecuentes de raíces. Los ejemplares jóvenes en formación se trasplantan cada 2 o 3 años a principios de primavera, mientras que los árboles maduros permanecen entre 4 y 5 años en la misma maceta gracias a la durabilidad de la Kiryuzuna.",
+        "Durante el trasplante nunca laves por completo el cepellón ni elimines más de un 25–30 % de la masa radicular en una sola intervención. Mezcla siempre un puñado del sustrato viejo cargado de micorrizas blancas dentro de la mezcla nueva para reinocular el árbol de forma inmediata, ancla firmemente el tronco con alambre a la maceta y mantenlo protegido del viento fuerte durante cuatro semanas."
+      ],
+      "callout": {
+        "label": "Regla de oro en el trasplante de pinos",
+        "text": "Si necesitas podar ramas gruesas o alambrar fuertemente tu Pinus thunbergii, nunca combines ese trabajo con el trasplante el mismo año: separa siempre la intervención de raíces y la intervención aérea en temporadas distintas."
+      }
+    },
+    {
+      "id": "plagas-y-alambrado-otono",
+      "heading": "Alambrado de otoño-invierno y prevención de araña roja y cochinilla.",
+      "paragraphs": [
+        "La ventana más segura para alambrar un Pino Negro Japonés abarca desde finales de octubre hasta febrero, cuando el flujo de savia desciende y la corteza resiste mejor la torsión sin desprenderse del cambium. En ejemplares maduros con ramas vigorosas se prefiere el alambre de cobre recocido, aunque el aluminio anodizado grueso funciona bien en ramas jóvenes de prebonsái.",
+        "En verano caluroso y seco vigila el envés de las agujas frente a la araña roja y el pulgón lanígero del pino. Un tratamiento preventivo en invierno con polisulfuro de calcio muy diluido (1:30) y riegos equilibrados con buen drenaje mantienen la corteza rugosa y las acículas libres de plagas."
+      ],
+      "bullets": [
+        "Nunca retires todas las acículas viejas de una rama débil: necesita al menos 6–8 pares de agujas para bombear savia.",
+        "Usa siempre macetas de gres sin esmaltar (Yixing o Tokoname marrón oscuro) para armonizar con su corteza agrietada.",
+        "Gira el bonsái 180 grados cada 15 días para que todas las ramas reciban la misma radiación solar directa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las acículas interiores de mi Pino Negro se ponen amarillas en otoño?",
+      "answer": "Es un proceso natural de renovación fisiológica: los pinos conservan sus agujas durante dos o tres años y desechan las más antiguas y sombreadas del interior en otoño. Si el amarilleo afecta a las agujas nuevas de las puntas, revisa de inmediato exceso de humedad o pudrición radicular."
+    },
+    {
+      "question": "¿Se puede cultivar un Pino Negro Japonés en un balcón orientado al norte?",
+      "answer": "No es recomendable. Sin varias horas de sol directo al día, Pinus thunbergii produce acículas exageradamente largas, pierde vigor progresivamente y acaba muriendo. Para balcones con poca luz directa son preferibles arces o tejos."
+    },
+    {
+      "question": "¿Qué abono funciona mejor en Pinus thunbergii: sólido orgánico o líquido químico?",
+      "answer": "Los pellets orgánicos sólidos de liberación lenta como Biogold Original o Hanagokoro son superiores porque alimentan gradualmente a las micorrizas sin quemar las puntas radiculares ni provocar crecimientos desproporcionados de agujas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

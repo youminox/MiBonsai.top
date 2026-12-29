@@ -1,0 +1,138 @@
+{
+  "id": 58,
+  "slug": "como-elegir-frente-y-diseno-de-un-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Cómo Elegir el Frente de un Bonsái: Nebari, Conicidad y Ápice",
+  "metaDescription": "Guía práctica en español sobre como elegir el frente de un bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como elegir el frente de un bonsai",
+  "secondaryKeywords": [
+    "como elegir el frente de un bonsai",
+    "torno giratorio heavy duty 30 cm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Torno Giratorio Heavy Duty 30 cm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Diseño y Composición",
+    "material": "Torno giratorio / Criterios estéticos",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Antes de podar, alambrar o trasplantar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir el frente de un bonsái empieza siempre por la base: busca el ángulo donde el nebari (raíces superficiales) se muestre más ancho y estable, sigue la línea del tronco comprobando que sus curvas se abran hacia los lados sin apuntar directamente al espectador, y verifica que el ápice se incline suavemente hacia delante como saludo visual. El frente define todas las podas y el ángulo de plantado.",
+  "products": [
+    {
+      "name": "Torno Giratorio Heavy Duty para Bonsái 30 cm con Rodamientos de Acero",
+      "badge": "Indispensable en Banco de Trabajo",
+      "bestFor": "Evaluar los 360 grados del árbol a la altura de los ojos antes de decidir el frente definitivo",
+      "materialSpec": "Polímero de alta densidad / aleación con rodamientos metálicos sellados",
+      "dimensionSpec": "Plataforma de 30 cm de diámetro (soporta hasta 45–50 kg)",
+      "originSpec": "Equipamiento estándar de vivero",
+      "useLevel": "Todos los niveles",
+      "priceRange": "20–34 € / USD",
+      "keySpecs": [
+        "Giro suave 360° sin vibraciones",
+        "Base antideslizante para mesas de trabajo",
+        "Ranuras concéntricas para centrar la maceta"
+      ],
+      "pros": [
+        "Permite comparar rápidamente múltiples ángulos de visión sin levantar macetas pesadas.",
+        "Facilita alambrar y podar manteniendo la espalda recta y las dos manos libres."
+      ],
+      "cons": [
+        "Conviene limpiarlo tras cada trasplante para que la gravilla de akadama no raye los rodamientos."
+      ],
+      "analysis": "Decidir el frente de un bonsái mirando el árbol desde arriba sobre el suelo casi siempre lleva a errores de perspectiva. Colocar la maceta sobre un torno giratorio de 30 cm a la altura de los ojos te permite rotar suavemente el tronco, inclinar la base con cuñas temporales y comprobar al instante cómo dialogan el nebari, la primera rama y el ápice.",
+      "queryES": "torno giratorio bonsai 30 cm",
+      "queryUS": "heavy duty bonsai turntable 30cm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-analisis-nebari-tronco",
+      "heading": "La jerarquía visual: primero el nebari, luego el tachiagari.",
+      "paragraphs": [
+        "Cuando tienes un prebonsái o un árbol de vivero en tus manos, el impulso habitual es mirar las ramas altas y las hojas. Los maestros japoneses hacen exactamente lo contrario: tapan mentalmente la copa y observan primero los diez centímetros inferiores.",
+        "El nebari (la base de raíces radiales que anclan el árbol al suelo) es la parte más difícil y lenta de corregir. Por eso debes girar el árbol 360 grados buscando la cara donde las raíces muestren mayor anchura, equilibrio y ausencia de raíces cruzadas. Justo encima nace el tachiagari (primer tramo del tronco): desde el frente elegido, esa salida debe mostrar vigor, conicidad progresiva (más ancho abajo que arriba) y un movimiento claro hacia izquierda o derecha."
+      ]
+    },
+    {
+      "id": "reglas-clasicas-frente",
+      "heading": "Los cinco criterios técnicos que validan un buen frente.",
+      "paragraphs": [
+        "Rara vez un árbol silvestre o de vivero tiene un frente perfecto sin defectos; elegir el frente consiste en seleccionar la cara que maximiza sus virtudes y oculta los cortes grandes o curvas incómodas en la parte trasera."
+      ],
+      "table": {
+        "caption": "Lista de comprobación para evaluar el frente candidato de un bonsái",
+        "headers": ["Elemento del Árbol", "Qué Buscar en el Frente", "Qué Evitar en el Frente"],
+        "rows": [
+          ["Nebari (Raíces)", "Raíces radiales abiertas que ensanchan la base", "Raíces cruzadas o un hueco plano sin apoyo"],
+          ["Línea de Tronco", "Curvas visibles lateralmente con buena conicidad", "Tramo recto largo o curva que apunta directo hacia ti (pecho de paloma)"],
+          ["Cicatrices de Poda", "Ocultas en la parte trasera o convertidas en shari", "Grandes cortes planos justo a la altura de los ojos"],
+          ["Ramas y Profundidad", "Primera rama a 1/3 de altura y rama trasera dando fondo", "Ramas que cruzan por delante del tronco tapándolo"],
+          ["Ápice", "Ligeramente inclinado hacia el espectador (saludo)", "Ápice huyendo hacia atrás dando sensación de rechazo"]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-angulo-plantado",
+      "heading": "Cómo cambia el diseño simplemente inclinando el ángulo de plantado.",
+      "paragraphs": [
+        "Muchas veces el frente perfecto no está en la posición vertical en la que venía el árbol dentro de la maceta de vivero. Antes de cortar ninguna rama, utiliza pequeñas cuñas de madera o piedras bajo un lado de la maceta para inclinar el conjunto diez o quince grados hacia delante, atrás o los lados.",
+        "Una ligera inclinación puede transformar un tronco aburrido en un estilo inclinado (Shakan) lleno de dinamismo, esconder un defecto en el nacimiento de una raíz y alinear el ápice hacia el espectador. Anota o marca con un trozo pequeño de cinta adhesiva el ángulo ganador en el borde de la maceta de cultivo para recordarlo el día del trasplante."
+      ],
+      "callout": {
+        "label": "Prueba de la foto en blanco y negro",
+        "text": "Haz una fotografía de los dos o tres frentes finalistas a la altura de la mitad del tronco y pásala a blanco y negro: al eliminar el color del follaje verás al instante qué ángulo ofrece mejor silueta triangular y movimiento de tronco."
+      }
+    },
+    {
+      "id": "errores-comunes-diseno",
+      "heading": "Errores habituales al definir el diseño inicial y cómo evitarlos.",
+      "paragraphs": [
+        "Tomar decisiones irreversibles con las podadoras sin haber confirmado el frente suele costar años de cultivo perdido."
+      ],
+      "bullets": [
+        "Cortar todas las ramas bajas para 'limpiar el tronco' antes de elegir el frente: la primera rama define la escala de todo el bonsái.",
+        "Dejar que una rama frontal tape los primeros centímetros del tronco a la altura del tachiagari: la base del tronco debe verse despejada hasta la primera rama.",
+        "Buscar simetría absoluta de espejo entre izquierda y derecha: el equilibrio en bonsái es asimétrico (triángulo escaleno), no un seto geométrico.",
+        "Cambiar de frente en cada trasplante sin un plan claro: cada cambio obliga a reorientar ramas y retrasa la maduración de la copa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un bonsái puede tener dos frentes válidos?",
+      "answer": "Sí, especialmente en árboles trabajados en 360 grados para exposición o en bosques, aunque siempre existe un frente principal para el que se orienta la inclinación del ápice y el ángulo de plantado en la maceta."
+    },
+    {
+      "question": "¿Qué hago si el mejor nebari está en una cara pero el mejor movimiento de tronco en la opuesta?",
+      "answer": "En ese caso suele priorizarse el movimiento del tronco y las cicatrices principales, ya que el nebari puede mejorarse a medio plazo mediante acodos, injertos de raíces o técnicas de estimulación en la base."
+    },
+    {
+      "question": "¿A qué altura debe quedar la primera rama respecto al frente?",
+      "answer": "Como norma clásica, la primera rama principal nace aproximadamente a un tercio de la altura total prevista del árbol, saliendo hacia la izquierda o derecha (nunca directa hacia el espectador) para dejar ver el movimiento del tronco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

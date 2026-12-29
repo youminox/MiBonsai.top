@@ -1,0 +1,134 @@
+{
+  "id": 42,
+  "slug": "cuidados-bonsai-olmo-chino-ulmus-parvifolia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Olmo Chino (Ulmus parvifolia) Todo el Año",
+  "metaDescription": "Guía completa de cuidados del bonsái Olmo chino (Ulmus parvifolia): exterior vs interior, riego, pinzado continuo, trasplante y plagas.",
+  "primaryKeyword": "cuidados bonsai olmo chino",
+  "secondaryKeywords": [
+    "cuidados bonsai olmo chino",
+    "mistral bonsai olmo chino",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mistral Bonsai Olmo Chino"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Caduco / Semicaduco",
+    "speciesFit": "Ulmus parvifolia",
+    "seasonality": "Exterior todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Olmo chino (Ulmus parvifolia) es un bonsái semicaduco de crecimiento vigoroso que rinde mucho mejor en exterior que en interior. Necesita sol directo de mañana o semisombra luminosa en verano, riegos frecuentes sin dejar secar por completo el cepellón, pinzados constantes a 2 hojas durante la primavera-verano y protección ligera únicamente ante heladas fuertes por debajo de -3 °C.",
+  "products": [
+    {
+      "name": "Mistral Bonsai Olmo Chino Natural (Ulmus parvifolia)",
+      "badge": "Favorito Iniciación",
+      "bestFor": "Quienes desean un bonsái de hoja diminuta con rápida ramificación fina y corteza escamosa",
+      "materialSpec": "Ulmus parvifolia cultivado en maceta cerámica",
+      "dimensionSpec": "Maceta 15–20 cm · 6–9 años aprox.",
+      "originSpec": "Vivero Mistral Bonsai (España)",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "34–52 € / USD",
+      "keySpecs": ["Hojas pequeñas aserradas", "Rebrota con fuerza tras poda", "Estilo S sinuoso clásico"],
+      "pros": [
+        "Su vigor radicular y de brotación lo convierte en la mejor escuela para practicar pinzado y alambrado.",
+        "En climas templados conserva gran parte de sus hojas en invierno; en climas fríos las suelta y descansa."
+      ],
+      "cons": [
+        "Si se intenta mantener en un salón cálido todo el invierno sin descanso frío, se debilita y sufre araña roja."
+      ],
+      "analysis": "El Olmo chino es el rey indiscutible de la ramificación fina en poco tiempo. Este ejemplar de Mistral Bonsai llega con estructura inicial formada y excelente respuesta a la poda de mantenimiento: cada recorte a dos hojas genera dos brotes nuevos en cuestión de días, permitiendo construir nubes densas en solo dos temporadas.",
+      "queryES": "mistral bonsai olmo chino",
+      "queryUS": "chinese elm bonsai tree live"
+    }
+  ],
+  "sections": [
+    {
+      "id": "exterior-vs-interior-olmo",
+      "heading": "Exterior vs interior: dónde vive realmente bien el Olmo chino.",
+      "paragraphs": [
+        "Aunque muchas etiquetas comerciales lo venden como árbol de interior, el Ulmus parvifolia es una especie templada-subtropical que necesita sentir las estaciones y recibir aire fresco en movimiento. En exterior —balcón, patio o jardín— desarrolla hojas diminutas de un verde intenso, entrenudos cortísimos y esa corteza corchosa escamada tan apreciada en ejemplares maduros.",
+        "Si no tienes balcón y debes mantenerlo dentro de casa en invierno, colócalo en la habitación más fresca y luminosa posible (idealmente entre 10 y 16 °C), pegado al cristal de la ventana y alejado de calefacciones. En cuanto llegue la primavera, sácalo al aire libre."
+      ]
+    },
+    {
+      "id": "riego-y-sustrato-olmo",
+      "heading": "Exigencia de agua, sustrato drenante y trasplante.",
+      "paragraphs": [
+        "El Olmo chino bebe bastante agua en época de crecimiento activo debido a su gran densidad de hojas pequeñas. No conviene dejar que el sustrato se seque por completo como en un pino; riega a fondo en cuanto la capa superficial empiece a aclarar. En pleno julio con temperaturas superiores a 32 °C puede exigir riego diario e incluso dos riegos si está en maceta plana.",
+        "Agradece trasplantes cada dos años al final del invierno, justo cuando las yemas empiezan a hincharse. Su sistema radicular crece con rapidez y suele llenar la maceta de raíces fibrosas en dos temporadas. Una mezcla de 70 % akadama y 30 % grava volcánica o kiryuzuna ofrece el equilibrio perfecto entre retención hídrica y oxigenación."
+      ],
+      "table": {
+        "caption": "Guía estacional de cuidados del Olmo chino (Ulmus parvifolia)",
+        "headers": ["Época", "Sol y Temperatura", "Poda / Pinzado", "Abonado"],
+        "rows": [
+          ["Primavera", "Pleno sol directo", "Pinzado continuo a 2 hojas", "Cada 15 días equilibrado"],
+          ["Verano", "Sol de mañana + malla sombra tarde", "Pinzado y defoliado parcial en junio", "Suspender durante olas de calor"],
+          ["Otoño", "Pleno sol para lignificar", "Dejar descansar, poda de limpieza", "Bajo en nitrógeno, alto en PK"],
+          ["Invierno", "Exterior protegido de heladas <-3 °C", "Poda estructural sin hojas", "Sin abono"]
+        ]
+      }
+    },
+    {
+      "id": "poda-y-ramificacion-olmo",
+      "heading": "Cómo lograr copas densas con pinzado continuo y poda invernal.",
+      "paragraphs": [
+        "La gran ventaja del Olmo chino es su facilidad para emitir yemas incluso sobre madera vieja desnuda. Durante la primavera y el verano, deja que los brotes nuevos alcancen entre seis y ocho hojas y recórtalos con tijera Satsuki dejando únicamente las dos hojas basales orientadas hacia el exterior de la silueta. Repetir este ciclo cada tres semanas multiplica las ramitas finas de forma exponencial.",
+        "A finales del invierno, cuando el árbol ha tirado parte o la totalidad de sus hojas, aprovecha para realizar la poda estructural: elimina ramitas secas, brotes que crecen hacia abajo o hacia el interior del tronco y acorta las puntas que se hayan alargado demasiado."
+      ],
+      "callout": {
+        "label": "Cuidado con el alambre",
+        "text": "Las ramas jóvenes de Olmo chino engrosan muy rápido en primavera. Si alambras para corregir ángulos, revisa el alambre cada 3 o 4 semanas; en verano un olvido de diez días basta para dejar espirales marcadas en la corteza."
+      }
+    },
+    {
+      "id": "plagas-tipicas-olmo",
+      "heading": "Plagas frecuentes (araña roja y pulgón) y cómo prevenirlas.",
+      "paragraphs": [
+        "Cuando el Olmo chino pasa temporadas en interiores secos o bajo terrazas muy calurosas y poco ventiladas, su principal enemigo es la araña roja. Los ácaros chupan la savia por el envés de las hojas, volviéndolas mate, con punteado amarillento y telarañas diminutas en los brotes tiernos. Pulverizar el follaje con agua al atardecer en verano y mantener buena ventilación previene el 90 % de los ataques.",
+        "En primavera también puede aparecer pulgón verde en los brotes nuevos tiernos o cochinilla en las axilas de las ramas. Un tratamiento temprano con jabón potásico diluido o aceite de neem en dos aplicaciones separadas siete días limpia el árbol sin recurrir a químicos agresivos."
+      ],
+      "bullets": [
+        "No te asustes si tu Olmo chino pierde todas las hojas en noviembre-diciembre al estar en exterior: es su descanso invernal natural.",
+        "Si pasa el invierno en casa y mantiene hojas verdes, es normal que conserve un aspecto algo más apagado hasta salir en primavera.",
+        "Aplica pasta selladora en cortes estructurales de más de 6 mm para evitar que la madera se ahueque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Olmo chino está perdiendo las hojas en otoño?",
+      "answer": "Si está en exterior y bajan las temperaturas, es el comportamiento semicaduco normal de la especie antes del reposo invernal. En cambio, si pierde hojas en pleno verano o dentro de casa con calor, revisa el drenaje del sustrato y busca síntomas de araña roja."
+    },
+    {
+      "question": "¿A partir de qué temperatura debo proteger el Olmo chino en invierno?",
+      "answer": "Soporta sin problemas temperaturas cercanas a 0 °C si está en reposo. Únicamente protégelo bajo un porche frío o invernadero sin calefacción si se prevén heladas sostenidas por debajo de -3 °C o -5 °C."
+    },
+    {
+      "question": "¿Se puede hacer defoliado completo al Olmo chino?",
+      "answer": "Sí, tolera muy bien el defoliado total o parcial al inicio del verano siempre que esté sano y bien abonado previamente, aunque en la mayoría de casos basta un pinzado regular para mantener hojas muy pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

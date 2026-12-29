@@ -1,0 +1,132 @@
+{
+  "id": 271,
+  "slug": "cuidados-bonsai-haya-fagus-sylvatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Haya (Fagus sylvatica): Sombra y Humedad",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai haya fagus: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai haya fagus",
+  "secondaryKeywords": [
+    "cuidados bonsai haya fagus",
+    "akadama ibaraki + pómice",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki + Pómice"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies Caducas",
+    "material": "Akadama + Pómice (70/30)",
+    "speciesFit": "Fagus sylvatica y Fagus crenata",
+    "seasonality": "Exterior protegido en verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái de haya europea (Fagus sylvatica) exige cultivo 100 % exterior en semisombra luminosa, humedad ambiental estable y protección obligatoria frente al sol intenso y los vientos cálidos de verano que queman sus hojas finas. Plántala en una mezcla aireada de 70 % akadama Ibaraki y 30 % pómice para mantener frescor sin encharcar, pinza sus brotes tiernos en primavera (técnica de mekiri/pinzado a dos hojas) y no laves por completo sus raíces micorrizadas al trasplantar.",
+  "products": [
+    {
+      "name": "Pack Sustrato Akadama Ibaraki Hard Quality + Pómice Volcánico (3–5 mm)",
+      "badge": "Mezcla Óptima Haya",
+      "bestFor": "Mantener humedad fresca constante en las raíces del haya europea sin perder aireación ni pudrir micorrizas",
+      "materialSpec": "70 % Akadama Ibaraki doble línea roja + 30 % Pómice",
+      "dimensionSpec": "Granulometría 3–5 mm tamizada",
+      "originSpec": "Japón / Europa volcánica",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "24–38 € / USD (pack)",
+      "keySpecs": ["Retención hídrica equilibrada", "No se apelmaza en invierno", "pH ligeramente ácido"],
+      "pros": [
+        "El 70 % de akadama retiene la frescura continua que las hayas de bosque demandan en primavera y verano.",
+        "El 30 % de pómice asegura drenaje rápido y protege la vida simbiótica de las micorrizas durante 3–4 años."
+      ],
+      "cons": [
+        "En zonas muy secas y calurosas conviene vigilar la humedad superficial a diario desde junio."
+      ],
+      "analysis": "En la naturaleza, el haya crece bajo el dosel de bosques húmedos y frescos con suelos ricos pero muy sueltos. Trasplantada a una maceta plana de bonsái, la mezcla de 70 % akadama dura de Ibaraki y 30 % pómice reproduce ese equilibrio exacto entre frescor radicular continuo y oxigenación constante.",
+      "queryES": "akadama ibaraki pomice sustrato bonsai",
+      "queryUS": "akadama pumice bonsai soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "microclima-sombra-y-humedad-haya",
+      "heading": "Por qué el haya sufre en terrazas tórridas y cómo recrear su microclima.",
+      "paragraphs": [
+        "Tanto el haya europea (Fagus sylvatica) como el haya japonesa (Fagus crenata) son árboles de montaña húmeda acostumbrados a veranos suaves. Sus hojas delgadas y su corteza lisa gris plateada carecen de defensas contra la radiación ultravioleta extrema y el aire seco de julio y agosto en ciudades del interior o sur.",
+        "Para cultivar un haya sana en maceta, sitúala en orientación Este (sol suave de mañana hasta las 11:30 y sombra luminosa el resto del día) o bajo una malla de sombreo del 40–50 % desde finales de mayo hasta septiembre. En verano agradece pulverizaciones suaves de agua limpia sobre el follaje al atardecer y bandejas amplias con grava húmeda alrededor para elevar la humedad relativa."
+      ],
+      "callout": {
+        "label": "Alerta de corteza lisa",
+        "text": "La corteza gris lisa del haya es muy sensible a las quemaduras solares cuando tras una poda fuerte queda expuesta de repente. Sombrea siempre tras aclarar la copa."
+      }
+    },
+    {
+      "id": "tecnica-pinzado-y-poda-haya",
+      "heading": "El secreto de la ramificación fina en hayas: pinzado en el momento justo.",
+      "paragraphs": [
+        "A diferencia de los olmos o arces que emiten múltiples brotaciones continuas todo el verano, el haya concentra casi toda su energía en una única gran brotación explosiva de primavera (abril-mayo). Si dejas que esos brotes alarguen libremente y se endurezcan, obtendrás entrenudos largos y hojas enormes difíciles de corregir.",
+        "Cuando las yemas alargadas desplieguen sus primeras hojas verde claro tierno aún colgantes, pellizca con los dedos o corta con tijera fina la punta terminal dejando únicamente 2 hojas basales. Al eliminar la yema apical en ese instante preciso, el árbol redirige la savia hacia las yemas laterales y produce una segunda brotación más compacta en verano con hojas mucho más pequeñas."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados para Bonsái Haya (Fagus sylvatica)",
+        "headers": ["Estación", "Ubicación y Riego", "Trabajos de Formación", "Abonado"],
+        "rows": [
+          ["Primavera", "Sol suave mañana; riego atento al brotar", "Trasplante al hinchar yemas; pinzado a 2 hojas", "Orgánico suave tras endurecer primera hoja"],
+          ["Verano", "Semisombra 50 %; pulverizar al atardecer", "No podar en olas de calor; vigilar alambre", "Pausar en julio–agosto si supera 30 °C"],
+          ["Otoño", "Sol suave para color cobrizo/dorado", "Poda estructural ligera tras caer hoja", "PK bajo en nitrógeno en septiembre–octubre"],
+          ["Invierno", "Exterior fresco; proteger raíces <-5 °C", "Alambrado con cuidado (corteza delicada)", "Sin abono; tratamiento preventivo invernal"]
+        ]
+      }
+    },
+    {
+      "id": "trasplante-y-alambrado-corteza-lisa",
+      "heading": "Trasplante respetando las micorrizas y alambrado sin marcas.",
+      "paragraphs": [
+        "Al igual que los robles, el haya depende estrechamente de hongos micorrícicos blancos que recubren sus raicillas finas. Cuando trasplantes cada 3 o 4 años al inicio de la primavera (justo cuando las yemas alargadas en forma de puro empiezan a hincharse), limpia solo la mitad exterior del sustrato viejo y conserva un núcleo central con micorrizas activas.",
+        "En cuanto al alambrado, recuerda que cualquier marca de alambre clavado en la corteza lisa plateada del haya permanece visible durante décadas. Alambra preferiblemente en otoño o invierno utilizando alambre de aluminio anodizado sin apretar demasiado, protege las curvas fuertes con rafia o cinta de papel y retira el alambre en cuanto veas el mínimo engrosamiento primaveral."
+      ],
+      "bullets": [
+        "No defolies nunca por completo un haya europea si no tiene un vigor excepcional y clima atlántico fresco.",
+        "Sella siempre los cortes de poda gruesos con pasta cicatrizante japonesa: el haya tiende a sufrir pudrición en madera expuesta si entra lluvia."
+      ]
+    },
+    {
+      "id": "plagas-tipicas-pulgon-lanigero",
+      "heading": "Plagas típicas del haya: pulgón lanígero y araña roja.",
+      "paragraphs": [
+        "En primavera y principios de verano revisa el envés de las hojas tiernas por si aparece el pulgón lanígero del haya (Phyllaphis fagi), fácilmente reconocible por formar pequeños copos blancos algodonosos pegados a los nervios de las hojas. Se controla fácilmente con jabón potásico o aceite de neem aplicado al atardecer antes de que enrolle las hojas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las hojas de mi haya se ponen marrones y crujientes por los bordes en julio?",
+      "answer": "Es el síntoma clásico de golpe de sol combinado con aire seco o viento cálido. Traslada el árbol inmediatamente a sombra luminosa protegida del viento y riega con regularidad manteniendo el sustrato fresco."
+    },
+    {
+      "question": "¿Es normal que mi haya conserve las hojas secas cobrizas pegadas todo el invierno?",
+      "answer": "Sí, especialmente en ejemplares jóvenes y ramas bajas (marcescencia). Puedes dejarlas para proteger las yemas del frío o retirarlas suavemente con tijera en febrero dejando la yema intacta para trabajar el alambrado."
+    },
+    {
+      "question": "¿Puedo cultivar un haya dentro de casa si la pongo junto a una ventana luminosa?",
+      "answer": "No. El haya necesita obligatoriamente acumular horas de frío invernal por debajo de 7 °C para reiniciar su ciclo hormonal primaveral. Dentro de una casa con calefacción morirá en su primer o segundo invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

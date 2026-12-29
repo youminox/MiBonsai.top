@@ -1,0 +1,133 @@
+{
+  "id": 309,
+  "slug": "hormigas-en-el-bonsai-que-indican-como-quitarlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Hormigas Subiendo por el Tronco del Bonsái: Señal de Pulgón o Cochinilla",
+  "metaDescription": "Por qué suben hormigas por el tronco de tu bonsái, qué plaga están protegiendo (pulgón o cochinilla) y cómo eliminarlas de raíz con jabón potásico y aceite de neem.",
+  "primaryKeyword": "hormigas en bonsai como quitar",
+  "secondaryKeywords": [
+    "hormigas en bonsai como quitar",
+    "jabón potásico concentrado",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Jabón Potásico Concentrado"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Plagas y Sanidad",
+    "material": "Jabón potásico + Control biológico",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si ves hileras de hormigas subiendo y bajando por el tronco de tu bonsái, rara vez están dañando la madera: casi siempre indican una plaga oculta de pulgón o cochinilla en los brotes tiernos o bajo las hojas. Las hormigas acuden a beber la melaza azucarada que segregan estos insectos y los protegen de depredadores. Elimina la plaga chupadora con jabón potásico concentrado y las hormigas desaparecerán solas.",
+  "products": [
+    {
+      "name": "Jabón Potásico Concentrado Ecológico para Plantas y Bonsái (1 Litro)",
+      "badge": "Tratamiento Seguro",
+      "bestFor": "Eliminar pulgones, cochinilla algodonosa y lavar la melaza pegajosa sin intoxicar el árbol",
+      "materialSpec": "Sales potásicas de ácidos grasos vegetales",
+      "dimensionSpec": "Botella concentrada 1 L",
+      "originSpec": "Apto para cultivo ecológico",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–19 € / USD",
+      "keySpecs": ["Biodegradable y sin plazo de seguridad", "Disuelve la melaza y negrilla", "Seguro en interior y terraza"],
+      "pros": [
+        "Reblandece la cutícula de pulgones y cochinillas jóvenes provocándoles asfixia por contacto sin dejar residuos tóxicos.",
+        "Limpia las hojas pegajosas eliminando el rastro dulce que atrae a las hormigas."
+      ],
+      "cons": [
+        "No tiene efecto residual prolongado; requiere repetir la pulverización dos o tres veces cada 5 días para cortar el ciclo."
+      ],
+      "analysis": "El jabón potásico es la primera línea de defensa limpia cuando descubres hormigas pastoreando pulgones en brotes de Arce, Olmo o Granado. Al disolver la melaza azucarada que cubre las ramas y eliminar a los insectos productores, rompes la alianza biológica de raíz sin dañar mariquitas ni polinizadores.",
+      "queryES": "jabon potasico concentrado plantas bonsai",
+      "queryUS": "potassium soap insecticidal spray plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "simbiosis-hormigas-plagas",
+      "heading": "La granja de las hormigas: por qué suben por tu bonsái sin parar.",
+      "paragraphs": [
+        "Las hormigas no comen hojas ni cortezas sanas de bonsái. Si patrullan incansablemente las ramas nuevas de tu Granado, Manzano o Ficus, están ejerciendo de ganaderas. Insectos chupadores de savia como el pulgón verde, el pulgón negro, la cochinilla algodonosa y la cochinilla lapa expulsan un líquido rico en azúcares llamado melaza.",
+        "Para las hormigas, esa melaza es alimento de alta energía. A cambio, defienden activamente a los pulgones y cochinillas atacando a mariquitas y crisopas, e incluso transportan hembras jóvenes hacia los brotes más tiernos del ápice para expandir el rebaño."
+      ]
+    },
+    {
+      "id": "donde-buscar-la-plaga-oculta",
+      "heading": "Cómo inspeccionar la copa para localizar el foco exacto.",
+      "paragraphs": [
+        "Sigue el rastro de una hormiga que sube hasta que se detenga en un brote o bifurcación. Allí encontrarás casi siempre alguno de estos cuatro culpables."
+      ],
+      "table": {
+        "caption": "Guía de identificación según el rastro dejado por las hormigas",
+        "headers": ["Plaga Asociada", "Dónde se Esconde", "Aspecto Visual", "Especies Más Afectadas"],
+        "rows": [
+          ["Pulgón verde / negro", "Puntas de brotes tiernos primaverales", "Colonias densas de insectos diminutos blandos", "Granado, Arce, Manzano, Ciruelo"],
+          ["Cochinilla algodonosa", "Axilas de hojas y horquillas de ramas", "Motitas blancas pegajosas con aspecto de algodón", "Ficus, Carmona, Olivo, Cítricos"],
+          ["Cochinilla de caparazón (Lapa)", "Ramas leñosas jóvenes y nervio central", "Bultitos marrones duros pegados a la corteza", "Ficus, Olivo, Laurel, Camelia"],
+          ["Hormiguero en la maceta", "Dentro del sustrato viejo o turba seca", "Tierra expulsada en montículos por drenaje", "Cualquier maceta muy seca o descuidada"]
+        ]
+      }
+    },
+    {
+      "id": "como-eliminar-plaga-y-hormigas",
+      "heading": "Protocolo completo: tratar el follaje y desalojar hormigueros en el sustrato.",
+      "paragraphs": [
+        "Atacar únicamente a las hormigas con insecticidas de suelo no resuelve el problema si dejas intacta la colonia de pulgón en la copa: al día siguiente llegarán hormigas nuevas atraídas por el olor dulce de la melaza.",
+        "Pulveriza toda la copa al atardecer con jabón potásico diluido según fabricante (habitualmente 10–15 ml por litro de agua blanda), mojando especialmente el envés de las hojas y las axilas. En cochinillas de caparazón duro, añade aceite de neem a la mezcla o retira los escudos manualmente con un bastoncillo empapado en alcohol."
+      ],
+      "callout": {
+        "label": "Si hay un hormiguero dentro de la maceta",
+        "text": "Si ves hormigas entrando y saliendo por los agujeros de drenaje con huevos blancos en la boca, sumerge la maceta entera en un cubo con agua durante 20 minutos: las hormigas evacuarán de inmediato el cepellón en busca de tierra seca."
+      }
+    },
+    {
+      "id": "barreras-y-prevencion",
+      "heading": "Medidas preventivas para que no vuelvan a subir.",
+      "paragraphs": [
+        "Una vez limpia la copa y aclarada la melaza, puedes proteger las mesas de cultivo para cortar el acceso desde el suelo y evitar que nuevas exploradoras colonicen tus árboles más tiernos.",
+        "Lavar el follaje con un chorro suave de agua al atardecer cada diez días en verano ayuda a despejar restos pegajosos y dificulta el asentamiento de nuevas ninfas de pulgón o cochinilla. Además, mantener un equilibrio entre ventilación, sol adecuado y abonado orgánico lento reduce drásticamente la aparición de brotes acuosos débiles."
+      ],
+      "bullets": [
+        "Aplica una banda fina de vaselina o cinta adhesiva doble cara en las patas de la estantería o mesa donde apoyas los bonsáis (nunca directamente sobre la corteza viva del tronco).",
+        "Evita el exceso de abono rico en nitrógeno en primavera, que genera brotes excesivamente tiernos y jugosos irresistibles para el pulgón.",
+        "Revisa el envés de los brotes nuevos cada semana entre abril y junio, prestando especial atención a frutales, granados y arces."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El jabón potásico puede quemar las hojas del bonsái?",
+      "answer": "Si lo aplicas a pleno sol de mediodía o a dosis doble sí puede dañar brotes muy tiernos de Arce. Pulveriza siempre al caer la tarde y a la dilución recomendada."
+    },
+    {
+      "question": "¿Puedo poner tierra de diatomeas sobre el sustrato contra las hormigas?",
+      "answer": "Funciona en seco alrededor de las patas de la mesa de cultivo, pero en el sustrato de la maceta pierde efecto en cuanto riegas y puede apelmazar la superficie de la akadama."
+    },
+    {
+      "question": "¿Las hormigas dentro de la maceta comen las raíces del bonsái?",
+      "answer": "No suelen comer raíces sanas, pero al excavar galerías crean grandes bolsas de aire que dejan las raíces colgando al vacío y deshidratan el cepellón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

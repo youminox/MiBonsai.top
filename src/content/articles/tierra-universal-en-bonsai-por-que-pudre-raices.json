@@ -1,0 +1,138 @@
+{
+  "id": 215,
+  "slug": "tierra-universal-en-bonsai-por-que-pudre-raices",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Por Qué la Tierra Universal de Jardinería Asfixia a los Bonsáis",
+  "metaDescription": "Guía práctica en español sobre puedo usar tierra universal en bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "puedo usar tierra universal en bonsai",
+  "secondaryKeywords": [
+    "puedo usar tierra universal en bonsai",
+    "tinyroots all purpose bonsai soil",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Tinyroots All Purpose Bonsai Soil"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos y Drenaje",
+    "material": "Sustrato granular vs Turba",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Trasplantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes usar tierra universal de jardinería en un bonsái porque su alto contenido en turba fina, fibra vegetal y polvo compacto retiene demasiada agua y colapsa los poros de aire dentro de una maceta plana. Al quedarse sin oxígeno, las raicillas finas sufren asfixia radicular y hongos de pudrición en pocas semanas; necesitas un sustrato granular mineral que drene al instante.",
+  "products": [
+    {
+      "name": "Tinyroots All Purpose Bonsai Soil (Mezcla Granular Lista para Usar)",
+      "badge": "Alternativa Segura",
+      "bestFor": "Sustituir la tierra universal por una mezcla mineral aireada lista para trasplantar sin complicaciones",
+      "materialSpec": "Mezcla de arcilla calcinada, corteza de pino tamizada y grava volcánica",
+      "dimensionSpec": "Bolsa de 2 a 8 litros · grano uniforme",
+      "originSpec": "Formulación especializada para bonsái",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "18–32 € / USD",
+      "keySpecs": [
+        "Drenaje inmediato sin charcos",
+        "Estructura granular resistente al apelmazamiento",
+        "Compatible con caducos, tropicales y coníferas"
+      ],
+      "pros": [
+        "Viene ya equilibrada y tamizada para trasplantar directamente sin mezclar varios sacos.",
+        "Mantiene bolsas de oxígeno entre partículas incluso tras meses de riego diario."
+      ],
+      "cons": [
+        "En climas muy secos conviene vigilar el riego algo más seguido que con turba pura."
+      ],
+      "analysis": "Para quien da el salto desde la tierra universal de vivero, pasar a un sustrato granular como Tinyroots All Purpose Bonsai Soil cambia por completo la salud del árbol. Desde el primer riego verás cómo el agua atraviesa la maceta en segundos arrastrando aire fresco hacia el fondo y evitando el olor a pantano típico de la turba saturada.",
+      "queryES": "sustrato bonsai granular akadama pomice listo usar",
+      "queryUS": "tinyroots all purpose bonsai soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-maceta-plana",
+      "heading": "La física de la maceta baja: por qué la tierra de jardín falla en bonsái.",
+      "paragraphs": [
+        "En un jardín abierto o en una maceta alta de 30 cm de profundidad, la gravedad tira del agua hacia abajo creando una columna de succión que deja aireada la mitad superior del cepellón. En una maceta plana de bonsái de apenas 4 o 5 cm de altura, esa columna de succión desaparece casi por completo: la zona saturada de agua ocupa prácticamente todo el fondo del recipiente.",
+        "La tierra universal de jardinería está diseñada precisamente para macetas altas o parterres donde interesa retener humedad con turba rubia, compost y perlita fina. Metida en una bandeja de bonsái, la turba actúa como una esponja empapada que expulsa el aire de los microporos. Sin oxígeno, las células de las raíces dejan de respirar, mueren y se pudren."
+      ]
+    },
+    {
+      "id": "ciclo-de-colapso-turba",
+      "heading": "El doble engaño de la turba: del encharcamiento al bloque impermeable.",
+      "paragraphs": [
+        "Paradójicamente, la tierra universal mata tanto por exceso de agua como por sequía extrema. Durante el invierno y la primavera permanece húmeda y fría demasiado tiempo, favoreciendo hongos como Phytophthora o Pythium que ennegrecen las raicillas finas.",
+        "Cuando llega el calor del verano y la turba llega a secarse del todo una sola vez, se vuelve hidrofóbica: se encoge, se separa de las paredes de la maceta formando una grieta lateral y repele el agua. Aunque riegues por encima, el agua escapa por el borde y el centro del cepellón sigue seco como un ladrillo."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Tierra Universal vs Sustrato Granular de Bonsái",
+        "headers": ["Propiedad Física", "Tierra Universal (Turba)", "Sustrato Granular (Akadama / Pómice)"],
+        "rows": [
+          ["Tamaño de partícula", "Polvo fino < 1 mm + fibras", "Gránulos tamizados de 2 a 5 mm"],
+          ["Velocidad de drenaje", "Lenta, tendencia a encharcar", "Instantánea, paso libre en segundos"],
+          ["Oxigenación radicular", "Baja en maceta plana", "Muy alta entre espacios intergranulares"],
+          ["Comportamiento al secar", "Se contrae y se vuelve hidrofóbica", "Se rehidrata al instante en el primer riego"],
+          ["Vida útil estructural", "Se apelmaza en 6–12 meses", "Mantiene estructura 2–4 años"]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-lo-plantaste",
+      "heading": "Qué hacer si tu bonsái ya está plantado en tierra universal.",
+      "paragraphs": [
+        "Si acabas de comprar un bonsái comercial que viene en turba negra compacta o lo trasplantaste por error con tierra de macetas normal, no entres en pánico ni lo saques a la fuerza en pleno julio o enero. Mientras llega la ventana segura de trasplante de primavera, puedes gestionar el riesgo controlando estrictamente el riego.",
+        "Clava tres o cuatro palillos de bambú hasta el fondo para abrir canales de aireación, espera a que la capa superior se seque ligeramente antes de volver a regar y asegúrate de que los agujeros de drenaje no estén taponados. En cuanto las yemas se hinchen en primavera, sustituye esa tierra por sustrato granular tamizado."
+      ],
+      "callout": {
+        "label": "Señal de alarma radicular",
+        "text": "Si notas olor agrio a moho al acercarte a la maceta, hojas que amarillean y caen estando el sustrato mojado o brotes negros en las puntas, el cepellón sufre asfixia por exceso de humedad."
+      }
+    },
+    {
+      "id": "alternativas-reales-por-especie",
+      "heading": "Alternativas reales y económicas si no tienes akadama a mano.",
+      "paragraphs": [
+        "Aunque la akadama japonesa combinada con pómice o kiryuzuna es el estándar de oro, existen materiales minerales accesibles que jamás asfixian raíces."
+      ],
+      "bullets": [
+        "Mezclas comerciales granulares específicas para bonsái (como Tinyroots, akadama + pómice o volcánica cribada) listas para abrir y usar.",
+        "Pómice, grava volcánica (puzolana) o arlita machacada de 2–5 mm combinada con un 20 % de corteza de pino compostada fina en climas secos.",
+        "Evita siempre arena de playa salina, tierra arcillosa de jardín o grava de mármol calizo que dispara el pH."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un poco de tierra universal con akadama para ahorrar?",
+      "answer": "No es recomendable. La parte fina de la tierra universal acaba bajando con los riegos al fondo de la maceta y tapona los huecos entre los granos de akadama, anulando su drenaje. Si quieres más retención de humedad, añade fibra de coco lavada gruesa o corteza de pino cribada, nunca turba polvorienta."
+    },
+    {
+      "question": "¿Por qué algunos viveros comerciales venden bonsáis en tierra negra?",
+      "answer": "Por coste y logística de transporte: la turba pesa poco, es barata y retiene agua durante días en camiones oscuros y estanterías de grandes superficies. Una vez en casa, conviene cambiarla en el siguiente trasplante."
+    },
+    {
+      "question": "¿Con sustrato granular tendré que regar todos los días?",
+      "answer": "En verano sí, y en primavera casi a diario, pero es precisamente esa alternancia rápida entre agua fresca y aire lo que hace que el bonsái desarrolle cientos de raicillas finas sanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": 92,
+  "slug": "como-preparar-bonsai-para-exposicion-tokonoma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Cómo Preparar un Bonsái, su Mesa y Tokonoma para una Exposición",
+  "metaDescription": "Guía paso a paso para exponer un bonsái en tokonoma o concurso: limpieza del árbol, elección de mesa de madera, planta de acento, kakemono y reglas de dirección.",
+  "primaryKeyword": "como exponer bonsai tokonoma",
+  "secondaryKeywords": [
+    "como exponer bonsai tokonoma",
+    "soporte madera expositor shohin",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Soporte Madera Expositor Shohin"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Exposición y Estética",
+    "material": "Mesa de Madera + Kusamono + Kakemono",
+    "speciesFit": "Todas las especies presentables",
+    "seasonality": "Primavera y Otoño (Ferias)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar un bonsái para una exposición o tokonoma debes trabajar el conjunto completo con al menos dos meses de antelación: limpia la corteza y elimina todo el alambre visible, cubre el sustrato con musgo maduro y homogéneo, elige una mesa de madera proporcional al tamaño de la maceta y equilibra el flujo visual del árbol dirigiendo su movimiento principal hacia una planta de acento (kusamono) o un pergamino estacional sin sobrecargar nunca la escena.",
+  "products": [
+    {
+      "name": "Soporte Expositor de Madera Tallada para Bonsái Shohin y Mame (Jita / Mesa Baja)",
+      "badge": "Esencial de Exposición",
+      "bestFor": "Elevar macetas medianas o composiciones Shohin separando la cerámica de la superficie de apoyo",
+      "materialSpec": "Madera maciza oscura barnizada en tono palisandro o nogal",
+      "dimensionSpec": "25–35 cm de ancho x 4–8 cm de alto",
+      "originSpec": "Diseño tradicional oriental",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "28–55 € / USD",
+      "keySpecs": ["Patas talladas estables", "Acabado satinado antihumedad", "Proporción apta para macetas de 15–26 cm"],
+      "pros": [
+        "Enmarca el bonsái y aporta ligereza visual, evitando que la maceta parezca pegada a la mesa.",
+        "Protege muebles de interior frente a pequeñas condensaciones si se combina con un paño discreto."
+      ],
+      "cons": [
+        "Nunca debe regarse el árbol directamente encima de la madera para no hinchar el barniz."
+      ],
+      "analysis": "En la tradición japonesa, un bonsái sin mesa expositora equivale a un cuadro sin marco. Un soporte de madera oscura bien proporcionado —con entre 3 y 5 cm de margen libre a cada lado de la maceta— eleva la dignidad del conjunto, marca el plano del suelo y permite diferenciar de inmediato un árbol en cultivo de una pieza lista para exhibición.",
+      "queryES": "soporte madera expositor bonsai mesa shohin",
+      "queryUS": "wooden bonsai display stand shohin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-previa-del-arbol",
+      "heading": "Preparación del bonsái 60 días antes: corteza, alambre, hojas y musgo.",
+      "paragraphs": [
+        "Un jurado o un visitante experto detecta en tres segundos si un bonsái ha sido preparado con mimo o sacado deprisa del banco de cultivo. Ocho semanas antes de la muestra debes retirar todo el alambre metálico —salvo excepciones muy discretas en coníferas en formación— y comprobar que no queden marcas recientes de presión en las ramas secundarias.",
+        "Tres semanas antes, limpia la corteza del tronco con un cepillo de cerdas suaves y agua tibia para eliminar restos de algas verdes o cal del riego, respetando la pátina natural de envejecimiento. En especies de hoja perenne, recorta las hojas viejas dañadas o sobredimensionadas y aplica el último pinzado ligero para que los brotes maduren a tiempo. Por último, coloca el musgo terciopelo (Bryum o Leucobryum) tamizando un poco de keto o turba fina por debajo para que enraíce sin levantarse en las esquinas."
+      ]
+    },
+    {
+      "id": "eleccion-de-la-mesa-y-maceta",
+      "heading": "Cómo combinar la maceta con la mesa de madera (Shohin, Chuhin y Cascada).",
+      "paragraphs": [
+        "La regla clásica dicta que la mesa debe complementar la forma del árbol sin robarle protagonismo. Los árboles erguidos formales y los troncos robustos en macetas rectangulares suelen exponerse sobre mesas planas con patas rectas (Hira-jita o mesas de patas cuadradas), mientras que los estilos literati, inclinados o femeninos lucen mejor sobre lajas de madera natural (Jita) de bordes orgánicos.",
+        "En el caso de bonsáis en cascada (Kengai) o semicascada (Han-kengai), la mesa alta y estrecha es obligatoria para que la punta de la cascada quede suspendida en el aire sin tocar el mantel."
+      ],
+      "table": {
+        "caption": "Reglas prácticas de proporción entre maceta, mesa expositora y planta de acento",
+        "headers": ["Elemento", "Proporción Recomendada", "Error Frecuente a Evitar", "Detalle Estético Clave"],
+        "rows": [
+          ["Mesa respecto a maceta", "Sobresale 3–6 cm por cada lado", "Mesa más estrecha que las patas de la maceta", "Tono madera más oscuro que el color de la cerámica"],
+          ["Maceta frente a exposición", "Limpia con aceite mineral o paño seco", "Restos blancos de cal en el borde superior", "Maceta sin desconchones ni grietas visibles"],
+          ["Kusamono / Acento", "Altura < 1/3 de la altura del bonsái", "Maceta de acento más llamativa que el árbol", "Debe representar la misma estación del año"],
+          ["Espacio libre (Ma)", "Mínimo 40 % de la anchura del fondo", "Poner 3 objetos apretados en un hueco pequeño", "El aire vacío dirige la mirada hacia el movimiento"]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-flujo-y-tokonoma",
+      "heading": "La regla del flujo direccional y el triángulo asimétrico del tokonoma.",
+      "paragraphs": [
+        "Todo bonsái tiene una dirección visual dominante: la inclinación del tronco, la rama principal más larga (Sashi-eda) o el movimiento del ápice. En un tokonoma —el nicho tradicional japonés de suelo elevado— el árbol debe mirar hacia el centro de la composición, nunca hacia la pared exterior.",
+        "Si el bonsái fluye hacia la derecha, colócalo en el tercio izquierdo del espacio y sitúa la planta de acento (kusamono de helecho, hierba japonesa o suiseki) ligeramente adelantada a la derecha, cerrando el recorrido visual. Si además cuelgas un pergamino (kakemono) en la pared trasera, asegúrate de que no toque el ápice del árbol y de que el motivo pintado evoque la estación actual, nunca duplicando la misma especie que ya está en la maceta."
+      ],
+      "callout": {
+        "label": "Coherencia estacional estricta",
+        "text": "Nunca acompañes un arce japonés con hojas rojas de otoño junto a un kusamono con flores de primavera ni un pergamino de cerezos en flor. Toda la escena debe contar el mismo mes del año."
+      }
+    },
+    {
+      "id": "transporte-y-montaje-final",
+      "heading": "Transporte seguro hasta la sala y últimos retoques antes de abrir al público.",
+      "paragraphs": [
+        "El día previo a la exposición riega el bonsái a fondo con varias horas de antelación para que escurra por completo y no manche la mesa durante el montaje. Inmoviliza la maceta en el maletero usando cajas de cartón rellenas con toallas enrolladas o cuñas de espuma.",
+        "Una vez colocado sobre la mesa definitiva en la sala:"
+      ],
+      "bullets": [
+        "Comprueba desde dos metros de distancia que el frente del árbol coincide con el frente exacto de la maceta y la mesa.",
+        "Retira con pinzas cualquier hoja caída, acícula seca o brizna suelta sobre el musgo.",
+        "Limpia el borde cerámico de la maceta con un paño de microfibra ligeramente humedecido en agua destilada.",
+        "Sitúa la tarjeta identificativa de especie y propietario en la esquina discreta asignada por la organización, sin apoyarla sobre la mesa de madera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo exponer un bonsái que todavía tiene alambre puesto?",
+      "answer": "En exposiciones formales de nivel alto, el alambre está mal visto en caducos y suele penalizarse, aunque se tolera alambre muy fino de cobre discretamente camuflado en coníferas si no brilla ni cruza ramas frontales. En muestras locales de club, lo importante es que el alambrado sea limpio y sin extremos cortantes."
+    },
+    {
+      "question": "¿Qué hago si no tengo una planta kusamono para acompañar el bonsái?",
+      "answer": "Puedes sustituir el kusamono por una piedra paisaje (suiseki) sobre su base daiza o incluso por una pequeña figurilla tradicional de bronce (tenpai) colocada a distancia prudente. Jamás uses adornos de plástico ni piedras de colores brillantes."
+    },
+    {
+      "question": "¿Cuánto aguanta un bonsái dentro de una sala de exposición sin dañarse?",
+      "answer": "La mayoría de exposiciones duran entre 2 y 4 días, un periodo que cualquier especie sana soporta sin problemas si se pulveriza el musgo con suavidad por la mañana y se mantiene alejada de focos halógenos calientes o corrientes de aire acondicionado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

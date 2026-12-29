@@ -1,0 +1,137 @@
+{
+  "id": 61,
+  "slug": "hojas-amarillas-en-bonsai-causas-y-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Hojas Amarillas en tu Bonsái: Exceso de Riego, Luz o Clorosis Férrica",
+  "metaDescription": "Guía práctica en español sobre hojas amarillas bonsai solucion: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "hojas amarillas bonsai solucion",
+  "secondaryKeywords": [
+    "hojas amarillas bonsai solucion",
+    "lombrico bonsái primavera",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Primavera"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Nutrición y Diagnóstico",
+    "material": "Abono equilibrado / Quelatos de hierro",
+    "speciesFit": "Arces, azaleas, olmos y ficus",
+    "seasonality": "Primavera y verano"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hojas amarillas en un bonsái tienen tres causas principales distinguibles a simple vista: si amarillean las hojas viejas interiores con textura blanda, suele haber exceso de riego o falta de luz; si amarillean las hojas nuevas manteniendo los nervios verdes marcados, es clorosis férrica por agua calcárea o pH alto; y si el amarilleo es uniforme y lento en brotes nuevos, indica carencia de nitrógeno.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Primavera Fertilizante Líquido con Micronutrientes y Hierro",
+      "badge": "Corrección Nutricional Rápida",
+      "bestFor": "Corregir carencias de nitrógeno, magnesio y hierro en bonsáis con hojas pálidas o amarillentas",
+      "materialSpec": "Abono organomineral líquido rico en nitrógeno, aminoácidos y microelementos quelatados",
+      "dimensionSpec": "Botella dosificadora de 250 ml a 1 L",
+      "originSpec": "Formulación especializada en España",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Asimilación radicular rápida en 7–10 días",
+        "Incluye hierro y micronutrientes esenciales",
+        "Ideal para primavera y recuperación nutricional"
+      ],
+      "pros": [
+        "Revierte rápidamente la palidez foliar cuando la causa es falta de nutrientes tras riegos continuos.",
+        "Fácil de diluir en el agua de riego semanal sin obstruir rosetas."
+      ],
+      "cons": [
+        "No debe aplicarse si las hojas amarillas se deben a pudrición de raíces por encharcamiento."
+      ],
+      "analysis": "En sustratos minerales drenantes como la akadama o la piedra pómez, los riegos diarios de verano lavan con rapidez los nutrientes disponibles. Lombrico Bonsái Primavera aporta nitrógeno equilibrado junto con aminoácidos y microelementos quelatados para devolver el verde intenso a la brotación sin esperar semanas a que se descomponga un abono sólido.",
+      "queryES": "lombrico bonsai primavera abono",
+      "queryUS": "liquid bonsai fertilizer chelated iron nitrogen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-el-patron-amarillo",
+      "heading": "Cómo leer el patrón del amarillo para no equivocarte de tratamiento.",
+      "paragraphs": [
+        "Tratar todas las hojas amarillas echando abono es uno de los errores más costosos en bonsái. Si la causa real es asfixia radicular por exceso de riego, añadir fertilizante solo añade sales al sustrato saturado y acelera la muerte de las raíces.",
+        "Fíjate siempre en qué parte del árbol aparecen primero las hojas amarillas y en el dibujo de sus nervios. Las carencias de elementos móviles como el nitrógeno se manifiestan primero en las hojas viejas (el árbol recicla el nitrógeno hacia los brotes nuevos), mientras que la falta de hierro o magnesio afecta primero a las hojas jóvenes recién abiertas."
+      ]
+    },
+    {
+      "id": "tabla-causas-amarilleo",
+      "heading": "Diferencias claras entre exceso de riego, falta de luz, clorosis y hambre.",
+      "paragraphs": [
+        "Utiliza esta tabla comparativa para cruzar el síntoma visual con el estado real de tu maceta y aplicar la solución precisa."
+      ],
+      "table": {
+        "caption": "Guía diferencial de hojas amarillas en bonsáis",
+        "headers": ["Patrón Visual", "Ubicación en Copa", "Causa Real", "Solución Recomendada"],
+        "rows": [
+          ["Hoja amarilla uniforme y blanda, cae rápido", "Interior y base de ramas", "Exceso de riego o sustrato compactado", "Espaciar riegos, mejorar drenaje y revisar raíces"],
+          ["Hoja amarilla con nervios verde oscuro dibujados", "Brotes nuevos y puntas", "Clorosis férrica (pH alto / agua con cal)", "Regar con agua blanda y aplicar quelato de hierro"],
+          ["Hoja verde pálido que pasa a amarillo suave", "Toda la copa, crecimiento lento", "Falta de nitrógeno y abono", "Aplicar abono equilibrado tipo Lombrico Primavera"],
+          ["Hojas internas amarillean tras mover el árbol", "Zona sombreada del interior", "Falta de luz o poda de aclareo necesaria", "Dar más luz natural y pinzar puntas para que entre sol"]
+        ]
+      }
+    },
+    {
+      "id": "clorosis-ferrica-agua-dura",
+      "heading": "Clorosis férrica: el enemigo silencioso de arces, azaleas y aguas calcáreas.",
+      "paragraphs": [
+        "En gran parte de la costa mediterránea española y en muchas ciudades con agua dura, el agua del grifo supera un pH de 7.5 y contiene bicarbonatos de calcio. Aunque haya hierro en el sustrato, un pH alcalino bloquea químicamente ese hierro e impide que las raíces lo absorban, provocando clorosis férrica: las hojas nuevas nacen amarillo limón pero conservan la red de nervios verdes muy marcada.",
+        "La solución definitiva combina dos medidas: acidificar o ablandar el agua de riego (usando agua de lluvia, agua de ósmosis o unas gotas de ácido cítrico/vinagre diluido según medición) y aportar quelato de hierro EDDHA disuelto en el riego, que permanece asimilable incluso en sustratos algo alcalinos."
+      ],
+      "callout": {
+        "label": "Sustrato específico para acidófilas",
+        "text": "En Azaleas Satsuki, Camelias y Gardenias, el uso de sustrato Kanuma 100 % o mezclado con akadama mantiene el pH ácido de forma natural y previene la clorosis férrica crónica."
+      }
+    },
+    {
+      "id": "medidas-preventivas-temporada",
+      "heading": "Rutina preventiva para mantener el follaje verde y sano todo el año.",
+      "paragraphs": [
+        "Evitar que las hojas amarilleen antes de tiempo es mucho más sencillo cuando se respetan los ciclos de aireación del sustrato y el abonado regular."
+      ],
+      "bullets": [
+        "Trasplanta cada 2 o 3 años antes de que la akadama se convierta en barro impermeable que asfixie las raicillas.",
+        "Aplica una pauta regular de abonado desde la brotación primaveral hasta el otoño sin saltarte los meses de crecimiento.",
+        "Aclara ligeramente las copas muy densas en olmos y ficus para que la luz llegue a las hojas interiores.",
+        "Evita regar por rutina diaria en invierno o días nublados: toca siempre el sustrato antes de coger la regadera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las hojas que ya están amarillas vuelven a ponerse verdes?",
+      "answer": "En la mayoría de los casos no: cuando la clorofila se ha degradado por exceso de riego o falta de luz, esa hoja acabará cayendo. En casos leves de clorosis férrica temprana tratada con quelato de hierro, el verde sí puede recuperarse parcialmente, pero el indicador real de éxito es que los brotes siguientes nazcan verde intenso."
+    },
+    {
+      "question": "¿Es normal que a mi pino se le pongan amarillas las acículas más viejas en otoño?",
+      "answer": "Sí, completamente normal. Los pinos renuevan sus acículas cada dos o tres años: en otoño las agujas más cercanas al tronco se vuelven amarillas y caen de forma natural, manteniendo verdes los brotes exteriores del año."
+    },
+    {
+      "question": "¿Puedo usar quelato de hierro aunque mi bonsái no sea una azalea?",
+      "answer": "Sí, en dosis recomendadas el quelato de hierro es seguro y muy útil en olivos, granados, cítricos, arces y olmos cultivados en zonas de agua muy calcárea."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

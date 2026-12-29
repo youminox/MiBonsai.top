@@ -1,0 +1,137 @@
+{
+  "id": 66,
+  "slug": "como-mantener-bonsais-vivos-en-vacaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cómo Mantener Vivos tus Bonsáis Cuando Te Vas de Vacaciones",
+  "metaDescription": "Guía práctica en español sobre como regar bonsai en vacaciones: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como regar bonsai en vacaciones",
+  "secondaryKeywords": [
+    "como regar bonsai en vacaciones",
+    "gardena kit riego automático vacaciones",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Gardena Kit Riego Automático Vacaciones"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Riego Autónomo",
+    "material": "Goteo programado / Malla de sombreo",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Verano y ausencias de 3 a 21 días"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener vivos tus bonsáis en vacaciones combina dos medidas según la duración del viaje: traslada las macetas a una zona luminosa pero protegida del sol directo de tarde y del viento para reducir a la mitad la evaporación, y automatiza el aporte de agua con un programador de goteo desde grifo o un kit con depósito autónomo como el Gardena Vacaciones probado al menos cinco días antes de marcharte.",
+  "products": [
+    {
+      "name": "Gardena Kit de Riego Automático para Vacaciones con Depósito y Bomba",
+      "badge": "Autónomo sin Grifo",
+      "bestFor": "Balcones, terrazas sin toma de agua e interiores con 3 a 15 bonsáis durante ausencias de 1 a 3 semanas",
+      "materialSpec": "Bomba sumergible de bajo voltaje + distribuidores de caudal diferenciado",
+      "dimensionSpec": "Riega hasta 36 macetas con distintos caudales por gotero",
+      "originSpec": "Ingeniería alemana Gardena",
+      "useLevel": "Todos los niveles",
+      "priceRange": "65–95 € / USD",
+      "keySpecs": [
+        "Activación automática diaria de 1 minuto",
+        "Tres distribuidores de caudal distinto (15, 30 y 60 ml/min)",
+        "Funciona desde cualquier cubo o garrafa grande de agua"
+      ],
+      "pros": [
+        "No requiere grifo ni desagüe en el balcón: basta un depósito de 30–50 litros.",
+        "Permite asignar doble gotero o mayor caudal a árboles grandes y menor caudal a shohin."
+      ],
+      "cons": [
+        "Necesita toma de corriente eléctrica cercana y calibración previa de unos días."
+      ],
+      "analysis": "Cuando no tienes grifo en la terraza o viajas en pleno agosto, depender de un vecino sin experiencia suele acabar en exceso de agua o en un árbol seco. El kit de vacaciones de Gardena dosifica agua limpia cada 24 horas desde un depósito cubierto, manteniendo el sustrato mineral de akadama hidratado sin encharcar el fondo de la maceta.",
+      "queryES": "gardena kit riego automatico vacaciones",
+      "queryUS": "gardena holiday automatic watering kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-coleccion-antes-salir",
+      "heading": "Cómo preparar los bonsáis 72 horas antes de cerrar la puerta.",
+      "paragraphs": [
+        "La mitad del éxito al ausentarse no depende de la tecnología de riego, sino de reducir el consumo de agua de tus árboles antes de salir. Un bonsái expuesto a sol de julio y viento seco puede evaporar toda la humedad de su maceta en seis horas; el mismo árbol colocado en semisombra luminosa y resguardado del viento aguanta perfectamente veinticuatro o treinta y seis horas entre riegos.",
+        "Tres días antes de irte, retira las bolas de abono sólido fresco si hace mucho calor, limpia las malas hierbas de la superficie para que no roben humedad, y coloca una malla de sombreo del 50 % o mueve las macetas a un rincón con sol suave de mañana y sombra por la tarde. Si cultivas shohin muy pequeños en macetas diminutas, puedes hundir temporalmente esas macetas hasta la mitad en una bandeja amplia llena de pómice o gravilla húmeda (sin que el agua cubra los agujeros de drenaje) para crear un microclima fresco alrededor de la cerámica."
+      ]
+    },
+    {
+      "id": "elegir-sistema-segun-dias",
+      "heading": "Qué método de riego elegir según los días que estés fuera.",
+      "paragraphs": [
+        "No todas las ausencias requieren la misma inversión. Un fin de semana largo en primavera se resuelve con ubicación estratégica, mientras que diez días en verano exigen automatización fiable."
+      ],
+      "table": {
+        "caption": "Opciones de supervivencia para bonsáis según duración de las vacaciones",
+        "headers": ["Duración del Viaje", "Época / Clima", "Solución Más Fiable", "Precaución Clave"],
+        "rows": [
+          ["2 a 3 días", "Primavera / Otoño suave", "Riego profundo en doble pasada + sombra luminosa", "Agrupar macetas en el suelo protegidas del viento"],
+          ["4 a 7 días", "Interior o sombra fresca", "Mechas de algodón desde garrafa elevada o conos cerámicos", "Probar el flujo 3 días antes; evitar en pleno sol"],
+          ["7 a 21 días", "Verano en terraza/balcón", "Programador de grifo con microgoteo o Kit Gardena con bomba", "Tapar depósito para evitar algas y asegurar electricidad"],
+          ["Más de 21 días", "Cualquier época", "Cuidador formado + riego automático de respaldo", "Dejar instrucciones escritas por especie"]
+        ]
+      }
+    },
+    {
+      "id": "regla-oro-probar-sistema",
+      "heading": "Por qué debes probar el sistema automático cinco días antes de viajar.",
+      "paragraphs": [
+        "El error número uno de los viajeros es instalar un kit de goteo, conos cerámicos o programador la misma mañana en que salen hacia el aeropuerto. Un gotero obstruido por una mota de cal, una goma suelta que vacía la garrafa en diez minutos o un caudal excesivo que encharca un pino pueden arruinar tu colección sin que nadie lo vea.",
+        "Instala y enciende tu sistema automático entre cinco y siete días antes de marcharte. Comprueba a diario que todos los goteros gotean por igual, mide cuánta agua consume el depósito en 24 horas para calcular la capacidad total necesaria con un 30 % de margen extra, y ajusta el tiempo de riego hasta que el sustrato quede húmedo sin gotear agua estancada de forma continua."
+      ],
+      "callout": {
+        "label": "Si un vecino viene a regar",
+        "text": "Deja todas las macetas juntas en una zona cómoda a la sombra, llena la regadera con agua reposada y pídele solo que moje el sustrato hasta que salga agua por abajo, sin mover las macetas de sitio ni echar abono."
+      }
+    },
+    {
+      "id": "errores-peligrosos-vacaciones",
+      "heading": "Cuatro trucos caseros que matan más bonsáis de los que salvan.",
+      "paragraphs": [
+        "En internet circulan remedios rápidos que funcionan con plantas de jardín en macetas hondas, pero resultan letales en bandejas planas de bonsái."
+      ],
+      "bullets": [
+        "Dejar los bonsáis dentro de una bañera o plato con varios centímetros de agua estancada: pudre las raíces en menos de una semana.",
+        "Usar botellas de plástico pinchadas clavadas boca abajo en akadama: vacían el agua de golpe en pocas horas y luego dejan el árbol seco diez días.",
+        "Dejar los árboles dentro de casa con las persianas bajadas a oscuras: sin luz mueren asfixiados o tiran todas las hojas.",
+        "Encargar el riego a alguien sin explicarle que las macetas pequeñas necesitan menos agua pero más frecuencia que las grandes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funcionan los conos de cerámica (Blumat) con sustrato de akadama?",
+      "answer": "En turba funcionan muy bien, pero en akadama gruesa y pómice muy aireada el contacto capilar entre la cerámica del cono y los granos minerales puede cortarse si el sustrato se seca un poco. Si los usas, entiérralos rodeados de un poco de turba o musgo picado y pruébalos varios días antes."
+    },
+    {
+      "question": "¿Cuánto consume un kit de riego automático para 10 bonsáis durante 15 días?",
+      "answer": "Depende del tamaño de las macetas y del calor, pero con goteros de 15 a 30 ml/min durante 1 minuto al día, 10 árboles consumen entre 250 y 400 ml diarios, es decir, unos 6 litros en total. Usar un depósito de 25 a 40 litros te da un margen de seguridad muy amplio."
+    },
+    {
+      "question": "¿Qué hago nada más volver de vacaciones?",
+      "answer": "Revisa el estado de cada cepellón antes de desconectar el sistema, limpia hojas secas, devuelve los árboles gradualmente a su exposición solar habitual durante tres días para no quemar hojas tiernas y retoma el riego manual en doble pasada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

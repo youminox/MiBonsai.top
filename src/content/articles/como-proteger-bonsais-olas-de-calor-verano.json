@@ -1,0 +1,137 @@
+{
+  "id": 179,
+  "slug": "como-proteger-bonsais-olas-de-calor-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cómo Proteger tus Bonsáis de Olas de Calor (>35 °C) y Viento Seco",
+  "metaDescription": "Guía práctica en español sobre proteger bonsai olas de calor verano: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bons",
+  "primaryKeyword": "proteger bonsai olas de calor verano",
+  "secondaryKeywords": [
+    "proteger bonsai olas de calor verano",
+    "malla de sombreo 50% anti-uv",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Malla de Sombreo 50% Anti-UV"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Clima Extremo",
+    "material": "Malla sombreo 50 % + Riego térmico",
+    "speciesFit": "Todas las especies de exterior",
+    "seasonality": "Junio – Agosto (>35 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante una ola de calor por encima de 35 °C con viento seco, el mayor peligro para un bonsái no es solo la falta de agua, sino que la maceta cerámica alcance más de 45 °C y cueza las raicillas finas pegadas a las paredes. Instala una malla de sombreo del 50 % anti-UV desde media mañana hasta el atardecer, agrupa las macetas sobre bandejas húmedas ventiladas y riega dos veces al día (amanecer y caída del sol).",
+  "products": [
+    {
+      "name": "Malla de Sombreo 50% Anti-UV Transpirable con Ojales (2×3 m / 3×4 m)",
+      "badge": "Escudo Térmico Esencial",
+      "bestFor": "Filtrar la radiación solar abrasadora de julio y agosto en balcones y terrazas sin quitar ventilación",
+      "materialSpec": "Polietileno de alta densidad (HDPE) estabilizado contra rayos UV",
+      "dimensionSpec": "Tasa de sombra 50 % · Color negro o verde oscuro · Bordes reforzados",
+      "originSpec": "Uso agrícola y en viveros de bonsái",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–32 € / USD",
+      "keySpecs": [
+        "Reduce la temperatura bajo la copa entre 4 y 7 °C",
+        "Deja pasar el aire caliente evitando efecto invernadero",
+        "Ojales metálicos perimetrales para fijación rápida"
+      ],
+      "pros": [
+        "Evita quemaduras foliares en arces japoneses, hayas y azaleas sin dejar los árboles a oscuras.",
+        "Protege también las paredes de cerámica oscura del recalentamiento directo."
+      ],
+      "cons": [
+        "Las mallas muy tupidas del 80–90 % frenan demasiado el crecimiento si se dejan todo el verano."
+      ],
+      "analysis": "En países mediterráneos, el centro de México o el norte de Argentina, el sol de julio a las tres de la tarde quema las hojas de cualquier caduco en cuestión de horas. Instalar una malla de sombreo del 50 % anti-UV a medio metro por encima de tus bonsáis filtra justo el exceso de radiación infrarroja manteniendo luz abundante para la fotosíntesis.",
+      "queryES": "malla sombreo 50 anti uv ojales terraza",
+      "queryUS": "50 percent shade cloth uv grommets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-en-maceta-a-40-grados",
+      "heading": "Por qué se queman los bonsáis a 38 °C aunque riegues todos los días.",
+      "paragraphs": [
+        "Un bonsái vive en apenas uno o dos litros de sustrato dentro de una maceta cerámica fina. Cuando el sol directo golpea esa pared cerámica durante cinco horas a 38 °C ambiente, el interior del tiesto supera fácilmente los 45–50 °C. A esa temperatura las proteínas de las raicillas absorbentes se desnaturalizan y mueren cocidas aunque la tierra siga húmeda.",
+        "Al mismo tiempo, el viento cálido y seco (como el terral o el poniente) dispara la transpiración foliar más rápido de lo que las raíces pueden bombear agua hacia arriba. El resultado son puntas marrones crujientes en arces, carpes y azaleas, e incluso desecación repentina de ramas enteras."
+      ]
+    },
+    {
+      "id": "plan-choque-4-medidas-ola-calor",
+      "heading": "Las 4 medidas de choque que salvan tu colección en alertas rojas de calor.",
+      "paragraphs": [
+        "Cuando la previsión meteorológica anuncie varios días seguidos por encima de 35 °C, aplica cuatro ajustes coordinados en tu terraza antes de que empiece el pico térmico. Primero, despliega la malla de sombreo del 50 % entre las 11:30 y las 19:00 horas dejando al menos 40–50 cm libres sobre los ápices para que circule el aire.",
+        "Segundo, junta las macetas entre sí creando un microclima húmedo compartido y apóyalas sobre bandejas amplias con grava volcánica o arcilla expandida húmeda (sin que el fondo de la maceta toque agua estancada), o bien rodea las macetas negras con tela blanca o cartón ligero para reflejar el sol."
+      ],
+      "table": {
+        "caption": "Nivel de vulnerabilidad al calor extremo (>35 °C) según especie de bonsái",
+        "headers": ["Especie", "Sensibilidad al Calor", "Sombreo Recomendado", "Riegos Diarios en Ola de Calor"],
+        "rows": [
+          ["Arce Japonés, Haya, Azalea Satsuki", "Muy alta (quema hojas en horas)", "Malla 50–60 % desde las 11:00 h", "2 veces/día + mojar suelo de terraza"],
+          ["Olmo Chino, Granada, Ficus", "Media (resiste bien con agua)", "Malla 50 % en horas centrales (>37 °C)", "1–2 veces/día según tamaño maceta"],
+          ["Pinos y Enebros", "Baja-Media (cuidado con maceta negra)", "Sol directo mañana; sombreo ligero si >40 °C", "1 vez al amanecer (2 en Shohin)"],
+          ["Olivo Mediterráneo", "Muy baja (ama el calor)", "No necesita salvo macetas diminutas", "1 vez al día abundante"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-regar-y-mojar-follaje",
+      "heading": "Horarios seguros de riego y cómo refrescar el entorno sin cocer hojas.",
+      "paragraphs": [
+        "Riega abundantemente a primera hora de la mañana (antes de las 9:00 h) aplicando doble pasada para que el cepellón arranque el día saturado y fresco. Al caer la tarde, cuando el sol ya no golpee las macetas, realiza un segundo riego completo si la capa superficial se ha secado y pulveriza suavemente el follaje y las baldosas del suelo para bajar la temperatura nocturna.",
+        "Evita a toda costa pulverizar agua sobre las hojas a pleno sol de las tres de la tarde o usar agua caliente acumulada en la manguera expuesta al sol."
+      ],
+      "callout": {
+        "label": "Suspende el abonado y las podas fuertes",
+        "text": "Durante olas de calor por encima de 35 °C, retira temporalmente las cestas de abono sólido (especialmente en arces y coníferas) y aplaza cualquier poda drástica, trasplante o alambrado fuerte hasta que regresen temperaturas suaves en septiembre."
+      }
+    },
+    {
+      "id": "errores-en-vacaciones-y-viento-seco",
+      "heading": "Errores frecuentes en verano y qué hacer si un árbol sufre golpe de calor.",
+      "paragraphs": [
+        "Si a pesar de las precauciones regresas a casa y ves un bonsái con las hojas lacias o acartonadas, no lo metas dentro de un baño oscuro ni lo ahogues durante horas. Llévalo a una zona fresca y sombreada del exterior, aplica una inmersión breve de 3–5 minutos para rehidratar el núcleo y pulveriza el envés de las hojas."
+      ],
+      "bullets": [
+        "No uses cubos con platos llenos de agua permanente bajo las macetas durante una semana: pudrirán las raíces por falta de oxígeno a 35 °C.",
+        "Para escapadas de varios días en verano, instala un sistema de riego por goteo programado (como el kit Gardena de vacaciones) bajo la malla de sombreo.",
+        "Si un árbol ha sufrido quemaduras solares en un 30 % de sus hojas, NO defolies las hojas medio quemadas en pleno agosto; déjalas protegiendo las ramas hasta otoño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De qué color es mejor comprar la malla de sombreo: negra, verde o blanca?",
+      "answer": "La malla negra o verde oscura al 50 % es la más duradera frente a los rayos UV y no refleja un resplandor molesto, mientras que la blanca refleja algo más de calor pero suele ensuciarse más rápido con polvo."
+    },
+    {
+      "question": "¿Puedo meter mis bonsáis de exterior dentro de casa con aire acondicionado durante una ola de calor?",
+      "answer": "Solo como emergencia extrema de 2 o 3 días si superas los 43 °C y no tienes sombra fuera. Sin embargo, el aire acondicionado reseca muchísimo la atmósfera y la falta brusca de luz estresa al árbol; es mucho mejor protegerlos fuera bajo malla de sombreo."
+    },
+    {
+      "question": "¿Debo cortar las hojas quemadas por el sol en un arce japonés?",
+      "answer": "No las arranques ni las cortes en verano si aún conservan parte verde, porque actúan como sombrilla natural para las yemas y la corteza. Retira únicamente las hojas totalmente secas y quebradizas cuando refresque en septiembre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

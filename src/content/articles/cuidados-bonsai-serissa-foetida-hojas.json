@@ -1,0 +1,138 @@
+{
+  "id": 118,
+  "slug": "cuidados-bonsai-serissa-foetida-hojas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Serissa Foetida sin Que Tire las Hojas",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai serissa foetida: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai serissa foetida",
+  "secondaryKeywords": [
+    "cuidados bonsai serissa foetida",
+    "sansi bombilla led cultivo 36w",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla LED Cultivo 36W"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Luz intensa / Riego regular",
+    "speciesFit": "Serissa foetida (Árbol de las mil estrellas)",
+    "seasonality": "Protección invernal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Serissa foetida (Árbol de las mil estrellas) tira las hojas amarillas ante cualquier cambio brusco de luz, temperatura o humedad del sustrato. Para cultivarla sin defoliaciones constantes necesita mucha luz natural (o apoyo de foco LED de espectro completo en invierno), riegos regulares sin dejar secar por completo la akadama ni encharcarla, y temperaturas estables por encima de 10 °C sin corrientes de aire frío ni calefacción directa.",
+  "products": [
+    {
+      "name": "SANSI Bombilla LED Cultivo 36W Espectro Completo (E27)",
+      "badge": "Apoyo Lumínico Invernal",
+      "bestFor": "Evitar que la Serissa pierda follaje al meterla dentro de casa durante los meses fríos",
+      "materialSpec": "Disipador cerámico patentado + LED espectro completo 4000K",
+      "dimensionSpec": "36W reales · Casquillo estándar E27",
+      "originSpec": "Ingeniería lumínica SANSI",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Alto PPF real para fotosíntesis en interior",
+        "Luz blanca natural agradable a la vista (sin tono morado)",
+        "Bajo calor radiante hacia las hojas"
+      ],
+      "pros": [
+        "Mantiene la brotación compacta y evita entrenudos largos en invierno junto a la ventana.",
+        "Se enrosca en cualquier lámpara flexo o portalámparas doméstico E27."
+      ],
+      "cons": [
+        "Es una bombilla pesada (alrededor de 400 g); requiere un flexo firme o portalámparas colgante rígido."
+      ],
+      "analysis": "La causa número uno de colapso en la Serissa foetida es pasar del invernadero luminoso de la tienda a una estantería a dos metros de la ventana. Con apenas 36W situados a 35–45 cm sobre la copa durante 10 horas al día, la bombilla cerámica SANSI aporta la intensidad lumínica que la planta exige para sostener sus hojas pequeñas y producir floración blanca sin ahilarse.",
+      "queryES": "sansi bombilla led cultivo 36w espectro completo",
+      "queryUS": "sansi 36w led grow light bulb full spectrum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tira-hojas-serissa",
+      "heading": "Por qué la Serissa tiene fama de caprichosa y cómo estabilizarla.",
+      "paragraphs": [
+        "Conocida como el Árbol de las mil estrellas por sus diminutas flores blancas (o rosadas en la variedad Pink) de primavera a otoño, la Serissa foetida es una especie subtropical asiática extremadamente sensible a las alteraciones del entorno. Incluso cambiarla de una ventana orientada al este a otra al oeste puede provocar que amarillee un tercio de su follaje en cinco días.",
+        "Esta reacción no significa que el árbol esté muerto: es un mecanismo de defensa para ahorrar agua cuando cae la luz o cambia el microclima. La regla fundamental con la Serissa es elegir un emplazamiento luminoso definitivo y no mover la maceta de sitio salvo para girarla suavemente sobre sí misma."
+      ]
+    },
+    {
+      "id": "ubicacion-riego-sustrato",
+      "heading": "Ubicación, riego equilibrado y mezcla de sustrato ideal.",
+      "paragraphs": [
+        "En climas suaves (costa mediterránea, Andalucía o zonas libres de heladas), la Serissa vive mucho mejor en exterior todo el año con sol de mañana y sombra ligera en las horas centrales de julio y agosto. Donde el termómetro baja de 5 °C, debe pasar el invierno en una habitación luminosa y fresca (entre 12 y 18 °C), lejos de radiadores que resecan el aire.",
+        "Sus raíces finas odian tanto el encharcamiento como la sequía total. Riega en cuanto notes que la capa superficial de la tierra empieza a aclarar, sin esperar a que el cepellón quede seco como el polvo. Una mezcla de 70 % akadama de grano fino-medio y 30 % grava volcánica o kiryuzuna ofrece el equilibrio perfecto entre retención de humedad y aireación."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados de la Serissa foetida",
+        "headers": ["Estación", "Ubicación y Luz", "Riego y Abono", "Trabajos de Formación"],
+        "rows": [
+          ["Primavera", "Exterior tras riesgo de heladas; sol suave", "Riego diario + abono orgánico equilibrado", "Trasplante cada 2 años al hinchar brotes; pinzado"],
+          ["Verano", "Semisombra o malla 50 % en horas pico", "1–2 riegos/día; suspender abono si >32 °C", "Pinzado continuo tras 4–5 pares de hojas"],
+          ["Otoño", "Máxima luz; meter dentro si baja de 8 °C", "Reducir riego gradualmente; abono bajo en N", "Limpieza de ramas débiles y alambrado ligero"],
+          ["Invierno", "Interior muy luminoso o LED 36W (10 h/día)", "Mantener ligeramente húmedo; no abonar", "Reposo; solo retirar hojas amarillas caídas"]
+        ]
+      }
+    },
+    {
+      "id": "poda-alambrado-olor",
+      "heading": "Poda de mantenimiento, alambrado y el detalle del olor radicular.",
+      "paragraphs": [
+        "El apellido 'foetida' proviene del olor característico que desprenden sus raíces y madera al ser cortadas durante el trasplante o la poda drástica; es completamente normal y desaparece en cuanto se cierra la herida o se cubre el sustrato.",
+        "La Serissa brota con mucha facilidad incluso desde madera vieja, por lo que responde estupendamente al pinzado frecuente: deja crecer los brotes hasta 4 o 5 pares de hojas y recorta dejando 1 o 2 pares. Si decides alambrar con aluminio anodizado fino, protege las ramas jóvenes porque su corteza es delgada y se marca en pocas semanas durante la primavera."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua fría",
+        "text": "En invierno dentro de casa, nunca riegues una Serissa con agua helada directa del grifo. Usa agua reposada a temperatura ambiente para no provocar un choque térmico en las raíces que dispare la caída foliar."
+      }
+    },
+    {
+      "id": "errores-frecuentes-serissa",
+      "heading": "Los 4 errores que más rápidamente debilitan una Serissa en casa.",
+      "paragraphs": [
+        "Casi todas las bajas de Serissa en los primeros seis meses se deben a fallos ambientales fáciles de corregir desde el primer día."
+      ],
+      "bullets": [
+        "Colocarla encima o cerca de un radiador o estufa: el aire seco quema los brotes nuevos aunque riegues a diario.",
+        "Mover la maceta cada semana de interior a exterior 'para que tome el aire': el estrés térmico constante la deja sin hojas.",
+        "Dejar agua acumulada en el plato decorativo inferior, lo que pudre sus finas raíces blancas en pocos días.",
+        "Cambiar toda la tierra de golpe en pleno verano o invierno: trasplanta solo al inicio de la primavera sin lavar en exceso el cepellón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Serissa ha perdido casi todas las hojas de repente?",
+      "answer": "Suele ser respuesta a un cambio brusco de ubicación, falta de luz en interior, corriente de aire frío o un episodio puntual de sequía o exceso de agua. Rasca suavemente un milímetro de corteza en la base del tronco: si está verde, no la tires; dale luz intensa estable, riega solo cuando la superficie aclare y rebrotará en 2–4 semanas."
+    },
+    {
+      "question": "¿Cuándo florece el bonsái Serissa foetida?",
+      "answer": "Si recibe suficiente luz y abono equilibrado, florece de forma escalonada desde finales de primavera hasta principios de otoño. Evita podar constantemente todas las puntas en mayo si quieres disfrutar de una floración abundante."
+    },
+    {
+      "question": "¿Es tóxica la Serissa para perros o gatos?",
+      "answer": "No figura entre las plantas altamente tóxicas graves, pero su savia puede causar irritación gastrointestinal leve si una mascota mastica hojas o raíces, por lo que conviene mantenerla fuera de su alcance."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

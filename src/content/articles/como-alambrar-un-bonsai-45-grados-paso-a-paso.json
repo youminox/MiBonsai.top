@@ -1,0 +1,138 @@
+{
+  "id": 55,
+  "slug": "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Cómo Alambrar un Bonsái a 45 Grados sin Cruzar Alambres ni Dañar",
+  "metaDescription": "Guía práctica en español sobre como alambrar un bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "como alambrar un bonsai",
+  "secondaryKeywords": [
+    "como alambrar un bonsai",
+    "wazakura alambre aluminio anodizado",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Alambre Aluminio Anodizado"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Modelado y Diseño",
+    "material": "Aluminio anodizado / Cobre recocido",
+    "speciesFit": "Caducifolios y coníferas",
+    "seasonality": "Otoño–invierno (caducos) / Todo el año (coníferas)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alambrar un bonsái correctamente, ancla primero el alambre en el sustrato o en una rama más gruesa y enróllalo en espiral uniforme a 45 grados respecto al eje de la rama, sin dejar huecos ni apretar la corteza. Empieza siempre de abajo hacia arriba y de las ramas primarias hacia las secundarias, evitando cruzar dos alambres entre sí para no estrangular el flujo de savia ni romper la estética.",
+  "products": [
+    {
+      "name": "Wazakura Alambre de Aluminio Anodizado Japonés para Bonsái (Rollo 150 g)",
+      "badge": "Estándar de Modelado",
+      "bestFor": "Modelar ramas primarias y secundarias de caducifolios, olmos, ficus y coníferas jóvenes",
+      "materialSpec": "Aluminio anodizado color marrón oscuro mate",
+      "dimensionSpec": "Disponible en calibres de 1.0 a 4.0 mm",
+      "originSpec": "Calidad japonesa para bonsái",
+      "useLevel": "Principiante a avanzado",
+      "priceRange": "14–22 € / USD",
+      "keySpecs": [
+        "Acabado marrón discreto que se camufla con la corteza",
+        "Gran ductilidad sin marcar en exceso al doblar",
+        "No se oxida ni mancha el sustrato"
+      ],
+      "pros": [
+        "Se moldea con facilidad con los dedos sin necesidad de recocerlo previamente.",
+        "Permite corregir curvas con suavidad y se corta fácilmente con cortaalambres sin tirar de la rama."
+      ],
+      "cons": [
+        "Ofrece menor poder de sujeción que el cobre recocido del mismo calibre en pinos viejos muy rígidos."
+      ],
+      "analysis": "El aluminio anodizado marrón de Wazakura ofrece el equilibrio justo entre maleabilidad y firmeza para la mayoría de especies cultivadas en España y Latinoamérica. Su recubrimiento mate evita los reflejos metálicos plateados que distraen la vista y se retira limpiamente antes de que la rama engrose en exceso.",
+      "queryES": "wazakura alambre aluminio anodizado bonsai",
+      "queryUS": "wazakura anodized aluminum bonsai wire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-anclaje-inicial",
+      "heading": "Preparación previa y cómo anclar el alambre antes de enrollar.",
+      "paragraphs": [
+        "Antes de cortar un solo centímetro de alambre, limpia las ramas que vas a modelar eliminando brotes secos o tocones y deja secar ligeramente el sustrato durante un par de días: un árbol recién regado tiene la corteza más turgente y quebradiza, mientras que ligeramente seco flexiona con mayor facilidad.",
+        "Un alambre que no está firmemente anclado en su inicio no ejerce palanca y termina girando sobre la rama sin fijar la curva. Para alambrar el tronco, clava el extremo en el sustrato hasta el fondo de la maceta justo detrás de la base. Para alambrar ramas, aplica la técnica de pareja de ramas: utiliza un solo tramo largo que dé una vuelta de anclaje por el tronco y salga hacia dos ramas opuestas de grosor parecido."
+      ]
+    },
+    {
+      "id": "regla-45-grados-y-sentido-giro",
+      "heading": "Por qué 45 grados exactos y en qué sentido girar la espiral.",
+      "paragraphs": [
+        "El ángulo de 45 grados respecto al eje de la rama es pura ingeniería estructural. Si enrollas demasiado cerrado (casi perpendicular, a 75–85 grados), desperdicias alambre, estrangulas el flujo de savia y no consigues resistencia longitudinal al doblar. Si enrollas demasiado abierto (por debajo de 25 grados), el alambre resbala y la rama vuelve a su posición original.",
+        "Observa hacia dónde quieres doblar la rama antes de empezar: si vas a curvar hacia la derecha, enrolla en sentido horario para que al doblar el alambre se tense contra la madera en lugar de desenrollarse. Mantén siempre la mano izquierda sujetando el alambre justo en el punto de apoyo mientras la mano derecha lo guía en espiral sin arrastrarlo contra la corteza."
+      ],
+      "table": {
+        "caption": "Calendario orientativo de alambrado según grupo de especies",
+        "headers": ["Grupo de Especie", "Época Óptima", "Precaución Especial", "Tiempo de Retirada"],
+        "rows": [
+          ["Caducifolios (Arce, Olmo, Haya)", "Final de otoño e invierno sin hoja", "Corteza fina: revisar cada 4–6 semanas en primavera", "2 a 4 meses"],
+          ["Coníferas (Pino, Enebro)", "Otoño a finales de invierno", "Proteger ramas gruesas con rafia húmeda", "6 a 12 meses"],
+          ["Tropicales (Ficus, Carmona)", "Primavera y verano en crecimiento", "Engrosan muy rápido; vigilar marcas", "6 a 10 semanas"],
+          ["Azalea Satsuki", "Tras la floración o en otoño", "Madera muy quebradiza; doblar poco a poco", "3 a 5 meses"]
+        ]
+      }
+    },
+    {
+      "id": "como-doblar-sin-romper-ramas",
+      "heading": "Cómo doblar las ramas sin desgarrar la corteza ni cruzar alambres.",
+      "paragraphs": [
+        "Nunca dobles una rama tirando solo de la punta. Coloca ambos pulgares en la parte interior de la curva que quieres crear, apoyados directamente sobre el alambre, y flexiona con movimientos lentos y progresivos mientras escuchas y sientes la resistencia de las fibras. Si la curva va en sentido exterior, coloca el alambre pasando por la cara externa del arco para que absorba la tensión.",
+        "Si necesitas dos alambres paralelos para sujetar una rama muy fuerte, colócalos pegados uno al lado del otro siguiendo exactamente el mismo paso de 45 grados, sin montarlos jamás en X. Cruzar alambres corta el paso de nutrientes en el punto de intersección y deja una cicatriz antiestética difícil de disimular."
+      ],
+      "callout": {
+        "label": "Uso de rafia en curvas cerradas",
+        "text": "Cuando vayas a forzar una curva pronunciada en una rama de más de 1 cm de grosor, envuélvela primero con rafia húmeda bien tensada antes de aplicar el alambre: la rafia mantiene comprimidas las fibras externas y evita que la madera se astille."
+      }
+    },
+    {
+      "id": "errores-principiantes-alambrado",
+      "heading": "Errores clásicos al alambrar y cómo evitarlos desde el primer día.",
+      "paragraphs": [
+        "La diferencia entre un alambrado limpio de exposición y uno improvisado está en los pequeños detalles de orden y respeto por las yemas."
+      ],
+      "bullets": [
+        "Pisar yemas y brotes nuevos con la espiral del alambre: rodea siempre cada nudo pasando por encima o por debajo de la yema.",
+        "Dejar huecos de aire entre el alambre y la rama: el alambre debe tocar suavemente la corteza en todo su recorrido, sin apretar ni quedar suelto.",
+        "Alambrar árboles débiles o recién trasplantados: espera al menos una temporada completa de crecimiento vigoroso antes de doblar ramas.",
+        "Dejar puntas sobrantes largas apuntando hacia la cara: corta el exceso al ras con cortaalambres de punta redondeada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede alambrar un bonsái con hojas?",
+      "answer": "En coníferas y tropicales de hoja perenne sí se alambra con follaje, apartando cuidadosamente las hojas para no atraparlas bajo el alambre. En caducifolios es mucho más cómodo y seguro alambrar en invierno sin hojas, cuando se ve toda la estructura."
+    },
+    {
+      "question": "¿Qué hago si escucho un ligero chasquido al doblar una rama?",
+      "answer": "Detente de inmediato y no fuerces más. Si solo se han agrietado fibras superficiales sin partirse del todo, sella la fisura con pasta cicatrizante y deja la rama estable en esa posición parcial; podrás terminar la curva unos meses después."
+    },
+    {
+      "question": "¿Puedo reutilizar el alambre después de quitarlo?",
+      "answer": "Con el aluminio anodizado, si lo desenrollas con cuidado puedes enderezarlo para usos secundarios como anclaje en maceta, pero para modelado fino es mejor cortarlo en trozos cortos con cortaalambres para no dañar la rama al desenrollar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": 324,
+  "slug": "como-eliminar-chupones-y-brotes-base-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Por Qué Eliminar Chupones y Brotes Axilares en la Base del Tronco",
+  "metaDescription": "Guía práctica en español sobre chupones base tronco bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "chupones base tronco bonsai",
+  "secondaryKeywords": [
+    "chupones base tronco bonsai",
+    "tianbonsai tijera pinzado 180 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "TianBonsai Tijera Pinzado 180 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda de Mantenimiento",
+    "material": "Tijera de Pinzado Fina",
+    "speciesFit": "Olivos, Arces, Ficus y Olmos",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los chupones y brotes basales son tallos vigorosos que nacen directamente de las raíces, del cuello del nebari o en las axilas de ramas bajas, robando savia y nutrientes destinados a la copa principal. Debes eliminarlos en cuanto aparezcan arrancándolos con los dedos cuando midan menos de 3 cm o cortándolos al ras con una tijera de pinzado fina si ya han empezado a lignificar, salvo que quieras conservar uno temporalmente como rama de sacrificio para engrosar la base.",
+  "products": [
+    {
+      "name": "TianBonsai Tijera de Pinzado Fino 180 mm Acero Inoxidable",
+      "badge": "Precisión en Brotes",
+      "bestFor": "Cortar brotes axilares pegados al tronco y yemas indeseadas en horquillas estrechas",
+      "materialSpec": "Acero inoxidable aleado 4Cr13MoV",
+      "dimensionSpec": "180 mm · Hojas estrechas alargadas",
+      "originSpec": "Mecanizado CNC TianBonsai",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–34 € / USD",
+      "keySpecs": ["Punta fina estilizada", "Mango largo para alcance", "Inoxidable anticorrosión"],
+      "pros": [
+        "Su punta estrecha entra entre las raíces superficiales del nebari sin dañar la corteza vecina.",
+        "Corta brotes semileñosos de un solo golpe limpio evitando desgarros en el cuello del tronco."
+      ],
+      "cons": [
+        "No está pensada para ramas gruesas de más de 4 mm."
+      ],
+      "analysis": "Cuando un chupón en la base de un Olivo o un Olmo chino empieza a endurecerse, arrancarlo con la uña puede levantar una tira de corteza viva. La tijera de pinzado fino TianBonsai de 180 mm permite apoyar el lomo de la cuchilla plano contra el tronco y seccionar el brote exactamente en su punto de inserción, evitando que queden muñones feos o yemas dobles.",
+      "queryES": "tianbonsai tijera pinzado 180mm bonsai",
+      "queryUS": "tianbonsai trimming scissors 180mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-chupones-y-por-que-salen",
+      "heading": "Qué son los chupones basales y por qué consumen la fuerza de tu bonsái.",
+      "paragraphs": [
+        "En fisiología vegetal, un chupón es un brote vertical de crecimiento acelerado que surge de yemas latentes situadas en la base del tronco, sobre las raíces del nebari o en la cara superior de ramas horizontales. A diferencia de la ramificación fina que buscamos en la copa, los chupones presentan entrenudos larguísimos, hojas desproporcionadamente grandes y una demanda hídrica voraz.",
+        "Su aparición responde casi siempre a un exceso de vigor radicular tras un abonado rico en nitrógeno, a una poda drástica en la copa superior o, en árboles injertados como muchos Arces japoneses comerciales y Ficus Ginseng, a rebrotes del patrón portainjerto inferior que intentan imponerse sobre la variedad injertada."
+      ],
+      "callout": {
+        "label": "Alerta en árboles injertados",
+        "text": "Si tienes un Arce japonés de hoja roja (Deshojo o Bloodgood) y ves brotar un tallo verde vigoroso por debajo de la línea del injerto, córtalo de inmediato: es el portainjerto salvaje y acabará matando la copa noble si lo dejas crecer."
+      }
+    },
+    {
+      "id": "como-y-cuando-eliminarlos",
+      "heading": "Cómo quitarlos sin dejar cicatrices ni activar más yemas alrededor.",
+      "paragraphs": [
+        "El momento perfecto para eliminar un brote basal es cuando todavía es herbáceo, verde y blando. Si lo detectas con apenas uno o dos centímetros, puedes pellizcarlo lateralmente con las uñas del pulgar e índice para extraer la yema desde su base limpia.",
+        "Si el brote ya tiene varios centímetros y ha formado base leñosa (algo muy común en Olivos, Acebuches y Granados tras unas vacaciones), nunca tires de él hacia abajo. Utiliza unas tijeras finas de pinzado al ras del tronco y, si dejó un pequeño bulto, repásalo con la punta de una podadora cóncava para que la corteza cierre plana."
+      ],
+      "table": {
+        "caption": "Guía rápida de actuación según el tipo y ubicación del brote indeseado",
+        "headers": ["Ubicación del Brote", "Especie Frecuente", "Acción Recomendada", "Herramienta Ideal"],
+        "rows": [
+          ["Debajo del injerto (patrón)", "Arce japonés, Pino, Ficus Ginseng", "Eliminar siempre al 100 %", "Tijera fina al ras + revisión semanal"],
+          ["Base del tronco / raíces", "Olivo, Granado, Olmo chino", "Quitar salvo que falte grosor de nebari", "Dedos (<3 cm) o tijera 180 mm"],
+          ["Axila interior de horquilla", "Todas las caducas y tropicales", "Suprimir para dar luz y limpieza", "Tijera de pinzado estrecha"],
+          ["Cara superior vertical de rama", "Manzano, Olmo, Zelkova", "Cortar para mantener copa horizontal", "Tijera fina o cóncava pequeña"]
+        ]
+      }
+    },
+    {
+      "id": "cuando-conservar-un-chupon-sacrificio",
+      "heading": "La única excepción: usar un chupón basal como rama de sacrificio.",
+      "paragraphs": [
+        "Todo maestro bonsaísta conoce una excepción estratégica a la regla de eliminar brotes bajos. Si estás trabajando un prebonsái joven cuyo tronco es demasiado cilíndrico y delgado en la base, un chupón situado en la parte trasera inferior puede convertirse en tu mejor aliado durante una o dos temporadas.",
+        "Al dejar crecer libremente esa rama de sacrificio hacia el cielo sin pinzarla, toda la savia que sube por ella ensancha drásticamente la zona del cuello y el nebari situada justo debajo. Cuando alcance el grosor deseado, la cortas al ras con podadora cóncava y sellas la herida."
+      ],
+      "bullets": [
+        "Revisa el cuello del tronco cada vez que riegues en primavera: cinco segundos de observación ahorran podas futuras.",
+        "En Granados y Olivos, elimina también los brotes que nacen directamente de las raíces expuestas.",
+        "Nunca dejes un muñón de 5 mm al cortar un chupón: rebrotarán dos o tres brotes nuevos en el mismo punto."
+      ]
+    },
+    {
+      "id": "errores-comunes-desbrote",
+      "heading": "Errores frecuentes al limpiar brotes axilares en primavera.",
+      "paragraphs": [
+        "El error más habitual es confundir un brote trasero útil para sustituir una rama vieja demasiado larga con un chupón inútil. Antes de cortar un brote verde que nace en la zona media del tronco, observa la silueta general del árbol durante diez segundos: quizá ese brote te permita acortar una rama desproporcionada el próximo invierno.",
+        "El segundo error es arrancar brotes leñosos a mano, produciendo tiras de corteza arrancada que dejan marcas verticales feas difíciles de disimular en especies de corteza lisa como el Arce o el Ficus."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué vuelven a salir chupones exactamente en el mismo sitio donde los corté?",
+      "answer": "Alrededor de la base de cada brote existen yemas adventicias secundarias dormidas. Si cortas dejando un pequeño tocón, la hormona auxina desaparece y despiertan dos nuevas yemas laterales. Cortar bien al ras reduce mucho esta rebrotación repetida."
+    },
+    {
+      "question": "¿Conviene aplicar pasta cicatrizante tras quitar un brote pequeño?",
+      "answer": "Si el brote medía menos de 3–4 mm de grosor, no hace falta pasta cicatrizante porque la herida seca y cierra sola en días. Úsala únicamente cuando retires una rama de sacrificio o un chupón grueso de más de 6–8 mm."
+    },
+    {
+      "question": "¿Puedo usar los chupones cortados como esquejes?",
+      "answer": "Sí, especialmente en Ficus, Olmo chino, Portulacaria y Sauces. Los chupones jóvenes semileñosos de 10–15 cm enraízan con facilidad en sustrato drenante húmedo durante la primavera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

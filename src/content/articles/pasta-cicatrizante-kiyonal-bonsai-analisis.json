@@ -1,0 +1,199 @@
+{
+  "id": 15,
+  "slug": "pasta-cicatrizante-kiyonal-bonsai-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Pasta Cicatrizante Japonesa Kiyonal 100 g: Análisis y Uso",
+  "metaDescription": "Análisis técnico de Pasta Cicatrizante Kiyonal 100 g: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Masilla Cut Paste Tapa Verde.",
+  "primaryKeyword": "pasta cicatrizante kiyonal bonsai",
+  "secondaryKeywords": [
+    "pasta cicatrizante kiyonal 100 g",
+    "masilla cut paste tapa verde",
+    "masilla cut paste tapa blanca",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pasta Cicatrizante Kiyonal 100 g",
+    "Masilla Cut Paste Tapa Verde",
+    "Masilla Cut Paste Tapa Blanca"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cicatrizantes",
+    "material": "Resina Líquida Kiyonal",
+    "speciesFit": "Caducos, Frutales y Tropicales",
+    "seasonality": "Poda todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": true,
+  "image": "/images/articles/pasta-cicatrizante-kiyonal-bonsai-analisis.webp",
+  "imageAlt": "Corte limpio de poda en bonsái sellado con pasta cicatrizante japonesa Kiyonal junto a tijeras",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La pasta cicatrizante japonesa Kiyonal (tubo de 100 g) es el sellador líquido más cómodo y limpio en Amazon para proteger cortes de poda de hasta 15–20 mm en arces, olmos, ficus y frutales. Forma una película elástica impermeable que evita la deshidratación del cambium y la entrada de hongos, aunque en heridas muy grandes o coníferas resinosas conviene complementarla con masilla japonesa Cut Paste.",
+  "comparisonTable": {
+    "caption": "Pasta Cicatrizante Kiyonal 100 g frente a Masilla Cut Paste Tapa Verde y Tapa Blanca.",
+    "headers": ["Producto", "Textura / Aplicación", "Especies Ideales", "Retirada Posterior", "Ventaja Principal"],
+    "rows": [
+      ["Pasta Kiyonal 100 g", "Pasta cremosa en tubo con boquilla", "Caducos, Ficus, Olivos, Manzano", "Se desprende sola al cerrar el callo", "Aplicación rápida sin mancharse los dedos"],
+      ["Cut Paste Tapa Verde", "Masilla moldeable densa", "Coníferas (Pinos, Juníperos)", "Se retira o reempuja cuando cierra", "No se derrite con resina ni lluvia fuerte"],
+      ["Cut Paste Tapa Blanca", "Masilla moldeable suave", "Caducos (Arces, Olmos, Hayas)", "Fácil de despegar tras 1–2 años", "Acelera callo plano en cortes grandes"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pasta Cicatrizante Japonesa Kiyonal (Tubo 100 g)",
+      "badge": "Producto Analizado",
+      "bestFor": "Sellado rápido de cortes tras podas de formación y pinzados gruesos en caducos y tropicales",
+      "materialSpec": "Emulsión de resina sintética protectora de color ocre/amarillento",
+      "dimensionSpec": "Tubo flexible de 100 g (rinde decenas de cortes)",
+      "originSpec": "Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–21 € / USD",
+      "keySpecs": ["Secado rápido al tacto", "Película elástica transpirable", "Tubo hermético no se seca"],
+      "pros": [
+        "Aplicación comodísima directamente desde el tubo o con un palillo, sin amasar masilla con los dedos húmedos.",
+        "Se adapta a cortes irregulares en horquillas estrechas donde la masilla sólida cuesta de pegar.",
+        "El tubo de 100 g dura varios años bien tapado sin endurecerse como los botes de masilla abiertos."
+      ],
+      "cons": [
+        "Deja una capa de color ocre brillante visible durante los primeros meses hasta que la lluvia la oscurece.",
+        "En cortes muy grandes (> 20 mm) o coníferas con mucha resina es menos protectora que la masilla sólida."
+      ],
+      "analysis": "Kiyonal se ha convertido en el estándar doméstico de la poda en bonsái porque elimina la pereza de sellar heridas pequeñas y medianas. Cuando acabas de cortar una rama de 6 mm con tu podadora cóncava, desenroscas el tapón, aplicas una gota fina extendida sobre el borde del cambium y en veinte minutos queda sellada frente al sol, el viento seco y las esporas de hongos.",
+      "queryES": "pasta cicatrizante kiyonal bonsai 100g",
+      "queryUS": "kiyonal bonsai wound sealant 100g"
+    },
+    {
+      "name": "Masilla Japonesa Cut Paste Tapa Verde (Coníferas)",
+      "badge": "Especial Coníferas",
+      "bestFor": "Cortes grandes en pinos, enebros y sabinas o heridas expuestas a lluvia constante",
+      "materialSpec": "Masilla arcillosa-resinosa densa en bote (160–200 g)",
+      "dimensionSpec": "Bote de rosca 160–200 g",
+      "originSpec": "Japón",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "16–24 € / USD",
+      "keySpecs": ["Fórmula firme para resinosas", "Color marrón grisáceo discreto", "Mantiene el callo húmedo"],
+      "pros": [
+        "No se escurre ni se lava con lluvias intensas en exterior.",
+        "Su color discreto pasa mucho más desapercibido que las pastas líquidas."
+      ],
+      "cons": [
+        "Exige mojarse los dedos con agua para moldearla y que no se pegue a la piel.",
+        "Si el corte de pino está sangrando resina líquida abundante, primero hay que secarlo antes de pegar la masilla."
+      ],
+      "analysis": "Para heridas grandes en coníferas, la masilla de tapa verde sigue siendo la referencia tradicional japonesa. Protege físicamente la madera expuesta durante uno o dos años hasta que el callo avanza por los bordes.",
+      "queryES": "masilla cicatrizante bonsai tapa verde",
+      "queryUS": "japanese bonsai cut paste green lid"
+    },
+    {
+      "name": "Masilla Japonesa Cut Paste Tapa Blanca (Caducos)",
+      "badge": "Alternativa Cortes Grandes",
+      "bestFor": "Cortes de tronco grueso (> 20 mm) en arces, zelkovas y hayas",
+      "materialSpec": "Masilla blanda formulada para caducos",
+      "dimensionSpec": "Bote de 160–200 g",
+      "originSpec": "Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "16–24 € / USD",
+      "keySpecs": ["Textura suave moldeable", "Fácil retirada al cicatrizar", "Protección prolongada"],
+      "pros": [
+        "Guía el crecimiento del callo cicatricial de manera uniforme y plana sin que se seque el borde.",
+        "Muy fácil de retirar con pinzas cuando el corte ha cerrado."
+      ],
+      "cons": [
+        "Menos práctica que Kiyonal para sellar veinte cortecitos pequeños de una poda de mantenimiento.",
+        "El bote debe cerrarse con firmeza para que la superficie no se endurezca."
+      ],
+      "analysis": "Si realizas una poda drástica de tronco o eliminas una rama primaria gruesa en un arce, la masilla blanca ofrece mayor grosor protector que una película líquida de Kiyonal.",
+      "queryES": "masilla cicatrizante bonsai tapa blanca",
+      "queryUS": "japanese bonsai cut paste white lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sellar-heridas",
+      "heading": "Para qué sirve realmente la pasta cicatrizante y qué no hace.",
+      "paragraphs": [
+        "Existe el mito de que la pasta cicatrizante hace crecer la corteza por arte de magia. En realidad, ninguna pasta contiene hormonas milagrosas que generen madera nueva; quien cierra la herida es el propio cambium vivo del árbol durante la temporada de crecimiento.",
+        "La función real de Kiyonal es actuar como un vendaje estéril e impermeable: impide que el borde vivo del corte se deshidrate y muera hacia atrás (retirada de savia), bloquea la entrada de hongos de madera y mantiene la humedad justa para que el labio de cicatrización avance sin grietas."
+      ],
+      "callout": {
+        "label": "Error típico en arces",
+        "text": "Si podas una rama de Acer palmatum en primavera y la dejas sin sellar, la retirada de savia puede secar la yema más cercana situada justo debajo del corte. Una gota fina de Kiyonal evita ese problema."
+      }
+    },
+    {
+      "id": "como-aplicar-kiyonal",
+      "heading": "Cómo aplicar Kiyonal paso a paso para un sellado perfecto.",
+      "paragraphs": [
+        "El secreto para que Kiyonal funcione al cien por cien está en la preparación del corte. Realiza un corte limpio con podadora cóncava, asegúrate de que no quedan fibras desgarradas en el borde y, si el árbol está sangrando savia abundante (como ocurre en arces en primavera o ficus con látex), espera diez minutos o seca la superficie con papel absorbente.",
+        "Aplica una capa fina cubriendo todo el círculo de madera expuesta y superando apenas un milímetro el borde de la corteza verde. No pongas un pegote grueso de medio centímetro: una película fina y uniforme seca antes, transpira mejor y se cae sola cuando el callo la empuja."
+      ],
+      "table": {
+        "caption": "Guía rápida de sellado según tamaño de corte y especie",
+        "headers": ["Diámetro del Corte", "Especie", "Producto Recomendado", "Observación"],
+        "rows": [
+          ["< 3 mm (pinzado fino)", "Todas", "No requiere pasta", "Cicatrizan solos en días"],
+          ["4 – 15 mm", "Arce, Olmo, Ficus, Manzano", "Pasta Kiyonal 100 g", "Capa fina uniforme sobre corte seco"],
+          ["15 – 30 mm", "Caducos gruesos", "Cut Paste Tapa Blanca o Kiyonal", "Revisar al año siguiente y repasar borde"],
+          ["> 10 mm en coníferas", "Pino, Junípero, Sabina", "Cut Paste Tapa Verde", "O dejar secar si se busca Jin/Shari"]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-cicatrizantes",
+      "heading": "Tres errores frecuentes al usar pastas selladoras en bonsái.",
+      "paragraphs": [
+        "El primer error es aplicar pasta sobre una herida ya infectada o con madera podrida blanda sin haberla limpiado primero hasta tejido sano. Sellar hongos dentro acelera la pudrición oculta.",
+        "El segundo error es usar pasta de injertar agrícola de alquitrán negro o betún asfáltico: esos productos de jardinería extensiva manchan el tronco de negro para siempre y queman el tejido fino de especies delicadas como el Acer palmatum."
+      ],
+      "bullets": [
+        "No apliques Kiyonal justo bajo la lluvia; necesita unos 20–30 minutos de tiempo seco para fraguar.",
+        "Limpia la boquilla del tubo con un pañuelo antes de enroscar el tapón para que no se pegue.",
+        "No selles heridas que quieras convertir en madera muerta blanca (Jin o Shari): déjalas secar al aire y trátalas con líquido de Jin."
+      ]
+    },
+    {
+      "id": "rendimiento-tubo-100g",
+      "heading": "Cuánto dura un tubo de Kiyonal de 100 gramos en casa.",
+      "paragraphs": [
+        "Para un aficionado con entre 3 y 10 bonsáis, un único tubo de 100 gramos de Kiyonal dura entre tres y cinco años completos, ya que en cada corte apenas se utiliza el equivalente a un grano de arroz o una lenteja.",
+        "Al venir en tubo metálico/plástico hermético en lugar de bote ancho, no se seca ni pierde elasticidad aunque pasen meses entre una poda y la siguiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Por qué Kiyonal 100 g debería estar en todo maletín de bonsái.",
+    "paragraphs": [
+      "Es una compra económica (entre 14 y 21 euros) que marca una diferencia visible en la limpieza de tus troncos y evita perder ramas valiosas por retirada de savia.",
+      "Elige Pasta Kiyonal 100 g si buscas rapidez y limpieza en caducos, Ficus y Olivos; añade Cut Paste Tapa Verde únicamente si trabajas podas gruesas en pinos o juníperos de exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que quitar la pasta Kiyonal cuando el corte cicatriza?",
+      "answer": "No es obligatorio. Al ser una película elástica fina, el propio crecimiento del callo va levantando los bordes y la pasta termina desprendiéndose sola o se retira fácilmente con la uña."
+    },
+    {
+      "question": "¿Sirve Kiyonal para sellar heridas en raíces gruesas durante el trasplante?",
+      "answer": "Sí, aunque bajo tierra la mayoría de aficionados prefieren dejar secar las raíces limpias unos minutos o usar masilla sólida en cortes muy grandes para que la humedad constante del sustrato no despegue la pasta."
+    },
+    {
+      "question": "¿Kiyonal es tóxico para el árbol o para mascotas?",
+      "answer": "Es inocuo para el tejido vegetal (está formulado específicamente para uso botánico) y una vez seco forma una película sólida adherida al tronco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+    "que-grosor-calibre-alambre-elegir-bonsai",
+    "cuando-retirar-alambre-bonsai-marcas-corteza",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

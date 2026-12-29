@@ -1,0 +1,190 @@
+{
+  "id": 202,
+  "slug": "liquido-de-jin-polisulfuro-calcio-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Líquido de Jin (Polisulfuro de Calcio) para Madera Muerta: Análisis",
+  "metaDescription": "Análisis técnico de Líquido de Jin 250 ml / 500 ml: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Pincel Aplicación Jin en Amazon.",
+  "primaryKeyword": "liquido de jin polisulfuro calcio bonsai",
+  "secondaryKeywords": [
+    "líquido de jin 250 ml / 500 ml",
+    "pincel aplicación jin",
+    "alicate jin wazakura",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Líquido de Jin 250 ml / 500 ml",
+    "Pincel Aplicación Jin",
+    "Alicate Jin Wazakura"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Madera Muerta y Protección",
+    "material": "Polisulfuro de calcio / Acero S55C",
+    "speciesFit": "Enebros, Pinos, Tejos y Olivos",
+    "seasonality": "Finales de invierno / Otoño seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El líquido de Jin (polisulfuro de calcio al 25–29 %) cumple una doble función insustituible en bonsáis con madera muerta: blanquea de forma natural las vetas de jin y shari para crear contraste estético y actúa como potente conservante antifúngico que frena la pudrición de la madera expuesta al riego. Un bote de 250 ml o 500 ml dura años, aunque exige aplicarse con pincel sintético en exterior y protegiendo el sustrato.",
+  "comparisonTable": {
+    "caption": "Comparativa de productos y herramientas esenciales para trabajar madera muerta (Jin y Shari).",
+    "headers": ["Producto", "Función Principal", "Material / Formato", "Precaución Clave", "Perfil Ideal"],
+    "rows": [
+      ["Líquido de Jin 250 ml / 500 ml", "Blanqueado y conservación antifúngica", "Solución de polisulfuro de calcio", "Olor fuerte a azufre; mancha ropa y piedra", "Indispensable en enebros, pinos y olivos"],
+      ["Pincel Aplicación Jin (Cerda Sintética)", "Extender el líquido en vetas y grietas", "Cerda sintética de nailon (no natural)", "Lavar al terminar; no usar pelo animal", "Control preciso sin gotear en corteza viva"],
+      ["Alicate de Jin Wazakura (Acero S55C)", "Descortezar y desgarrar fibras vivas", "Acero al carbono japonés 210 mm", "Seguir siempre la veta natural", "Creación previa del jin antes de blanquear"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Líquido de Jin para Bonsái (Polisulfuro de Calcio 250 ml / 500 ml)",
+      "badge": "Conservante Imprescindible",
+      "bestFor": "Proteger de hongos y blanquear madera muerta (jin y shari) en coníferas, olivos y sabinas",
+      "materialSpec": "Polisulfuro cálcico concentrado (líquido ámbar)",
+      "dimensionSpec": "Envase opaco 250 ml o 500 ml",
+      "originSpec": "Formulación agrícola / bonsái",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "14–24 € / USD",
+      "keySpecs": ["Blanqueado blanco-hueso natural", "Acción fungicida prolongada", "Rinde decenas de aplicaciones"],
+      "pros": [
+        "Endurece superficialmente la madera muerta expuesta y frena los hongos xilófagos causados por la humedad.",
+        "Al secar al sol pasa de tono amarillento a un blanco hueso envejecido muy natural.",
+        "Un frasco de 250 ml cubre fácilmente varios años de mantenimiento en una colección doméstica."
+      ],
+      "cons": [
+        "Desprende un olor penetrante a huevo podrido (azufre) al aplicarlo y puede irritar ojos o piel.",
+        "Mancha de forma permanente macetas sin esmaltar, ropa y mesas si cae una gota."
+      ],
+      "analysis": "El polisulfuro de calcio no es una pintura estética, sino un tratamiento químico conservante que imita el envejecimiento solar de la madera de alta montaña. Al aplicarlo puro sobre un jin bien seco, penetra en las fibras abiertas, sella los poros contra la humedad del riego diario y crea ese contraste clásico blanco plateado frente a la corteza oscura del enebro o el pino. Con el paso de los meses, la lluvia y el sol suavizan el blanco inicial hasta darle un aspecto completamente orgánico.",
+      "queryES": "liquido de jin polisulfuro calcio bonsai 250ml",
+      "queryUS": "jin liquid lime sulfur bonsai 250ml"
+    },
+    {
+      "name": "Set de Pinceles Sintéticos Finos para Aplicación de Jin",
+      "badge": "Aplicación Segura",
+      "bestFor": "Pintar vetas estrechas de shari sin salpicar la corteza viva ni el musgo",
+      "materialSpec": "Cerda sintética resistente a alcalinidad + mango plástico/madera",
+      "dimensionSpec": "Puntas planas y redondas (n.º 2 a 8)",
+      "originSpec": "Estándar taller",
+      "useLevel": "Todos los niveles",
+      "priceRange": "7–13 € / USD",
+      "keySpecs": ["Cerdas sintéticas inalterables", "Punta fina para bordes de shari", "Fácil lavado bajo el grifo"],
+      "pros": [
+        "A diferencia de los pinceles de pelo natural, el polisulfuro alcalino no disuelve las cerdas sintéticas.",
+        "Permite perfilar con exactitud el límite entre la madera muerta y la vena viva de savia."
+      ],
+      "cons": [
+        "Conviene dedicarlos exclusivamente a líquido de Jin y no mezclarlos con barnices o acuarelas."
+      ],
+      "analysis": "Un error clásico de principiante es mojar un pincel caro de pelo animal en polisulfuro de calcio: la alcalinidad del producto deshace las cerdas en una sola tarde. Usar pinceles sintéticos económicos de distintos grosores te da precisión milimétrica alrededor de las venas vivas.",
+      "queryES": "pincel sintetico aplicacion liquido jin bonsai",
+      "queryUS": "synthetic brush bonsai lime sulfur"
+    },
+    {
+      "name": "Wazakura Alicate de Jin Japonés 210 mm (Acero S55C)",
+      "badge": "Herramienta Previa",
+      "bestFor": "Arrancar tiras de corteza y desgarrar fibras longitudinales para crear jin naturales",
+      "materialSpec": "Acero al carbono japonés S55C",
+      "dimensionSpec": "210 mm · 225 g",
+      "originSpec": "Forja artesanal en Sanjo, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "36–48 € / USD",
+      "keySpecs": ["Punta estriada antideslizante", "Cierre alineado para sujetar alambre", "Doble uso: jin y alambrado"],
+      "pros": [
+        "Desgarra la fibra siguiendo el grano natural sin dejar cortes rectos artificiales de tijera.",
+        "También sirve para tensar y retorcer alambre grueso de cobre o aluminio."
+      ],
+      "cons": [
+        "No sirve para cortar madera gruesa; su boca está diseñada para sujetar, pelar y desgarrar."
+      ],
+      "analysis": "Antes de aplicar una sola gota de líquido de Jin, hay que tallar y desgarrar correctamente la madera muerta. El alicate de Jin de Wazakura agarra las fibras húmedas con firmeza para pelar ramas secas con aspecto natural y astillado.",
+      "queryES": "wazakura alicate jin bonsai 210mm",
+      "queryUS": "wazakura bonsai jin pliers 210mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-preparar-madera-antes",
+      "heading": "Preparación obligatoria de la madera antes de aplicar líquido de Jin.",
+      "paragraphs": [
+        "El error más habitual al estrenar un bote de polisulfuro de calcio es aplicarlo sobre madera recién cortada y húmeda, o sobre corteza vieja todavía adherida. Si la madera está verde y llena de savia, el líquido no penetra y se lava con las primeras lluvias.",
+        "Después de pelar el jin o abrir el shari con el alicate y gubias, deja secar la madera al aire durante al menos tres o cuatro semanas (o todo un verano en ramas gruesas). Justo antes de aplicar el tratamiento, limpia las fibras sueltas con un cepillo de latón suave y humedece ligeramente la madera seca con agua pulverizada cinco minutos antes para que absorba el polisulfuro de forma uniforme."
+      ]
+    },
+    {
+      "id": "aplicacion-segura-paso-a-paso",
+      "heading": "Protocolo de aplicación segura en exterior sin dañar raíces ni maceta.",
+      "paragraphs": [
+        "El polisulfuro de calcio es muy alcalino y tóxico para las raíces finas si gotea en cantidad sobre la akadama. Antes de abrir el bote, cubre toda la superficie del sustrato y los bordes de la maceta con film transparente de cocina o papel de periódico ajustado alrededor del tronco.",
+        "Trabaja siempre al aire libre, con guantes de nitrilo y gafas si hay viento. Vierte una pequeña cantidad en un vaso de plástico o cristal desechable —nunca metas el pincel directo en el frasco grande para no contaminarlo— y pinta de arriba abajo siguiendo las vetas sin tocar el borde vivo de la corteza."
+      ],
+      "bullets": [
+        "Cubre siempre el sustrato y la maceta cerámica con plástico protector antes de empezar.",
+        "Usa pincel sintético (nunca pelo animal) y escurre el exceso en el borde del vasito.",
+        "No riegues el árbol durante las 24 horas posteriores para que el polisulfuro fije al sol.",
+        "Si cae una gota sobre la corteza viva o el sustrato, aclara de inmediato con agua abundante."
+      ]
+    },
+    {
+      "id": "puro-o-diluido-tono-natural",
+      "heading": "¿Aplicar puro o diluido? Cómo evitar el efecto blanco nuclear artificial.",
+      "paragraphs": [
+        "Aplicar líquido de Jin puro al 100 % deja un blanco brillante muy llamativo durante los primeros meses que a algunos aficionados les resulta demasiado artificial, sobre todo en olivos o maderas oscuras.",
+        "Para lograr un acabado envejecido más sutil desde la primera semana, muchos maestros aplican el líquido ligeramente diluido (por ejemplo, 70 % líquido de Jin y 30 % agua) o añaden una pizca mínima de tinta china negra al vasito de mezcla para obtener un gris plateado natural en lugar de blanco tiza."
+      ],
+      "table": {
+        "caption": "Frecuencia de reaplicación del líquido de Jin según clima y especie",
+        "headers": ["Especie / Clima", "Frecuencia Recomendada", "Dilución Habitual", "Objetivo Principal"],
+        "rows": [
+          ["Enebro / Sabina (clima seco)", "Cada 12 a 18 meses", "Puro o 80/20", "Contraste estético y protección UV"],
+          ["Pino / Tejo (zona húmeda)", "Cada 12 meses", "Puro", "Frenar hongos de pudrición blanda"],
+          ["Olivo / Acebuche", "Cada 18 meses", "70/30 con toque de tinta gris", "Conservar madera sin blanco excesivo"]
+        ]
+      }
+    },
+    {
+      "id": "conservacion-bote-seguridad",
+      "heading": "Cómo conservar el frasco para que no pierda fuerza con el tiempo.",
+      "paragraphs": [
+        "El polisulfuro de calcio reacciona lentamente con el oxígeno del aire y con la luz solar directa, perdiendo su color ámbar intenso y precipitando azufre sólido en el fondo. Cierra el tapón con fuerza tras cada uso y guarda el bote dentro de una bolsa opaca o un armario fresco de jardín.",
+        "Mantén el envase siempre fuera del alcance de niños y mascotas, y etiqueta claramente el vasito si sobra producto."
+      ],
+      "callout": {
+        "label": "No lo uses en invernadero cerrado",
+        "text": "Los vapores sulfurosos del líquido de Jin en espacios cerrados pueden irritar las mucosas y dañar hojas tiernas de especies sensibles cercanas; aplícalo siempre al aire libre."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tamaño de bote elegir y qué accesorios necesitas realmente",
+    "paragraphs": [
+      "Un frasco de 250 ml de líquido de Jin es más que suficiente para la gran mayoría de aficionados con entre uno y diez árboles con madera muerta, ya que en cada aplicación apenas gastarás diez o quince mililitros. El formato de 500 ml solo compensa si tienes muchos enebros grandes o compartes el bote con compañeros de club.",
+      "Aprovecha el pedido para incluir un juego económico de pinceles sintéticos dedicados exclusivamente a este producto y, si aún no tienes herramienta para tallar y pelar ramas secas antes de blanquear, un alicate de Jin como el Wazakura S55C de 210 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el líquido de Jin también como insecticida o fungicida de invierno?",
+      "answer": "En agricultura tradicional el polisulfuro de calcio diluido al 2–5 % se ha usado como tratamiento invernal contra cochinillas y hongos en caducos sin hojas, pero para bonsáis con yemas o en maceta es más seguro usar aceite mineral o fungicidas específicos."
+    },
+    {
+      "question": "¿Por qué la madera se pone amarilla nada más pintarla?",
+      "answer": "Es completamente normal: el líquido es de color ámbar anaranjado al aplicarlo y tarda entre dos horas y un día completo de aire y sol en oxidarse y volverse blanco hueso."
+    },
+    {
+      "question": "¿Puedo aplicarlo sobre madera muerta de árboles caducos como el arce?",
+      "answer": "Los caducos tienen madera más blanda que se pudre antes que las coníferas, por lo que no suelen llevar grandes jines. Si tienes un pequeño shari en un arce u olmo, puedes protegerlo con endurecedor de madera o líquido de Jin diluido."
+    }
+  ]
+}

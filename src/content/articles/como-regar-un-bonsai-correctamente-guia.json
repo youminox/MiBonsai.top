@@ -1,0 +1,134 @@
+{
+  "id": 65,
+  "slug": "como-regar-un-bonsai-correctamente-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cómo Regar un Bonsái Correctamente: Doble Pasada vs Inmersión",
+  "metaDescription": "Guía práctica para regar un bonsái sin pudrir raíces ni secarlo: regla del tacto y color de la akadama, método de doble pasada, agua ideal y errores comunes.",
+  "primaryKeyword": "como regar un bonsai",
+  "secondaryKeywords": [
+    "cada cuanto regar un bonsai",
+    "riego por inmersion vs regadera bonsai",
+    "regadera cuello largo roseta fina",
+    "cuando regar akadama bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Regadera Cuello Largo Roseta Latón 4L"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cuidado Diario",
+    "material": "Agua blanda / Roseta fina",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Ajuste estacional"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regar un bonsái correctamente nunca sigas un calendario fijo de días: observa la superficie y toca el sustrato a 2 cm de profundidad. Cuando la akadama aclare de tono oscuro a ocre claro y se sienta casi seca, aplica el método de doble pasada por arriba con regadera de cuello largo y roseta fina hasta que el agua salga limpia por los agujeros de drenaje, reservando la inmersión únicamente para rescates de emergencia.",
+  "products": [
+    {
+      "name": "Regadera de Cuello Largo para Bonsái (2L–4L) con Roseta Fina de Latón",
+      "badge": "Recomendada para Riego Diario",
+      "bestFor": "Aplicar lluvia suave que humedece todo el cepellón sin deslavar akadama ni musgo",
+      "materialSpec": "Cuerpo ligero + flor microperforada de latón",
+      "dimensionSpec": "Capacidad 2 a 4 litros",
+      "originSpec": "Estilo tradicional japonés",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–42 € / USD",
+      "keySpecs": ["Chorro pulverizado uniforme", "Cuello largo dosificador", "Roseta desmontable para limpieza"],
+      "pros": [
+        "Distribuye gotas muy finas que penetran el sustrato mineral sin cavar hoyos ni arrastrar fertilizante.",
+        "El cuello largo permite dirigir el agua bajo copas densas sin mojar en exceso flores delicadas."
+      ],
+      "cons": [
+        "En aguas muy calcáreas conviene desatornillar y limpiar los microagujeros de la roseta cada pocos meses."
+      ],
+      "analysis": "Cambiar una botella o regadera de jardín por una regadera de bonsái con roseta microperforada de latón reduce al instante los problemas de bolsas secas dentro de la maceta. Al caer en forma de llovizna homogénea, el agua empapa cada grano de akadama y arrastra el aire viciado hacia el fondo mientras renueva el oxígeno de las raíces.",
+      "queryES": "regadera cuello largo bonsai roseta laton",
+      "queryUS": "long spout bonsai watering can brass rose"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-regar-regla-tacto",
+      "heading": "Por qué no debes regar por calendario y cómo saber el momento exacto.",
+      "paragraphs": [
+        "El riego es la causa número uno de muerte en bonsáis domésticos, casi siempre por exceso de agua o por mojar únicamente la capa superficial. Un mismo Olmo chino puede necesitar riego cada cuatro días en febrero bajo cielo nublado y exigir dos riegos diarios en julio con viento cálido a 36 °C. Regar siguiendo una alarma rígida de lunes y jueves ignora la evaporación real del árbol.",
+        "Para acertar siempre, combina dos indicadores fiables: el cambio visual de color de la akadama (marrón chocolate oscuro cuando está húmeda, marrón arena claro cuando pierde humedad) y la prueba del dedo o del palillo de madera introducido 2 cm cerca del borde de la maceta. Si el palillo sale limpio y sin humedad fría adherida, ha llegado el momento exacto de regar."
+      ]
+    },
+    {
+      "id": "metodo-doble-pasada",
+      "heading": "El método profesional de doble pasada con regadera de roseta fina.",
+      "paragraphs": [
+        "Cuando un sustrato se ha secado por completo, la primera lluvia tiende a resbalar por las paredes de la maceta y escapar por el drenaje sin penetrar el centro del cepellón. Para evitar raíces secas en el núcleo, los viveros japoneses aplican sistemáticamente la doble pasada.",
+        "En la primera pasada humedece suavemente toda la superficie del sustrato y detente durante tres a cinco minutos: esa pausa rompe la tensión superficial y prepara los poros del sustrato. En la segunda pasada vuelve a regar lentamente en círculos sobre toda la maceta hasta observar un flujo abundante y transparente saliendo por los agujeros inferiores. Ese arrastre lava las sales acumuladas de los abonos y succiona oxígeno fresco hacia la zona radicular."
+      ],
+      "table": {
+        "caption": "Frecuencia orientativa de revisión del sustrato según especie y estación",
+        "headers": ["Grupo de Especie", "Primavera / Otoño", "Verano (>30 °C)", "Invierno", "Nivel de Humedad Objetivo"],
+        "rows": [
+          ["Ficus y Carmona (Interior)", "Revisar cada 2 días", "Revisar a diario", "Revisar cada 4–5 días", "Ligeramente húmedo, nunca encharcado"],
+          ["Olmo, Arce y Zelkova (Exterior)", "Revisar a diario", "Mañana y tarde", "Revisar cada 4–6 días", "Secado superficial ligero entre riegos"],
+          ["Pinos y Enebros (Coníferas)", "Cada 2–3 días", "Diario al amanecer", "Cada 5–7 días", "Dejar airear bien entre riegos"],
+          ["Azalea Satsuki (Kanuma)", "Diario", "1–2 veces al día", "Cada 3–4 días", "Humedad constante con agua blanda"]
+        ]
+      }
+    },
+    {
+      "id": "riego-por-inmersion-cuando",
+      "heading": "Riego por inmersión: cuándo salva un árbol y por qué evitarlo a diario.",
+      "paragraphs": [
+        "Sumergir la maceta en un barreño con agua hasta el borde durante diez minutos suele recomendarse en tiendas generalistas, pero convertirlo en rutina diaria perjudica al bonsái a medio plazo. La inmersión no lava hacia abajo las sales minerales acumuladas, degrada más deprisa el grano de akadama y favorece la asfixia radicular si el cepellón todavía conserva turba vieja.",
+        "Reserva el riego por inmersión exclusivamente para dos escenarios concretos: cuando un bonsái recién comprado trae un bloque de arcilla compacta hidrofóbica que repele el agua por arriba, o tras un descuido veraniego en el que el sustrato se ha deshidratado por completo y el árbol muestra brotes lánguidos."
+      ],
+      "callout": {
+        "label": "Hora ideal de riego",
+        "text": "En verano riega a primera hora de la mañana y, si hace falta un segundo riego, al caer el sol. En invierno con riesgo de heladas nocturnas, riega siempre a mediodía para que el exceso escurra antes de que baje la temperatura."
+      }
+    },
+    {
+      "id": "calidad-agua-errores",
+      "heading": "Calidad del agua (cal y cloro) y los 4 errores que matan raíces.",
+      "paragraphs": [
+        "No todas las aguas de grifo se comportan igual. En zonas de agua muy dura con alta cal (pH superior a 7.5), especies acidófilas como Azaleas Satsuki y Arces japoneses bloquean la absorción de hierro y amarillean por clorosis férrica. Dejar reposar el agua 24 horas ayuda a disipar el cloro libre, pero no elimina la cal; para especies sensibles conviene usar agua de lluvia recogida, agua filtrada de baja mineralización o mezcla con ósmosis inversa."
+      ],
+      "bullets": [
+        "Dejar agua estancada permanentemente en el plato inferior de la maceta pudre las raicillas finas en menos de dos semanas.",
+        "Regar solo con pulverizador superficial moja el musgo pero deja el centro de las raíces completamente seco.",
+        "Aplicar chorro fuerte de manguera deslava la akadama y deja expuestas las raíces absorbentes al aire.",
+        "Olvidar comprobar el sustrato en días de lluvia ligera: la copa densa actúa como paraguas y la tierra puede seguir seca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo mojar las hojas del bonsái al regar?",
+      "answer": "En verano al atardecer, mojar el follaje refresca el árbol y limpia el polvo que tapona los estomas, además de dificultar la aparición de araña roja. Evita mojar hojas a pleno sol intenso de mediodía o en árboles con flores abiertas y especies propensas al oídio como robles y olmos en noches húmedas."
+    },
+    {
+      "question": "¿Por qué el agua tarda mucho en bajar por los agujeros de drenaje?",
+      "answer": "Es el síntoma clásico de un sustrato compactado, akadama deshecha en barro o raíces saturadas que han taponado el drenaje. Mientras llega la época de trasplante, perfora con cuidado 3 o 4 canales verticales con un palillo de bambú sin dañar raíces gruesas para recuperar aireación."
+    },
+    {
+      "question": "¿Sirve el agua fría directa de la manguera en pleno verano?",
+      "answer": "Antes de dirigir la manguera al bonsái, deja correr el agua caliente acumulada dentro de la tubería al sol durante veinte segundos para no escaldar las raíces. Lo óptimo es agua templada a temperatura ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "como-mantener-bonsais-vivos-en-vacaciones",
+    "que-es-la-akadama-y-por-que-es-imprescindible"
+  ]
+}

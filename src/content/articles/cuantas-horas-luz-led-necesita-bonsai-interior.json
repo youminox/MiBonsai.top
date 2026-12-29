@@ -1,0 +1,128 @@
+{
+  "id": 195,
+  "slug": "cuantas-horas-luz-led-necesita-bonsai-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Cuántas Horas y Distancia de Luz LED Necesita un Bonsái Tropical",
+  "metaDescription": "Guía práctica en español sobre horas luz led bonsai interior: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "horas luz led bonsai interior",
+  "secondaryKeywords": [
+    "horas luz led bonsai interior",
+    "sansi bombilla led 36w e27",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "SANSI Bombilla LED 36W E27"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Iluminación Interior",
+    "material": "LED Espectro Completo (4000K)",
+    "speciesFit": "Ficus, Carmona, Sageretia, Portulacaria",
+    "seasonality": "Todo el año (especialmente Otoño-Invierno)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un bonsái tropical de interior necesita entre 10 y 12 horas diarias de luz LED de espectro completo (4000K blanco natural) colocada a una distancia de entre 30 y 50 cm sobre el ápice de la copa, controlada con un temporizador automático para respetar el ciclo nocturno de descanso. Nunca dejes el foco encendido 24 horas seguidas ni lo pegues a menos de 20 cm.",
+  "products": [
+    {
+      "name": "SANSI Bombilla LED de Cultivo 36W E27 Espectro Completo (4000K)",
+      "badge": "Referencia en Cultivo Interior",
+      "bestFor": "Iluminar de 1 a 3 bonsáis tropicales en estanterías o rincones con poca luz natural",
+      "materialSpec": "Disipador cerámico patentado + LEDs espectro completo",
+      "dimensionSpec": "Casquillo estándar E27 · 36W reales",
+      "originSpec": "SANSI Lighting",
+      "useLevel": "Todos los niveles",
+      "priceRange": "29–42 € / USD",
+      "keySpecs": ["Luz blanca agradable 4000K (sin morado)", "Alta densidad PPFD útil", "Sin ventilador ruidoso"],
+      "pros": [
+        "Su tono blanco natural permite tenerla en el salón sin el molesto resplandor violeta de focos antiguos.",
+        "La potencia real de 36W penetra hasta las ramas bajas interiores de copas densas de Ficus."
+      ],
+      "cons": [
+        "El cuerpo cerámico alcanza temperatura notable y requiere un portalámparas E27 de cerámica o metálico firme."
+      ],
+      "analysis": "La bombilla SANSI de 36W marca la diferencia frente a las tiras LED USB de 10W que apenas sirven como luz ambiental. Colocada en un flexo robusto a 35–45 cm por encima de la copa, aporta energía fotosintética real para mantener hojas pequeñas y brotes firmes durante todo el invierno.",
+      "queryES": "sansi bombilla led cultivo 36w e27",
+      "queryUS": "sansi 36w led grow light bulb e27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ventana-no-basta",
+      "heading": "Por qué una habitación que parece luminosa está casi a oscuras para un árbol.",
+      "paragraphs": [
+        "El ojo humano se adapta con enorme facilidad a la penumbra interior, por lo que un salón con ventana puede parecernos muy claro cuando en realidad recibe apenas un 5 % de la radiación solar exterior. A dos metros de un cristal, la intensidad cae tan rápido que un Ficus o una Carmona apenas logran mantener sus hojas viejas y acaban soltándolas.",
+        "Compensar esa carencia con una lámpara LED de cultivo real (no una bombilla decorativa doméstica) detiene la caída foliar invernal, reduce el alargamiento feo de los brotes hacia el cristal y mantiene un verde saludable en toda la copa."
+      ]
+    },
+    {
+      "id": "horas-y-distancia-exacta",
+      "heading": "Horas diarias y distancia exacta según la potencia de tu foco LED.",
+      "paragraphs": [
+        "La regla práctica combina duración e intensidad. Con una bombilla potente como la SANSI de 36W, situarla entre 30 y 45 cm de la punta del bonsái durante 10 a 12 horas al día proporciona un equilibrio excelente para especies tropicales y subtropicales.",
+        "Si colocas el foco a más de 70 cm, la intensidad útil cae drásticamente por la ley del cuadrado inverso y el árbol apenas recibirá estímulo. Por el contrario, acercarlo a menos de 20 cm puede tostar los brotes tiernos superiores por exceso de radiación y calor."
+      ],
+      "table": {
+        "caption": "Guía de distancia y horas diarias según especie y tipo de lámpara LED",
+        "headers": ["Especie / Grupo", "Horas LED Diarias", "Distancia (Foco 36W)", "Distancia (Panel/Tira 15–20W)"],
+        "rows": [
+          ["Portulacaria afra (Jade)", "12 horas", "25 a 35 cm", "15 a 20 cm"],
+          ["Ficus Retusa / Ginseng", "10 a 12 horas", "35 a 45 cm", "20 a 25 cm"],
+          ["Carmona / Sageretia", "10 a 12 horas", "35 a 50 cm", "20 a 30 cm"],
+          ["Olmo chino (apoyo invernal)", "8 a 10 horas", "40 a 55 cm", "25 a 30 cm"]
+        ]
+      }
+    },
+    {
+      "id": "importancia-oscuridad-nocturna",
+      "heading": "Por qué el bonsái necesita oscuridad total por la noche.",
+      "paragraphs": [
+        "Un error habitual al comprar la primera lámpara LED es dejarla encendida 18 o 24 horas pensando que así el árbol crecerá el doble. Las plantas realizan la fase luminosa de la fotosíntesis de día, pero necesitan oscuridad nocturna para completar procesos metabólicos de respiración y reparto de azúcares.",
+        "Conecta siempre tu lámpara a un enchufe temporizador programable (mecánico o inteligente) ajustado, por ejemplo, de 08:00 a 19:00 o de 09:00 a 21:00. Mantener un fotoperiodo estable evita estrés fisiológico y te libera de encender y apagar a mano."
+      ],
+      "bullets": [
+        "Usa siempre espectro completo blanco (3500K–4500K) en lugar de luces moradas molestas para la vista.",
+        "Gira la maceta un cuarto de vuelta cada semana si el foco está ligeramente ladeado.",
+        "Revisa la humedad del sustrato con más frecuencia: bajo luz LED intensa el árbol transpira más agua."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Comprueba que el casquillo de tu flexo o portalámparas soporte al menos 60W y sea de cerámica o metal; los portalámparas plásticos baratos pueden deformarse con bombillas de 36W."
+      }
+    },
+    {
+      "id": "ajuste-segun-estacion",
+      "heading": "Cómo ajustar las horas de LED entre invierno y verano.",
+      "paragraphs": [
+        "Si tu bonsái vive todo el año dentro de casa sin acceso a balcón, mantén unas 11–12 horas diarias en primavera-verano y baja suavemente a 9–10 horas en diciembre y enero para acompañar el ritmo estacional natural.",
+        "Si tienes terraza y sacas el Ficus fuera en primavera, apaga el foco durante los meses cálidos y vuelve a utilizarlo únicamente desde octubre hasta abril cuando metas los árboles al interior.",
+        "Recuerda también aclimatar gradualmente cualquier árbol recién comprado antes de exponerlo a doce horas de LED potente a corta distancia: empieza a 55 cm durante la primera semana y baja poco a poco hasta los 35–40 cm definitivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una bombilla LED normal de casa sirve para un bonsái?",
+      "answer": "Muy poco. Las bombillas domésticas de 8–10W están pensadas para iluminar al ojo humano, no para alcanzar la densidad de fotones (PPFD) que necesita un árbol leñoso para fotosintetizar."
+    },
+    {
+      "question": "¿Puedo mantener un bonsái de pino o arce japonés en interior con LED?",
+      "answer": "No a largo plazo. Aunque la luz LED ayude temporalmente, las especies templadas de exterior necesitan el frío real del invierno para entrar en dormancia."
+    },
+    {
+      "question": "¿Cuánto consume al mes una bombilla SANSI de 36W encendida 12 horas al día?",
+      "answer": "Consume 0,43 kWh diarios (unos 13 kWh al mes), lo que supone apenas entre 2 y 3 euros mensuales en la factura eléctrica habitual."
+    }
+  ]
+}

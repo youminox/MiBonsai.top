@@ -1,0 +1,136 @@
+{
+  "id": 219,
+  "slug": "calendario-tareas-bonsai-otono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Calendario de Tareas de Bonsái en Otoño: Lignificación y Abono PK",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai otono calendario: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai otono calendario",
+  "secondaryKeywords": [
+    "cuidados bonsai otono calendario",
+    "lombrico bonsái otoño pk",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Otoño PK"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calendario Estacional",
+    "material": "Abono PK 0-10-10 / Limpieza",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Otoño (Septiembre - Noviembre)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario de tareas de bonsái en otoño tiene como prioridad lignificar los brotes del año y acumular reservas radiculares antes de la latencia invernal. Para lograrlo, cambia el fertilizante rico en nitrógeno por un abono específico de otoño alto en fósforo y potasio (PK), realiza el trasplante otoñal seguro en coníferas si tu clima es suave y limpia las acículas viejas en pinos.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Otoño (Abono Líquido Rico en Fósforo y Potasio PK)",
+      "badge": "Especial Otoño",
+      "bestFor": "Endurecer brotes tiernos, reforzar raíces y potenciar el color otoñal sin provocar brotación tardía débil",
+      "materialSpec": "Fertilizante líquido equilibrado bajo en N y rico en P-K",
+      "dimensionSpec": "Botella 250 ml / 500 ml con tapón dosificador",
+      "originSpec": "Formulación específica española",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": [
+        "Cero o mínimo nitrógeno para evitar brotes heladizos",
+        "Asimilación rápida en riego semanal otoñal",
+        "Favorece la lignificación de madera nueva y yemas florales"
+      ],
+      "pros": [
+        "Permite seguir nutriendo el árbol en septiembre y octubre sin riesgo de que saque hojas tiernas antes de las heladas.",
+        "Mejora la resistencia celular al frío invernal."
+      ],
+      "cons": [
+        "Al ser líquido, debe aplicarse siempre sobre sustrato previamente húmedo."
+      ],
+      "analysis": "Seguir abonando con nitrógeno alto en octubre es uno de los errores otoñales más comunes: el árbol emite brotes verdes fuera de tiempo que se queman con la primera helada de noviembre. Un abono PK específico como Lombrico Bonsái Otoño redirige la energía hacia el engrosamiento de raíces, la maduración de yemas de flor y la lignificación de la madera.",
+      "queryES": "lombrico bonsai otono abono",
+      "queryUS": "autumn bonsai fertilizer low nitrogen pk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambio-abono-pk-otono",
+      "heading": "Por qué cambiar a abono PK (fósforo y potasio) entre septiembre y noviembre.",
+      "paragraphs": [
+        "Con la llegada de las noches frescas de septiembre, los bonsáis abandonan el crecimiento vegetativo de hojas nuevas y comienzan a almacenar azúcares y almidón en el tronco y las raíces para sobrevivir al invierno. Si mantienes abonos ricos en nitrógeno, fuerzas al árbol a seguir estirando brotes tiernos incapaces de lignificar a tiempo.",
+        "Sustituir la nutrición por un fertilizante rico en Fósforo (P) y Potasio (K) —como Lombrico Bonsái Otoño o abonos sólidos específicos sin nitrógeno— cumple tres funciones clave: acelera la maduración leñosa de las ramas del año, fortalece las paredes celulares frente a heladas y multiplica la formación de botones florales en manzanos, azaleas y prunus para la próxima primavera."
+      ]
+    },
+    {
+      "id": "tareas-por-mes-otono",
+      "heading": "Hoja de ruta de septiembre a noviembre según grupo de especies.",
+      "paragraphs": [
+        "El otoño es una de las estaciones más agradecidas para trabajar bonsáis porque el calor extremo ha pasado y la savia circula con calma. Es el momento estrella para limpiar la estructura interna de coníferas y preparar los árboles tropicales para su regreso al interior."
+      ],
+      "table": {
+        "caption": "Calendario otoñal de tareas por mes y especie",
+        "headers": ["Mes", "Caducos (Arce, Olmo, Haya)", "Coníferas (Pino, Enebro)", "Tropicales (Ficus, Carmona)"],
+        "rows": [
+          ["Septiembre", "Retirar restos de abono N; iniciar abono PK; quitar malla sombreo", "Limpieza de acículas viejas (2 años) en pinos", "Último mes fuerte de crecimiento exterior; vigilar plagas"],
+          ["Octubre", "Disfrutar coloración; limpieza de hojas secas del sustrato", "Ventana de trasplante otoñal en climas suaves; alambrado", "Entrar a interior luminoso cuando bajen de 12 °C"],
+          ["Noviembre", "Poda estructural tras caída total de hoja; vigilar alambre", "Suspender abono; limpieza de ramas secas", "Reducir riego; alejar de radiadores y corrientes"]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-coniferas-y-caducos",
+      "heading": "Limpieza de acículas viejas en pinos y selección invernal en caducos.",
+      "paragraphs": [
+        "En septiembre y principios de octubre, los pinos (silvestre, negro y pentaphylla) amarillean de forma natural sus acículas viejas de hace dos años. Retirarlas suavemente tirando en el sentido de la rama y aclarando las zonas demasiado tupidas permite que el sol otoñal entre hasta las yemas internas y evita la aparición de cochinillas en invierno.",
+        "En los caducos, espera a que caiga por completo la hoja en noviembre para ver el esqueleto desnudo. En ese momento puedes realizar la poda de limpieza eliminando ramitas secas, brotes que cruzan hacia el tronco o en cruz, y revisar si algún alambre colocado en verano empieza a clavarse antes de que engorde la corteza."
+      ],
+      "callout": {
+        "label": "Higiene contra hongos",
+        "text": "Recoge siempre las hojas caídas de la superficie de la maceta en otoño. Dejarlas pudrir sobre el sustrato sirve de refugio invernal para esporas de oídio, roya y larvas de plagas."
+      }
+    },
+    {
+      "id": "regreso-tropicales-interior",
+      "heading": "Cómo meter los bonsáis tropicales dentro de casa sin caída masiva de hojas.",
+      "paragraphs": [
+        "El choque térmico y lumínico de pasar un Ficus o una Sageretia del balcón soleado a un salón con calefacción suele provocar pérdida de hojas en noviembre. Haz la transición con orden:"
+      ],
+      "bullets": [
+        "Mete los árboles antes de que las noches bajen de 10–12 °C para evitar estrés por frío y caída brusca.",
+        "Aplica una pulverización preventiva de jabón potásico con neem antes de entrarlos para no meter pulgón ni araña roja en casa.",
+        "Ubícalos pegados a la ventana más luminosa (o bajo lámpara LED de cultivo) y espacia los riegos según se seque la akadama.",
+        "Evita colocarlos encima de radiadores o junto a puertas de terraza con corrientes heladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo trasplantar un bonsái en otoño en lugar de esperar a primavera?",
+      "answer": "En climas mediterráneos o templados sin heladas tempranas fuertes, el inicio del otoño (septiembre-octubre) es muy bueno para trasplantar pinos, olivos o caducos resistentes porque el suelo aún está templado y generan raíces antes del frío. En zonas de heladas severas es más seguro esperar a primavera."
+    },
+    {
+      "question": "¿Por qué mis arces no se ponen rojos en otoño y solo se secan marrones?",
+      "answer": "Los colores intensos de otoño requieren contraste entre días soleados suaves y noches frescas (5–10 °C), además de buena hidratación sin agua calcárea ni viento seco en verano que queme las hojas antes de tiempo."
+    },
+    {
+      "question": "¿Hasta qué fecha exacta debo seguir aplicando el abono PK de otoño?",
+      "answer": "Aplícalo hasta que los caducos pierdan la mayor parte de sus hojas o hasta mediados/finales de noviembre en coníferas, momento en que el árbol entra en latencia y deja de absorber nutrientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

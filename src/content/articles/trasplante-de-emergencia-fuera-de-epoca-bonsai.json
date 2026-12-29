@@ -1,0 +1,134 @@
+{
+  "id": 80,
+  "slug": "trasplante-de-emergencia-fuera-de-epoca-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Trasplante de Emergencia Fuera de Época: Cómo Salvarlo sin Tocar Raíces",
+  "metaDescription": "Guía de rescate para trasplante de emergencia en bonsái fuera de época: técnica de falso trasplante sin podar raíces, cuidados post-operación y bioestimulantes.",
+  "primaryKeyword": "trasplante de emergencia bonsai",
+  "secondaryKeywords": [
+    "trasplante de emergencia bonsai",
+    "superthrive vitamin solution",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Superthrive Vitamin Solution"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Rescate y Trasplante",
+    "material": "Pómice / Bioestimulante",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Urgencias en cualquier mes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un bonsái sufre encharcamiento grave, maceta rota o sustrato podrido en pleno verano o invierno, nunca hagas un trasplante tradicional podando raíces: realiza un falso trasplante de emergencia. Extrae el cepellón íntegro sin deshacer el núcleo, pásalo a una maceta algo más amplia y rellena los huecos con piedra pómice o akadama gruesa muy aireada para recuperar oxígeno sin provocar shock.",
+  "products": [
+    {
+      "name": "Superthrive Vitamin Solution (Bioestimulante B1 y Hormonas)",
+      "badge": "Apoyo en Rescates",
+      "bestFor": "Reducir el estrés tras un falso trasplante de emergencia o caída accidental de maceta",
+      "materialSpec": "Solución concentrada con vitamina B1 y ácido naftalenacético",
+      "dimensionSpec": "Frascos de 120 ml / 480 ml (dosis muy bajas)",
+      "originSpec": "Formulación USA clásica",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–28 € / USD",
+      "keySpecs": ["No quema raíces sensibles", "Alta concentración por gota", "Compatible con riego post-trasplante"],
+      "pros": [
+        "No aporta NPK agresivo que pueda deshidratar raíces dañadas tras una urgencia.",
+        "Un frasco pequeño dura años aplicando apenas unas gotas por litro de agua."
+      ],
+      "cons": [
+        "No sustituye nunca a la corrección física del drenaje ni al sustrato aireado."
+      ],
+      "analysis": "En un rescate fuera de época está prohibido aplicar fertilizantes químicos o abonos orgánicos fuertes porque las raíces estresadas no pueden procesarlos. Un bioestimulante suave con vitamina B1 como Superthrive, aplicado en el primer riego de asentamiento, ayuda a mitigar el estrés hídrico mientras las puntas radiculares se reactivan en el nuevo sustrato drenante.",
+      "queryES": "superthrive vitamin solution bonsai",
+      "queryUS": "superthrive vitamin solution bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-esta-justificado-trasplante-emergencia",
+      "heading": "Cuándo es obligatorio actuar fuera de época y cuándo es mejor esperar.",
+      "paragraphs": [
+        "Trasplantar un árbol con hojas abiertas en julio o en mitad de una ola de frío invernal rompe su equilibrio entre absorción radicular y transpiración foliar. Por eso, si un bonsái recién comprado está sano pero tiene tierra fea o una maceta que no te gusta, la decisión más inteligente es esperar a su ventana natural de primavera.",
+        "El trasplante de emergencia solo se justifica ante cuatro escenarios críticos: maceta partida tras una caída por viento, asfixia radicular severa con charcos persistentes y olor a podredumbre, presencia de larvas devoradoras de raíces (como otiorrinco) o derrame accidental de algún producto tóxico sobre el sustrato."
+      ],
+      "table": {
+        "caption": "Decisión rápida: esperar a primavera vs falso trasplante de emergencia",
+        "headers": ["Situación Detectada", "Acción Recomendada", "Motivo Técnico"],
+        "rows": [
+          ["Maceta rota en caída, cepellón intacto", "Falso trasplante inmediato sin podar", "Evita desecación de raíces expuestas al aire"],
+          ["Agua estancada >1 min y hojas amarillas", "Falso trasplante urgente a maceta mayor", "Devuelve oxígeno lateral sin cortar raíces vivas"],
+          ["Sustrato de vivero duro, pero árbol vigoroso", "Esperar a primavera (ajustando riego)", "Podar raíces en verano puede secar la copa"],
+          ["Maceta pequeña estética que quieres cambiar", "Esperar a época de trasplante", "El cambio estético nunca justifica el riesgo"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-falso-trasplante",
+      "heading": "Cómo ejecutar el falso trasplante sin tocar el núcleo de raíces.",
+      "paragraphs": [
+        "El secreto del falso trasplante (slip-potting) consiste en tratar el cepellón como si fuera un bloque frágil de cristal: cuanto menos rompas las raicillas activas que aún sostienen la copa, mayor será la tasa de supervivencia."
+      ],
+      "bullets": [
+        "1. Prepara una maceta o colador de entrenamiento entre 3 y 5 cm más ancho y profundo que el actual, con mallas en los agujeros de drenaje.",
+        "2. Coloca en el fondo una capa base de piedra pómice o lava volcánica de 4–6 mm para asegurar evacuación instantánea del agua.",
+        "3. Desalambrar los anclajes antiguos y extrae el cepellón entero en bloque. No peines ni cortes raíces sanas; retira únicamente con los dedos el barro suelto exterior o raíces claramente negras y podridas si hay infección.",
+        "4. Asienta el bloque en el centro de la nueva maceta, ancla el tronco con alambre suave si baila y rellena todo el perímetro con piedra pómice pura o mezcla 50 % akadama + 50 % pómice.",
+        "5. Riega a fondo hasta que salga agua limpia y deja escurrir en sombra luminosa."
+      ]
+    },
+    {
+      "id": "cuidados-criticos-post-rescate",
+      "heading": "Recuperación en sombra luminosa y manejo de humedad tras la urgencia.",
+      "paragraphs": [
+        "Durante las tres o cuatro semanas siguientes al rescate, el árbol debe permanecer protegido del sol directo de mediodía y de las corrientes de viento seco. Si el árbol es un caduco o tropical en pleno verano con mucha masa foliar, puedes reducir ligeramente un 20 % de las hojas más grandes (cortando la lámina por la mitad, dejando el peciolo) para bajar la demanda de agua mientras nuevas raíces colonizan el borde de pómice."
+      ],
+      "callout": {
+        "label": "Prohibido abonar",
+        "text": "No apliques abono sólido ni fertilizante NPK durante al menos 30 a 45 días tras un trasplante de emergencia. Espera a ver brotación nueva firme."
+      }
+    },
+    {
+      "id": "casos-especiales-invierno-verano",
+      "heading": "Ajustes clave si la urgencia ocurre en pleno invierno o en ola de calor.",
+      "paragraphs": [
+        "Si el falso trasplante de emergencia ocurre en invierno con heladas nocturnas, resguarda el bonsái recién colocado en un invernadero frío, porche acristalado o garaje luminoso sin calefacción para que las raíces nuevas no sufran congelación en la pómice húmeda.",
+        "Si la urgencia se produce en julio o agosto, coloca el árbol sobre una bandeja con grava húmeda (sin que el agua toque el fondo de la maceta) bajo malla de sombreo del 50 % y evita cualquier exposición al viento cálido durante los primeros veinte días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un colador de plástico en lugar de una maceta cerámica para el rescate?",
+      "answer": "Sí, de hecho un colador rígido o maceta de rejilla es una de las mejores herramientas de rescate en bonsái: multiplica la entrada lateral de oxígeno por toda la pared y acelera la recuperación de raíces blancas en semanas."
+    },
+    {
+      "question": "¿Qué hago si el cepellón viene en una bola de arcilla dura que no absorbe nada?",
+      "answer": "Si el centro es arcilla impermeable en pleno verano, perfora con cuidado 4 o 5 agujeros verticales con un palillo de bambú sin desgarrar raíces gruesas, rellena esos canales con pómice fina y rodea todo el cepellón con sustrato granular."
+    },
+    {
+      "question": "¿Cuándo podré volver el árbol a su maceta definitiva?",
+      "answer": "No tengas prisa: deja que pase el resto de la temporada recuperando vigor y realiza el trasplante definitivo con limpieza completa del cepellón antiguo en la siguiente primavera (o dentro de dos años si quedó muy débil)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

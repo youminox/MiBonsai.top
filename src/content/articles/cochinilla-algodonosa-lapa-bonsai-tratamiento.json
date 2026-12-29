@@ -1,0 +1,132 @@
+{
+  "id": 82,
+  "slug": "cochinilla-algodonosa-lapa-bonsai-tratamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Cómo Eliminar Cochinilla Algodonosa y Cochinilla Lapa en Bonsáis",
+  "metaDescription": "Guía efectiva para eliminar cochinilla algodonosa y cochinilla lapa en bonsáis: detección temprana, limpieza manual, jabón potásico y prevención sin quemar hojas.",
+  "primaryKeyword": "cochinilla en bonsai como eliminar",
+  "secondaryKeywords": [
+    "cochinilla en bonsai como eliminar",
+    "jabón potásico concentrado",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Jabón Potásico Concentrado"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Control de Plagas",
+    "material": "Jabón potásico / Alcohol / Neem",
+    "speciesFit": "Ficus, Olivo, Carmona y Cítricos",
+    "seasonality": "Primavera - Verano / Interior todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar la cochinilla algodonosa y la cochinilla lapa en un bonsái combina acción mecánica y contacto: retira los adultos visibles con un bastoncillo humedecido en alcohol al 70 % y pulveriza toda la copa —especialmente el envés de las hojas y las axilas— con jabón potásico diluido cada 5–7 días durante tres ciclos para asfixiar las ninfas recién nacidas sin dañar el árbol.",
+  "products": [
+    {
+      "name": "Jabón Potásico Concentrado Ecológico (1 L con Dosificador)",
+      "badge": "Tratamiento Base Seguro",
+      "bestFor": "Disolver la cubierta cerosa protectora de cochinillas, pulgones y moscas blancas sin toxicidad doméstica",
+      "materialSpec": "Sales potásicas de ácidos grasos vegetales",
+      "dimensionSpec": "Botella 1 litro concentrada (rinde hasta 50–100 L)",
+      "originSpec": "Uso autorizado en jardinería ecológica",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–20 € / USD",
+      "keySpecs": ["Sin plazo de seguridad en casa", "Limpia la melaza y negrilla", "Biodegradable y suave con brotes"],
+      "pros": [
+        "Disuelve el escudo ceroso de las cochinillas jóvenes y limpia al instante la melaza pegajosa de las hojas.",
+        "Se puede aplicar con seguridad en balcones o interiores bien ventilados sin olores químicos persistentes."
+      ],
+      "cons": [
+        "Actúa por contacto: requiere mojar bien cada rincón y repetir la aplicación semanalmente."
+      ],
+      "analysis": "Muchos insecticidas convencionales resbalan sobre el caparazón ceroso de la cochinilla lapa o la pelusa blanca de la algodonosa. El jabón potásico rompe esa barrera lipídica y deshidrata al insecto por contacto directo, además de arrastrar la melaza que atrae a las hormigas y al hongo negrilla.",
+      "queryES": "jabon potasico concentrado plantas bonsai",
+      "queryUS": "insecticidal potassium soap concentrate plants"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-algodonosa-vs-lapa",
+      "heading": "Cómo distinguir la cochinilla algodonosa de la cochinilla lapa (escudo).",
+      "paragraphs": [
+        "Ambas plagas son insectos chupadores que clavan su estilete en brotes tiernos, nervios foliares y corteza joven para succionar savia, debilitando el bonsái y dejando hojas pegajosas. Sin embargo, su coraza protectora exige un pequeño ajuste en la forma de atacarlas.",
+        "La cochinilla algodonosa (Pseudococcidae) parece pequeños copos de algodón blanco pegados en las axilas de las hojas de Ficus, Carmona y Crassula. La cochinilla lapa o caparazón (Coccidae), muy frecuente en Olivos, Cítricos y Acebos, forma costras ovaladas marrones o negras pegadas con fuerza a las ramas que a simple vista parecen verrugas de la propia corteza."
+      ],
+      "table": {
+        "caption": "Comparativa de síntomas y método de ataque según tipo de cochinilla",
+        "headers": ["Tipo de Cochinilla", "Aspecto Visual", "Especies Más Afectadas", "Primer Paso Clave"],
+        "rows": [
+          ["Cochinilla Algodonosa", "Masas blancas algodonosas en axilas y envés", "Ficus, Carmona, Serissa, Jade", "Bastoncillo con alcohol + jabón potásico"],
+          ["Cochinilla Lapa / Escudo", "Escudos duros marrones o negros en tallos", "Olivo, Cítricos, Laurel, Camelia", "Raspar escudos suavemente + aceite parafínico o jabón + neem"],
+          ["Melaza y Negrilla (Secundaria)", "Hojas pegajosas cubiertas de hollín negro", "Cualquier especie atacada semanas", "Lavar con jabón potásico y controlar hormigas"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-erradicacion-3-ciclos",
+      "heading": "Protocolo completo en 3 pasos para erradicar la plaga sin rebrote.",
+      "paragraphs": [
+        "El fallo más común al tratar cochinilla es pulverizar una sola vez y dar el problema por resuelto. Las hembras adultas esconden huevos bajo su escudo o masa algodonosa que eclosionan escalonadamente durante dos semanas. Si no repites el tratamiento, las ninfas jóvenes vuelven a colonizar el árbol."
+      ],
+      "bullets": [
+        "1. Aísla y limpia manualmente: separa el bonsái de otros árboles sanos. Moja un bastoncillo de algodón o pincel fino en alcohol isopropílico o etílico al 70 % y retira uno a uno todos los adultos visibles; en cochinilla lapa, levanta las costras con un palillo de madera sin herir la corteza.",
+        "2. Pulverización envolvente al atardecer: diluye jabón potásico según fabricante (habitualmente 10–15 ml por litro de agua blanda o reposada) y pulveriza a fondo por arriba, por debajo de cada hoja y en las grietas de la corteza. Si el ataque es severo, añade 3–5 ml/L de aceite de neem emulsionado.",
+        "3. Repite el día 7 y el día 14: aunque ya no veas adultos, realiza dos pasadas semanales adicionales para eliminar las larvas móviles recién nacidas antes de que formen caparazón."
+      ]
+    },
+    {
+      "id": "prevencion-hormigas-y-ventilacion",
+      "heading": "Por qué las hormigas traen de vuelta la cochinilla (y cómo evitarlo).",
+      "paragraphs": [
+        "Si ves hormigas subiendo y bajando por el tronco de tu bonsái, busca cochinillas o pulgones de inmediato. Las hormigas protegen a las cochinillas de depredadores naturales como las mariquitas porque se alimentan de la melaza azucarada que excretan, llegando incluso a transportar ninfas a brotes limpios.",
+        "Además, las cochinillas prosperan especialmente en ambientes secos, estancados y con exceso de abono nitrogenado que produce brotes demasiado blandos. Mejora la ventilación entre árboles, evita sobreabonar con nitrógeno puro y revisa el envés de las hojas cada vez que riegues."
+      ],
+      "callout": {
+        "label": "Hora segura de pulverización",
+        "text": "Pulveriza siempre jabón potásico o aceites al caer la tarde, nunca bajo sol directo ni con temperaturas superiores a 30 °C, para evitar quemaduras solares en el follaje."
+      }
+    },
+    {
+      "id": "revision-preventiva-estacional",
+      "heading": "Calendario de revisión preventiva para detectar cochinillas antes de que se extiendan.",
+      "paragraphs": [
+        "La cochinilla raramente aparece de un día para otro en toda la copa: suele empezar con dos o tres hembras ocultas en la cara inferior de las hojas más bajas o en las grietas de la corteza junto al primer nudo. Revisar semanalmente el envés de cinco o seis hojas mientras riegas te permite frenar cualquier foco con un simple bastoncillo antes de necesitar tratamientos completos.",
+        "En primavera y final de verano, evita el exceso de abonos líquidos muy ricos en nitrógeno rápido que generan tejidos blandos vulnerables, y mantén una separación mínima de diez centímetros entre macetas para que no salten de un árbol a otro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El alcohol al tocar las hojas con el bastoncillo puede quemar el bonsái?",
+      "answer": "Aplicado puntualmente con un bastoncillo sobre el insecto y evaporándose al aire en segundos no daña hojas maduras de Ficus u Olivo. Evita pulverizar alcohol puro sobre toda la copa o sobre brotes muy tiernos de Arce japonés."
+    },
+    {
+      "question": "¿Cómo quito la capa negra (negrilla) que ha quedado sobre las hojas?",
+      "answer": "La negrilla es un hongo superficial que crece sobre la melaza pegajosa. Al lavar las hojas con jabón potásico y aclarar con agua limpia al día siguiente, esa costra negra se reblandece y desaparece poco a poco sin necesidad de fungicidas fuertes."
+    },
+    {
+      "question": "¿Puedo usar un insecticida sistémico si la plaga vuelve cada mes?",
+      "answer": "Si cultivas en exterior y un ataque persistente de cochinilla lapa en madera gruesa no remite tras tres ciclos ecológicos, un insecticida sistémico autorizado aplicado en riego o pulverización resulta muy eficaz; en interior evita químicos volátiles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

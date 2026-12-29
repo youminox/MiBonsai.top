@@ -1,0 +1,139 @@
+{
+  "id": 67,
+  "slug": "clasificacion-tamanos-bonsai-mame-shohin-omono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Clasificación Oficial de Tamaños de Bonsái: Mame, Shohin, Chuhin y Omono",
+  "metaDescription": "Guía práctica en español sobre tamanos de bonsai shohin mame: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "tamanos de bonsai shohin mame",
+  "secondaryKeywords": [
+    "tamanos de bonsai shohin mame",
+    "el libro del bonsái (peter warren dk)",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "El Libro del Bonsái (Peter Warren DK)"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Clasificación y Escala",
+    "material": "Estándares de exposición japonesa",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Referencia permanente"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tamaños oficiales de bonsái se miden desde el borde superior de la maceta hasta el ápice del árbol (o su envergadura horizontal en estilos en cascada): Keshitsubo (hasta 5 cm), Mame (5–15 cm), Shohin (hasta 20–21 cm), Kifu (21–40 cm), Chuhin (40–60 cm) y Omono o Dai (más de 60 cm, manejados entre dos personas).",
+  "products": [
+    {
+      "name": "El Libro del Bonsái (Peter Warren, Editorial DK) en Español",
+      "badge": "Manual Visual de Referencia",
+      "bestFor": "Dominar proporciones, estilos, tamaños oficiales y mantenimiento de más de 80 especies",
+      "materialSpec": "Edición ilustrada en tapa dura con fotografías paso a paso",
+      "dimensionSpec": "224 páginas a todo color",
+      "originSpec": "Autor británico formado en Japón (Dorling Kindersley)",
+      "useLevel": "Principiante a intermedio",
+      "priceRange": "22–30 € / USD",
+      "keySpecs": [
+        "Fichas claras por especie y estación",
+        "Diagramas visuales de estilos y escalas",
+        "Traducción cuidada al español"
+      ],
+      "pros": [
+        "Explica con claridad visual cómo mantener la escala de hojas y ramas en árboles shohin frente a ejemplares grandes.",
+        "Ideal como libro de consulta rápida en el banco de trabajo."
+      ],
+      "cons": [
+        "Los aficionados muy avanzados en técnicas de coníferas japonesas buscarán monografías más especializadas."
+      ],
+      "analysis": "Comprender las categorías de tamaño en bonsái evita errores comunes como plantar un árbol de hojas grandes en formato shohin o usar macetas desproporcionadas. El manual de Peter Warren publicado por DK ilustra con rigor japonés cómo adaptar la densidad de ramificación, el tamaño de hoja y la estética de exposición a cada escala.",
+      "queryES": "el libro del bonsai peter warren dk",
+      "queryUS": "bonsai peter warren dk book"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-mide-un-bonsai",
+      "heading": "Cómo se mide oficialmente la altura de un bonsái antes de clasificarlo.",
+      "paragraphs": [
+        "Un error muy frecuente al leer medidas en concursos o tiendas es incluir la altura de la maceta en el cálculo total. Según las asociaciones japonesas de referencia como la Nippon Bonsai Association, la altura oficial de un bonsái recto o inclinado se mide desde la superficie del sustrato (el borde superior de la maceta) hasta el punto más alto del ápice.",
+        "En estilos en cascada (Kengai) o semicascada (Han-kengai), donde la copa cuelga por debajo de la base cerámica, la medida válida no es la altura vertical sino la distancia total desde el punto más alto del tronco hasta la punta más baja o lejana de la cascada."
+      ]
+    },
+    {
+      "id": "tabla-oficial-tamanos",
+      "heading": "Tabla completa de tamaños: de los diminutos Keshitsubo a los monumentales Omono.",
+      "paragraphs": [
+        "Cada categoría implica no solo una altura distinta, sino también un manejo técnico diferente en riego, granulometría del sustrato y frecuencia de trasplante."
+      ],
+      "table": {
+        "caption": "Clasificación estándar de tamaños de bonsái y manejo recomendado",
+        "headers": ["Categoría", "Altura / Medida", "Manejo Físico", "Granulometría de Sustrato"],
+        "rows": [
+          ["Keshitsubo / Shito", "3 – 8 cm", "Cabe en la yema de los dedos", "Muy fina (1–2 mm), riego varias veces al día"],
+          ["Mame", "8 – 15 cm", "Cabe en la palma de una mano", "Fina (2–3 mm), trasplante anual o bianual"],
+          ["Shohin", "15 – 20/21 cm", "Se levanta fácilmente con una mano", "Fina-media (2–4 mm), exposición en estanterías"],
+          ["Kifu", "21 – 40 cm", "Tamaño medio-pequeño manejable", "Media (3–5 mm), muy versátil en balcones"],
+          ["Chuhin", "40 – 60 cm", "Requiere ambas manos (1 persona)", "Media-gruesa (4–6 mm), equilibrio ideal en jardín"],
+          ["Omono / Dai", "60 – 120 cm+", "Requiere 2 o más personas", "Gruesa (5–8 mm), macetas profundas y estables"]
+        ]
+      }
+    },
+    {
+      "id": "retos-de-cultivo-mame-y-shohin",
+      "heading": "Por qué los bonsáis diminutos (Mame y Shohin) son más exigentes que los medianos.",
+      "paragraphs": [
+        "Muchas personas compran un bonsái minúsculo de 12 cm pensando que dará menos trabajo que uno de 45 cm. En realidad ocurre exactamente lo contrario: cuanta menos tierra cabe en la maceta, menor es el margen de error frente al calor, el viento o un olvido de riego.",
+        "En un Mame o Shohin, las raíces llenan la maceta en una sola temporada y el agua se agota en horas durante julio. Además, para que un árbol de 18 cm parezca un roble o un arce centenario en miniatura, debes elegir especies de hoja naturalmente pequeña (Olmo chino, Acer palmatum Kashima, Cotoneaster, Juniperus shimpaku) y aplicar pinzados frecuentes para mantener entrenudos cortos."
+      ],
+      "callout": {
+        "label": "El tamaño ideal para empezar",
+        "text": "Si estás empezando tu colección, los tamaños Kifu y Chuhin (entre 25 y 50 cm de altura) ofrecen el mejor equilibrio: tienen suficiente volumen de sustrato para perdonar pequeños retrasos de riego y caben sin problemas en cualquier terraza o alféizar amplio."
+      }
+    },
+    {
+      "id": "como-elegir-tamano-para-tu-espacio",
+      "heading": "Criterios prácticos para elegir el tamaño adecuado según tu vivienda.",
+      "paragraphs": [
+        "Antes de enamorarte de un ejemplar grande o minúsculo, evalúa tus rutinas reales de riego, espacio y transporte."
+      ],
+      "bullets": [
+        "Si pasas muchas horas fuera de casa en verano y no tienes riego automático, evita los Mame y apuesta por tamaños Kifu o Chuhin.",
+        "Si cultivas en un balcón estrecho con límite de peso, los Shohin te permiten disfrutar de diez árboles distintos en el espacio de una sola jardinera.",
+        "Si tienes jardín y quieres trabajar troncos potentes de exposición con madera muerta, los Chuhin y Omono pequeños lucen imponentes.",
+        "Adapta siempre la granulometría de la akadama al tamaño de la maceta: grano fino para macetas bajas shohin y grano medio-grueso para ejemplares grandes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es exactamente el límite de altura de un bonsái Shohin?",
+      "answer": "En las exposiciones oficiales de la Asociación Japonesa de Shohin (All Japan Shohin Bonsai Association), el límite estricto tradicional es de 20 cm (algunas federaciones occidentales admiten hasta 21 o 25 cm en categorías especiales), medidos desde el borde de la maceta hasta el ápice."
+    },
+    {
+      "question": "¿Un bonsái Mame puede crecer y convertirse en Chuhin?",
+      "answer": "Sí, si lo pasas a una maceta de entrenamiento amplia o al suelo del jardín y dejas crecer ramas de sacrificio sin podar durante varios años, cualquier árbol joven puede ganar altura y grosor para pasar a una categoría superior."
+    },
+    {
+      "question": "¿Qué especie queda peor en tamaño Shohin?",
+      "answer": "Las especies de hoja naturalmente grande que apenas reducen su tamaño foliar, como el Roble común de hoja ancha, el Castaño de Indias o el Ficus lyrata, pierden toda ilusión de escala en macetas menores de 20 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "glosario-vocabulario-japones-bonsai-nebari-jin",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

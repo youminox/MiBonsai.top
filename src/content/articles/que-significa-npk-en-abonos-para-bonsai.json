@@ -1,0 +1,138 @@
+{
+  "id": 130,
+  "slug": "que-significa-npk-en-abonos-para-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Qué Significan las Siglas NPK y los Micronutrientes en el Abono Bonsái",
+  "metaDescription": "Guía práctica en español sobre que significa npk abono bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "que significa npk abono bonsai",
+  "secondaryKeywords": [
+    "que significa npk abono bonsai",
+    "growth technology bonsai focus",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Growth Technology Bonsai Focus"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Nutrición Vegetal",
+    "material": "Nitrógeno, Fósforo, Potasio y Quelatos",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Primavera a Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las siglas NPK en cualquier abono para bonsái indican el porcentaje en peso de los tres macronutrientes principales: Nitrógeno (N) para hojas y brotes verdes, Fósforo (P) para raíces y floración, y Potasio (K) para lignificar madera y resistir frío y sequía. Como los sustratos minerales (akadama y pómez) carecen de nutrientes propios, necesitas además micronutrientes quelatados como hierro, magnesio y calcio para evitar clorosis.",
+  "products": [
+    {
+      "name": "Growth Technology Bonsai Focus Fertilizante Líquido Equilibrado (300 ml / 1 L)",
+      "badge": "Fórmula Completa con Quelatos",
+      "bestFor": "Alimentar bonsáis en sustratos inertes de akadama o pómice con NPK equilibrado y micronutrientes asimilables",
+      "materialSpec": "Solución mineral pura con ácidos húmicos/fúlvicos y oligoelementos quelatados",
+      "dimensionSpec": "Botella de 300 ml o 1 litro · Dosificación 5 ml/L",
+      "originSpec": "Fabricado en Reino Unido (Growth Technology)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–24 € / USD",
+      "keySpecs": [
+        "Libre de urea agresiva; absorción radicular inmediata",
+        "Incluye hierro (Fe), manganeso, zinc, boro y cobre quelatados",
+        "Ideal para uso semanal diluido en el agua de riego"
+      ],
+      "pros": [
+        "No deja malos olores en interior ni atrae insectos sobre la maceta.",
+        "Corrige rápido el amarilleo internervial gracias a su perfil completo de oligoelementos."
+      ],
+      "cons": [
+        "Exige constancia semanal (a diferencia de los pellets sólidos que duran 4–6 semanas)."
+      ],
+      "analysis": "En un sustrato mineral como la akadama pura, un abono barato que solo aporte N-P-K sin micronutrientes termina mostrando carencias de hierro o magnesio a mitad de verano. Growth Technology Bonsai Focus destaca por formular una nutrición hidropónica adaptada a maceta plana, aportando macro y micronutrientes en forma inmediatamente disponible sin quemar raíces cuando se respeta la dosis de 5 ml por litro.",
+      "queryES": "growth technology bonsai focus abono liquido",
+      "queryUS": "growth technology bonsai focus liquid fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-n-p-k",
+      "heading": "Para qué sirve cada letra del código NPK en la fisiología del bonsái.",
+      "paragraphs": [
+        "Cuando lees tres números separados por guiones en una botella o saco de abono —por ejemplo 4-6-6 o 10-4-4—, estás viendo el porcentaje de Nitrógeno (N), Fósforo (P, expresado como P₂O₅) y Potasio (K, expresado como K₂O). Cada uno dirige una función biológica distinta dentro del árbol.",
+        "El Nitrógeno (N) es el motor del crecimiento vegetativo: fabrica clorofila, alarga brotes nuevos y hace crecer las hojas. El Fósforo (P) impulsa la división celular en las puntas radiculares, la transferencia de energía (ATP) y la formación de yemas florales y frutos. El Potasio (K) regula la apertura de estomas frente al calor, fortalece los tejidos vasculares, endurece la corteza y prepara las reservas de invierno."
+      ],
+      "table": {
+        "caption": "Qué proporción NPK elegir según la fase del bonsái y la época del año",
+        "headers": ["Época / Objetivo", "Perfil NPK Sugerido", "Ejemplos Reales", "Efecto en el Árbol"],
+        "rows": [
+          ["Primavera (Prebonsái en engorde)", "Alto en N (ej. 8-4-4 o 10-5-5)", "Abonos crecimiento + Biogold", "Brotación vigorosa y engorde rápido de tronco"],
+          ["Primavera / Verano (Bonsái formado)", "Equilibrado suave (ej. 4-5-5 o 5-5-5)", "Bonsai Focus / Hanagokoro", "Mantiene vigor sano sin disparar entrenudos largos"],
+          ["Otoño (Caducos, Pinos y Frutales)", "Bajo en N, alto en P y K (ej. 0-10-10 o 2-8-10)", "Abonos de otoño PK", "Madura brotes, engorda yemas de flor y protege frente a heladas"],
+          ["Invierno (Reposición)", "Sin abono en caducos; mínimo en interior", "Pausa invernal", "Evita brotes débiles fuera de temporada"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importan-micronutrientes",
+      "heading": "Los olvidados del abono: Hierro, Magnesio, Calcio y oligoelementos.",
+      "paragraphs": [
+        "En el suelo de un bosque natural, las hojas caídas y los minerales de la roca liberan decenas de elementos traza. En una maceta de bonsái de 4 cm de profundidad rellena de akadama y grava volcánica, esos micronutrientes no existen si no los añades tú o si no usas abono orgánico completo.",
+        "La falta de Hierro (Fe) o Magnesio (Mg) es la causa más común de clorosis férrica: hojas nuevas que nacen de color amarillo pálido mientras los nervios siguen verdes, muy frecuente en azaleas, arces japoneses y cítricos regados con agua caliza."
+      ],
+      "callout": {
+        "label": "Cuidado con los números muy altos",
+        "text": "Un abono agrícola 20-20-20 no es cuatro veces mejor que un 5-5-5 para bonsái. En maceta pequeña, los índices NPK altos disparan entrenudos gigantes que estropean la proporción del árbol y aumentan el riesgo de quemar raíces."
+      }
+    },
+    {
+      "id": "organico-vs-mineral-npk",
+      "heading": "Cómo cambia la lectura del NPK entre abono orgánico sólido y líquido mineral.",
+      "paragraphs": [
+        "Un saco de abono orgánico japonés como Biogold (NPK aprox. 5,5-6,5-3,5) parece tener números modestos frente a un fertilizante químico azul de jardín (15-15-15). Sin embargo, el orgánico libera sus nutrientes lentamente mediante bacterias del sustrato durante 4 a 6 semanas, aportando además aminoácidos y materia húmica sin picos salinos.",
+        "El abono líquido mineral actúa al instante en cuanto toca las raíces, lo que resulta fantástico en primavera y otoño para corregir carencias o alimentar árboles de interior, siempre que respetes la dilución indicada."
+      ],
+      "bullets": [
+        "Combina ambos mundos en exterior: base sólida orgánica en cestitas + refuerzo líquido suave cada 15 días en pico de crecimiento.",
+        "En especies de hoja pequeña ya refinadas (arces, olmos maduros), evita excesos de Nitrógeno en abril para que no saquen hojas enormes.",
+        "Riega siempre con agua sola antes de aplicar abono líquido mineral."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-lectura-npk",
+      "heading": "Errores habituales al interpretar etiquetas de NPK y cómo evitarlos.",
+      "paragraphs": [
+        "Otro fallo clásico al comprar fertilizantes en Amazon es fijarse únicamente en el primer número (Nitrógeno) sin revisar su origen químico. En macetas de bonsái sin suelo microbiano rico —especialmente en mezclas nuevas de akadama y pómice—, los abonos basados en nitrógeno ureico tardan más en transformarse y pueden acidificar o quemar si se acumulan. Buscar fórmulas con nitrógeno nítrico y amoniacal equilibrado o pellets orgánicos fermentados garantiza una asimilación limpia desde la primera semana.",
+        "Tampoco conviene abonar a ciegas en pleno agosto cuando las temperaturas superan los 34 °C: con el calor extremo muchas especies ralentizan su metabolismo y dejan de absorber sales minerales, por lo que suspender temporalmente el abonado estival protege las raíces hasta que refresque en septiembre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un abono 0-10-10 sin nitrógeno quema el bonsái en otoño?",
+      "answer": "Al no llevar nitrógeno no fuerza brotación tardía tierna que se helaría en diciembre, pero al ser mineral sí aporta sales de fósforo y potasio. Aplícalo siempre a la dosis recomendada sobre sustrato húmedo."
+    },
+    {
+      "question": "¿Sirve el abono universal de plantas verdes para un bonsái?",
+      "answer": "Sirve en caso de emergencia si lo diluyes a la mitad de la dosis indicada, porque suelen tener índices de Nitrógeno muy altos (7-5-5 o 10-4-4) pensados para macetas grandes de turba que harían crecer demasiado las hojas del bonsái."
+    },
+    {
+      "question": "¿Por qué mi abono dice NPK + MgO + Fe?",
+      "answer": "Significa que además de Nitrógeno, Fósforo y Potasio incorpora Óxido de Magnesio (clave para la clorofila) y Hierro (Fe) para prevenir el amarilleo de las hojas jóvenes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

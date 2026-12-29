@@ -1,0 +1,136 @@
+{
+  "id": 74,
+  "slug": "sintomas-exceso-riego-pudricion-raices-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Exceso de Riego y Pudrición de Raíces en Bonsáis: Cómo Actuar a Tiempo",
+  "metaDescription": "Cómo detectar y frenar la pudrición de raíces por exceso de riego en bonsáis: síntomas en hojas y sustrato, rescate paso a paso y sustrato drenante en Amazon.",
+  "primaryKeyword": "exceso de riego bonsai pudricion raices",
+  "secondaryKeywords": [
+    "exceso de riego bonsai pudricion raices",
+    "piedra pómez 3-6 mm drenante",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Piedra Pómez 3-6 mm Drenante"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sanidad Radicular",
+    "material": "Piedra pómice / Fungicida",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Todo el año (alerta en otoño/invierno)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El exceso de riego provoca pudrición de raíces cuando el sustrato permanece saturado de agua y expulsa el oxígeno, matando las raicillas finas por asfixia y hongos como Phytophthora. Lo reconocerás por hojas blandas amarillentas o puntas negras con tierra empapada, olor a pantano y corteza oscura en la base. Para salvar el árbol, suspende el riego, mejora el drenaje y trasplanta a piedra pómice aireada.",
+  "products": [
+    {
+      "name": "Piedra Pómez Volcánica 3–6 mm Cribada para Bonsái",
+      "badge": "Sustrato de Rescate",
+      "bestFor": "Rehabilitar bonsáis con raíces dañadas gracias a su máxima oxigenación y cero compactación",
+      "materialSpec": "Pómice volcánica natural neutra cribada",
+      "dimensionSpec": "Granulometría 3–6 mm · Formatos de 5 a 15 L",
+      "originSpec": "Origen volcánico",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–26 € / USD",
+      "keySpecs": ["Porosidad abierta permanente", "No se deshace en barro", "Estimula emisión rápida de raíces blancas"],
+      "pros": [
+        "Crea bolsas de aire constantes alrededor de las raíces sanas supervivientes para frenar el avance fúngico.",
+        "Permite regar sin miedo a volver a encharcar el fondo de la maceta."
+      ],
+      "cons": [
+        "Retiene menos nutrientes que la akadama, por lo que una vez recuperado el árbol conviene abonar con regularidad."
+      ],
+      "analysis": "Cuando un bonsái ha sufrido pudrición radicular, meterlo de nuevo en turba o incluso en akadama fina demasiado retentiva puede agravar la asfixia. La piedra pómice pura (o mezclada con un 20 % de lava) actúa como una unidad de cuidados intensivos: drena al instante y obliga al árbol a emitir raíces blancas nuevas y vigorosas en busca de humedad.",
+      "queryES": "piedra pomez bonsai 3-6mm drenante",
+      "queryUS": "pumice bonsai soil 3-6mm horticultural"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferenciar-exceso-de-falta-riego",
+      "heading": "Cómo distinguir el exceso de riego de la falta de agua antes de actuar.",
+      "paragraphs": [
+        "Uno de los dramas más habituales en principiantes es confundir los síntomas de raíz podrida con sequía. Cuando las raíces se pudren, dejan de bombear agua hacia la copa; por eso, las hojas superiores se marchitan y caen exactamente igual que si el árbol tuviera sed. El error fatal consiste en volver a regar todavía más, rematando el cepellón.",
+        "Para no equivocarte, toca el sustrato a dos centímetros de profundidad y observa el aspecto físico del follaje. En la falta de riego, las hojas se ponen crujientes o secas en los bordes y la tierra está polvorienta. En el exceso de riego, el sustrato se siente frío y pastoso, las hojas amarillean de forma uniforme o desarrollan manchas negruzcas blandas desde la base y el tronco presenta una zona oscura húmeda junto al cuello."
+      ],
+      "table": {
+        "caption": "Diagnóstico diferencial rápido entre exceso y falta de riego en bonsái",
+        "headers": ["Indicador Observado", "Exceso de Riego / Pudrición", "Falta de Riego / Sequía"],
+        "rows": [
+          ["Textura de hojas afectadas", "Blandas, flácidas, amarillas o con manchas negras", "Crujientes, secas, puntas marrones quebradizas"],
+          ["Tacto del sustrato a 2 cm", "Frío, empapado, pegajoso o con olor agrio", "Seco, ligero, akadama de color arena muy claro"],
+          ["Corteza en la base del tronco", "Oscurecida, húmeda o blanda al raspar suave", "Firme y seca, tejido verde bajo la epidermis"],
+          ["Aspecto de raíces al sacar bloque", "Negras, blandas, se deshacen al tirar suave", "Secas, acartonadas, pero firmes si aún viven"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-rescate-paso-a-paso",
+      "heading": "Protocolo de rescate paso a paso cuando ya hay pudrición radicular.",
+      "paragraphs": [
+        "Si confirmas que el cepellón huele a humedad estancada y el drenaje está bloqueado, actuar con rapidez marca la diferencia entre salvar el árbol o perderlo en dos semanas. Sigue este orden estricto sin aplicar fertilizantes hasta ver brotes nuevos."
+      ],
+      "bullets": [
+        "1. Detén el riego de inmediato y retira cualquier plato o cubremacetas inferior.",
+        "2. Saca el cepellón de la maceta con cuidado y elimina el barro o turba saturada lavando suavemente con agua templada si hace falta ver el estado real de las raíces.",
+        "3. Corta con tijera desinfectada todas las raíces negras, blandas y malolientes hasta llegar a tejido firme y claro.",
+        "4. Aplica un fungicida sistémico específico contra hongos de raíz (como fosetil-Al o equivalente autorizado) o espolvorea azufre/carbón vegetal en los cortes.",
+        "5. Planta en una maceta bien drenada usando piedra pómice 3–6 mm pura (o pómice con 20 % de akadama gruesa) y ancla firme el tronco.",
+        "6. Coloca el bonsái en lugar luminoso pero sin sol directo fuerte ni viento seco, y mantén una humedad ambiental moderada."
+      ]
+    },
+    {
+      "id": "cuidados-tras-rescate",
+      "heading": "Qué hacer (y qué no hacer) durante las 6 semanas posteriores.",
+      "paragraphs": [
+        "Un árbol con el sistema radicular mermado no puede soportar la misma evaporación foliar ni asimilar abonos sólidos o líquidos. Si pones abono químico sobre raíces heridas, quemarás las pocas puntas sanas que quedan por choque osmótico.",
+        "Riega únicamente cuando la capa superior de pómice empiece a secarse de verdad y pulveriza ligeramente el tronco por la mañana para reducir el estrés hídrico. En el caso de especies caducas o tropicales muy dañadas, reducir ligeramente las hojas más grandes ayuda a equilibrar la copa con la nueva capacidad reducida de las raíces."
+      ],
+      "callout": {
+        "label": "Señal de recuperación",
+        "text": "Sabrás que el bonsái ha superado la crisis cuando veas hincharse nuevas yemas en las puntas de las ramas tras 3 o 4 semanas. Solo entonces podrás retomar un abonado orgánico suave."
+      }
+    },
+    {
+      "id": "prevencion-a-largo-plazo",
+      "heading": "Cómo prevenir futuros episodios de asfixia radicular en tu colección.",
+      "paragraphs": [
+        "La prevención real empieza en la elección de la maceta y el tamizado del sustrato. Asegúrate de que los agujeros de drenaje estén cubiertos únicamente con malla plástica sujeta con alambre y evita colocar gravilla decorativa pegada o piedras pesadas que sellen la evaporación superficial.",
+        "En otoño e invierno, cuando las temperaturas caen y la evaporación del follaje se frena en seco, espacia los riegos y protege tus árboles de lluvias continuas de varios días inclinando ligeramente las macetas con un taco de madera bajo un extremo para acelerar el drenaje por gravedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo salvar un bonsái si casi todas sus raíces están negras?",
+      "answer": "Es difícil pero posible en especies vigorosas como Ficus, Olmo chino o Arce si el cambium bajo la corteza del tronco sigue verde. Lleva el árbol a pómice pura, elimina ramas secas y mantenlo protegido del sol directo y el viento."
+    },
+    {
+      "question": "¿Sirve la canela en polvo como fungicida en las raíces podridas?",
+      "answer": "La canela tiene un efecto antifúngico superficial muy leve útil en cortes pequeños, pero frente a hongos agresivos de pudrición como Phytophthora o Pythium resulta insuficiente; lo verdaderamente decisivo es eliminar la raíz muerta y pasar a sustrato granular muy aireado."
+    },
+    {
+      "question": "¿Por qué aparece moho blanco sobre la tierra cuando riego demasiado?",
+      "answer": "Ese moho suele ser un hongo saprófito que se alimenta de restos orgánicos o abono en exceso en un ambiente demasiado húmedo y sin ventilación. Aunque no siempre ataca raíces vivas, es un aviso claro de que estás regando en exceso o falta circulación de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 229,
+  "slug": "cuidados-bonsai-wisteria-glicinia-flor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Glicinia (Wisteria): Riego en Bandeja y Racimos",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai glicinia wisteria: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis",
+  "primaryKeyword": "cuidados bonsai glicinia wisteria",
+  "secondaryKeywords": [
+    "cuidados bonsai glicinia wisteria",
+    "lombrico bonsái primavera",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Primavera"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Bonsái de Flor",
+    "material": "Agua abundante + Poda estival",
+    "speciesFit": "Wisteria floribunda / Wisteria sinensis",
+    "seasonality": "Floración en Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái de glicinia (Wisteria) exige pleno sol directo, poda selectiva de zarcillos en verano para formar espolones florales y un riego extraordinariamente abundante durante primavera y verano. A diferencia de casi cualquier otra especie, cuando abre sus racimos colgantes agradece colocar la maceta parcialmente sumergida en una bandeja poco profunda con agua para evitar que las flores se marchiten en cuestión de horas.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Primavera Fertilizante Líquido Equilibrado (1 L)",
+      "badge": "Nutrición para Floración",
+      "bestFor": "Aportar nutrientes asimilables tras la caída de los racimos para recuperar vigor sin exceso foliar",
+      "materialSpec": "Abono líquido organomineral con aminoácidos y microelementos",
+      "dimensionSpec": "Botella 1000 ml con tapón dosificador",
+      "originSpec": "Formulación especializada España",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": ["Asimilación radicular rápida", "Enriquecido con hierro quelatado", "Apto para especies de flor"],
+      "pros": [
+        "Repone con rapidez las reservas consumidas por la glicinia tras emitir decenas de racimos florales.",
+        "Evita la clorosis férrica típica de las leguminosas en aguas calcáreas."
+      ],
+      "cons": [
+        "No debe aplicarse mientras las flores están abiertas o acortará su duración."
+      ],
+      "analysis": "La glicinia es una trepadora vigorosa que consume enormes cantidades de energía al abrir sus racimos en abril. Usar Lombrico Bonsái Primavera una vez finalizada la floración ayuda a reconstruir los brotes cortos que darán flor al año siguiente, aunque conviene moderar las dosis a mitad de verano para que no dispare guías largas sin botones florales.",
+      "queryES": "lombrico bonsai primavera fertilizante liquido 1l",
+      "queryUS": "liquid bonsai fertilizer spring balanced amino acids"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-y-riego-en-bandeja",
+      "heading": "El secreto de la bandeja con agua durante la floración de la glicinia",
+      "paragraphs": [
+        "La glicinia (Wisteria floribunda o Wisteria sinensis) es probablemente el bonsái más sediento de toda la colección entre abril y septiembre. Su sistema radicular carnoso demanda tanta hidratación al desplegar los racimos violetas o blancos que un solo descuido de cuatro horas al sol puede hacer caer todas las flores de golpe.",
+        "Por ello, los maestros japoneses aplican una excepción famosa con esta especie: desde que los capullos muestran color hasta que termina el calor fuerte de agosto, colocan la maceta sobre una bandeja con 1 o 2 centímetros de agua limpia, renovándola cada día para que no se estanque. Fuera de esa ventana cálida —especialmente en otoño e invierno—, retira la bandeja por completo para prevenir pudriciones."
+      ]
+    },
+    {
+      "id": "poda-para-conseguir-racimos",
+      "heading": "Cómo podar los zarcillos para lograr flores y no solo hojas largas",
+      "paragraphs": [
+        "El motivo número uno por el que una glicinia en maceta nunca florece es podar en invierno como si fuera un olmo o cortar demasiado pronto los brotes primaverales. Las flores de Wisteria nacen en yemas cortas y gordas situadas en la base de los brotes del año anterior.",
+        "Deja crecer las guías trepadoras libremente durante la primavera hasta finales de junio o principios de julio, cuando empiezan a lignificarse en su base. En ese momento, recorta cada zarcillo dejando únicamente de 3 a 4 yemas desde el tronco o rama principal. A finales de invierno, cuando ya distingas claramente las yemas redondeadas y abultadas de flor frente a las puntiagudas de hoja, realiza un último repaso eliminando las puntas sobrantes."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados clave para Wisteria en bonsái",
+        "headers": ["Estación", "Riego", "Abonado", "Poda y Trabajo"],
+        "rows": [
+          ["Primavera (Flor)", "Muy abundante / bandeja con agua", "Suspender durante floración; retomar al caer pétalos", "Retirar vainas de semillas tras marchitarse las flores"],
+          ["Verano", "Diario o dos veces al día", "Bajo en nitrógeno (PK) a partir de julio", "Podar guías largas a 3–4 nudos en julio"],
+          ["Otoño", "Reducir gradualmente al caer hoja", "Opcional potasio suave en septiembre", "Retirar bandeja de agua; proteger de sol extremo"],
+          ["Invierno", "Moderado, solo al aclarar sustrato", "Ninguno", "Diferenciar yemas gordas de flor y podar puntas en febrero"]
+        ]
+      }
+    },
+    {
+      "id": "sustrato-y-trasplante-glicinia",
+      "heading": "Sustrato drenante, maceta profunda y frecuencia de trasplante",
+      "paragraphs": [
+        "Como buena leguminosa de raíces gruesas y vigorosas, la glicinia llena la maceta en apenas un par de años. Conviene trasplantar ejemplares jóvenes cada 2 años y árboles maduros cada 3 años, justo al terminar la floración o a finales del invierno antes de que hinchen las yemas.",
+        "Utiliza una mezcla muy aireada de 60 % akadama, 20 % kiryuzuna o pómice y 20 % humus o sustrato orgánico tamizado, evitando macetas excesivamente planas que frenan su desarrollo floral. Al cortar las raíces gruesas, respeta siempre los pequeños nódulos fijadores de nitrógeno que aparecen adheridos a ellas."
+      ],
+      "callout": {
+        "label": "No dejes que forme legumbres",
+        "text": "En cuanto los racimos empiecen a marchitarse, córtalos por el pedúnculo. Si permites que la glicinia desarrolle vainas de semillas, desviará toda su energía reproductiva y es muy probable que no vuelva a florecer la primavera siguiente."
+      }
+    },
+    {
+      "id": "errores-comunes-wisteria",
+      "heading": "Por qué falla la floración en glicinias jóvenes o en sombra",
+      "paragraphs": [
+        "Incluso con una poda impecable, ten en cuenta estos tres factores decisivos antes de desesperarte si tu árbol tarda en dar racimos:"
+      ],
+      "bullets": [
+        "Edad del ejemplar: una glicinia nacida de semilla puede tardar entre 7 y 12 años en florecer por primera vez; busca siempre ejemplares injertados o acodados de rama adulta.",
+        "Exceso de nitrógeno en verano: abonar fuerte con nitrógeno en julio estimula zarcillos infinitos e inhibe la diferenciación de yemas florales.",
+        "Falta de sol directo: necesita al menos 5 a 6 horas de sol directo al día para acumular reservas suficientes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener un bonsái de glicinia dentro de casa?",
+      "answer": "No. La Wisteria es un árbol caduco de exterior que necesita frío invernal para romper la latencia y sol directo intenso en primavera y verano. En interior perderá las hojas y morirá en pocos meses."
+    },
+    {
+      "question": "¿Cómo distingo una yema de flor de una yema de hoja en invierno?",
+      "answer": "Las yemas florales aparecen en febrero claramente más gruesas, ovaladas, peludas y ligeramente separadas de la rama, mientras que las yemas vegetativas de hoja son pequeñas, delgadas, puntiagudas y pegadas a la corteza."
+    },
+    {
+      "question": "¿Es tóxica la glicinia para perros y gatos?",
+      "answer": "Sí, todas las partes de la Wisteria —especialmente las semillas y vainas— contienen lectinas y wisterina tóxicas si se ingieren, por lo que conviene situarla fuera del alcance de mascotas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

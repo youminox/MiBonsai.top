@@ -1,0 +1,135 @@
+{
+  "id": 46,
+  "slug": "como-transformar-planta-vivero-en-prebonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cómo Transformar una Planta de Vivero Barata en tu Primer Prebonsái",
+  "metaDescription": "Aprende a transformar una planta de vivero económica en tu primer prebonsái: qué elegir en el vivero, destape del nebari, primera poda y trasplante.",
+  "primaryKeyword": "como hacer un bonsai desde planta vivero",
+  "secondaryKeywords": [
+    "como hacer un bonsai desde planta vivero",
+    "wazakura kit iniciación 3 piezas",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Kit Iniciación 3 Piezas"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Formación Prebonsái",
+    "material": "Kit Wazakura 3 Piezas",
+    "speciesFit": "Enebro, Olivo, Cotoneaster, Ficus",
+    "seasonality": "Final de invierno / Primavera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transformar una planta de vivero barata en un prebonsái convincente, elige un ejemplar con tronco grueso en la base, ramas bajas cerca del suelo y buena conicidad sin injertos visibles. En tu mesa de trabajo, destapa primero el cuello de las raíces (nebari), define el frente, elimina ramas cruzadas con podadora cóncava y pasa el cepellón a una maceta de entrenamiento amplia con sustrato drenante.",
+  "products": [
+    {
+      "name": "Wazakura Kit de Iniciación 3 Piezas (Tijera Satsuki + Podadora Cóncava + Rastrillo)",
+      "badge": "Kit Taller Prebonsái",
+      "bestFor": "Realizar poda estructural, recorte de brotes y desenredado de cepellones de vivero en una sola compra",
+      "materialSpec": "Acero al carbono japonés S58C / S55C",
+      "dimensionSpec": "180–210 mm · Forja japonesa",
+      "originSpec": "Sanjo, Japón",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": ["Cubre poda gruesa y fina", "Incluye rastrillo de raíces", "Acero afilable de larga vida"],
+      "pros": [
+        "Reúne exactamente las tres herramientas necesarias para transformar material de vivero sin piezas inútiles de relleno.",
+        "La podadora cóncava deja cortes limpios en ramas gruesas de vivero para que la cicatriz desaparezca con el tiempo."
+      ],
+      "cons": [
+        "Para alambrar ramas primarias necesitarás añadir un par de rollos de alambre de aluminio de 2 y 3 mm."
+      ],
+      "analysis": "Trabajar plantas de vivero exige herramientas con fuerza real en el pivote porque las ramas iniciales suelen superar los 6–10 mm de grosor. Este set japonés de Wazakura ofrece la potencia de corte necesaria en la podadora cóncava y un rastrillo de acero firme para peinar raíces compactas de maceta plástica.",
+      "queryES": "wazakura kit herramientas bonsai japon",
+      "queryUS": "wazakura bonsai tool set japan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-planta-vivero",
+      "heading": "Qué buscar (y qué descartar) en los pasillos del vivero.",
+      "paragraphs": [
+        "El éxito de un prebonsái se decide en el vivero antes de pagar en caja. No mires la altura ni las flores de la planta: agáchate y busca directamente la base del tronco apartando un poco la tierra superficial con los dedos. Un buen candidato debe tener el tronco más ancho abajo que arriba (conicidad), movimiento natural interesante en los primeros diez centímetros y ramas bajas vivas nacidas cerca de la base.",
+        "Descarta sin dudar plantas altas y delgadas con todas las hojas arriba como un plumero, ejemplares con marcas feas de injerto en la base o troncos completamente rectos como palos de escoba. Especies económicas y agradecidas para empezar son el Cotoneaster, el Enebro rastrero (Juniperus procumbens o squamata), el Olivo joven, el Boj, el Romero leñoso o el Ligustrum."
+      ]
+    },
+    {
+      "id": "destape-nebari-y-frente",
+      "heading": "Paso 1 y 2: destapar el nebari y elegir el frente del árbol.",
+      "paragraphs": [
+        "Las plantas de vivero suelen venir enterradas varios centímetros por encima de sus primeras raíces reales. Con ayuda de un palillo o rastrillo suave, retira la capa superior de turba y malas hierbas hasta descubrir dónde nacen las raíces radiales principales (nebari). Muchas veces esa excavación revela un tronco dos veces más grueso y con mejor curva de lo que parecía.",
+        "Una vez limpio el cuello radicular, gira el tiesto despacio a la altura de tus ojos para escoger el frente: aquel ángulo desde el cual la base se ve más ancha y estable, la inclinación del tronco te mira sutilmente y ninguna rama apunta directamente hacia tu cara como una lanza."
+      ],
+      "table": {
+        "caption": "Las mejores especies de vivero económico para principiantes",
+        "headers": ["Especie de Vivero", "Ventaja Principal", "Época Ideal de Trabajo", "Dificultad"],
+        "rows": [
+          ["Cotoneaster horizontalis", "Ramas finas naturales, flores y bayas", "Final de invierno / Primavera", "Muy baja"],
+          ["Juniperus (Enebro rastrero)", "Follaje compacto y madera flexible", "Primavera u otoño (no todo a la vez)", "Baja-Media"],
+          ["Ligustrum (Aligustre)", "Indestructible, brota de tronco viejo", "Final de invierno", "Muy baja"],
+          ["Pyracantha (Espino de fuego)", "Vigoroso, buena corteza y frutos", "Final de invierno / Primavera", "Baja"],
+          ["Acer / Zelkova joven", "Gran ramificación y color otoñal", "Final de invierno", "Media"]
+        ]
+      }
+    },
+    {
+      "id": "primera-poda-y-alambrado",
+      "heading": "Paso 3: poda de selección sin pasarse y primer alambrado.",
+      "paragraphs": [
+        "Con el frente elegido, llega el momento de limpiar la estructura eliminando las ramas sobrantes: brotes que salen hacia abajo, ramas que cruzan por delante del tronco, dos ramas que nacen exactamente a la misma altura (deja solo una para evitar engrosamientos antiestéticos) y el exceso de altura para establecer la futura silueta triangular.",
+        "Si trabajas una conífera como un enebro, recuerda la regla sagrada de no hacer poda fuerte de copa y recorte drástico de raíces en la misma temporada. En primavera, realiza primero la poda y el alambrado para bajar las ramas hacia la horizontal, y deja el trasplante a sustrato de akadama para el año siguiente —o viceversa."
+      ],
+      "callout": {
+        "label": "Regla de oro en vivero",
+        "text": "Si podaste mucho la copa en un caduco y además recortas raíces ese mismo día, reduce aún más la masa foliar o protege el árbol en sombra luminosa durante tres semanas para equilibrar transpiración y absorción."
+      }
+    },
+    {
+      "id": "maceta-entrenamiento-vs-bonsai",
+      "heading": "Paso 4: por qué usar maceta de entrenamiento antes de la cerámica plana.",
+      "paragraphs": [
+        "La tentación de pasar una planta de vivero directamente a una bandeja plana de bonsái el primer día es enorme, pero frena en seco su evolución. En un contenedor de entrenamiento más amplio (como una maceta de plástico rejada, colador o tiesto profundo con sustrato de akadama y pómice), las raíces disponen de espacio y oxígeno para recuperar vigor y engrosar el tronco al triple de velocidad.",
+        "Reserva el salto a la maceta cerámica definitiva para dentro de dos o tres años, cuando el cepellón ya esté compactado con raíces finas y la estructura primaria de ramas esté definida."
+      ],
+      "bullets": [
+        "Elimina la turba negra apelmazada del centro del cepellón poco a poco en dos trasplantes si la planta tiene raíces muy sensibles (como pinos o enebros).",
+        "Fija siempre el prebonsái a la maceta de entrenamiento con alambre de anclaje por debajo para que el viento no mueva las raíces nuevas.",
+        "Aplica pasta selladora en todos los cortes estructurales gruesos para acelerar la formación de callo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dinero cuesta convertir una planta de vivero en prebonsái?",
+      "answer": "Puedes encontrar excelentes ejemplares de Cotoneaster, Enebro o Ligustrum en viveros locales por entre 10 y 25 euros o dólares, mucho más baratos y con mejor tronco que los bonsáis comerciales de gran superficie."
+    },
+    {
+      "question": "¿En qué época del año es mejor comprar y trabajar una planta de vivero?",
+      "answer": "Final del invierno e inicio de primavera es la ventana ideal para trasplantar y realizar la primera poda estructural en caducos y la mayoría de arbustos, justo antes de que arranquen los brotes nuevos."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en parecer un bonsái de verdad?",
+      "answer": "Tras la primera sesión de diseño ya cambia radicalmente de aspecto a silueta de prebonsái; con dos o tres temporadas de abonado, pinzado y trasplante a maceta plana adquiere madurez visual convincente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

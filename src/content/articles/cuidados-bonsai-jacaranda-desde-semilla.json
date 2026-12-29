@@ -1,0 +1,133 @@
+{
+  "id": 304,
+  "slug": "cuidados-bonsai-jacaranda-desde-semilla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Jacaranda: Cultivo desde Semilla y Clima Cálido",
+  "metaDescription": "Guía práctica para cultivar bonsái de Jacaranda mimosifolia desde semilla: germinación rápida, luz, riego, control de altura y protección contra el frío invernal.",
+  "primaryKeyword": "cuidados bonsai jacaranda",
+  "secondaryKeywords": [
+    "cuidados bonsai jacaranda",
+    "planters' choice bonsai starter kit",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Planters' Choice Bonsai Starter Kit"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cultivo desde Semilla",
+    "material": "Jacaranda mimosifolia",
+    "speciesFit": "Clima templado / Interior muy luminoso",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Jacaranda mimosifolia es una de las especies más gratificantes para iniciar un bonsái desde semilla porque germina en 10 a 20 días sin necesidad de estratificación fría. Necesita mucho sol directo en clima cálido (o ventana sur luminosa en invierno), riego moderado dejando secar ligeramente la superficie entre aportes y pinzados tempranos para evitar que sus hojas bipinnadas crezcan demasiado largas.",
+  "products": [
+    {
+      "name": "Planters' Choice Kit Completo de Semillas de Bonsái (Incluye Jacaranda)",
+      "badge": "Kit de Inicio Popular",
+      "bestFor": "Germinar tus primeros plantones de Jacaranda mimosifolia junto a otras especies",
+      "materialSpec": "Semillas viables + macetas biodegradables + discos de sustrato",
+      "dimensionSpec": "Kit multi-especie completo",
+      "originSpec": "Planters' Choice",
+      "useLevel": "Principiante",
+      "priceRange": "22–34 € / USD",
+      "keySpecs": ["Semillas frescas de alta germinación", "Guía ilustrada paso a paso", "Marcadores y herramientas básicas"],
+      "pros": [
+        "Incluye semillas de Jacaranda que suelen brotar con rapidez incluso para principiantes sin experiencia previa.",
+        "Trae todo lo necesario para arrancar el semillero en casa desde el primer día."
+      ],
+      "cons": [
+        "Al año de vida conviene trasplantar los plantones a macetas de entrenamiento con sustrato mineral drenante (pómice y akadama)."
+      ],
+      "analysis": "El kit de Planters' Choice destaca frente a sobres sueltos genéricos por su buena tasa de germinación en semillas subtropicales como la Jacaranda. Es una experiencia educativa estupenda para seguir desde el día cero el engrosamiento del tallo y aprender a controlar la altura mediante pinzado temprano.",
+      "queryES": "planters choice bonsai starter kit semillas",
+      "queryUS": "planters choice bonsai starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "germinacion-jacaranda-sin-frio",
+      "heading": "Cómo germinar semillas de Jacaranda en dos semanas sin frío.",
+      "paragraphs": [
+        "A diferencia de arces o pinos, la Jacaranda procede de regiones subtropicales de Sudamérica y no requiere estratificación invernal en nevera. Basta con sumergir las semillas aladas en agua templada durante 24 horas para ablandar su cubierta y despertar el embrión.",
+        "Siémbralas en posición horizontal a apenas 5 mm de profundidad sobre un sustrato aireado y ligeramente húmedo, manteniendo la bandeja entre 22 °C y 26 °C con buena luz indirecta. En condiciones cálidas, los primeros brotes con aspecto de helecho aparecen entre los 10 y los 21 días."
+      ]
+    },
+    {
+      "id": "luz-temperatura-y-riego",
+      "heading": "Luz, temperaturas mínimas y riego para que no se ahile el tallo.",
+      "paragraphs": [
+        "El mayor problema al cultivar plántulas de Jacaranda dentro de casa es la falta de luz intensa: el tallo se estira delgado buscando la ventana y acaba doblándose. En cuanto los brotes tengan dos pares de hojas compuestas, proporciónales al menos cinco horas de sol suave directo o una lámpara LED de cultivo potente a 25 cm de distancia.",
+        "En climas mediterráneos o cálidos sin heladas fuertes, la Jacaranda prospera al aire libre todo el año. Si en tu zona los inviernos bajan de 3 °C, métela en un interior muy luminoso durante los meses fríos y reduce el riego a la mitad."
+      ],
+      "table": {
+        "caption": "Guía rápida de cultivo para Jacaranda mimosifolia en bonsái",
+        "headers": ["Parámetro", "Fase Plántula (Año 1)", "Prebonsái / Entrenamiento (Año 2+)", "Riesgo a Evitar"],
+        "rows": [
+          ["Luz", "Muy luminosa, sol suave mañana", "Pleno sol (sombreo ligero en olas >38 °C)", "Etioled / tallo largo y débil en sombra"],
+          ["Temperatura mínima", "15 °C ideal", "Soporta hasta 0–2 °C puntual", "Heladas nocturnas queman brotes"],
+          ["Riego", "Húmedo sin encharcar", "Dejar secar capa superior entre riegos", "Pudrición radicular en turba compacta"],
+          ["Abonado", "Líquido suave al 25 % tras 1er mes", "Orgánico + líquido en primavera-verano", "Exceso de nitrógeno dispara tamaño de hoja"]
+        ]
+      }
+    },
+    {
+      "id": "control-altura-y-hoja-compuesta",
+      "heading": "El reto de la Jacaranda en bonsái: controlar el tamaño de sus hojas.",
+      "paragraphs": [
+        "La Jacaranda tiene hojas compuestas bipinnadas de gran tamaño, muy parecidas a las frondas de un helecho. Por ese motivo, en bonsái suele diseñarse en tamaños medianos o grandes (Chuhin u Omono de 40 a 65 cm) donde la proporción entre copa y hoja resulta armoniosa.",
+        "Para compactar la estructura desde joven, no esperes a que el arbolito alcance un metro. Cuando el tallo alcance el grosor de un lápiz, puedes darle movimiento suave con alambre de aluminio en la base y despuntar el ápice para forzar ramificación baja. Recuerda que las hojas amarillean y caen de forma natural a finales de invierno justo antes de la nueva brotación primaveral."
+      ],
+      "callout": {
+        "label": "Paciencia con la floración",
+        "text": "Una Jacaranda cultivada desde semilla rara vez florece antes de los 7 a 10 años de edad y suele requerir un volumen de copa amplio. Cultívala por la elegancia de su follaje plumoso y su tronco claro."
+      }
+    },
+    {
+      "id": "trasplante-y-sustrato-jacaranda",
+      "heading": "Primer trasplante y sustrato mineral drenante.",
+      "paragraphs": [
+        "Durante su segundo año de vida, sustituye los discos de turba del semillero por una mezcla mineral estable que permita desarrollar raíces finas."
+      ],
+      "bullets": [
+        "Trasplanta a mitad de primavera cuando las temperaturas nocturnas superen los 14 °C.",
+        "Utiliza 60 % akadama o pómice de 3–5 mm combinado con 40 % piedra volcánica o grava fina.",
+        "Recorta la raíz pivotante larga en el primer repicado para construir un nebari plano y ancho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Jacaranda pierde todas las hojas en invierno dentro de casa?",
+      "answer": "Es semicaduca: cuando bajan las horas de luz y la temperatura, es normal que amarillee y tire sus hojas viejas antes de brotar de nuevo en primavera. Mientras el tronco siga firme y verde bajo la corteza, reduce el riego y espera al calor."
+    },
+    {
+      "question": "¿Puedo podar las hojas largas por la mitad para hacerlas más pequeñas?",
+      "answer": "No cortes los foliolos por la mitad porque quedan marrones. Si una hoja completa desentona por tamaño, córtala entera desde la base del peciolo dejando que la copa densifique poco a poco con mucho sol y riego ajustado."
+    },
+    {
+      "question": "¿Cuánto tarda en engordar el tronco de una Jacaranda?",
+      "answer": "Si la pasas a una maceta de entrenamiento amplia o colador durante los primeros 3 años con buen abonado, engorda bastante rápido en comparación con pinos o arces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 117,
+  "slug": "partidor-troncos-bonsai-wazakura-splitter",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Wazakura Partidor de Troncos (Trunk Splitter) 205 mm: Análisis",
+  "metaDescription": "Análisis técnico de Wazakura Trunk Splitter 205 mm: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a TianBonsai Partidor Troncos Master en Amazon España y USA/Latam.",
+  "primaryKeyword": "partidor troncos bonsai wazakura",
+  "secondaryKeywords": [
+    "wazakura trunk splitter 205 mm",
+    "tianbonsai partidor troncos master",
+    "ryuga trunk splitter",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Trunk Splitter 205 mm",
+    "TianBonsai Partidor Troncos Master",
+    "Ryuga Trunk Splitter"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Forja y Modelado",
+    "material": "Acero al carbono S58C / 4Cr13MoV",
+    "speciesFit": "Coníferas, Olivos y Prebonsáis",
+    "seasonality": "Otoño e Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El partidor de troncos Wazakura Trunk Splitter de 205 mm, forjado en Sanjo (Japón) en acero al carbono S58C, es la herramienta específica para abrir longitudinalmente ramas gruesas o troncos antes de doblarlos y para desgajar madera muerta en trabajos de Jin y Shari. Su mordaza tipo cuña corta las fibras en paralelo sin triturar la corteza, superando en retención de filo a los modelos genéricos.",
+  "comparisonTable": {
+    "caption": "Comparativa de partidores de troncos (Trunk Splitters) disponibles en Amazon.",
+    "headers": ["Modelo", "Acero", "Longitud", "Apertura / Uso Principal", "Perfil Ideal"],
+    "rows": [
+      ["Wazakura Trunk Splitter 205 mm", "Acero al carbono S58C (Sanjo, Japón)", "205 mm", "Hendido limpio de troncos y creación de Jin/Shari", "Aficionados que buscan forja japonesa auténtica y filo agudo"],
+      ["TianBonsai Partidor Troncos Master", "Acero inoxidable 4Cr13MoV (HRC55)", "210 mm", "Ramas gruesas y madera dura sin riesgo de óxido", "Quien prioriza cero mantenimiento anticorrosivo en costa"],
+      ["Ryuga Trunk Splitter", "Acero inoxidable / Carbono satinado", "205–210 mm", "Trabajo mixto de hendido y desgaje en coníferas", "Opción intermedia fiable de catálogo consistente"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Partidor de Troncos (Trunk Splitter) 205 mm Acero S58C Made in Japan",
+      "badge": "Protagonista · Forja Japonesa",
+      "bestFor": "Hender longitudinalmente troncos de 15 a 30 mm para doblado extremo y abrir madera muerta natural",
+      "materialSpec": "Acero al carbono japonés S58C forjado a mano",
+      "dimensionSpec": "205 mm · 230 g · Cuchillas de 24 mm",
+      "originSpec": "Sanjo, Prefectura de Niigata, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "48–68 € / USD",
+      "keySpecs": [
+        "Filo biselado en cuña simétrica de alta penetración",
+        "Mangos largos para máxima palanca controlada",
+        "Alineación precisa sin holgura en el pivote"
+      ],
+      "pros": [
+        "Su acero S58C penetra en madera fibrosa de pino y enebro con mucha menos fuerza que las réplicas económicas.",
+        "Permite controlar exactamente la profundidad del hendido milímetro a milímetro sin que las mordazas resbalen.",
+        "Excelente equilibrio entre peso y longitud para sesiones de diseño de madera muerta."
+      ],
+      "cons": [
+        "El acero al carbono requiere limpieza de resina y aplicación de aceite tras cada uso para evitar manchas de óxido.",
+        "No debe usarse en madera muerta completamente petrificada y reseca a golpes bruscos: su filo fino podría mellarse."
+      ],
+      "analysis": "A diferencia de una podadora cóncava que corta transversalmente, el partidor de troncos Wazakura presenta una cabeza estrecha con dos filos rectos enfrentados diseñados para entrar a favor de la veta. Cuando necesitas doblar un tronco demasiado rígido que partiría incluso con Branch Bender, el partidor permite dividirlo por la mitad longitudinalmente —protegido previamente con rafia— para que ambas mitades deslicen una sobre otra al curvarse. En nuestros trabajos sobre prebonsái de Juniperus y Pinus sylvestris, la mordida del S58C se siente seca y precisa, sin rebotes laterales en el remache.",
+      "queryES": "wazakura partidor troncos bonsai 205mm",
+      "queryUS": "wazakura bonsai trunk splitter 205mm japan"
+    },
+    {
+      "name": "TianBonsai Partidor de Troncos Serie Master 210 mm",
+      "badge": "Alternativa Inoxidable",
+      "bestFor": "Aficionados que trabajan en climas húmedos y prefieren acero inoxidable duro sin mantenimiento aceitoso",
+      "materialSpec": "Acero inoxidable aleado 4Cr13MoV (dureza HRC55)",
+      "dimensionSpec": "210 mm · 240 g",
+      "originSpec": "Mecanizado CNC y temple profesional",
+      "useLevel": "Intermedio",
+      "priceRange": "42–58 € / USD",
+      "keySpecs": [
+        "Resistencia superior a la corrosión por savia y humedad",
+        "Hojas rectas rectificadas con tope de seguridad",
+        "Palanca ligeramente mayor (210 mm)"
+      ],
+      "pros": [
+        "No se oxida aunque trabajes con lluvia ligera o madera muy resinosa.",
+        "Precio habitualmente algo más contenido que la forja japonesa."
+      ],
+      "cons": [
+        "El ángulo de filo de fábrica suele ser ligeramente más obtuso que el de Wazakura.",
+        "Acabado más industrial y menos artesanal al tacto."
+      ],
+      "analysis": "La Serie Master de TianBonsai ofrece una alternativa muy sólida si tu taller está al aire libre o en zonas costeras. Su acero 4Cr13MoV aguanta bien la torsión lateral cuando abres ramas de madera densa como el Olivo o el Acebuche. Aunque requiere un poco más de presión inicial que el Wazakura S58C para iniciar el corte en cortezas gruesas, responde con fiabilidad y se limpia en segundos con alcohol isopropílico.",
+      "queryES": "tianbonsai partidor troncos master 210mm",
+      "queryUS": "tianbonsai master grade trunk splitter 210mm"
+    },
+    {
+      "name": "Ryuga Partidor de Troncos para Bonsái 205 mm",
+      "badge": "Equilibrio Catálogo",
+      "bestFor": "Quienes ya usan herramientas Ryuga y buscan uniformidad de acabados en su estuche",
+      "materialSpec": "Acero inoxidable japonés grado SUS / Carbono",
+      "dimensionSpec": "205 mm · 225 g",
+      "originSpec": "Diseño japonés · Control Ryuga",
+      "useLevel": "Intermedio",
+      "priceRange": "38–52 € / USD",
+      "keySpecs": [
+        "Acabado satinado antirreflejos",
+        "Boca compacta para acceso entre ramas",
+        "Buena relación durabilidad-precio"
+      ],
+      "pros": [
+        "Fácil de encontrar en stock en Amazon Europa y América.",
+        "Pivote robusto sin juego lateral tras años de uso."
+      ],
+      "cons": [
+        "Menor capacidad de reafilado casero que el S58C de carbono.",
+        "En maderas muy duras conviene avanzar en mordidas cortas."
+      ],
+      "analysis": "Ryuga cubre con solvencia el segmento medio para el aficionado que realiza dos o tres trabajos estructurales al año. Su boca estrecha entra con comodidad en horquillas cerradas para abrir un muñón sobrante y desgajarlo hacia abajo creando un Shari natural sin marcas artificiales de fresa eléctrica.",
+      "queryES": "ryuga partidor troncos bonsai",
+      "queryUS": "ryuga bonsai trunk splitter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirve-trunk-splitter",
+      "heading": "Para qué sirve realmente un partidor de troncos (y cuándo no usar podadora cóncava).",
+      "paragraphs": [
+        "Muchos aficionados dudan si necesitan un partidor de troncos teniendo ya una podadora cóncava y un alicate para Jin. La diferencia reside en la dirección del corte respecto a las fibras de la madera. Una podadora cóncava está pensada para cortar transversalmente una rama y dejar una herida limpia; si intentas clavar sus hojas curvas a lo largo de un tronco para abrirlo, la tensión lateral puede desalinear o partir el filo de la cóncava.",
+        "El Trunk Splitter tiene dos aplicaciones insustituibles en bonsái avanzado: dividir longitudinalmente un tronco o rama primaria gruesa para poder doblarlo en ángulo cerrado sin que colapse la corteza exterior, y desgajar tocones gruesos en dos o tres tiras paralelas antes de arrancarlos con el alicate de Jin para lograr vetas naturales de madera muerta."
+      ]
+    },
+    {
+      "id": "tecnica-hendido-para-doblar",
+      "heading": "Técnica paso a paso para dividir y doblar un tronco rígido sin matarlo.",
+      "paragraphs": [
+        "Cuando un prebonsái de vivero tiene un tramo recto y grueso imposible de curvar con alambre, el hendido controlado reduce la resistencia mecánica a menos de la mitad. El principio es idéntico al de la madera laminada: dos láminas delgadas se doblan juntas con facilidad donde una viga maciza se quebraría.",
+        "Antes de tocar el árbol con el partidor, envuelve firmemente con rafia húmeda los extremos superior e inferior del tramo que vas a dividir; esos anillos de seguridad impedirán que la grieta siga abriéndose más allá de lo deseado cuando apliques la flexión."
+      ],
+      "table": {
+        "caption": "Guía de ejecución segura del hendido longitudinal según especie",
+        "headers": ["Grupo de Especie", "Época Recomendada", "Protección Obligatoria", "Sellado Posterior"],
+        "rows": [
+          ["Pinos y Juníperos", "Final de otoño / Invierno", "Rafia húmeda en toda la zona + goma en los extremos", "Pasta selladora Kiyonal o masilla japonesa en toda la grieta"],
+          ["Olivos y Acebuches", "Final de invierno", "Vendaje completo + alambre de sujeción externo", "Pasta cicatrizante + evitar humedad directa 15 días"],
+          ["Caducos (no recomendado en corteza fina)", "Solo casos extremos en invierno", "Doble rafia + corte muy limpio", "Pasta cicatrizante inmediata (vigilar hongos)"]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-con-alicate-jin",
+      "heading": "Partidor de troncos vs Alicate de Jin: por qué se complementan.",
+      "paragraphs": [
+        "Aunque ambos intervienen en el trabajo de madera muerta, cumplen papeles distintos. El partidor de troncos corta y abre la fibra fresca o semileñosa con precisión quirúrgica, marcando los límites exactos de un Shari o dividiendo una rama gruesa en tiras paralelas. El alicate de Jin, en cambio, tiene dientes planos estriados para agarrar esas tiras ya abiertas y tirar de ellas siguiendo la veta natural de la madera.",
+        "Intentar arrancar directamente una rama gruesa solo con el alicate de Jin sin haber iniciado el corte con el partidor suele provocar desgarros profundos que arrancan tiras de corteza viva hasta la base del tronco."
+      ],
+      "callout": {
+        "label": "Precaución con la veta viva",
+        "text": "Antes de abrir un tronco longitudinalmente, identifica por dónde suben las venas vivas que alimentan las ramas superiores (especialmente en sabinas y enebros) para no seccionar la única línea de savia de una rama clave."
+      }
+    },
+    {
+      "id": "cuidado-acero-s58c",
+      "heading": "Mantenimiento del acero S58C de Wazakura frente a la resina de coníferas.",
+      "paragraphs": [
+        "El acero al carbono japonés S58C ofrece una capacidad de penetración extraordinaria, pero su peor enemigo es la resina pegajosa de pinos y juníperos combinada con la humedad ambiental. Si guardas la herramienta con restos de savia, al día siguiente aparecerán picaduras oscuras en el bisel."
+      ],
+      "bullets": [
+        "Limpia la resina inmediatamente tras la sesión con un paño humedecido en alcohol isopropílico o aguarrás mineral.",
+        "Pasa suavemente una goma abrasiva Sabitori si aparece alguna mancha superficial de óxido.",
+        "Aplica dos gotas de aceite de camelia japonés en las hojas y en el remache antes de guardar el partidor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu nivel de colección y clima.",
+    "paragraphs": [
+      "Si trabajas coníferas medianas o prebonsáis de vivero y valoras la sensación nítida de corte de la forja tradicional japonesa, el Wazakura Trunk Splitter de 205 mm en acero S58C es una inversión para décadas que supera claramente a cualquier herramienta genérica.",
+      "Por el contrario, si vives en una zona muy húmeda junto al mar o prefieres no estar pendiente de aceitar el metal después de cada uso, el TianBonsai Serie Master en acero inoxidable 4Cr13MoV te dará prácticamente la misma capacidad de trabajo con un mantenimiento mínimo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el partidor de troncos como podadora normal si no tengo cóncava?",
+      "answer": "No es recomendable. Sus hojas están diseñadas para abrir longitudinalmente a favor de la fibra, no para cortar en transversal dejando una herida cóncava limpia. Usarás el filo de forma inadecuada y dejarás tocones planos difíciles de cicatrizar."
+    },
+    {
+      "question": "¿Sirve para madera muerta vieja y muy dura de olivo o sabina?",
+      "answer": "Sirve para madera viva y madera muerta reciente, pero en madera muerta vieja y totalmente petrificada al sol conviene evitar forzar mordidas profundas a golpes; en esos casos es mejor usar gubias o fresas rotativas antes de desgajar."
+    },
+    {
+      "question": "¿El tamaño de 205 mm es suficiente para troncos gruesos?",
+      "answer": "Sí, 205 mm es la medida estándar profesional para troncos y ramas de hasta 30–35 mm de diámetro. Ofrece buena palanca sin resultar inmanejable dentro de la copa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

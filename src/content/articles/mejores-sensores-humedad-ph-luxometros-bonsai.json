@@ -1,0 +1,195 @@
+{
+  "id": 147,
+  "slug": "mejores-sensores-humedad-ph-luxometros-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Mejores Sensores de Humedad, pH del Agua y Luxómetros Bonsái",
+  "metaDescription": "Guía de medidor humedad ph luz bonsai: comparamos XLUX Sensor Humedad Sustrato, Medidor pH Digital Agua y los modelos reales mejor valorados en Amazon España ",
+  "primaryKeyword": "medidor humedad ph luz bonsai",
+  "secondaryKeywords": [
+    "xlux sensor humedad sustrato",
+    "medidor ph digital agua",
+    "govee termohigrómetro bluetooth",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "XLUX Sensor Humedad Sustrato",
+    "Medidor pH Digital Agua",
+    "Govee Termohigrómetro Bluetooth"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Control y Medición",
+    "material": "Sensores electrónicos / Sondas",
+    "speciesFit": "Interior, Azaleas, Arces y Terrazas",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Medir en lugar de adivinar evita la mayoría de pérdidas en bonsáis de interior y especies acidófilas: para comprobar la humedad real en el centro de cepellones profundos sin depender del aspecto superficial funciona muy bien el sensor analógico XLUX (sin pilas); para controlar la cal del agua en azaleas y arces basta un medidor pH digital calibrado; y para vigilar temperatura mínima nocturna y humedad ambiental en invernaderos o salones destaca el termohigrómetro Bluetooth Govee.",
+  "comparisonTable": {
+    "caption": "Comparativa de instrumentos de medición útiles para el cultivo de bonsáis en Amazon.",
+    "headers": ["Dispositivo", "Variable Medida", "Alimentación", "Precisión Práctica", "Perfil Ideal"],
+    "rows": [
+      ["XLUX Sensor Humedad Sustrato", "Humedad relativa en cepellón", "Sin pilas (célula galvánica)", "Fiable en sustratos mixtos/húmedos", "Principiantes con macetas profundas o turba"],
+      ["Medidor pH Digital Agua (0–14)", "Acidez / Alcalinidad del riego", "Pilas botón LR44", "±0,1 pH tras calibración", "Cultivadores de Azalea Satsuki, Arce y Camelia"],
+      ["Govee Termohigrómetro Bluetooth", "Temperatura y Humedad % aire", "Pilas AAA + App móvil", "Alta (±0,3 °C / ±3 % HR)", "Control de heladas en invernadero o salón"]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX Sensor de Humedad para Sustrato (Sonda Analógica Sin Pilas)",
+      "badge": "Control de Riego",
+      "bestFor": "Verificar si el núcleo inferior de una maceta profunda sigue mojado antes de volver a regar",
+      "materialSpec": "Sonda bimetálica única con dial analógico 1–10",
+      "dimensionSpec": "Longitud sonda ~18 cm · Peso 90 g",
+      "originSpec": "Instrumento hortícola",
+      "useLevel": "Principiante",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": ["No necesita pilas", "Lectura instantánea", "Una sola aguja menos invasiva"],
+      "pros": [
+        "Su aguja única penetra con menor daño radicular que los medidores baratos de doble varilla gruesa.",
+        "Ayuda a quienes tienden a ahogar sus primeros ficus o olmos por regar cuando la superficie parece seca."
+      ],
+      "cons": [
+        "En akadama pura muy gruesa y seca con muchos huecos de aire, la lectura pierde contacto y marca seco aunque haya humedad dentro del grano.",
+        "Nunca debe dejarse clavado permanentemente en la maceta porque la punta metálica se corroe."
+      ],
+      "analysis": "Los sensores de humedad analógicos como el XLUX tienen buena fama en jardinería doméstica y cumplen su papel siempre que conozcas su límite físico en bonsái: miden la conductividad eléctrica del agua entre las partículas. En sustratos con mezcla orgánica o akadama fina compacta orientan muy bien durante los primeros meses de aprendizaje, aunque en akadama 100 % volcánica gruesa siguen siendo insustituibles el cambio de color y el palillo de madera.",
+      "queryES": "xlux medidor humedad plantas sustrato",
+      "queryUS": "xlux soil moisture meter plants"
+    },
+    {
+      "name": "Medidor Digital de pH para Agua de Riego (Resolución 0.01)",
+      "badge": "Clave en Acidófilas",
+      "bestFor": "Comprobar la alcalinidad del agua del grifo o ajustar el pH a 5.5–6.0 con ácido cítrico o vinagre",
+      "materialSpec": "Electrodo de vidrio con compensación automática de temperatura (ATC)",
+      "dimensionSpec": "155 × 30 mm · Pantalla LCD",
+      "originSpec": "Instrumentación digital",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "14–25 € / USD",
+      "keySpecs": ["Rango 0.00–14.00 pH", "Incluye sobres tampón pH 4.01 y 6.86", "Lectura rápida en vaso"],
+      "pros": [
+        "Detecta al instante si tu agua municipal supera pH 7.5 y está bloqueando el hierro en arces y azaleas.",
+        "Permite acidificar con exactitud un bidón de 10 litros sin pasarse de dosis ni quemar raíces."
+      ],
+      "cons": [
+        "Exige enjuagar la sonda con agua destilada tras cada uso y recalibrar cada pocos meses."
+      ],
+      "analysis": "Quien vive en zonas calcáreas del Mediterráneo o del centro peninsular suele ver cómo las hojas nuevas de sus arces japoneses y azaleas salen amarillo pálido con nervios verdes (clorosis férrica). Antes de gastar dinero en quelatos caros, medir el pH real del agua de grifo con un lápiz digital de 15 euros revela casi siempre un pH de 7.8 a 8.2. Bajarlo de forma controlada a 6.0 mejora la absorción de nutrientes de forma radical.",
+      "queryES": "medidor ph digital agua riego",
+      "queryUS": "digital ph meter water tester"
+    },
+    {
+      "name": "Govee Termohigrómetro Bluetooth H5075 con Registro Histórico",
+      "badge": "Mejor Control Climático",
+      "bestFor": "Vigilar mínimas de helada en invernaderos fríos y sequedad por calefacción en bonsáis de interior",
+      "materialSpec": "Sensor suizo Sensirion de alta precisión + pantalla LCD + Bluetooth",
+      "dimensionSpec": "Compacto 75 × 55 mm · Historial en App",
+      "originSpec": "Govee Smart Home",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": ["Gráficas de temperatura/humedad 24h", "Alertas de umbral en el móvil", "Autonomía de meses"],
+      "pros": [
+        "Te muestra exactamente a qué temperatura mínima bajó tu terraza a las 6 de la mañana sin tener que salir a mirarlo.",
+        "En invierno dentro de casa alerta si la calefacción desploma la humedad por debajo del 35 %."
+      ],
+      "cons": [
+        "No es sumergible; en exterior debe colocarse bajo un tejadillo o dentro del invernadero protegido de la lluvia directa."
+      ],
+      "analysis": "Creemos que nuestro balcón no baja de cero grados porque a las nueve de la mañana hace sol, hasta que una madrugada despejada de febrero quema las raíces de un ficus o un serissa. Colocar un Govee Bluetooth junto a los estantes permite consultar la curva real de mínimas y máximas desde el sofá y tomar decisiones basadas en datos reales.",
+      "queryES": "govee termohigrometro bluetooth",
+      "queryUS": "govee bluetooth hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-medir-de-verdad-y-que-no",
+      "heading": "Qué parámetros merece la pena medir en bonsái (y cuándo sobran aparatos).",
+      "paragraphs": [
+        "La tentación tecnológica lleva a muchos principiantes a comprar sensores 3-en-1 que prometen medir humedad, pH del suelo y luz en una sola varilla barata. En la práctica, las sondas de pH directo en tierra seca no funcionan en sustratos granulados de bonsái y sus células fotovoltaicas dan lecturas muy poco fiables.",
+        "Si quieres gastar bien tu dinero, separa cada medición en una herramienta específica: el pH mídelo siempre en el agua de riego (en líquido), el microclima mídelo en el aire con un termohigrómetro con registro histórico, y la intensidad de luz —si cultivas bajo lámparas LED en interior— mídela con un luxómetro o una aplicación calibrada de móvil junto a la copa."
+      ],
+      "table": {
+        "caption": "Valores objetivo recomendados para el cultivo seguro de bonsáis",
+        "headers": ["Parámetro", "Rango Óptimo General", "Rango Específico Crítico", "Instrumento Ideal"],
+        "rows": [
+          ["pH agua de riego", "6.0 – 6.8", "5.0 – 5.8 en Azalea Satsuki", "Medidor pH digital en agua"],
+          ["Humedad ambiental interior", "45 % – 65 % HR", "< 35 % HR favorece araña roja", "Termohigrómetro Govee"],
+          ["Mínima nocturna tropicales", "> 10 °C (Ficus/Carmona)", "< 5 °C riesgo de daño foliar", "Termohigrómetro con registro"],
+          ["Luz LED interior (12h)", "10.000 – 25.000 lux", "< 4.000 lux el árbol se debilita", "Luxómetro o app PPFD/Lux"]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-correctamente-sensor-humedad",
+      "heading": "Cómo usar una sonda de humedad sin romper raíces ni falsear lecturas.",
+      "paragraphs": [
+        "Cuando introduzcas el sensor XLUX en una maceta, hazlo verticalmente a media distancia entre el tronco y el borde, nunca pegado a la base donde hay raíces gruesas ni rozando la pared cerámica. Si notas resistencia dura, retira y prueba un centímetro al lado para no atravesar una raíz estructural.",
+        "Espera diez segundos a que la aguja se estabilice, anota la zona (roja seca, verde húmeda o azul mojada), saca el sensor y limpia la punta metálica con un paño seco antes de guardarlo. Dejar la sonda clavada durante días oxida el bimetal y arruina su calibración en semanas."
+      ],
+      "callout": {
+        "label": "Medir la luz sin comprar luxómetro aparte",
+        "text": "Si solo necesitas ajustar la altura de una bombilla LED SANSI sobre tu ficus, las apps gratuitas de luxómetro para móvil (usando una hoja de papel blanco fino como difusor sobre la cámara frontal) ofrecen una referencia orientativa suficiente para no quedarte corto de intensidad."
+      }
+    },
+    {
+      "id": "ajuste-practico-ph-agua",
+      "heading": "Cómo corregir agua dura con el medidor de pH digital.",
+      "paragraphs": [
+        "Si tu medidor digital confirma un pH de 7.8 o superior y cultivas especies sensibles a la cal, llena una regadera o garrafa de 5 litros y añade unas gotas de ácido cítrico alimentario o unas pocas gotas de regulador pH Down de horticultura. Remueve, espera cinco minutos y vuelve a introducir el lápiz de pH hasta situarlo entre 5.8 y 6.2."
+      ],
+      "bullets": [
+        "Nunca calibres ni guardes el medidor de pH digital con la punta seca dentro de agua del grifo; usa agua destilada para enjuagar.",
+        "No añadas ácidos fuertes sin medir primero: pasarse por debajo de pH 4.5 quema las puntas radiculares absorbentes.",
+        "Si recoges agua de lluvia, recuerda que suele rondar pH 5.6–6.2 de forma natural y es el mejor riego gratuito posible."
+      ]
+    },
+    {
+      "id": "como-interpretar-lecturas-en-verano-invierno",
+      "heading": "Cómo cruzar los datos del termohigrómetro con tu rutina de riego.",
+      "paragraphs": [
+        "Registrar la temperatura y la humedad relativa ambiental con el sensor Govee te permite anticipar cambios bruscos en la demanda de agua antes de ver hojas caídas. Cuando la app muestra que la humedad relativa de tu terraza ha bajado del 30 % acompañada de máximas de 32 °C, el sustrato se secará casi el doble de rápido que en una semana húmeda a la misma temperatura.",
+        "En invierno dentro de casa, vigilar esas mismas gráficas te avisará de cuándo alejar el ficus de los radiadores o cuándo encender un humidificador cercano para frenar la proliferación de ácaros y araña roja."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sensor comprar primero según tu situación.",
+    "paragraphs": [
+      "Si cultivas bonsáis en interior o tienes un invernadero frío en terraza para proteger especies subtropicales en invierno, el Govee Termohigrómetro Bluetooth es la compra más útil por menos de veinte euros: sabrás exactamente si tus árboles pasan frío de madrugada o sufren aire reseco por la calefacción.",
+      "Si tu problema es el amarilleamiento de hojas en arces o azaleas por agua calcárea, prioriza el medidor de pH digital para el agua. Y deja el sensor de humedad XLUX únicamente como apoyo temporal si estás empezando con macetas hondas de vivero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan los sensores de humedad en akadama pura?",
+      "answer": "En akadama de grano grueso (4–6 mm) recién regada pueden marcar valores más bajos de los reales porque hay mucho aire entre gránulos. En grano fino (1–3 mm) o mezclas con turba/fibra de coco leen con mucha mayor fiabilidad."
+    },
+    {
+      "question": "¿Cada cuánto hay que calibrar un medidor digital de pH?",
+      "answer": "Si lo usas semanalmente y enjuagas el electrodo tras cada medición, basta con comprobarlo y recalibrarlo cada 2 o 3 meses usando los sobres tampón de pH 6.86 y 4.01."
+    },
+    {
+      "question": "¿Qué temperatura mínima avisa peligro en un invernadero frío?",
+      "answer": "Para especies tropicales como Ficus, Carmona o Sagerezia, programa la alerta del termohigrómetro en 7–8 °C. Para caducos templados en reposo invernal, basta vigilar si baja de -3 °C durante varias horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

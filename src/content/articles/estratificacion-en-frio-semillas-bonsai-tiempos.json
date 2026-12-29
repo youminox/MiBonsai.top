@@ -1,0 +1,134 @@
+{
+  "id": 308,
+  "slug": "estratificacion-en-frio-semillas-bonsai-tiempos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Estratificación en Frío de Semillas de Bonsái: Tiempos y Pasos",
+  "metaDescription": "Cómo hacer la estratificación en frío en nevera para germinar semillas de pino, arce japonés, ginkgo y haya: tiempos exactos por especie, humedad y errores comunes.",
+  "primaryKeyword": "estratificacion en frio semillas bonsai",
+  "secondaryKeywords": [
+    "estratificacion en frio semillas bonsai",
+    "avergo bonsai tree kit deluxe",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Avergo Bonsai Tree Kit Deluxe"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Semillas y Germinación",
+    "material": "Nevera 2–5 °C + Sphagnum/Vermiculita",
+    "speciesFit": "Arces, Pinos, Hayas y Ginkgo",
+    "seasonality": "Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La estratificación en frío simula el invierno húmedo que las semillas de árboles templados (arces, pinos, hayas, robles) necesitan para romper su latencia química y germinar en primavera. Consiste en hidratar las semillas 24 horas en agua tibia y guardarlas en la nevera (entre 2 °C y 5 °C, nunca en el congelador) dentro de una bolsa hermética con musgo sphagnum o vermiculita ligeramente húmeda durante 30 a 90 días según la especie.",
+  "products": [
+    {
+      "name": "Avergo Kit Completo de Cultivo de Bonsái Deluxe",
+      "badge": "Kit de Semillas Multi-Especie",
+      "bestFor": "Iniciarse con semillas variadas que combinan especies de clima templado y guía de germinación",
+      "materialSpec": "Semillas seleccionadas + macetas + sustrato + tijeras básicas",
+      "dimensionSpec": "Kit todo incluido",
+      "originSpec": "Avergo",
+      "useLevel": "Principiante",
+      "priceRange": "24–38 € / USD",
+      "keySpecs": ["Variedad de especies de bonsái", "Instrucciones detalladas de remojo y frío", "Incluye herramientas iniciales"],
+      "pros": [
+        "Facilita el proceso completo desde la hidratación y estratificación hasta los primeros meses de crecimiento.",
+        "Buena presentación para regalar o aprender la paciencia del cultivo desde cero."
+      ],
+      "cons": [
+        "Las especies templadas del kit siguen necesitando respetar sus semanas de frío en nevera para lograr buena germinación."
+      ],
+      "analysis": "El kit Deluxe de Avergo ofrece un punto de partida ordenado para quienes desean germinar varias especies en casa sin comprar cada insumo por separado. Respetando la estratificación en nevera para las semillas de clima frío que incluye, las tasas de brotación mejoran drásticamente frente a sembrarlas directamente en maceta.",
+      "queryES": "avergo bonsai tree kit semillas",
+      "queryUS": "avergo bonsai tree kit deluxe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-semillas-necesitan-frio",
+      "heading": "Por qué las semillas de clima templado no nacen si las plantas en primavera sin frío.",
+      "paragraphs": [
+        "En la naturaleza, si una semilla de Arce japonés cayera del árbol en octubre y germinara al día siguiente con las primeras lluvias otoñales, las heladas de enero matarían a la pequeña plántula en una noche. Para evitar ese suicidio biológico, la evolución dotó a las semillas de árboles templados de inhibidores hormonales internos (principalmente ácido abscísico).",
+        "Solo tras pasar varias semanas expuestas a frío húmedo constante entre 1 °C y 5 °C, esos inhibidores se degradan y las giberelinas activan el embrión. Por eso, cuando siembras semillas secas compradas por internet directamente en una maceta caliente, la mayoría permanece dormida durante meses o acaba pudriéndose."
+      ]
+    },
+    {
+      "id": "tiempos-estratificacion-especies",
+      "heading": "Tiempos exactos de estratificación en nevera según la especie.",
+      "paragraphs": [
+        "No todas las especies necesitan los mismos días de frío. Las semillas tropicales o subtropicales (Ficus, Jacaranda, Delonix) no se estratifican jamás porque el frío las mata; en cambio, caducos y coníferas de montaña exigen entre cuatro y doce semanas."
+      ],
+      "table": {
+        "caption": "Tabla de tiempos de remojo y estratificación en frío (2–5 °C)",
+        "headers": ["Especie", "Remojo Previo (Agua)", "Semanas en Nevera", "Señal para Sembrar"],
+        "rows": [
+          ["Pino negro / Pino silvestre", "24 horas", "4 a 6 semanas", "Algunas semillas hinchan o asoman radícula"],
+          ["Arce japonés (Acer palmatum)", "24–48 horas (agua tibia inicial)", "8 a 12 semanas", "Raíz blanca diminuta rompiendo la cubierta"],
+          ["Haya y Carpe (Fagus / Carpinus)", "24 horas", "10 a 12 semanas", "Cumplido el plazo o inicio de brote"],
+          ["Enebro / Sabina (Juniperus)", "24–48 horas (escarificar suave)", "8 a 12 semanas", "Tras el ciclo frío en sustrato aireado"],
+          ["Jacaranda / Ficus / Olivo", "24 horas (sin frío)", "0 semanas (No estratificar)", "Siembra directa con calor (22–25 °C)"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-nevera-sin-moho",
+      "heading": "Paso a paso en nevera sin que aparezca moho ni pudrición.",
+      "paragraphs": [
+        "El equilibrio entre humedad y aireación es la parte crítica del proceso. Si el medio queda empapado, las semillas se ahogan y crían hongos negros en dos semanas; si queda seco como polvo, la estratificación no se activa.",
+        "Hidrátalas primero 24 horas en un vaso de agua (descarta tras ese tiempo las que sigan flotando si están huecas, aunque en pinos y arces conviene sembrar también algunas por si acaso). Humedece un puñado de vermiculita fina o musgo sphagnum picado y exprímelo con el puño hasta que no caiga ni una sola gota. Mézclalo con las semillas en una bolsa tipo zip etiquetada con la fecha y colócala en el cajón de las verduras de la nevera."
+      ],
+      "callout": {
+        "label": "Revisión quincenal obligatoria",
+        "text": "Abre la bolsa cada 10–14 días durante un minuto para renovar el oxígeno y revisar si alguna semilla ya ha sacado una puntita blanca. En cuanto veas la radícula asomar, siémbrala de inmediato en tu bandeja sin esperar a que termine el plazo."
+      }
+    },
+    {
+      "id": "errores-estratificacion-nevera",
+      "heading": "Cuatro errores frecuentes al estratificar semillas en casa.",
+      "paragraphs": [
+        "Evitar estos fallos sencillos multiplica el porcentaje de éxito desde el primer invierno."
+      ],
+      "bullets": [
+        "Meter las semillas en el congelador (-18 °C) creyendo que acelera el proceso: el hielo rompe las membranas celulares hidratadas y mata el embrión.",
+        "Usar servilletas de papel empapadas sin ventilación: suelen descomponerse y favorecer moho gris.",
+        "Dejar las semillas en la puerta de la nevera donde la temperatura fluctúa cada vez que se abre.",
+        "Romper la pequeña raíz blanca al manipularla con los dedos al sacar la semilla de la bolsa: usa pinzas planas con extrema delicadeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer estratificación natural en exterior en lugar de usar la nevera?",
+      "answer": "Sí, si vives en una zona con inviernos fríos (entre 0 °C y 7 °C). Siembra en otoño en una bandeja con sustrato mineral protegida de pájaros y ratones con malla metálica y deja que pase el invierno fuera."
+    },
+    {
+      "question": "¿Qué hago si le sale un poco de moho blanco a la bolsa en la nevera?",
+      "answer": "Saca las semillas, lávalas suavemente con agua limpia y unas gotas de agua oxigenada diluida, descarta las que estén blandas al tacto y pásalas a vermiculita limpia ligeramente menos húmeda."
+    },
+    {
+      "question": "¿Cuántas semillas debo estratificar para obtener 2 o 3 bonsáis viables?",
+      "answer": "Conviene preparar al menos 15 a 20 semillas por especie, ya que la viabilidad natural rara vez supera el 30–60 % en especies forestales como el arce japonés."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

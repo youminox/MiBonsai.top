@@ -1,0 +1,194 @@
+{
+  "id": 87,
+  "slug": "kanuma-sustrato-acido-japones-azaleas-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Kanuma Japonesa: Sustrato Ácido para Azaleas Satsuki y Camelias",
+  "metaDescription": "Análisis técnico de Kanuma Japonesa Grano Medio para bonsái: pH ácido, retención de humedad, pros, contras y comparativa frente a Akadama Ibaraki y Turba Rubia.",
+  "primaryKeyword": "sustrato kanuma bonsai azalea",
+  "secondaryKeywords": [
+    "kanuma japonesa grano medio",
+    "akadama ibaraki",
+    "turba rubia ácida",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kanuma Japonesa Grano Medio",
+    "Akadama Ibaraki",
+    "Turba Rubia Ácida"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos y Drenaje",
+    "material": "Pómice ácida japonesa (pH 5.0–5.5)",
+    "speciesFit": "Azalea Satsuki, Camelias y Gardenias",
+    "seasonality": "Trasplante post-floración / primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kanuma japonesa de grano medio (3–6 mm) es un sustrato volcánico ácido natural procedente de Tochigi, Japón, imprescindible para Azaleas Satsuki, Camelias, Rododendros y Gardenias en bonsái. A diferencia de la Akadama Ibaraki (casi neutra) y de la turba rubia ácida (que se compacta rápido), la Kanuma mantiene un pH de 5.0–5.5 con aireación granular constante y cambio de color claro al secarse.",
+  "comparisonTable": {
+    "caption": "Comparativa de Kanuma Japonesa Grano Medio frente a Akadama Ibaraki y Turba Rubia Ácida en Amazon.",
+    "headers": ["Sustrato", "pH Aproximado", "Estructura / Aireación", "Durabilidad", "Especies Ideales"],
+    "rows": [
+      ["Kanuma Japonesa Grano Medio", "Ácido (5.0 – 5.5)", "Porosa, muy ligera y esponjosa", "2 – 3 años", "Azalea Satsuki, Camelia, Gardenia, Arándano"],
+      ["Akadama Ibaraki Hard Quality", "Neutro-ligeramente ácido (6.5–6.9)", "Dura, excelente drenaje", "2 – 4 años", "Arce, Olmo, Ficus, Pinos (no acidófilas estrictas)"],
+      ["Turba Rubia Ácida", "Muy ácido (3.5 – 4.5)", "Fibrosa; tiende a apelmazarse en maceta", "1 – 1,5 años", "Solo como aditivo menor (10–20 %) en climas secos"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kanuma Japonesa Grano Medio 3–6 mm (Saco 14–16 L / Bolsa 5 L)",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Cultivar Azaleas Satsuki, Camelias y especies acidófilas sin clorosis férrica ni asfixia radicular",
+      "materialSpec": "Pómice volcánica ácida natural de Kanuma, Tochigi",
+      "dimensionSpec": "Grano medio 3–6 mm · Formatos de 5 L y 16 L",
+      "originSpec": "Importación de Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–42 € / USD",
+      "keySpecs": ["pH ácido natural estable", "Cambio cromático dorado/amarillo", "Textura suave para raíces capilares"],
+      "pros": [
+        "Mantiene el hierro disponible para la planta y evita el amarilleamiento típico de las azaleas en sustratos neutros.",
+        "Retiene mucha humedad dentro de cada grano sin formar charcos que pudran las raíces finísimas de la Satsuki.",
+        "Su cambio de color (amarillo muy pálido cuando seca, amarillo ocre intenso cuando está húmeda) facilita acertar con el riego."
+      ],
+      "cons": [
+        "Es un grano relativamente blando que se aplasta si presionas con demasiada fuerza el palillo durante el trasplante.",
+        "Viene con polvo fino amarillo en la bolsa que debe tamizarse antes de usar."
+      ],
+      "analysis": "Quien intenta cultivar una Azalea Satsuki en tierra universal ácida o en akadama normal acaba enfrentándose tarde o temprano a dos problemas: si usa tierra orgánica, las raíces finas se pudren en invierno; si usa akadama neutra, el pH sube y el árbol sufre clorosis crónica. La Kanuma japonesa resuelve ambos frentes a la vez gracias a su origen volcánico ácido y a su estructura celular porosa.",
+      "queryES": "kanuma japonesa sustrato bonsai 5l 16l",
+      "queryUS": "kanuma japanese bonsai soil medium"
+    },
+    {
+      "name": "Akadama Ibaraki Hard Quality (Doble Línea Roja)",
+      "badge": "Para Especies No Acidófilas",
+      "bestFor": "Caducos, tropicales y coníferas que prefieren pH cercano a la neutralidad",
+      "materialSpec": "Arcilla volcánica horneada de alta dureza",
+      "dimensionSpec": "Grano 3–6 mm · Saco 14–16 L",
+      "originSpec": "Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "28–42 € / USD",
+      "keySpecs": ["Mayor dureza mecánica", "Intercambio catiónico alto", "No acidifica en exceso"],
+      "pros": [
+        "Dura más años sin deshacerse que la kanuma y funciona en el 90 % de especies de bonsái.",
+        "Ideal para arces japoneses, olmos, ficus y pinos."
+      ],
+      "cons": [
+        "No aporta la acidez necesaria para Azaleas Satsuki o Camelias en solitario."
+      ],
+      "analysis": "Aunque a simple vista la akadama y la kanuma parecen hermanas, cumplen papeles químicos opuestos. Reserva la akadama para casi toda tu colección y guarda la kanuma específicamente para tus acidófilas.",
+      "queryES": "akadama ibaraki hard quality",
+      "queryUS": "akadama hard quality ibaraki"
+    },
+    {
+      "name": "Turba Rubia Ácida Cribada (Sphagnum)",
+      "badge": "Aditivo Retentivo Económico",
+      "bestFor": "Añadir un 10–15 % de retención ácida en climas extremadamente secos",
+      "materialSpec": "Turba fibrosa de musgo Sphagnum sin cal",
+      "dimensionSpec": "Bolsas de 5 a 20 L",
+      "originSpec": "Báltico / Europa",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": ["pH muy bajo (3.5–4.5)", "Alta retención de agua", "Precio bajo"],
+      "pros": [
+        "Muy económica para grandes macetas de entrenamiento o jardineras.",
+        "Ayuda a bajar el pH si se mezcla en pequeña proporción con piedra pómice."
+      ],
+      "cons": [
+        "Al 100 % en maceta de bonsái se compacta, repele el agua si llega a secarse del todo y asfixia raíces."
+      ],
+      "analysis": "La turba rubia no sustituye a la Kanuma en bonsáis terminados, pero puede ser un complemento útil (máximo 15–20 %) junto a pómice o kanuma si vives en un clima muy árido donde las macetas se secan en cuestión de horas.",
+      "queryES": "turba rubia acida sphagnum plantas",
+      "queryUS": "acidic sphagnum peat moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-trabajar-kanuma-sin-aplastarla",
+      "heading": "Técnica de trasplante con Kanuma: por qué no debes apisonarla con fuerza.",
+      "paragraphs": [
+        "La Kanuma es notablemente más blanda y ligera que la kiryuzuna o la roca volcánica. Si durante el trasplante de una Azalea clavas el palillo de bambú haciendo fuerza bruta para compactar el sustrato, triturarás los granos convirtiéndolos en polvo fino amarillo antes de que el árbol empiece a brotar.",
+        "Trabaja siempre con Kanuma seca y previamente tamizada. Ve dejando caer los granos sobre las raíces limpias y realiza pequeños movimientos circulares suaves con el palillo para que el sustrato rellene los huecos por vibración natural, sin machacar el grano. Al terminar, riega suavemente con roseta fina hasta que el agua salga totalmente transparente."
+      ],
+      "table": {
+        "caption": "Recetas recomendadas con Kanuma japonesa según especie acidófila y clima",
+        "headers": ["Especie Acidófila", "Clima Templado / Húmedo", "Clima Caluroso y Seco", "Granulometría"],
+        "rows": [
+          ["Azalea Satsuki (Shohin / Media)", "100 % Kanuma (o 80 % Kanuma + 20 % Pómice)", "85 % Kanuma + 15 % Musgo Sphagnum picado", "3 – 5 mm"],
+          ["Azalea / Rododendro Grande", "75 % Kanuma + 25 % Pómice gruesa", "90 % Kanuma + 10 % Akadama", "4 – 7 mm"],
+          ["Camelia Japónica / Sasanqua", "70 % Kanuma + 30 % Akadama", "80 % Kanuma + 20 % Akadama", "3 – 6 mm"],
+          ["Arce Japonés en agua muy calcárea", "60 % Akadama + 20 % Kanuma + 20 % Pómice", "70 % Akadama + 15 % Kanuma + 15 % Pómice", "3 – 6 mm"]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-toque-de-kanuma-en-arces",
+      "heading": "El truco poco conocido: añadir un 15 % de Kanuma a Arces en zonas de agua dura.",
+      "paragraphs": [
+        "Aunque la Kanuma es famosa por las azaleas, muchos cultivadores de regiones mediterráneas con agua de grifo muy alcalina incorporan entre un 15 % y un 20 % de Kanuma de grano medio en la mezcla de sus Arces japoneses (Acer palmatum) y Camelias. Ese pequeño porcentaje tampona ligeramente el pH del cepellón y previene la aparición de clorosis férrica en hojas jóvenes sin restar dureza al conjunto."
+      ],
+      "callout": {
+        "label": "No confundas grano fino con polvo",
+        "text": "Usa un tamiz de 2 mm para descartar el polvo amarillo de la bolsa antes de trasplantar; ese polvo fino, si se queda dentro, forma una pasta pegajosa en el fondo de la maceta."
+      }
+    },
+    {
+      "id": "conservacion-y-almacenamiento",
+      "heading": "Cómo almacenar la Kanuma sobrante y cuándo renovarla en la maceta.",
+      "paragraphs": [
+        "Un saco abierto de Kanuma dura indefinidamente si lo cierras con una pinza en un lugar seco y sombrío. Eso sí, dentro de la maceta su vida útil es de aproximadamente dos años en ejemplares jóvenes y hasta tres en azaleas maduras: en cuanto notes que el color se oscurece permanentemente y el agua tarda en bajar, programa el siguiente trasplante justo tras la floración."
+      ],
+      "bullets": [
+        "Evita regar la Kanuma con agua calcárea directa sin reposar o acidificar: perdería su ventaja química en pocos meses.",
+        "En verano, protege el borde de la maceta con musgo Sphagnum vivo o picado para que el sol no reseque las raicillas superficiales de la azalea."
+      ]
+    },
+    {
+      "id": "granulometria-fina-vs-media-kanuma",
+      "heading": "Grano fino (1–3 mm) vs grano medio (3–6 mm): qué bolsa elegir según tu maceta.",
+      "paragraphs": [
+        "En Amazon encontrarás la Kanuma japonesa principalmente en grano medio (3–6 mm) y grano fino (1–3 mm). Para el 90 % de las Azaleas Satsuki y Camelias en macetas de 15 a 35 cm, el grano medio de 3–6 mm es la opción más equilibrada porque conserva espacios de aire abiertos durante dos o tres años.",
+        "Reserva el grano fino de 1–3 mm únicamente para bonsáis Mame o Shohin muy pequeños (macetas de menos de 12 cm de longitud), para enraizar esquejes de azalea en bandeja o como fina capa de acabado superficial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Bolsa de 5 litros o saco de 16 litros de Kanuma?",
+    "paragraphs": [
+      "Si solo tienes una Azalea Satsuki o una Camelia pequeña en casa, una bolsa de 5 litros de Kanuma grano medio es más que suficiente para dos trasplantes completos y ocupa muy poco espacio de almacenaje.",
+      "Si tienes tres o más azaleas, estás formando un prebonsái en maceta grande o quieres aprovechar un 15–20 % de Kanuma para corregir el pH en arces y gardenias, el saco de 14–16 litros resulta mucho más económico por litro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo plantar un Pino o un Olivo en Kanuma?",
+      "answer": "No es recomendable. Los pinos y sobre todo los olivos prefieren sustratos neutros o ligeramente alcalinos y mucho más duros; la kanuma se degradaría antes y no aporta las condiciones óptimas para esas especies."
+    },
+    {
+      "question": "¿Hay que lavar la Kanuma con agua antes de usarla?",
+      "answer": "No la laves antes de trasplantar porque mojada se vuelve blanda y pesada para trabajar entre raíces. Tamízala en seco con un colador de 2 mm, trasplanta en seco y riega abundantemente al finalizar."
+    },
+    {
+      "question": "¿Por qué a veces aparecen algas verdes sobre la Kanuma húmeda?",
+      "answer": "Al ser un sustrato claro que retiene humedad constante en primavera, si recibe sol suave y abono orgánico puede desarrollar una pátina verde superficial. No daña la raíz, pero indica que conviene espaciar ligeramente el riego o limpiar la capa superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "que-es-la-akadama-y-por-que-es-imprescindible",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

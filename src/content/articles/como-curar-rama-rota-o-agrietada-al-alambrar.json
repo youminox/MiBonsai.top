@@ -1,0 +1,134 @@
+{
+  "id": 274,
+  "slug": "como-curar-rama-rota-o-agrietada-al-alambrar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Qué Hacer Si Se Agrieta o Parte una Rama al Alambrar un Bonsái",
+  "metaDescription": "Guía práctica en español sobre que hacer si se rompe rama bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "que hacer si se rompe rama bonsai",
+  "secondaryKeywords": [
+    "que hacer si se rompe rama bonsai",
+    "pasta cicatrizante kiyonal + rafia",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pasta Cicatrizante Kiyonal + Rafia"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Modelado y Reparación",
+    "material": "Pasta Kiyonal y rafia húmeda",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Actuación inmediata"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si escuchas un chasquido y una rama se agrieta o parte parcialmente al alambrar, detente al instante y no sigas doblando ni sueltes la rama de golpe. Mientras quede al menos un 30% de corteza y cambium conectados, la rama es salvable: devuélvela suavemente a la posición donde la grieta cierre por completo, sella la fisura con pasta cicatrizante japonesa (como Kiyonal), véndala apretada con rafia húmeda o cinta de injerto y refuerza el alambre como férula.",
+  "products": [
+    {
+      "name": "Pasta Cicatrizante Kiyonal (100g) + Rafia Natural para Bonsái",
+      "badge": "Kit de Rescate",
+      "bestFor": "Sellar grietas longitudinales al instante y vendajes compresivos en ramas dobladas",
+      "materialSpec": "Resina acrílica elástica japonesa + fibra natural de palmera",
+      "dimensionSpec": "Tubo 100 g + madeja de rafia",
+      "originSpec": "Fabricación en Japón (Kiyonal)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": ["No quema el cambium vivo", "Secado elástico impermeable", "Rafia biodegradable de alta tracción"],
+      "pros": [
+        "La pasta Kiyonal sella la entrada de aire y hongos sin impedir que los bordes de la corteza se suelden.",
+        "La rafia húmeda se contrae ligeramente al secarse, apretando la grieta como una escayola natural."
+      ],
+      "cons": [
+        "Conviene humedecer la rafia 15 minutos antes de usarla para que no se parta al tensar."
+      ],
+      "analysis": "Tener un tubo de Kiyonal y un poco de rafia en la mesa de trabajo marca la diferencia entre perder una rama principal formada durante cinco años o salvarla en cinco minutos. La textura fluida de Kiyonal penetra en la línea externa de la fisura sin rellenar el interior de madera muerta si la aplicas con moderación en los labios de la herida, y la rafia distribuye la tensión mecánica para que la corteza no se desgarre.",
+      "queryES": "pasta cicatrizante kiyonal bonsai rafia",
+      "queryUS": "kiyonal bonsai cut paste raffia"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluar-gravedad-rotura",
+      "heading": "Diagnóstico rápido en 10 segundos: grieta salvable vs rotura total",
+      "paragraphs": [
+        "Cuando una rama cruje bajo nuestros dedos, el primer impulso suele ser entrar en pánico y quitar el alambre. Ese es el peor error posible: si retiras el soporte metálico de golpe, el peso de la rama abrirá aún más la fisura y terminará de desgarrar el puente de savia que quedaba sano.",
+        "Observa el tipo de daño sin soltar la sujeción manual. Si la madera interna ha astillado por la cara exterior de la curva pero la corteza inferior (la zona verde del cambium) sigue intacta en al menos un tercio del perímetro, la rama se recuperará en una temporada. Si la rama se ha separado por completo en dos trozos independientes, no intentes pegarla como un injerto improvisado: recorta al ras con podadora cóncava, sella el corte y rediseña el árbol usando un brote trasero."
+      ],
+      "table": {
+        "caption": "Protocolo de actuación según el grado de fisura al alambrar",
+        "headers": ["Tipo de Daño", "Porcentaje de Corteza Sano", "Acción Inmediata", "Tiempo de Curación"],
+        "rows": [
+          ["Grieta longitudinal fina (madera abierta sin desprenderse)", ">70% intacto", "Alinear, sellar labios con Kiyonal y fijar con alambre férula", "2 a 4 meses"],
+          ["Astilla profunda en cara externa de la curva", "30% a 60% intacto", "Cerrar grieta, pasta en bordes, vendaje apretado con rafia húmeda + alambre", "4 a 8 meses"],
+          ["Desgarro en la axila (unión con el tronco)", "25% a 50% intacto", "Sujetar con tensor al tronco, pasta selladora y vendaje ancho con cinta/rafia", "6 a 10 meses"],
+          ["Separación completa en dos piezas", "0% conectado", "Cortar limpio con cóncava en la base y sellar herida", "Reconstruir con nuevo brote"]
+        ]
+      }
+    },
+    {
+      "id": "pasos-reparacion-fijacion",
+      "heading": "Cómo entablillar y vendar paso a paso la rama agrietada",
+      "paragraphs": [
+        "El objetivo técnico es inmovilizar absolutamente la zona fracturada para que el tejido meristemático pueda formar un puente de callo sin micro-movimientos por el viento o el riego."
+      ],
+      "bullets": [
+        "1. Cierra la herida suavemente: retrocede la curvatura unos milímetros hasta que los bordes de la corteza vuelvan a tocarse con precisión.",
+        "2. Sella solo los labios externos: aplica una línea fina de Kiyonal o masilla cicatrizante sobre la grieta cerrada. Evita meter pasta dentro de la madera astillada porque impedirías el contacto entre fibras.",
+        "3. Venda con rafia húmeda o cinta de injertar: envuelve toda la zona dañada superponiendo vueltas con firmeza desde 2 cm antes hasta 2 cm después de la fisura.",
+        "4. Coloca un alambre guía en paralelo: si el alambre actual estorba, déjalo si sujeta bien o añade un alambre grueso recto a modo de férula sobre el vendaje para impedir vibraciones."
+      ],
+      "callout": {
+        "label": "Truco preventivo con rafia",
+        "text": "Si vas a realizar una curva extrema en un enebro, pino o tejo de rama gruesa, envuelve primero toda la rama con rafia húmeda antes de poner el alambre. La rafia comprime las fibras por fuera y evita que la madera astille."
+      }
+    },
+    {
+      "id": "cuidados-posteriores-y-retirada",
+      "heading": "Cuidados tras el accidente y cuándo retirar el vendaje",
+      "paragraphs": [
+        "Durante las primeras cuatro semanas tras la reparación, coloca el bonsái en un lugar protegido del viento fuerte y evita pulverizar directamente sobre el vendaje durante las horas frías de la noche para no crear bolsas de humedad bajo la rafia. Tampoco podes las puntas de esa rama rota: sus hojas son el motor que bombea savia a través de la zona dañada y acelera la formación del callo cicatricial.",
+        "No tengas prisa por mirar debajo del vendaje. En especies de crecimiento rápido como Ficus, Olmo o Arce, espera al menos 8 a 12 semanas antes de cortar la rafia. En coníferas lentas como pinos y sabinas, deja la protección puesta entre 6 y 9 meses, vigilando únicamente que el alambre de refuerzo no se clave en la corteza."
+      ]
+    },
+    {
+      "id": "por-que-se-rompen-ramas",
+      "heading": "Por qué se parten las ramas al alambrar y cómo evitarlo la próxima vez",
+      "paragraphs": [
+        "La mayoría de las roturas ocurren por dos motivos evitables: alambrar ramas de caducos justo en primavera cuando están hinchadas de savia y la corteza se despega con facilidad, o intentar doblar una conífera recién regada a tope con sus tejidos turgentes. Dejar el sustrato ligeramente seco durante un par de días antes de doblar ramas gruesas reduce la presión interna de agua y vuelve la madera mucho más flexible.",
+        "Además, coloca siempre los pulgares justo por dentro y por fuera del punto de flexión para repartir el esfuerzo, y dobla en varios días si notas resistencia seca en lugar de forzar el ángulo definitivo en una sola tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la cinta aislante negra o la cinta de carrocero si no tengo rafia?",
+      "answer": "Como emergencia puntual mientras consigues rafia o cinta de injertar, la cinta aislante eléctrica puesta con el pegamento hacia fuera (o sobre una vuelta de film plástico) funciona bien porque no deja residuo adhesivo sobre la corteza al retirarla."
+    },
+    {
+      "question": "¿Debo echar hormonas de enraizamiento dentro de la grieta?",
+      "answer": "No es necesario ni recomendable. Las ramas aéreas no necesitan enraizar, sino soldar cambium con cambium; la propia savia del árbol y una pasta cicatrizante limpia son suficientes."
+    },
+    {
+      "question": "¿Si se rompe una rama de Ficus, el látex blanco impide que cicatrice?",
+      "answer": "El látex del Ficus actúa de hecho como un sellador natural inicial. Deja que coagule unos minutos o límpialo ligeramente con papel absorbente, junta la grieta, pon un poco de pasta cicatrizante y véndala; los Ficus sueldan las ramas partidas con una velocidad sorprendente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "mejores-pastas-masillas-cicatrizantes-bonsai",
+    "alambre-aluminio-anodizado-vs-cobre-recocido",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

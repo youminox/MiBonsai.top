@@ -1,0 +1,134 @@
+{
+  "id": 332,
+  "slug": "poda-de-verano-en-arces-japoneses-sin-sangrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Podar Arces Japoneses Evitando el Sangrado de Savia",
+  "metaDescription": "Guía práctica en español sobre como podar arce japones sin sangrado: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bons",
+  "primaryKeyword": "como podar arce japones sin sangrado",
+  "secondaryKeywords": [
+    "como podar arce japones sin sangrado",
+    "pasta cicatrizante kiyonal 100 g",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Pasta Cicatrizante Kiyonal 100 g"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda de Caducos",
+    "material": "Pasta Selladora / Tijera Fina",
+    "speciesFit": "Acer palmatum y Acer buergerianum",
+    "seasonality": "Verano / Otoño / Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para podar un Arce Japonés (Acer palmatum) sin provocar un sangrado intenso de savia, evita cortar ramas leñosas a finales de invierno o principios de primavera cuando la presión radicular está al máximo. Reserva las podas estructurales gruesas para pleno verano (junio-julio, tras endurecer la primera brotación) o finales de otoño tras caer la hoja, y sella cada corte superior a 4 mm de inmediato con pasta cicatrizante líquida japonesa tipo Kiyonal.",
+  "products": [
+    {
+      "name": "Pasta Cicatrizante Japonesa Kiyonal 100 g (Resina Selladora en Tubo)",
+      "badge": "Estándar para Arces",
+      "bestFor": "Sellar heridas de poda en Acer palmatum, frenar el goteo de savia y acelerar el callo",
+      "materialSpec": "Resina acrílica elástica japonesa en emulsión",
+      "dimensionSpec": "Tubo aplicador 100 g",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–19 € / USD",
+      "keySpecs": ["Secado rápido transparente/verdoso", "Boquilla aplicadora limpia", "Resiste lluvia y riego"],
+      "pros": [
+        "Forma una película flexible que sella la herida al instante sin despegarse con la humedad.",
+        "Su color discreto se integra mucho mejor en la corteza lisa verde o grisácea del arce que la masilla gruesa."
+      ],
+      "cons": [
+        "Una vez abierta, conviene cerrar bien el tapón para que no se seque la boquilla."
+      ],
+      "analysis": "En el Arce Japonés, dejar un corte al aire libre provoca deshidratación de la madera blanca y facilita la entrada de hongos vasculares letales como la verticilosis. La pasta líquida Kiyonal es el estándar en los viveros de Japón para caducos de corteza fina: se aplica con un gesto desde su boquilla, seca rápido y protege el anillo del cambium mientras cierra la cicatriz.",
+      "queryES": "pasta cicatrizante kiyonal 100g bonsai",
+      "queryUS": "kiyonal bonsai cut paste 100g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sangran-los-arces",
+      "heading": "Por qué llora savia el Arce Japonés si lo podas al final del invierno.",
+      "paragraphs": [
+        "A diferencia de un Olmo o un Olivo, los arces poseen un sistema vascular que bombea agua y azúcares hacia las yemas con una presión osmótica enorme semanas antes de que abran las hojas. Si cortas una rama leñosa entre febrero y abril, el árbol no tiene hojas para transpirar esa presión y el corte empieza a gotear savia sin parar durante días.",
+        "Aunque un sangrado ligero en un brote fino no suele matar un árbol sano, un lloro prolongado en cortes medianos debilita la rama, atrae hormigas y hongos oportunistas y dificulta que pegue cualquier pasta selladora."
+      ],
+      "callout": {
+        "label": "Señal de peligro en el sustrato",
+        "text": "Si podaste por error a finales de invierno y ves que la herida gotea savia sin descanso, no riegues en exceso ese día y presiona brevemente con polvo de carbón o pasta Kiyonal tras secar la superficie con papel."
+      }
+    },
+    {
+      "id": "calendario-seguro-poda-arces",
+      "heading": "Las dos ventanas seguras del año para podar arces sin sangrado.",
+      "paragraphs": [
+        "La primera ventana de oro llega en verano (junio en el hemisferio norte, diciembre en el sur), cuando las hojas de la primera brotación primaveral ya han madurado y están verdes y firmes. En ese momento el follaje actúa como válvula de transpiración, la presión interna en las ramas es baja y el árbol cicatriza a máxima velocidad.",
+        "La segunda ventana segura es a finales de otoño o principios de invierno (noviembre-diciembre), justo cuando el arce ha soltado todas sus hojas y antes de que el frío profundo dé paso a la subida de savia de febrero."
+      ],
+      "table": {
+        "caption": "Calendario anual de poda y pinzado en Arce Japonés",
+        "headers": ["Época del Año", "Tipo de Intervención", "Riesgo de Sangrado", "Recomendación"],
+        "rows": [
+          ["Febrero – Abril", "Poda de ramas leñosas", "Muy alto (presión máxima)", "Evitar cortes gruesos; solo pinzar brotes tiernos con dedos"],
+          ["Mayo – Julio", "Poda de verano y aclareo", "Mínimo", "Ventana ideal para acortar ramas largas y sellar con Kiyonal"],
+          ["Septiembre – Octubre", "Limpieza ligera de brotes largos", "Bajo", "No estimular brotes tardíos antes de heladas"],
+          ["Noviembre – Diciembre", "Poda estructural sin hojas", "Muy bajo", "Mejor momento para ver toda la silueta y definir ramas"]
+        ]
+      }
+    },
+    {
+      "id": "como-ejecutar-poda-verano",
+      "heading": "Cómo ejecutar la poda de verano paso a paso para compactar la copa.",
+      "paragraphs": [
+        "En verano, el objetivo es eliminar los brotes largos que rompen la silueta triangular y dejar que entre luz a las yemas interiores. Trabaja siempre a primera hora de la mañana o al atardecer, nunca con el árbol estresado bajo calor extremo.",
+        "Corta las ramitas del año dejando uno o dos pares de hojas en la base usando tijeras de pinzado bien afiladas. Si necesitas retirar una rama secundaria completa de más de 4 mm, usa podadora cóncava limpia y desinfectada con alcohol al 70 % para evitar transmitir verticilosis, dejando un pequeño tocón de 2 mm en arces muy finos si temes retiración de savia, o al ras si sellas de inmediato con Kiyonal."
+      ],
+      "bullets": [
+        "No defolies por completo un Arce Japonés si está recién trasplantado o débil; realiza solo un defoliado parcial quitando las hojas más grandes.",
+        "Protege el árbol del sol fuerte de tarde durante las dos semanas posteriores a una poda de verano.",
+        "Limpia siempre las tijeras entre árbol y árbol: los arces son especialmente sensibles a hongos vasculares."
+      ]
+    },
+    {
+      "id": "como-aplicar-pasta-selladora",
+      "heading": "Cómo aplicar la pasta Kiyonal correctamente sobre la herida.",
+      "paragraphs": [
+        "Aplica la pasta selladora justo al terminar el corte, mientras los tejidos están limpios. Extiende una capa fina y uniforme cubriendo toda la madera expuesta y superando apenas un milímetro el borde de la corteza verde.",
+        "Evita dejar grumos enormes que impidan respirar al callo o reteniendo bolsas de agua debajo; una película delgada de Kiyonal sella por completo la evaporación y permite ver cómo el labio cicatricial avanza limpio mes a mes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si necesito cortar una rama molesta en marzo sí o sí?",
+      "answer": "Si no puedes esperar a junio, realiza el corte dejando un tocón de 2 centímetros de largo para que seque de forma controlada y remátalo al ras en verano con la podadora cóncava y pasta Kiyonal."
+    },
+    {
+      "question": "¿Es mejor usar masilla sólida japonesa o pasta líquida Kiyonal en arces?",
+      "answer": "En coníferas suele preferirse la masilla sólida gris, pero en arces japoneses y caducos de corteza fina la pasta líquida en tubo (como Kiyonal o Top Jin M) adhiere mejor al borde liso y favorece un callo más plano y rápido."
+    },
+    {
+      "question": "¿Puedo podar mi Arce Japonés justo antes de trasplantarlo?",
+      "answer": "Lo ideal es hacer la poda estructural a finales de otoño y el trasplante al inicio de la primavera siguiente (cuando las yemas se hinchan), evitando acumular dos operaciones fuertes el mismo día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

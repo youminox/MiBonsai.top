@@ -1,0 +1,132 @@
+{
+  "id": 265,
+  "slug": "humus-lombriz-y-turba-en-bonsai-dosis-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Cuándo Añadir un 10% de Materia Orgánica sin Perder Drenaje",
+  "metaDescription": "Guía práctica en español sobre humus de lombriz en bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "humus de lombriz en bonsai",
+  "secondaryKeywords": [
+    "humus de lombriz en bonsai",
+    "compo sana bonsái + pómice",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Compo Sana Bonsái + Pómice"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mezclas de Sustrato",
+    "material": "90% Mineral + 10% Orgánico",
+    "speciesFit": "Caducos, Frutales y Tropicales",
+    "seasonality": "Trasplante de primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Añadir un 10 % de materia orgánica (como humus de lombriz granulado grueso o corteza de pino compostada) a una base del 90 % de sustrato mineral (akadama y pómice) aporta retención extra de humedad, flora microbiana activa y capacidad de retener nutrientes sin comprometer el drenaje ni pudrir las raíces. Esta proporción es segura y muy útil en climas secos o veranos calurosos para caducos y tropicales, pero debe evitarse en coníferas adultas y azaleas.",
+  "products": [
+    {
+      "name": "Pack Compo Sana Bonsái + Pómice Volcánico (Base para Mezcla Drenante)",
+      "badge": "Solución Accesible",
+      "bestFor": "Preparar mezclas económicas con un 10–15 % de fracción orgánica controlada sin perder aireación",
+      "materialSpec": "Sustrato orgánico ligero + piedra pómez mineral 3–6 mm",
+      "dimensionSpec": "Sacos de 5 L + 5–10 L pómice",
+      "originSpec": "Disponible en Amazon España / Europa",
+      "useLevel": "Principiante",
+      "priceRange": "18–28 € / USD (pack combinado)",
+      "keySpecs": ["Aireación garantizada por pómice", "Retención equilibrada", "Fácil disponibilidad"],
+      "pros": [
+        "Al diluir la tierra orgánica comercial con un 70–85 % de pómice o akadama, eliminas el riesgo de apelmazamiento.",
+        "Ideal para principiantes que cultivan olmos, ficus o granados en terrazas secas."
+      ],
+      "cons": [
+        "Nunca uses el sustrato orgánico puro sin mezclarlo con minerales volcánicos o akadama."
+      ],
+      "analysis": "Muchos principiantes compran una bolsa de Compo Sana Bonsái pensando que es suficiente por sí sola, cuando en realidad contiene demasiada turba y arena fina. Combinarla en una proporción máxima del 10–15 % junto a un 85–90 % de pómice y akadama convierte esa compra en una mezcla funcional, fértil y perfectamente drenante.",
+      "queryES": "compo sana bonsai pomice sustrato",
+      "queryUS": "worm castings pumice bonsai soil mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-10-por-ciento-y-no-mas",
+      "heading": "La regla física del 10 %: dónde está el límite antes de colapsar el drenaje.",
+      "paragraphs": [
+        "En un sustrato mineral puro de akadama y pómice de 3–5 mm, el agua circula a gran velocidad dejando huecos de aire continuos entre los gránulos. Cuando añades hasta un 10 % en volumen de humus de lombriz granulado o corteza de pino tamizada, esas partículas orgánicas se alojan en microcavidades puntuales sin rellenar los canales principales de drenaje.",
+        "Sin embargo, en cuanto superas el 25–30 % de turba o humus fino, la materia orgánica colapsa los poros entre las piedras, forma una pasta pegajosa con cada riego y expulsa el oxígeno de la maceta. A partir de ese umbral, las raíces finas mueren asfixiadas en invierno y aparecen hongos vasculares."
+      ],
+      "callout": {
+        "label": "Ojo con el humus en polvo",
+        "text": "Si usas humus de lombriz en polvo muy fino, gran parte acabará lavándose por los agujeros de drenaje en los primeros riegos y el resto taponará la parte baja. Usa siempre humus de lombriz en pellet o granulado grueso, o corteza de pino de 3–5 mm."
+      }
+    },
+    {
+      "id": "cuando-si-y-cuando-no",
+      "heading": "En qué especies y climas compensa añadir materia orgánica.",
+      "paragraphs": [
+        "En climas atlánticos húmedos (como Galicia, Reino Unido o el norte de España) donde llueve con frecuencia, las mezclas 100 % minerales funcionan mejor porque secan rápido entre chubascos. Por el contrario, en climas mediterráneos o continentales secos (Madrid, Zaragoza, México centro, California) donde la humedad relativa baja del 30 % en verano, un 10 % de materia orgánica evita que las macetas se deshidraten a mediodía.",
+        "Por especies, los árboles caducos voraces (olmos, arces tridentes, manzanos, granados, sauces) y los tropicales (Ficus, Carmona) agradecen mucho ese pequeño aporte orgánico. En cambio, en pinos, enebros y sabinas —que prefieren secar rápido y dependen de micorrizas específicas— y en azaleas Satsuki (que exigen kanuma ácida), es mejor mantener el sustrato 100 % mineral."
+      ],
+      "table": {
+        "caption": "Proporción segura de materia orgánica según especie y clima",
+        "headers": ["Grupo de Bonsái", "Clima Húmedo", "Clima Seco / Caluroso", "Material Orgánico Ideal"],
+        "rows": [
+          ["Olmo, Ficus, Granado, Manzano", "5 – 10 %", "10 – 15 %", "Corteza de pino 3–5 mm o humus grueso"],
+          ["Arce Japonés / Haya", "0 – 5 %", "10 %", "Corteza de pino compostada (ácida)"],
+          ["Pinos, Enebros y Coníferas", "0 % (100 % mineral)", "0 – 5 % máximo", "Solo akadama + kiryuzuna/pómice"],
+          ["Azalea Satsuki", "0 % (Kanuma pura)", "0 % (Kanuma pura)", "No añadir humus alcalino ni turba común"]
+        ]
+      }
+    },
+    {
+      "id": "humus-vs-corteza-vs-turba",
+      "heading": "Humus de lombriz vs corteza de pino compostada vs turba negra.",
+      "paragraphs": [
+        "No toda materia orgánica se comporta igual dentro de una maceta plana. La turba negra de jardinería es la peor opción para bonsái: cuando se seca del todo se vuelve hidrófoba (repele el agua) y cuando está mojada se apelmaza en lodo ácido.",
+        "La corteza de pino compostada y cribada a 3–5 mm es el ingrediente orgánico favorito de los viveros profesionales porque mantiene estructura sólida durante dos años y no se deshace en barro. El humus de lombriz aporta mayor riqueza biológica y nutrientes suaves de liberación lenta, siempre que se utilice en dosis moderada (5–10 %) y en formato granulado."
+      ],
+      "bullets": [
+        "Mezcla siempre los ingredientes en seco dentro de un barreño amplio antes de llenar la maceta.",
+        "Si añades un 10 % de humus de lombriz, reduce ligeramente las primeras dosis de abono nitrogenado en primavera para no alargar en exceso los entrenudos."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-frecuencia-trasplante",
+      "heading": "Cómo afecta la materia orgánica al calendario de trasplante.",
+      "paragraphs": [
+        "Cualquier mezcla que incluya fracción orgánica se descompone más rápido que la piedra volcánica o la akadama dura. Si cultivas con un 10–15 % de humus o corteza, planifica el trasplante cada 2 años en lugar de alargarlo a 3 o 4, para renovar la estructura antes de que las raíces pierdan aireación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar humus de lombriz por encima de la maceta como si fuera abono?",
+      "answer": "Sí, aunque el humus en polvo aplicado arriba tiende a formar una costra impermeable con los riegos que dificulta la entrada de agua. Es preferible usar pellets de abono orgánico japonés (como Biogold o Hanagokoro) en la superficie y reservar el humus para la mezcla interna al 10 %."
+    },
+    {
+      "question": "¿El humus de lombriz atrae mosquitos o gusanos dentro de casa?",
+      "answer": "Si el humus está bien compostado y maduro no contiene huevos de mosca del sustrato, pero al mantener la capa superior más húmeda y rica en materia orgánica en interiores cálidos puede favorecer la aparición de mosquitos del mantillo si riegas en exceso."
+    },
+    {
+      "question": "¿Sirve el sustrato universal de macetas mezclado con grava de obra?",
+      "answer": "La grava de obra (canto rodado o caliza) no es porosa ni retiene agua, y muchas veces es caliza y sube el pH. Usa siempre piedra pómez (pómice), akadama o lava volcánica porosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sustratos-tierras-bonsai-amazon",
+    "akadama-ibaraki-hard-quality-doble-linea-roja",
+    "tamiz-triple-acero-inoxidable-sustrato-bonsai",
+    "akadama-ibaraki-vs-sustrato-universal-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

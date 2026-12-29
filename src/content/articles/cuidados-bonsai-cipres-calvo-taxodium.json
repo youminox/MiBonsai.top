@@ -1,0 +1,135 @@
+{
+  "id": 292,
+  "slug": "cuidados-bonsai-cipres-calvo-taxodium",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Ciprés Calvo (Taxodium distichum) y Raíces",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai cipres calvo taxodium: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai cipres calvo taxodium",
+  "secondaryKeywords": [
+    "cuidados bonsai cipres calvo taxodium",
+    "bandeja de humedad profunda",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Bandeja de Humedad Profunda"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Conífera Caduca",
+    "material": "Exterior · Alta demanda de agua",
+    "speciesFit": "Taxodium distichum / mucronatum",
+    "seasonality": "Brotación verde · Otoño cobrizo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Ciprés calvo (Taxodium distichum) es una conífera caduca única de origen pantanoso que adora el sol pleno y exige muchísima más agua en verano que cualquier pino o enebro. Durante los meses de calor agradece tener la base de la maceta sobre una bandeja de humedad profunda con agua (siempre en sustrato mineral drenante como akadama + pómice) y abono generoso para engrosar su característico tronco cónico con contrafuertes.",
+  "products": [
+    {
+      "name": "Bandeja de Humedad Profunda de Plástico Rígido para Bonsái",
+      "badge": "Aliada en Verano",
+      "bestFor": "Mantener hidratación constante en Taxodium distichum durante olas de calor sin pudrir raíces",
+      "materialSpec": "Polipropileno grueso resistente a rayos UV",
+      "dimensionSpec": "Formatos habituales 30 × 20 cm o 40 × 30 cm · 3–4 cm de fondo",
+      "originSpec": "Estándar vivero",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–22 € / USD",
+      "keySpecs": ["Borde alto para agua y grava", "Base rígida antideformación", "Fácil de limpiar"],
+      "pros": [
+        "Permite que el Ciprés calvo absorba agua por capilaridad desde la base en días de >32 °C sin sufrir sequía.",
+        "Protege el sustrato de la evaporación extrema en terrazas muy soleadas."
+      ],
+      "cons": [
+        "Debe retirarse en invierno cuando el árbol pierde la hoja y entra en reposo frío."
+      ],
+      "analysis": "Mientras que en el 95% de los bonsáis dejar agua en el plato inferior es un error grave, el Ciprés calvo es la gran excepción botánica en pleno verano. Al proceder de pantanos del sureste norteamericano, colocar su maceta dentro de una bandeja profunda con 1–2 cm de agua limpia entre junio y agosto evita que sus agujas plumosas se quemen por deshidratación en cuestión de horas.",
+      "queryES": "bandeja humedad bonsai profunda",
+      "queryUS": "deep bonsai humidity tray water tray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peculiaridad-conifera-caduca",
+      "heading": "Una conífera que pierde las hojas en invierno y ama el agua en verano",
+      "paragraphs": [
+        "El Taxodium distichum desconcierta a quien lo ve por primera vez en invierno: sus ramas desnudas parecen secas, pero en realidad es una de las pocas coníferas caducas del mundo (junto al Metasequoia y al Alerce). En otoño, su follaje plumoso verde lima se tiñe de un espectacular tono cobrizo y anaranjado antes de caer por completo.",
+        "En la naturaleza vive con las raíces sumergidas gran parte del año en los pantanos de Luisiana y Florida, donde desarrolla una base acampanada espectacular con contrafuertes y raíces respiratorias (neumatóforos). En maceta de bonsái agradece sol directo abundante y riegos diarios muy generosos durante toda la estación de crecimiento."
+      ]
+    },
+    {
+      "id": "calendario-riego-abono-taxodium",
+      "heading": "Calendario estacional de riego, abonado y trabajo de raíces",
+      "paragraphs": [
+        "Aunque adora el agua en primavera y verano, no cometas el error de mantenerlo sumergido en barro frío durante enero. Cuando no tiene hojas, su consumo de agua cae en picado y necesita un sustrato aireado que no se congele empapado."
+      ],
+      "table": {
+        "caption": "Guía anual de cuidados del bonsái Ciprés calvo (Taxodium)",
+        "headers": ["Estación", "Riego y Bandeja", "Abonado", "Poda y Trasplante"],
+        "rows": [
+          ["Primavera (Mar–May)", "Diario abundante al brotar", "Orgánico generoso cada 4 sem.", "Trasplante justo al hinchar yemas"],
+          ["Verano (Jun–Ago)", "1–2 veces/día + bandeja con 1–2 cm agua", "Orgánico + líquido cada 15 días", "Pinzado continuo de brotes largos"],
+          ["Otoño (Sep–Nov)", "Retirar bandeja; riego moderado", "Alto en PK hasta caída de hoja", "Disfrutar color cobrizo; limpieza"],
+          ["Invierno (Dic–Feb)", "Solo mantener humedad ligera", "Sin abono", "Poda estructural fuerte sin savia"]
+        ]
+      }
+    },
+    {
+      "id": "como-trasplantar-y-podar-raices",
+      "heading": "Trasplante vigoroso: cómo responde sus raíces al recorte",
+      "paragraphs": [
+        "El Ciprés calvo emite raíces a una velocidad asombrosa: un ejemplar joven puede llenar por completo la maceta de raíces gruesas en un solo año. Trasplanta cada 1 o 2 años en ejemplares jóvenes y cada 2–3 años en adultos al final del invierno, justo antes de que asomen los brotes verdes.",
+        "Tolera podas de raíz bastante generosas (hasta un 50% de la masa radicular en árboles sanos), siempre que utilices un sustrato muy estable como 70% Akadama Hard Quality + 30% Pómice o Kiryuzuna que aporte oxígeno constante. Además, su vigor radicular te permite crear bases anchas y cónicas muy rápido."
+      ],
+      "callout": {
+        "label": "Agua ligeramente ácida",
+        "text": "Si tu agua del grifo es muy calcárea (pH >7.8), el Taxodium puede mostrar brotes nuevos amarillentos por clorosis férrica en verano. Alterna con agua de lluvia o añade quelatos de hierro en primavera."
+      }
+    },
+    {
+      "id": "estilos-alambrado-y-poda",
+      "heading": "Estilos ideales, poda de ramas planas y alambrado",
+      "paragraphs": [
+        "Por su crecimiento erguido y cónico natural, el estilo estrella para el Ciprés calvo es el vertical formal (Chokkan) o el vertical informal muy recto con ápice redondeado (estilo flat-top que imita los ejemplares centenarios de pantano). Pinza los brotes tiernos de verano con los dedos o tijera fina dejando 2 o 3 pares de plumas para compactar las almohadillas.",
+        "Al alambrar, ten presente que engrosa rapidísimo entre mayo y agosto: vigila el alambre cada 3 semanas para evitar marcas en su corteza fibrosa rojiza. Si buscas desarrollar una base con raíces aéreas o contrafuertes marcados en ejemplares maduros, el cultivo estival en bandeja húmeda junto con riegos generosos y abonado orgánico constante acelera notablemente el ensanchamiento del nebari."
+      ]
+    },
+    {
+      "id": "proteccion-invierno-y-plagas-taxodium",
+      "heading": "Protección invernal y plagas habituales del Taxodium",
+      "paragraphs": [
+        "En invierno, una vez caídas todas las agujas cobrizas, el Ciprés calvo tolera el frío moderado sin problemas en exterior, pero conviene proteger la maceta de heladas severas por debajo de -4 °C colocando el tiesto en un rincón resguardado del viento seco. En cuanto a plagas, es muy resistente, aunque en veranos secos y calurosos sin bandeja de humedad puede aparecer araña roja, fácilmente controlable aumentando la humedad ambiental y pulverizando agua limpia al atardecer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener un Ciprés calvo dentro de casa?",
+      "answer": "No. Es un árbol de exterior estricto que necesita pleno sol y el descanso frío del invierno para renovar su ciclo anual."
+    },
+    {
+      "question": "¿Es obligatorio ponerle bandeja con agua todo el año?",
+      "answer": "No, y en invierno sería perjudicial. Usa la bandeja con agua únicamente en los meses calurosos de verano si vives en una zona seca o pasas muchas horas fuera de casa; el resto del año riega normalmente por arriba."
+    },
+    {
+      "question": "¿Por qué las puntas de las hojas se ponen marrones en julio?",
+      "answer": "Casi siempre es señal de falta puntual de agua en algún mediodía caluroso o de exceso de cal en el agua de riego."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

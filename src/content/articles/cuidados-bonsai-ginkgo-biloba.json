@@ -1,0 +1,133 @@
+{
+  "id": 150,
+  "slug": "cuidados-bonsai-ginkgo-biloba",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Ginkgo Biloba: Hojas en Abanico y Otoño Dorado",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai ginkgo biloba: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai ginkgo biloba",
+  "secondaryKeywords": [
+    "cuidados bonsai ginkgo biloba",
+    "akadama ibaraki hard quality",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Caduco Prehistórico",
+    "material": "Exterior / Sustrato drenante",
+    "speciesFit": "Ginkgo biloba",
+    "seasonality": "Otoño amarillo intenso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái de Ginkgo biloba es una gimnosperma caduca de exterior extremadamente resistente al frío y a la contaminación urbana, famosa por sus hojas en forma de abanico que se tiñen de amarillo oro puro en otoño. Necesita sol abundante para acortar peciolos, sustrato muy drenante a base de Akadama Ibaraki Hard Quality para evitar que sus raíces carnosas se pudran, y poda casi exclusiva de mantenimiento porque cicatriza lento y no responde bien al alambrado severo.",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Grano Medio (3–6 mm)",
+      "badge": "Sustrato Ideal Ginkgo",
+      "bestFor": "Garantizar drenaje rápido y aireación en las raíces gruesas y carnosas del Ginkgo biloba",
+      "materialSpec": "Arcilla volcánica japonesa horneada doble línea roja",
+      "dimensionSpec": "Saco 14 litros · Grano 3–6 mm",
+      "originSpec": "Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "22–38 € / USD",
+      "keySpecs": ["No se encharca en invierno", "Permite riegos frecuentes en verano", "Estructura estable 3 años"],
+      "pros": [
+        "Evita la pudrición radicular a la que son sensibles las raíces suculentas del Ginkgo en tierra orgánica.",
+        "Mezclada con un 20–30 % de piedra pómez ofrece el equilibrio hídrico perfecto."
+      ],
+      "cons": [
+        "Conviene tamizar el polvo del fondo del saco antes de trasplantar."
+      ],
+      "analysis": "El Ginkgo posee raíces gruesas, blancas y algo carnosas que almacenan reservas y se asfixian con rapidez en mezclas compactas con turba. Trasplantarlo a una base de Akadama Ibaraki Hard Quality con un 25 % de pómice o kiryuzuna transforma su vigor desde la primera primavera.",
+      "queryES": "akadama ibaraki hard quality 14l bonsai",
+      "queryUS": "akadama ibaraki hard quality bonsai soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biologia-unica-del-ginkgo",
+      "heading": "Un árbol distinto a todos: por qué el Ginkgo no se trabaja como un arce.",
+      "paragraphs": [
+        "Aunque pierda las hojas en otoño, el Ginkgo biloba no es un árbol frondoso tradicional sino una gimnosperma relicta emparentada lejanamente con las coníferas. Esa biología particular explica dos rasgos clave en bonsái: sus ramas tienen una madera blanda pero quebradiza que parte si intentas doblarlas en exceso con alambre, y sus heridas de poda gruesas tardan mucho en cerrar.",
+        "En lugar de buscar copas con ramificación finísima horizontal como en un olmo o un arce tridente, el estilo clásico del Ginkgo en bonsái es el estilo llama o tronco recto vertical (Chokkan) con ramas cortas ascendentes. Sus hojas en abanico nacen agrupadas sobre braquiblastos (ramitas cortas leñosas) que dan un aspecto compacto sin necesidad de alambre."
+      ],
+      "table": {
+        "caption": "Guía rápida de cultivo estacional para el bonsái Ginkgo biloba",
+        "headers": ["Estación", "Exposición Solar", "Riego", "Abonado y Poda"],
+        "rows": [
+          ["Primavera", "Sol directo completo", "Abundante al aclarar akadama", "Abono orgánico suave tras abrir hojas"],
+          ["Verano", "Sol mañana; sombra >35 °C", "Diario (no dejar secar del todo)", "Pinzar brotes largos a 2–3 hojas"],
+          ["Otoño", "Sol pleno para amarillo oro", "Moderado", "Poda estructural tras caer la hoja"],
+          ["Invierno", "Exterior; aguanta hasta -10 °C", "Espaciado", "Sin abono; trasplante al final de febrero"]
+        ]
+      }
+    },
+    {
+      "id": "riego-abono-y-color-otonal",
+      "heading": "Cómo lograr ese amarillo dorado eléctrico en otoño.",
+      "paragraphs": [
+        "El espectáculo más buscado en un Ginkgo bonsái ocurre en noviembre, cuando toda la copa vira simultáneamente a un amarillo limón brillante antes de soltar las hojas casi de golpe en dos o tres días. Para que ese color sea intenso y limpio —en lugar de volverse marrón y arrugado antes de tiempo—, el árbol necesita buena insolación durante septiembre y octubre y noches frescas.",
+        "Suspende el abono rico en nitrógeno a partir de mediados de agosto y aplica en septiembre un fertilizante bajo en nitrógeno y rico en fósforo y potasio. Riega con regularidad durante todo el verano para que las hojas lleguen sanas al otoño sin puntas quemadas por estrés hídrico."
+      ],
+      "callout": {
+        "label": "Cuidado al podar ramas gruesas",
+        "text": "El Ginkgo retira la savia de los tocones mal cortados. Cuando elimines una rama mediana en invierno, deja el corte limpio al ras con podadora cóncava y sella de inmediato con pasta cicatrizante japonesa."
+      }
+    },
+    {
+      "id": "poda-trasplante-y-alambrado",
+      "heading": "Poda direccional, trasplante y precauciones con el alambre.",
+      "paragraphs": [
+        "Dado que las ramas jóvenes de Ginkgo se parten con facilidad en la inserción con el tronco, el modelado se realiza casi siempre mediante poda direccional ('poda y crecimiento'): corta justo por encima de una yema que apunte hacia donde quieres dirigir la futura rama."
+      ],
+      "bullets": [
+        "Si necesitas corregir el ángulo de un brote verde en verano, hazlo suavemente con alambre de aluminio fino recubierto y retíralo en 4–6 semanas porque engorda muy deprisa.",
+        "No defolies por completo un Ginkgo: no responde generando hojas diminutas fiables como el ficus o el arce.",
+        "Trasplanta cada 2 o 3 años al final del invierno cuando las yemas empiecen a hincharse, recortando con cuidado las raíces gruesas hacia abajo y conservando las raicillas fibrosas."
+      ]
+    },
+    {
+      "id": "chichi-mamelones-y-propagacion-ginkgo",
+      "heading": "Los famosos 'chichi' del Ginkgo viejo y su reproducción por esqueje.",
+      "paragraphs": [
+        "En ejemplares centenarios de Ginkgo biloba aparecen unas curiosas protuberancias leñosas colgantes llamadas 'chichi' (pechos) que nacen en la cara inferior de las ramas principales y descienden hacia el suelo. Aunque en maceta de bonsái tardan décadas en formarse de manera natural, son un rasgo botánico fascinante que confiere enorme carácter prehistórico a los ejemplares de colección.",
+        "Si deseas multiplicar tu Ginkgo para crear un bosque Yose-ue con troncos iguales, aprovecha los brotes basales (chupones) que a veces nacen junto al cuello de la raíz o esqueja ramas semileñosas de 10 cm en junio sobre una mezcla a partes iguales de Akadama fina y piedra pómez en sombra húmeda. Enraízan con notable facilidad y heredan exactamente el sexo y el vigor del árbol madre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener un bonsái Ginkgo biloba dentro de casa?",
+      "answer": "No. Necesita pasar el invierno en el exterior para cumplir su reposo frío y exige muchas horas de luz solar directa en primavera y verano. Dentro de casa pierde vigor y muere en una o dos temporadas."
+    },
+    {
+      "question": "¿Mi Ginkgo da esos frutos olorosos típicos de los parques?",
+      "answer": "Solo los ejemplares hembra adultos tras ser polinizados por un macho cercano producen semillas carnosas de olor fuerte. En maceta de bonsái rara vez fructifican salvo ejemplares muy viejos."
+    },
+    {
+      "question": "¿Por qué las hojas de mi Ginkgo son muy grandes?",
+      "answer": "Es normal que en árboles jóvenes o muy abonados con nitrógeno el abanico sea grande. Con más sol directo, maceta ajustada y reduciendo el nitrógeno primaveral, el tamaño foliar se modera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

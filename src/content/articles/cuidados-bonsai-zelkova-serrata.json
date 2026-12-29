@@ -1,0 +1,134 @@
+{
+  "id": 94,
+  "slug": "cuidados-bonsai-zelkova-serrata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Zelkova Serrata y Diferencias con el Olmo Chino",
+  "metaDescription": "Guía de cuidados del bonsái Zelkova serrata (olmo japonés): ubicación exterior, riego, poda en abanico, trasplante en akadama y cómo distinguirlo del Ulmus parvifolia.",
+  "primaryKeyword": "cuidados bonsai zelkova serrata",
+  "secondaryKeywords": [
+    "cuidados bonsai zelkova serrata",
+    "akadama ibaraki hard quality",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Akadama Ibaraki Hard Quality"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especie Caduca Clásica",
+    "material": "Akadama + Pómice 70/30",
+    "speciesFit": "Zelkova serrata (Keyaki)",
+    "seasonality": "Exterior Todo el Año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Zelkova serrata (keyaki) es un árbol estrictamente de exterior y hoja caduca que exige sol abundante en primavera y otoño, semisombra ligera en veranos extremos, reposo frío invernal y riego constante sin encharcamientos. A diferencia del Olmo chino (Ulmus parvifolia) —que suele venderse mal etiquetado como Zelkova—, la Zelkova serrata auténtica presenta hojas puntiagudas con serración simple muy fina, corteza gris lisa con lenticelas horizontales y un porte natural en estilo escoba (Hokidachi).",
+  "products": [
+    {
+      "name": "Akadama Ibaraki Hard Quality Doble Línea Roja (Grano 2–5 mm)",
+      "badge": "Sustrato Ideal Keyaki",
+      "bestFor": "Garantizar aireación radicular y ramificación fina en Zelkova serrata sin pudrir raíces",
+      "materialSpec": "Arcilla volcánica japonesa horneada de alta dureza",
+      "dimensionSpec": "Bolsa 5L–14L · Granulometría Shohin/Medio",
+      "originSpec": "Prefectura de Ibaraki, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–35 € / USD",
+      "keySpecs": ["No se deshace en barro rápidamente", "Cambia de color al secarse", "Retención equilibrada"],
+      "pros": [
+        "Permite regar a diario en verano sin asfixiar las raíces finas del keyaki.",
+        "Facilita detectar de un vistazo cuándo le toca el siguiente riego."
+      ],
+      "cons": [
+        "Conviene tamizarla antes de usar para retirar el polvo fino del fondo de la bolsa."
+      ],
+      "analysis": "La Zelkova serrata desarrolla una cabellera radicular densa y superficial que agradece un sustrato mineral estable. Mezclar un 70 % de Akadama Ibaraki Hard Quality con un 30 % de piedra pómice (o kiryuzuna fina) evita el apelmazamiento durante dos o tres años y promueve entrenudos cortos y hojas diminutas.",
+      "queryES": "akadama ibaraki hard quality doble linea roja",
+      "queryUS": "akadama ibaraki hard quality bonsai soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-zelkova-vs-olmo-chino",
+      "heading": "Zelkova serrata auténtica vs Olmo chino: cómo no confundirlos.",
+      "paragraphs": [
+        "En grandes superficies y viveros comerciales se etiqueta con enorme frecuencia al Olmo chino (Ulmus parvifolia) bajo el nombre de Zelkova para esquivar antiguas restricciones de importación. Sin embargo, sus necesidades de cultivo y su comportamiento en invierno son distintos.",
+        "La Zelkova serrata auténtica pierde el 100 % de sus hojas cada otoño tras teñirse de tonos cobrizos o amarillos, exige heladas suaves o frío invernal real y muestra una corteza grisácea plateada lisa salpicada de pequeñas marcas horizontales (lenticelas). El Olmo chino, por el contrario, es semicaduco en climas templados, tiene hojas más redondeadas y brillantes, y desarrolla una corteza rugosa que se desprende en placas."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre Zelkova serrata y Olmo chino (Ulmus parvifolia)",
+        "headers": ["Característica", "Zelkova serrata (Keyaki)", "Olmo Chino (Ulmus parvifolia)"],
+        "rows": [
+          ["Hoja y borde", "Punta alargada acuminada, diente simple", "Punta redondeada, hoja más pequeña y gruesa"],
+          ["Corteza adulta", "Gris lisa con lenticelas horizontales", "Escamosa o agrietada en placas"],
+          ["Comportamiento invernal", "Caduco total, requiere frío exterior", "Semicaduco, tolera inviernos suaves"],
+          ["Estilo clásico", "Escoba (Hokidachi) de copa aérea", "Moyogi informal o bosque"]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-riego-y-abono",
+      "heading": "Ubicación exterior, riego estival y pauta de abonado sin engordar hojas.",
+      "paragraphs": [
+        "Sitúa tu Zelkova serrata en un balcón, terraza o jardín con al menos 4 a 6 horas de sol directo por la mañana. En regiones donde el verano supera los 34 °C con viento seco, protege la copa bajo malla de sombreo al mediodía para evitar puntas quemadas.",
+        "Durante la brotación activa de primavera y verano bebe mucha agua: riega en doble pasada en cuanto la capa superior de akadama aclare de color. En cuanto al abonado, espera a que los brotes primaverales endurezcan sus primeras hojas antes de colocar abono orgánico sólido (como Biogold o Hanagokoro) para evitar que el exceso de nitrógeno inicial dispare hojas gigantes y entrenudos largos."
+      ]
+    },
+    {
+      "id": "poda-pinzado-y-alambrado",
+      "heading": "Pinzado en abanico (Metsumi), poda de estructura y alambrado.",
+      "paragraphs": [
+        "El gran atractivo del keyaki reside en su ramificación fina y simétrica. Cuando un brote primaveral alcanza 5 o 6 hojas, pínzalo con tijeras afiladas dejándolo a 1 o 2 pares de hojas (técnica metsumi) para multiplicar los ápices secundarios y mantener la silueta en forma de cúpula ligera.",
+        "La poda gruesa de ramas mal ubicadas se realiza al final del invierno, justo antes de que se hinchen las yemas, sellando los cortes con pasta cicatrizante para evitar retiros de savia. Como sus ramas jóvenes se lignifican rápido y marcan fácilmente el alambre, el modelado en Zelkova se logra sobre todo mediante poda direccional y alambre retirado en apenas 4 a 6 semanas."
+      ],
+      "callout": {
+        "label": "Cuidado con las yemas dormidas",
+        "text": "Al defoliar parcialmente una Zelkova sana en junio para reducir el tamaño de hoja, deja siempre los peciolos intactos: caerán solos en pocos días protegiendo la yema axilar nueva."
+      }
+    },
+    {
+      "id": "trasplante-y-plagas-frecuentes",
+      "heading": "Trasplante cada 2 años y control de pulgón y oídio.",
+      "paragraphs": [
+        "Los ejemplares jóvenes se trasplantan cada primavera alterna cuando las yemas empiezan a abrirse; los árboles maduros aguantan 3 años. Recorta aproximadamente un tercio de las raíces largas inferiores y peina con cuidado el nebari radial para mantener su base plana.",
+        "Vigila estas amenazas habituales durante la temporada cálida:"
+      ],
+      "bullets": [
+        "Pulgón verde en brotes tiernos de abril y mayo: trátalo al primer síntoma con jabón potásico o aceite de neem.",
+        "Araña roja en veranos secos y calurosos: provoca punteado amarillento; previene pulverizando el envés al atardecer.",
+        "Oídio (polvo blanco) en hojas jóvenes tras lluvias templadas: mejora la ventilación y aplica fungicida ecológico a base de azufre o bicarbonato potásico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener una Zelkova serrata dentro de casa junto a la ventana?",
+      "answer": "No sobrevivirá a medio plazo. Necesita el ciclo natural de estaciones y el frío invernal para completar su latencia; dentro de una vivienda calefactada agota sus reservas y muere tras uno o dos inviernos."
+    },
+    {
+      "question": "¿Por qué las hojas nuevas de mi Zelkova salen muy grandes?",
+      "answer": "Suele deberse a exceso de nitrógeno en primavera temprana, falta de sol directo o no haber pinzado los brotes cuando alcanzaron las 5 hojas."
+    },
+    {
+      "question": "¿Qué temperatura mínima resiste en invierno?",
+      "answer": "Una Zelkova serrata establecida tolera sin problemas heladas ligeras de hasta -4 °C, pero en maceta plana de bonsái conviene proteger el cepellón con corteza de pino o un invernadero frío si las mínimas bajan de -2 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

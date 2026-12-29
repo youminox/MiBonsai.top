@@ -1,0 +1,136 @@
+{
+  "id": 157,
+  "slug": "tecnica-mekiri-pino-negro-corte-velas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Técnica Mekiri en Pino Negro Japonés: Corte de Velas Paso a Paso",
+  "metaDescription": "Guía práctica en español sobre tecnica mekiri pino negro bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "tecnica mekiri pino negro bonsai",
+  "secondaryKeywords": [
+    "tecnica mekiri pino negro bonsai",
+    "wazakura tijeras ashinaga 200 mm",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Tijeras Ashinaga 200 mm"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Poda de Coníferas",
+    "material": "Acero S58C / Tijera Ashinaga",
+    "speciesFit": "Pinus thunbergii y P. densiflora",
+    "seasonality": "Final de primavera – Inicio de verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mekiri en pino negro japonés (Pinus thunbergii) consiste en cortar por completo las velas primaverales al ras de la base entre junio y principios de julio en el hemisferio norte, justo cuando las nuevas acículas empiezan a endurecerse. Esta técnica elimina la dominancia apical, fuerza la brotación trasera de segunda generación con acículas más cortas y compactas, y equilibra el vigor entre ramas altas y bajas.",
+  "products": [
+    {
+      "name": "Wazakura Tijeras Ashinaga 200 mm (Acero al Carbono S58C, Made in Japan)",
+      "badge": "Herramienta Ideal para Mekiri",
+      "bestFor": "Cortar velas lignificadas en el interior de pinos densos sin dañar yemas basales",
+      "materialSpec": "Acero al carbono japonés S58C forjado en Sanjo",
+      "dimensionSpec": "200 mm · Cuchilla larga y fina · 135 g",
+      "originSpec": "Sanjo, Niigata, Japón",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "36–48 € / USD",
+      "keySpecs": [
+        "Cuello largo tipo Ashinaga para alcanzar brotes internos",
+        "Punta estrecha de corte limpio sin aplastamiento",
+        "Filo reafilable en piedra al agua"
+      ],
+      "pros": [
+        "Permite entrar entre manojos apretados de acículas sin cortar agujas sanas por accidente.",
+        "El acero S58C secciona la base de la vela primaveral con un corte seco que cicatriza rápido."
+      ],
+      "cons": [
+        "La resina del pino se adhiere rápido al filo; requiere limpieza con Sabitori tras cada sesión."
+      ],
+      "analysis": "Para ejecutar el Mekiri con limpieza no sirven tijeras de hojas anchas que estorban entre las acículas de dos años. Las Wazakura Ashinaga de 200 mm combinan un vástago alargado con puntas finas capaces de apoyar la hoja justo en el anillo basal de la vela, evitando dejar muñones que se pudran o resten fuerza a los nuevos brotes de verano.",
+      "queryES": "wazakura tijeras bonsai ashinaga 200mm s58c",
+      "queryUS": "wazakura ashinaga bonsai scissors 200mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-mekiri-y-diferencia-midoritsumi",
+      "heading": "Qué es el Mekiri y en qué se diferencia del pinzado de velas (Midoritsumi).",
+      "paragraphs": [
+        "Muchos aficionados confunden dos intervenciones distintas sobre el pino negro japonés. El Midoritsumi o pinzado suave se realiza en primavera (abril-mayo) pellizcando con los dedos la punta tierna de las velas cuando aún no han abierto sus acículas; sirve para frenar brotes muy vigorosos en ejemplares en formación. El Mekiri, en cambio, es un corte total de la vela ya desarrollada con tijeras afiladas.",
+        "Al suprimir toda la vela del año cuando el pino ha acumulado reservas suficientes en su tronco y raíces, el árbol reacciona activando yemas adventicias justo en la corona de acículas viejas del año anterior. De ese único punto suelen surgir entre dos y cinco brotes nuevos mucho más equilibrados, con entrenudos cortos y acículas que crecerán entre un 30 % y un 50 % más cortas que las primaverales."
+      ]
+    },
+    {
+      "id": "requisitos-previos-y-calendario",
+      "heading": "Requisitos previos obligatorios: cuándo hacerlo y qué árboles NO deben cortarse.",
+      "paragraphs": [
+        "El Mekiri exige un gasto energético enorme al pino negro. Solo debe practicarse en ejemplares sanos, bien enraizados en sustrato drenante (akadama y kiryuzuna) y que hayan recibido un abonado generoso durante toda la primavera. Si el árbol fue trasplantado ese mismo año, estuvo enfermo o muestra acículas amarillentas por falta de vigor, el corte total de velas puede debilitarlo gravemente o secar ramas enteras.",
+        "En climas templados del hemisferio norte, la ventana óptima va desde mediados de junio hasta la primera semana de julio (en el hemisferio sur, entre mediados de diciembre y principios de enero). Un truco visual infalible es observar la base de las nuevas acículas: deben haber perdido el color verde fosforescente tierno y empezar a endurecerse ligeramente en su vaina papirácea."
+      ],
+      "table": {
+        "caption": "Calendario de corte escalonado según vigor de cada zona del pino negro",
+        "headers": ["Zona del Árbol", "Momento de Corte (Hem. Norte)", "Nivel de Abonado Previo", "Resultado Esperado"],
+        "rows": [
+          ["Ramas bajas y débiles", "10 – 15 de junio (1.ª tanda)", "Mantener abono orgánico suave", "Más tiempo de luz y fuerza para brotes nuevos"],
+          ["Zona media equilibrada", "20 – 25 de junio (2.ª tanda)", "Retirar abono 10 días antes", "Brotes uniformes de tamaño medio"],
+          ["Ápice y ramas muy fuertes", "1 – 7 de julio (3.ª tanda)", "Suspender nitrógeno 2 semanas antes", "Menor tiempo de crecimiento, acículas cortas"]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-corte-velas",
+      "heading": "Ejecución paso a paso: corte escalonado y selección de yemas en otoño.",
+      "paragraphs": [
+        "Antes de tocar las tijeras, clasifica visualmente las ramas en tres categorías de vigor: débiles, medias y fuertes. Si cortas todo el árbol el mismo día, el ápice volverá a dominar a las ramas bajas. Escalonar el Mekiri en dos o tres tandas separadas por 7 a 10 días —empezando por las ramas débiles o bien cortando primero las fuertes según el método regional de tu clima— permite igualar la energía en toda la copa.",
+        "Sujeta la base de la rama con una mano y apoya las hojas finas de tus tijeras Ashinaga justo donde termina el tallo viejo con acículas del año anterior y nace la vela nueva. Realiza un corte recto y limpio. Si dejas un trozo de tallo verde de la vela con 2 o 3 pares de acículas nuevas, obtendrás brotes algo más largos pero seguros en zonas débiles; el corte al ras absoluto reserva la máxima compactación para zonas fuertes."
+      ],
+      "callout": {
+        "label": "Regla de oro tras el Mekiri",
+        "text": "Justo después de cortar las velas, retira temporalmente las cestas de abono sólido rico en nitrógeno y coloca el pino a pleno sol directo. Solo vuelve a abonar suavemente a finales de agosto cuando las nuevas yemas estivales hayan despuntado."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-cuidados-posteriores",
+      "heading": "Errores frecuentes tras el corte y cómo hacer el aclareo (Metsumi) posterior.",
+      "paragraphs": [
+        "Un pino negro sano responderá entre 3 y 5 semanas después del Mekiri emitiendo múltiples yemas minúsculas en cada punto de corte. Si dejas crecer todas las yemas sin control, la rama formará un abultamiento antiestético tipo porra y perderá luz en el interior. A finales de verano o principios de otoño, selecciona únicamente dos brotes de vigor similar orientados en V horizontal y elimina los centrales y los orientados hacia abajo."
+      ],
+      "bullets": [
+        "No apliques Mekiri en Pinus sylvestris o Pinus parviflora (pino blanco japonés): esas especies responden mal al corte total y solo admiten pinzado parcial primaveral.",
+        "Evita regar en exceso durante las dos semanas posteriores al corte, ya que el árbol pierde masa foliar y transpira mucha menos agua.",
+        "Desinfecta las hojas de las tijeras entre árbol y árbol con alcohol isopropílico para no transmitir hongos de la resina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer Mekiri en un pino negro japonés recién comprado en vivero?",
+      "answer": "Solo si lleva al menos una temporada completa aclimatado en tu terraza, muestra brotes primaverales vigorosos y no ha sido trasplantado esa primavera. Si acaba de sufrir un cambio de maceta, espera al verano siguiente."
+    },
+    {
+      "question": "¿Qué pasa si corto las velas demasiado tarde, en agosto?",
+      "answer": "Las nuevas yemas no tendrán tiempo suficiente de sol estival para madurar antes de los fríos otoñales. Quedarán inmaduras, débiles frente a heladas o directamente no brotarán hasta la primavera siguiente."
+    },
+    {
+      "question": "¿Cuántas acículas viejas debo dejar en cada rama al cortar la vela?",
+      "answer": "Lo recomendable es conservar entre 6 y 10 pares de acículas sanas del año anterior detrás del corte. Ese follaje viejo funciona como motor fotosintético y bomba de savia para despertar las nuevas yemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

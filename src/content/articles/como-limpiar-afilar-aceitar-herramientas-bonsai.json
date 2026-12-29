@@ -1,0 +1,134 @@
+{
+  "id": 40,
+  "slug": "como-limpiar-afilar-aceitar-herramientas-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Desinfectar, Afilar y Aceitar Herramientas Japonesas de Bonsái",
+  "metaDescription": "Guía de mantenimiento para herramientas japonesas de bonsái: cómo quitar savia y óxido con piedra Sabitori, desinfectar, afilar y aceitar con camelia.",
+  "primaryKeyword": "como afilar limpiar herramientas bonsai",
+  "secondaryKeywords": [
+    "como afilar limpiar herramientas bonsai",
+    "wazakura piedra sabitori y aceite de camelia",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Piedra Sabitori y Aceite de Camelia"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Mantenimiento Taller",
+    "material": "Sabitori + Aceite Camelia",
+    "speciesFit": "Todas las herramientas",
+    "seasonality": "Tras cada uso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener tus herramientas japonesas de bonsái como nuevas, limpia la savia y el óxido superficial frotando con una goma abrasiva Sabitori humedecida, desinfecta las hojas con alcohol isopropílico al 70 % entre árboles, afila únicamente el bisel exterior respetando el ángulo de fábrica y sella el metal con dos gotas de aceite de camelia antes de guardarlas.",
+  "products": [
+    {
+      "name": "Wazakura Kit Mantenimiento: Goma Sabitori + Aceite de Camelia Japonés",
+      "badge": "Mantenimiento Oficial",
+      "bestFor": "Eliminar savia pegajosa, manchas de óxido en acero al carbono S58C y proteger el pivote",
+      "materialSpec": "Goma abrasiva grano fino/medio + Aceite puro Tsubaki",
+      "dimensionSpec": "Bloque Sabitori 65 mm + Frasco 100 ml",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": ["No raya ni destempla el acero", "Aceite vegetal sin resinas", "Apto para carbono e inox"],
+      "pros": [
+        "La goma Sabitori disuelve la resina negra de pinos y enebros sin gastar el filo ni dañar el bisel.",
+        "El aceite de camelia (Tsubaki) no se vuelve pegajoso con el polvo como ocurre con lubricantes industriales tipo 3-en-1."
+      ],
+      "cons": [
+        "No sustituye a una piedra de afilar al agua cuando el filo ya presenta mellas profundas."
+      ],
+      "analysis": "Quienes compran tijeras japonesas de acero al carbono S58C suelen alarmarse al ver pequeñas manchas oscuras tras la primera semana de uso. Este kit de Wazakura soluciona el mantenimiento preventivo en dos minutos: la goma abrasiva deja las hojas brillantes sin esfuerzo y una película fina de aceite de camelia crea una barrera hidrófoba estable.",
+      "queryES": "wazakura sabitori aceite camelia bonsai",
+      "queryUS": "wazakura sabitori rust eraser camellia oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-savia-y-oxido",
+      "heading": "Cómo eliminar savia, resina y óxido sin rayar el acero.",
+      "paragraphs": [
+        "La savia vegetal contiene ácidos orgánicos y resinas que, al secarse sobre las cuchillas, atacan la superficie del acero al carbono en cuestión de horas y endurecen la apertura del pivote. Nunca raspes el metal con estropajos metálicos gruesos ni con la punta de un cuchillo, porque rayarías el plano interior de las hojas y perderías el cierre hermético de la tijera.",
+        "Sumerge una goma abrasiva Sabitori en agua limpia durante diez segundos y frota suavemente en el sentido de la hoja (nunca de forma perpendicular contra el filo vivo) hasta disolver los restos oscuros de savia o las primeras motas de óxido naranja. En resinas muy rebeldes de pino negro o cedro, una gota de alcohol o aguarrás en un paño de algodón antes de pasar la Sabitori acelera la limpieza."
+      ]
+    },
+    {
+      "id": "desinfeccion-entre-arboles",
+      "heading": "Protocolo de desinfección para no contagiar hongos ni virus.",
+      "paragraphs": [
+        "En una colección doméstica es frecuente podar cinco o seis bonsáis seguidos con la misma tijera. Si uno de los árboles presenta un hongo vascular (como Verticillium en arces) o bacterias en la corteza, las cuchillas actúan como jeringuillas directas hacia el siguiente ejemplar sano.",
+        "Lleva siempre un pequeño pulverizador con alcohol isopropílico al 70 % en el banco de trabajo. Tras terminar con un árbol —y obligatoriamente antes de cortar uno sospechoso—, rocía ambas hojas, deja actuar veinte segundos y seca con papel limpio."
+      ],
+      "table": {
+        "caption": "Frecuencia y productos recomendados según tarea de mantenimiento",
+        "headers": ["Tarea", "Frecuencia", "Producto Recomendado", "Qué Evitar"],
+        "rows": [
+          ["Retirar savia y resina", "Al terminar cada sesión", "Goma Sabitori humedecida + paño", "Estropajos de acero grueso"],
+          ["Desinfección sanitaria", "Entre cada árbol distinto", "Alcohol isopropílico al 70 %", "Lejía pura (corroe el acero)"],
+          ["Protección anticorrosión", "Tras limpiar y secar", "Aceite de camelia (Tsubaki)", "Aceites minerales espesos o cocina"],
+          ["Afilado de mantenimiento", "Cada 1–2 temporadas", "Piedra al agua grano 1000 / 3000", "Afiladores eléctricos o en V"]
+        ]
+      }
+    },
+    {
+      "id": "como-afilar-correctamente",
+      "heading": "Cómo afilar tijeras de bonsái sin arruinar la cara plana interior.",
+      "paragraphs": [
+        "Todas las tijeras de bonsái y podadoras cóncavas tienen una geometría asimétrica: una cara exterior biselada en ángulo y una cara interior completamente plana (o ligeramente cóncava llamada urasuki) donde deslizan ambas hojas una contra otra. El error más destructivo al afilar en casa es pasar la piedra por la cara interior, lo que crea un hueco entre cuchillas y hace que la tijera doble las hojas en lugar de cortarlas.",
+        "Para afilar correctamente, abre la tijera por completo, apoya la piedra al agua (grano 1000 para recuperar filo o 3000 para pulir) exclusivamente sobre el bisel exterior siguiendo exactamente el ángulo original de fábrica (unos 25 a 30 grados) y realiza diez pasadas suaves hacia adelante. Cuando notes una rebaba microscópica en el reverso, apoya la piedra plana una sola vez completamente tumbada sobre la cara interior para retirar la rebaba sin rebajar el metal."
+      ],
+      "callout": {
+        "label": "Cuidado con el fuego",
+        "text": "Nunca desinfectes herramientas de bonsái pasándolas por la llama de un mechero o soplete: el calor destempla el acero japonés, vuelve blando el filo y arruina el ajuste del remache central."
+      }
+    },
+    {
+      "id": "aceitado-y-almacenaje",
+      "heading": "Aceitado con camelia y almacenaje seguro fuera de humedad.",
+      "paragraphs": [
+        "Una vez limpias y totalmente secas, aplica una gota de aceite de camelia japonés en el eje del remache y extiende otra gota con el dedo o un paño sin pelusa a lo largo de ambas hojas. El aceite de camelia es insípido, no se enrancia como el aceite de oliva ni forma gomas pegajosas, y resulta completamente inocuo para los tejidos vegetales en el siguiente corte.",
+        "Guarda las herramientas en un estuche de lona encerada o en un cajón seco con bolsitas de gel de sílice, asegurándote de que las puntas no choquen entre sí al cerrar el rollo."
+      ],
+      "bullets": [
+        "Nunca utilices lejía ni limpiadores clorados para desinfectar: pican el acero inoxidable y oxidan el acero al carbono en minutos.",
+        "Si el pivote está duro por suciedad acumulada, aplica una gota de aceite penetrante ligero, abre y cierra veinte veces y limpia el líquido negro sobrante antes de poner aceite de camelia.",
+        "En podadoras cóncavas, usa una lima diamantada semicircular fina para repasar la curva interior del bisel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el aceite de oliva o aceite de máquina de coser para proteger herramientas?",
+      "answer": "Evita el aceite de oliva porque se oxida, se vuelve pegajoso y atrae polvo y hongos. El aceite de máquina de coser puede servir en un apuro sobre el pivote, pero el aceite de camelia sigue siendo el estándar japonés por su pureza y seguridad vegetal."
+    },
+    {
+      "question": "¿Qué hago si mis tijeras de acero al carbono ya tienen manchas oscuras?",
+      "answer": "Las manchas grises o azuladas son pátina natural protectora del acero al carbono y no dañan el corte. Solo debes eliminar con la goma Sabitori el óxido rojo activo o rugoso."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que afilar unas tijeras Wazakura o Kaneshin?",
+      "answer": "Para un aficionado con 5 a 15 árboles, un repaso suave con piedra de grano 1000/3000 una vez al año (habitualmente en invierno antes de la campaña de poda) es más que suficiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

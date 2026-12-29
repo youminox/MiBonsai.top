@@ -1,0 +1,184 @@
+{
+  "id": 226,
+  "slug": "micorrizas-en-polvo-trasplante-pinos-coniferas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Micorrizas en Polvo para Trasplante de Pinos y Coníferas: Análisis",
+  "metaDescription": "Análisis técnico de Micorrizas Dynomyco / Agrobacterias: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Kiryuzuna Japonesa e",
+  "primaryKeyword": "micorrizas bonsai pinos trasplante",
+  "secondaryKeywords": [
+    "micorrizas dynomyco / agrobacterias",
+    "kiryuzuna japonesa",
+    "hb-101",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Micorrizas Dynomyco / Agrobacterias",
+    "Kiryuzuna Japonesa",
+    "HB-101"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Inoculación Radicular",
+    "material": "Propágulos Glomus / Ecto-Endo",
+    "speciesFit": "Pinus, Juniperus, Picea y Cedrus",
+    "seasonality": "Trasplante de primavera / otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las micorrizas en polvo como Dynomyco o Agrobacterias son el seguro biológico más efectivo al trasplantar pinos, enebros y coníferas en bonsái. Al colonizar las raicillas recién podadas, las hifas fúngicas multiplican hasta diez veces la superficie de absorción de fósforo y agua en sustratos minerales inertes como la kiryuzuna, reduciendo el shock post-trasplante y acelerando la recuperación de las acículas.",
+  "comparisonTable": {
+    "caption": "Comparativa de inoculantes y complementos clave para el trasplante de coníferas en Amazon.",
+    "headers": ["Producto", "Función Principal", "Composición / Soporte", "Dosis en Trasplante", "Perfil Ideal"],
+    "rows": [
+      ["Micorrizas Dynomyco / Agrobacterias", "Simbiosis radicular activa", "Polvo concentrado (Glomus + ectomicorrizas)", "5–10 g por litro de sustrato", "Pinos y enebros tras poda de raíces"],
+      ["Kiryuzuna Japonesa", "Sustrato mineral drenante", "Arcilla volcánica silícea 3–6 mm", "30–50 % de la mezcla base", "Coníferas que exigen máxima aireación"],
+      ["HB-101 Bioestimulante", "Vigorizante foliar y radicular", "Extracto natural de cedro, pino y ciprés", "1–2 gotas por litro de agua", "Árboles debilitados post-trasplante"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Micorrizas en Polvo Dynomyco / Agrobacterias para Trasplante",
+      "badge": "Inoculante Principal",
+      "bestFor": "Inocular el cepellón durante el trasplante de Pinus thunbergii, Pinus sylvestris y Juniperus",
+      "materialSpec": "Inóculo liofilizado en polvo fino (alta concentración de propágulos/g)",
+      "dimensionSpec": "Bote 100 g – 300 g",
+      "originSpec": "Formulación biotecnológica agrícola",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "18–32 € / USD",
+      "keySpecs": ["Aplicación directa en raíces húmedas", "Compatible con akadama y kiryuzuna", "Sin fecha de caducidad rápida en seco"],
+      "pros": [
+        "Se adhiere de forma homogénea a las raíces húmedas tras el recorte, asegurando contacto inmediato con el tejido vivo.",
+        "Estabiliza el pH en la rizosfera y mejora la asimilación de fósforo y micronutrientes bloqueados en aguas duras.",
+        "Un envase de 100 g rinde para más de quince trasplantes de bonsáis medianos (macetas de 20–30 cm)."
+      ],
+      "cons": [
+        "Los fungicidas sistémicos aplicados durante los primeros 30 días destruyen la colonia recién instalada.",
+        "En pinos muy antiguos ya cargados de ectomicorrizas blancas naturales conviene dosificar con moderación."
+      ],
+      "analysis": "A diferencia de las frondosas, las coníferas dependen estrechamente de su red fúngica para sobrevivir en macetas planas con sustrato mineral pobre en materia orgánica. Al trabajar con Dynomyco o formulaciones equivalentes de Agrobacterias, el polvo se espolvorea directamente sobre las puntas radiculares limpias antes de rellenar con kiryuzuna y akadama. En cuatro a seis semanas, el árbol muestra yemas terminales más turgentes y un color verde intenso que delata la reactivación del flujo de savia.",
+      "queryES": "micorrizas polvo dynomyco agrobacterias bonsai",
+      "queryUS": "dynomyco mycorrhizal inoculant powder bonsai"
+    },
+    {
+      "name": "Kiryuzuna Japonesa Original (Grano 3–6 mm)",
+      "badge": "Soporte Mineral Ideal",
+      "bestFor": "Mezcla base drenante que evita pudriciones y aloja colonias micorrícicas en coníferas",
+      "materialSpec": "Arena volcánica rica en óxido de hierro procedente de Kiryu",
+      "dimensionSpec": "Saco 14 L – 18 L",
+      "originSpec": "Importación de Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "26–38 € / USD",
+      "keySpecs": ["Grano duro de lenta degradación", "Alto contenido férrico natural", "Drenaje inmediato sin compactarse"],
+      "pros": [
+        "Mantiene cámaras de aire permanentes durante 4 a 5 años entre trasplantes.",
+        "Su pH neutro-ligeramente ácido favorece el desarrollo de hifas blancas alrededor del cepellón."
+      ],
+      "cons": [
+        "Aporta nula retención nutricional por sí sola, por lo que exige abono sólido orgánico tras el brote."
+      ],
+      "analysis": "Inocular micorrizas sobre un sustrato arcilloso o turba compactada es tirar el dinero, porque la falta de oxígeno asfixia al hongo antes de que colonice la raíz. La kiryuzuna japonesa aporta la estructura porosa exacta que los pinos negros y silvestres necesitan en maceta, permitiendo que la red micorrícica respire incluso tras lluvias intensas de primavera.",
+      "queryES": "kiryuzuna japonesa bonsai sustrato 14l",
+      "queryUS": "japanese kiryuzuna bonsai soil"
+    },
+    {
+      "name": "HB-101 Activador Vegetal Natural (100 ml)",
+      "badge": "Recuperación Rápida",
+      "bestFor": "Riegos de acompañamiento durante las 8 semanas posteriores al trasplante",
+      "materialSpec": "Extracto destilado de cedro, pino, ciprés y llantén",
+      "dimensionSpec": "Frasco cuentagotas 50 / 100 ml",
+      "originSpec": "Fabricado en Japón (Flora Co.)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "22–34 € / USD",
+      "keySpecs": ["Concentrado 1:10.000", "No quema raíces recién cortadas", "Apto para riego y pulverización"],
+      "pros": [
+        "No contiene NPK químico, por lo que no inhibe la simbiosis de las micorrizas recién aplicadas.",
+        "Estimula la emisión de pelos absorbentes tras podas drásticas de cepellón."
+      ],
+      "cons": [
+        "No sustituye al abonado orgánico cuando el árbol entra en crecimiento estival."
+      ],
+      "analysis": "Muchos aficionados cometen el error de abonar con fertilizante químico justo después de trasplantar, quemando las puntas blancas y frenando la micorrización. El HB-101 actúa como tónico suave sin sales minerales agresivas, acompañando el primer mes del pino mientras las micorrizas establecen sus puentes con las raíces.",
+      "queryES": "hb 101 bonsai bioestimulante japones",
+      "queryUS": "hb-101 plant vitalizer bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pinos-necesitan-micorrizas",
+      "heading": "Por qué los pinos y coníferas dependen de la simbiosis micorrícica en maceta",
+      "paragraphs": [
+        "En la naturaleza, prácticamente el cien por cien de los pinos, cedros y enebros viven asociados a hongos ectomicorrícicos que envuelven sus raíces cortas en una vaina protectora blanca o dorada. El árbol entrega azúcares producidos por la fotosíntesis y, a cambio, el hongo extiende filamentos microscópicos capaces de explorar poros del suelo inaccesibles para la raíz leñosa.",
+        "Cuando cultivamos un pino en una maceta de cerámica de apenas cinco centímetros de profundidad con sustrato mineral estéril, eliminamos gran parte de esa vida microbiana en cada lavado de raíces. Reintroducir micorrizas en polvo en el trasplante devuelve al árbol su capacidad real para captar fósforo, agua y oligoelementos sin depender de dosis elevadas de fertilizante sintético."
+      ]
+    },
+    {
+      "id": "como-aplicar-polvo-paso-a-paso",
+      "heading": "Protocolo exacto de aplicación durante el trasplante",
+      "paragraphs": [
+        "Para que el inóculo funcione no basta con espolvorearlo por encima de la maceta semanas después; las esporas necesitan contacto físico directo con las raicillas activas y oscuridad constante. El momento óptimo ocurre cuando las yemas del pino empiezan a hincharse al final del invierno o inicios de primavera.",
+        "Una vez desenredado el cepellón antiguo y recortadas las raíces largas sin tocar todo el núcleo sano, pulveriza ligeramente las raíces con agua sin cloro. Espolvorea de 5 a 10 gramos de polvo micorrícico sobre la masa radicular húmeda y añade una pizca adicional sobre la capa de asentamiento de kiryuzuna y akadama antes de fijar el árbol con alambre de anclaje."
+      ],
+      "bullets": [
+        "Conserva siempre una pequeña porción del sustrato antiguo si ya muestra cordones blancos micorrícicos sanos.",
+        "Evita mezclar el polvo con agua clorada del grifo: el cloro libre reduce la viabilidad de las esporas.",
+        "No apliques abonos altos en fósforo soluble durante las cuatro primeras semanas, ya que el árbol rechaza la simbiosis si detecta exceso químico inmediato.",
+        "Riega en doble pasada suave tras rellenar con sustrato seco para asentar el polvo sin lavarlo por los agujeros de drenaje."
+      ]
+    },
+    {
+      "id": "errores-que-matan-micorrizas",
+      "heading": "Qué productos incompatibles destruyen la colonia recién inoculada",
+      "paragraphs": [
+        "El error más habitual en colecciones domésticas consiste en aplicar un fungicida sistémico preventivo de cobre o fosetil-aluminio inmediatamente después de trasplantar por miedo a la podredumbre radicular. Estos tratamientos no distinguen entre patógenos como Phytophthora y hongos beneficiosos, arrasando el inóculo recién comprado en cuestión de horas.",
+        "Si necesitas proteger un pino debilitado frente a hongos de cuello, prioriza el drenaje con kiryuzuna al 40–50 % y espacia cualquier tratamiento fungicida al menos seis semanas tras la inoculación. Del mismo modo, el exceso de riego diario sin dejar orear la capa superficial crea condiciones anaeróbicas que favorecen bacterias nocivas sobre las hifas aerobias."
+      ]
+    },
+    {
+      "id": "diferencia-ecto-endo-micorrizas",
+      "heading": "Ectomicorrizas frente a endomicorrizas según tu especie de bonsái",
+      "paragraphs": [
+        "No todas las micorrizas comerciales sirven para cualquier árbol. Los pinos, abetos, cedros y hayas trabajan principalmente con ectomicorrizas que forman un manto visible sobre las raíces cortas. En cambio, los enebros (Juniperus), tejos, arces, olmos y ficus forman asociaciones endomicorrícicas (arbusculares como Glomus intraradices) que penetran dentro de las células corticales sin resultar visibles a simple vista.",
+        "Por eso conviene revisar la etiqueta del envase antes de comprar en Amazon: las fórmulas mixtas o enriquecidas con especies de Glomus y ectomicorrizas de amplio espectro cubren toda una colección variada sin necesidad de adquirir dos botes distintos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir micorrizas en polvo para tus trasplantes",
+    "paragraphs": [
+      "Fíjate siempre en la concentración declarada de propágulos por gramo y evita formatos líquidos antiguos que hayan pasado meses almacenados en almacenes calurosos, ya que la espora seca en polvo conserva mucha mayor tasa de germinación. Para colecciones centradas en Pinus thunbergii o Pinus sylvestris, busca envases herméticos opacos a la luz y combínalos siempre con sustrato volcánico poroso como kiryuzuna o piedra pómez de granulometría 3–6 mm.",
+      "Un bote de 100 gramos es más que suficiente para un aficionado con diez o quince coníferas, ya que la dosis útil ronda una cucharadita rasa por árbol mediano. Guarda el sobrante en un lugar fresco y seco, lejos de fertilizantes químicos abiertos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo echar micorrizas a un pino que ya está plantado sin trasplantarlo?",
+      "answer": "Sí, aunque el rendimiento es menor que en un trasplante completo. Puedes perforar 4 o 5 agujeros verticales de 4 cm de profundidad con un palillo alrededor de la maceta, introducir el polvo mezclado con un poco de kiryuzuna fina y regar suavemente para que alcance la zona de raicillas."
+    },
+    {
+      "question": "¿Cuánto tardan en verse las hifas blancas en el sustrato?",
+      "answer": "Con temperaturas primaverales suaves entre 16 °C y 24 °C, las primeras colonias ectomicorrícicas visibles aparecen entre las 5 y 8 semanas posteriores al trasplante si mantienes humedad equilibrada y buena aireación."
+    },
+    {
+      "question": "¿Sirven las mismas micorrizas para arces japoneses y olivos?",
+      "answer": "Las frondosas y el olivo utilizan endomicorrizas del género Glomus. Si compras un producto mixto que incluya endomicorrizas y ectomicorrizas, podrás aprovechar el mismo envase tanto para coníferas como para caducos y mediterráneos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "por-que-se-caen-las-hojas-de-mi-bonsai",
+    "como-revivir-un-bonsai-seco-prueba-cambium",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

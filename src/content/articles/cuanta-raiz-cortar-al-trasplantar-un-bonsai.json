@@ -1,0 +1,134 @@
+{
+  "id": 88,
+  "slug": "cuanta-raiz-cortar-al-trasplantar-un-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "macetas-accesorios-trasplante",
+  "title": "Cuánta Raíz Cortar al Trasplantar Caducos vs Coníferas y Tropicales",
+  "metaDescription": "Guía precisa de cuánta raíz cortar al trasplantar un bonsái según especie: porcentajes seguros para caducos, coníferas y tropicales, y podadora de raíces.",
+  "primaryKeyword": "cuanta raiz cortar al trasplantar bonsai",
+  "secondaryKeywords": [
+    "cuanta raiz cortar al trasplantar bonsai",
+    "tianbonsai podadora de raíces",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "TianBonsai Podadora de Raíces"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante y Raíces",
+    "material": "Podadora de raíces / Palillo",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Primavera / Inicio de verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción segura de raíz que puedes cortar al trasplantar un bonsái sano depende por completo de su grupo botánico: en caducos vigorosos (Olmo, Arce, Carpe) y tropicales (Ficus) puedes reducir entre un 25 % y un 35 % de la masa radicular, mientras que en coníferas (Pinos y Enebros) nunca debes superar el 15–20 % ni lavar el sustrato viejo por completo para preservar sus micorrizas.",
+  "products": [
+    {
+      "name": "TianBonsai Podadora de Raíces Acero Inoxidable (205 mm)",
+      "badge": "Herramienta Especializada",
+      "bestFor": "Cortar raíces gruesas pivotantes y enmarañadas sin mellar tus tijeras finas de copa",
+      "materialSpec": "Acero aleado inoxidable 4Cr13MoV / 3Cr13",
+      "dimensionSpec": "205 mm · Mordida recta reforzada",
+      "originSpec": "TianBonsai",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "32–48 € / USD",
+      "keySpecs": ["Filo grueso resistente a sílice", "Gran palanca para raíces leñosas", "Anticorrosión tras lavado"],
+      "pros": [
+        "Protege tus tijeras japonesas Satsuki de los granos de arena y akadama que arruinarían su filo.",
+        "Su boca recta y robusta secciona raíces pivotantes de hasta 10–12 mm limpiamente desde el primer corte."
+      ],
+      "cons": [
+        "No sirve para poda aérea de precisión ni cortes cóncavos en tronco."
+      ],
+      "analysis": "Uno de los errores más costosos en el taller es usar la misma tijera japonesa de pinzado para cortar raíces sucias de tierra mineral. Tener una podadora de raíces inoxidable dedicada como la de TianBonsai alarga la vida de tus herramientas finas y deja cortes limpios que cicatrizan sin pudrirse.",
+      "queryES": "tianbonsai podadora raices bonsai",
+      "queryUS": "tianbonsai bonsai root cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "porcentajes-seguros-por-grupo",
+      "heading": "Porcentajes seguros de poda radicular: caducos vs coníferas vs tropicales.",
+      "paragraphs": [
+        "Cortar raíces durante el trasplante cumple dos objetivos: renovar las raicillas finas absorbentes cerca del tronco y hacer sitio para sustrato granular fresco. Sin embargo, cada familia de árboles almacena sus reservas y gestiona la transpiración de forma distinta.",
+        "Los árboles caducos (como Acer palmatum, Zelkova o Ulmus) rebrotan con mucha facilidad tras una poda radicular moderada porque en primavera todavía no han abierto las hojas y casi no transpiran agua. Las coníferas perennes (Pinos y Juníperos), en cambio, mantienen toda su masa de acículas consumiendo agua incluso en invierno, y dependen de hongos micorrícicos en el cepellón antiguo; si podas demasiado de golpe, el árbol no puede abastecer la copa."
+      ],
+      "table": {
+        "caption": "Guía de porcentaje máximo de poda de raíces según grupo y estado del árbol",
+        "headers": ["Grupo de Especie", "Poda Segura (Árbol Sano)", "Límite en Árbol Débil", "Regla del Sustrato Viejo"],
+        "rows": [
+          ["Caducos vigorosos (Olmo, Arce, Carpe)", "25 % – 35 %", "Máx. 10–15 % o falso trasplante", "Se puede limpiar casi todo si es sano"],
+          ["Tropicales (Ficus, Portulacaria, Jade)", "30 % – 40 %", "Máx. 15 %", "Limpieza amplia con calor (>18 °C)"],
+          ["Coníferas (Pinos, Enebros, Tejos)", "15 % – 20 %", "0 % (solo falso trasplante)", "Conservar 40–50 % del cepellón micorrizado"],
+          ["Azaleas Satsuki", "20 % – 30 %", "Máx. 10 %", "Desenredar borde con cuidado sin desgarrar"]
+        ]
+      }
+    },
+    {
+      "id": "que-raices-cortar-y-cuales-conservar",
+      "heading": "Qué tipo de raíces debes eliminar primero (y cuáles son sagradas).",
+      "paragraphs": [
+        "Más importante que el porcentaje exacto es saber qué estás cortando. Un buen trasplante elimina volumen innecesario sin destruir la red de alimentación del árbol."
+      ],
+      "bullets": [
+        "Corta primero las raíces gruesas que crecen verticalmente hacia abajo (raíz pivotante) bajo la base del tronco para aplanar el cepellón.",
+        "Elimina raíces que se cruzan por encima de otras o que rodean en espiral las paredes de la maceta.",
+        "Recorta por igual el perímetro de las raíces largas dejando un abanico radial de raicillas finas de color claro o rojizo sano.",
+        "Conserva intactas todas las raicillas fibrosas que nacen cerca del tronco (Nebari): son las que alimentarán la brotación inmediata."
+      ]
+    },
+    {
+      "id": "relacion-entre-poda-de-raices-y-copa",
+      "heading": "Equilibrio aéreo-radicular y cuidados en las semanas posteriores.",
+      "paragraphs": [
+        "Existe una regla fisiológica sencilla: si un árbol pierde un 30 % de su capacidad de absorción de agua, no conviene exigirle que mantenga el 100 % de una copa desbordada en pleno viento seco. En tropicales y caducos con poda fuerte de raíces, equilibrar ligeramente las ramas más largas ayuda a evitar marchitez.",
+        "Tras terminar el trasplante, ancla el tronco con alambre a la maceta, riega a fondo hasta que el drenaje salga limpio y mantén el bonsái en sombra luminosa protegida del viento durante 2 a 3 semanas hasta confirmar brotación firme."
+      ],
+      "callout": {
+        "label": "No laves raíces de coníferas",
+        "text": "Nunca uses chorro de manguera a presión para lavar por completo el cepellón de un Pino o Enebro: eliminarías las micorrizas blancas esenciales y podrías matar el árbol en meses."
+      }
+    },
+    {
+      "id": "herramientas-y-limpieza-cepellon",
+      "heading": "Orden práctico de herramientas al desenredar y recortar el cepellón.",
+      "paragraphs": [
+        "Para trabajar con rapidez sin que las raíces finas se sequen al aire, prepara todo el material sobre la mesa antes de sacar el árbol de la maceta. Comienza separando el sustrato viejo desde la parte superior y los bordes con un palillo de bambú o un rastrillo de una sola púa, peinando siempre en sentido radial desde el tronco hacia fuera.",
+        "Cuando hayas despejado el abanico radicular, utiliza una podadora de raíces específica (nunca tus tijeras finas de copa) para dar cortes limpios y perpendiculares. Mantén un pulverizador de agua a mano para humedecer las raíces expuestas cada dos minutos si el ambiente es seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si una raíz está viva o muerta antes de cortarla?",
+      "answer": "Las raíces vivas son firmes, elásticas y muestran tejido blanco, crema o rojizo bajo la epidermis al hacer un pequeño corte limpio. Las raíces muertas o podridas son negras, blandas, se deshacen al tirar suave o están huecas y acartonadas."
+    },
+    {
+      "question": "¿Debo aplicar pasta cicatrizante en los cortes gruesos de raíces?",
+      "answer": "En cortes de raíces gruesas (> 8–10 mm) cerca de la base, aplicar una capa fina de pasta cicatrizante ayuda a prevenir la entrada de hongos del sustrato antes de enterrar el cepellón."
+    },
+    {
+      "question": "¿Puedo cortar raíces en otoño en lugar de primavera?",
+      "answer": "En climas suaves sin heladas fuertes se pueden trasplantar coníferas y algunos caducos al inicio del otoño con podas moderadas (15–20 %), pero para podas de raíces más intensas el inicio de la primavera sigue siendo la época más segura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-macetas-bonsai-ceramica-yixing-amazon",
+    "mejores-tornos-giratorios-mesas-trabajo-bonsai",
+    "maceta-yixing-rectangular-sin-esmaltar-bonsai",
+    "maceta-bonsai-esmaltada-vs-sin-esmaltar",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

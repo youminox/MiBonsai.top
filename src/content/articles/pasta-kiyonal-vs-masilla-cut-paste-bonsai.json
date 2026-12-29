@@ -1,0 +1,167 @@
+{
+  "id": 246,
+  "slug": "pasta-kiyonal-vs-masilla-cut-paste-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "alambrado-modelado-cicatrizantes",
+  "title": "Pasta Líquida Kiyonal vs Masilla Cut Paste: Cuál Sellador Elegir",
+  "metaDescription": "Comparativa directa Kiyonal Tubo 100 g vs Cut Paste Bote Tapa Blanca/Verde: analizamos durabilidad, resultados reales en bonsái y cuál comprar en Amazon Españ",
+  "primaryKeyword": "kiyonal vs cut paste bonsai",
+  "secondaryKeywords": [
+    "kiyonal tubo 100 g",
+    "cut paste bote tapa blanca/verde",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kiyonal Tubo 100 g",
+    "Cut Paste Bote Tapa Blanca/Verde"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sellado y Cicatrización",
+    "material": "Resina Líquida / Masilla Plástica",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Podas Todo el Año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir entre la pasta líquida Kiyonal (tubo de 100 g) y la masilla sólida japonesa Cut Paste (bote de tapa blanca para caducos o tapa verde para coníferas) depende del tamaño del corte y la especie: Kiyonal destaca por su aplicación rápida en cortes medianos y finos formando una película elástica transparente-ocre, mientras que la masilla Cut Paste es superior en cortes gruesos de más de 1,5 cm porque no se contrae, permanece blanda bajo el sol y se retira limpia cuando el callo ha cerrado.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Kiyonal Tubo 100 g frente a Masilla Japonesa Cut Paste.",
+    "headers": ["Criterio", "Kiyonal Tubo 100 g", "Cut Paste Bote Tapa Blanca / Verde"],
+    "rows": [
+      ["Textura y aplicación", "Pasta cremosa líquida (aplicación directa desde tubo)", "Masilla sólida moldeable con dedos húmedos"],
+      ["Estética sobre corteza", "Brillo ligero ocre-marrón al secar", "Mate grisáceo o marrón discreto"],
+      ["Tamaño de corte ideal", "Cortes finos y medianos (3–15 mm)", "Cortes grandes y gruesos (> 12 mm)"],
+      ["Efecto en el callo", "Película elástica selladora", "Estimula rollo cicatricial plano y se desprende al cerrar"],
+      ["Mantenimiento", "Cerrar bien boquilla para que no seque", "No se seca dentro del bote cerrado; dura años"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kiyonal Pasta Cicatrizante Líquida Japonesa (Tubo 100 g)",
+      "badge": "Más Rápida de Aplicar",
+      "bestFor": "Sellar docenas de cortes pequeños y medianos en podas de formación o trasplante de raíces",
+      "materialSpec": "Resina sintética japonesa elástica con efecto sellador impermeable",
+      "dimensionSpec": "Tubo 100 g con boquilla aplicadora",
+      "originSpec": "Fabricado en Japón (Takeda)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "15–24 € / USD",
+      "keySpecs": ["Aplicación limpia sin mancharse", "Secado superficial en 15–20 min", "Apta para raíces cortadas"],
+      "pros": [
+        "Extremadamente cómoda cuando podas muchas ramas de 5 a 12 mm en una tarde: aprietas el tubo y listo.",
+        "Forma una membrana impermeable flexible que resiste la lluvia sin cuartearse.",
+        "Muy práctica también para sellar cortes gruesos de raíces en el trasplante."
+      ],
+      "cons": [
+        "Al secar deja un ligero brillo plástico y en cortes muy grandes (>2 cm) no guía el callo con tanta limpieza como la masilla Cut Paste."
+      ],
+      "analysis": "Kiyonal es el sellador favorito en talleres de ritmo rápido y entre aficionados que no quieren amasar bolitas de masilla en cada poda. Su boquilla permite dosificar la gota exacta sobre la herida recién hecha con la podadora cóncava, sellando al instante la pérdida de humedad y evitando la entrada de hongos. En especies que sangran savia ligera tras la poda, conviene esperar unos minutos y secar con papel antes de extender una capa fina.",
+      "queryES": "kiyonal pasta cicatrizante bonsai 100g",
+      "queryUS": "kiyonal bonsai wound sealant 100g"
+    },
+    {
+      "name": "Cut Paste Masilla Cicatrizante Japonesa (Bote 160 g Tapa Blanca / Verde)",
+      "badge": "Mejor Para Cortes Grandes",
+      "bestFor": "Cicatrización estética y rápida en cortes estructurales de troncos y ramas gruesas",
+      "materialSpec": "Masilla japonesa de resinas naturales y ceras (Blanca = Caducos / Verde = Coníferas)",
+      "dimensionSpec": "Bote 160 g (tapa blanca o verde)",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "17–26 € / USD",
+      "keySpecs": ["No se pega si mojas los dedos", "Acelera cierre del cambium", "Acabado mate muy natural"],
+      "pros": [
+        "No se endurece ni se agrieta con los meses; acompaña la expansión del callo sin estrangularlo.",
+        "En arces, olmos y ficus permite retirar la tapita de masilla cuando el borde ya ha cerrado, revelando una cicatriz limpia.",
+        "Un bote de 160 g dura años sin secarse en el estante."
+      ],
+      "cons": [
+        "Exige humedecerse los dedos con agua o saliva antes de moldear para que no se pegue a la piel."
+      ],
+      "analysis": "Cuando cortas una rama gruesa de sacrificio en un arce o un olivo y quieres que la herida cierre plana en dos temporadas sin pudrirse por el centro, la masilla Cut Paste es imbatible. La versión de tapa blanca (caducos) es más blanda y contiene compuestos que protegen el cambium activo, mientras que la de tapa verde (coníferas) aporta mayor tenacidad para adherirse sobre maderas resinosas de pino y enebro.",
+      "queryES": "cut paste masilla cicatrizante bonsai tapa blanca verde",
+      "queryUS": "japanese bonsai cut paste putty 160g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mecanica-pasta-vs-masilla",
+      "heading": "Diferencia real entre sellar con película líquida y tapar con masilla",
+      "paragraphs": [
+        "Aunque ambos productos evitan que la herida se deshidrate y frene la retirada de savia, trabajan de forma distinta sobre la madera. Kiyonal se adhiere químicamente a la superficie del corte como una pintura elástica gruesa: impide la entrada de agua y esporas fúngicas, y el árbol va cubriendo la herida por debajo.",
+        "La masilla Cut Paste actúa como una segunda piel física blanda y opaca a la luz. Al mantener la oscuridad y humedad justa sobre el anillo del cambium recién cortado, estimula una formación más rápida y uniforme del rollo cicatricial en heridas anchas de más de un centímetro."
+      ]
+    },
+    {
+      "id": "tapa-blanca-vs-tapa-verde-cut-paste",
+      "heading": "Tapa blanca frente a tapa verde en Cut Paste: qué cambia realmente",
+      "paragraphs": [
+        "Muchos aficionados dudan al ver dos botes idénticos con tapa distinta en Amazon. El bote de tapa blanca está formulado específicamente para frondosas y árboles de hoja caduca (arces, olmos, granados, ficus): es más suave al tacto y se adapta a cortezas finas sin mancharlas en exceso.",
+        "El bote de tapa verde está pensado para pinos, enebros y coníferas: su mezcla de resinas se adhiere mejor cuando la madera suelta algo de resina y resiste más tiempo a la intemperie en heridas lentas de cerrar."
+      ],
+      "bullets": [
+        "Si tienes mayoría de caducos y tropicales: elige Cut Paste tapa blanca o Kiyonal.",
+        "Si trabajas con muchos pinos y enebros: Cut Paste tapa verde aguanta mejor la resina.",
+        "Si vas a cortar raíces gruesas en trasplante: Kiyonal se aplica más rápido sobre madera húmeda."
+      ]
+    },
+    {
+      "id": "errores-que-estropean-cicatrizacion",
+      "heading": "Cuatro errores frecuentes al aplicar selladores en bonsái",
+      "paragraphs": [
+        "Incluso con el mejor sellador japonés, una mala aplicación puede provocar pudrición bajo la pasta o cicatrices abultadas:"
+      ],
+      "bullets": [
+        "Aplicar Kiyonal o masilla sobre un corte sucio o astillado con sierra sin repasar primero los bordes del cambium con un cuchillo bien afilado (cutter de injertar).",
+        "Embadurnar media corteza sana alrededor del corte: aplica el sellador únicamente sobre la madera cortada y el borde exacto del anillo verde.",
+        "Poner masilla sobre savia chorreando en un arce recién podado en febrero: la presión de la savia empuja la masilla y forma bolsas de líquido fermentado.",
+        "Dejar abierta la boquilla del tubo de Kiyonal: se seca un tapón duro en la rosca en pocos días."
+      ]
+    },
+    {
+      "id": "alternativas-caseras-por-que-evitarlas",
+      "heading": "Por qué evitar la cola blanca, cera de vela o masilla de jardín generalista",
+      "paragraphs": [
+        "En foros antiguos a veces se sugiere usar cola blanca de carpintero o mástic asfáltico negro de frutales. El mástic negro es demasiado agresivo para cortezas finas de bonsái y deja manchas permanentes feas, mientras que la cola blanca común se disuelve bajo la lluvia de primavera en dos días.",
+        "Por apenas quince o veinte euros, un tubo de Kiyonal o un bote de Cut Paste dura entre tres y cinco años en una colección doméstica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuál comprar según tu forma de trabajar",
+    "paragraphs": [
+      "Si solo quieres comprar un único producto práctico y limpio para todo uso —incluyendo cortes de raíces en trasplantes y podas habituales de mantenimiento—, el tubo de Kiyonal 100 g es el más cómodo y rápido.",
+      "Si estás formando prebonsáis de vivero con cortes grandes de ramas de sacrificio o cultivas arces japoneses y pinos donde buscas cicatrices impecables, la masilla Cut Paste (tapa blanca para caducos o verde para coníferas) ofrece resultados estéticos superiores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuándo debo retirar la masilla Cut Paste de un corte?",
+      "answer": "No hace falta quitarla antes de tiempo; el propio crecimiento del callo suele ir levantando los bordes al cabo de uno o dos años, momento en que puedes retirarla con unas pinzas si el corte ya ha cerrado."
+    },
+    {
+      "question": "¿Puedo usar Kiyonal en cortes de Ficus aunque suelte látex blanco?",
+      "answer": "Sí, pero primero pulveriza un poco de agua para coagular el látex o espera diez minutos y seca la herida con un papel absorbente antes de extender la pasta Kiyonal."
+    },
+    {
+      "question": "¿Caducan estos selladores si los guardo varios años?",
+      "answer": "La masilla Cut Paste bien tapada en un lugar fresco dura más de cinco años sin perder propiedades. Kiyonal también aguanta años si mantienes limpia la rosca y bien cerrado el tapón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-alambres-bonsai-aluminio-cobre-amazon",
+    "pasta-cicatrizante-kiyonal-bonsai-analisis",
+    "como-alambrar-un-bonsai-45-grados-paso-a-paso",
+    "que-grosor-calibre-alambre-elegir-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 227,
+  "slug": "calendario-tareas-bonsai-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Calendario de Tareas de Bonsái en Invierno: Latencia, Podas y Protección",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai invierno calendario: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsá",
+  "primaryKeyword": "cuidados bonsai invierno calendario",
+  "secondaryKeywords": [
+    "cuidados bonsai invierno calendario",
+    "invernadero compacto anti-heladas",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Invernadero Compacto Anti-Heladas"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calendario Estacional",
+    "material": "Protección Térmica / Aceite Mineral",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Diciembre a Febrero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario de tareas del bonsái en invierno se divide en tres pilares: proteger el cepellón frente a heladas severas por debajo de -3 °C con un invernadero compacto o mantillo de corteza, ejecutar podas estructurales y alambrados en caducos sin hojas cuando la savia está detenida, y aplicar tratamientos preventivos de aceite mineral y cobre antes de que hinchen las yemas primaverales.",
+  "products": [
+    {
+      "name": "Invernadero Compacto Anti-Heladas con Cubierta PVC y Estantes Metálicos",
+      "badge": "Protección Invernal Esencial",
+      "bestFor": "Resguardar especies sensibles, macetas planas Shohin y árboles recién alambrados frente al viento helado",
+      "materialSpec": "Estructura tubular acero pintado + lona PVC transparente con cremallera",
+      "dimensionSpec": "140 × 70 × 195 cm (4 estantes)",
+      "originSpec": "Diseño modular para terraza y balcón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "39–65 € / USD",
+      "keySpecs": ["Frena viento seco invernal", "Doble cremallera de ventilación", "Montaje sin herramientas"],
+      "pros": [
+        "Evita que el cepellón húmedo se congele en bloque durante olas de frío nocturnas en terrazas expuestas.",
+        "Permite abrir el frontal a mediodía para evitar recalentamientos y hongos por condensación."
+      ],
+      "cons": [
+        "En días soleados de febrero la temperatura interior sube rápido: conviene ventilar siempre que supere los 15 °C."
+      ],
+      "analysis": "Muchas bajas invernales no se producen por el frío en la copa sino por la deshidratación provocada por el viento helado cuando las raíces están congeladas en macetas pequeñas. Un invernadero compacto de balcón crea una cámara amortiguadora de 3 a 6 °C respecto al exterior y bloquea las corrientes secas sin privar de luz natural a coníferas ni caducos.",
+      "queryES": "invernadero compacto terraza antiheladas bonsai pvc",
+      "queryUS": "mini greenhouse outdoor frost protection bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dormancia-y-frio-necesario",
+      "heading": "Por qué los bonsáis de exterior necesitan pasar frío real en invierno",
+      "paragraphs": [
+        "Uno de los errores más frecuentes al llegar diciembre es meter dentro de casa especies autóctonas o japonesas como el Arce palmatum, el Olmo chino o el Pino silvestre pensando que así estarán más cómodos. Los árboles de clima templado requieren acumular horas de frío invernal por debajo de los 7 °C para completar su descanso fisiológico y producir brotaciones vigorosas en primavera.",
+        "Dentro de una vivienda calefactada a 21 °C con aire seco, un arce o un manzano agotan sus reservas de carbohidratos intentando brotar antes de tiempo bajo luz insuficiente. Lo correcto es mantenerlos al aire libre y proteger únicamente el sistema radicular cuando el termómetro desciende por debajo de -2 °C o -4 °C según la especie."
+      ]
+    },
+    {
+      "id": "calendario-mes-a-mes-invierno",
+      "heading": "Calendario práctico de diciembre a febrero por grupo de especies",
+      "paragraphs": [
+        "Trabajar en invierno ofrece una ventaja impagable en los árboles de hoja caduca: al desaparecer el follaje, la arquitectura completa de ramas primarias, secundarias y terciarias queda a la vista. Es el momento ideal para corregir cruces de ramas, eliminar tocones secos y planificar el diseño antes de la explosión primaveral.",
+        "En coníferas, en cambio, el invierno permite alambrar con seguridad sin riesgo de que la savia desgarre la corteza, siempre evitando doblar en días de helada intensa cuando la madera está quebradiza."
+      ],
+      "table": {
+        "caption": "Tareas recomendadas en invierno según el mes y tipo de bonsái",
+        "headers": ["Mes", "Caducos (Arce, Olmo, Granado)", "Coníferas (Pino, Enebro)", "Tropicales (Ficus, Carmona)"],
+        "rows": [
+          ["Diciembre", "Limpieza de hojas secas y poda de ramas gruesas no deseadas", "Alambrado estructural y limpieza de acículas viejas", "Ubicar junto a ventana luminosa lejos de radiadores"],
+          ["Enero", "Tratamiento preventivo con aceite parafínico + oxicloruro de cobre", "Proteger cepellón de vientos secos; riego espaciado al mediodía", "Riego moderado solo al secar capa superior; sin abono"],
+          ["Febrero", "Revisión de yemas hinchadas y preparación de trasplante temprano", "Inicio de trasplante en climas templados al final del mes", "Aumentar luz gradualmente; revisar cochinilla algodonosa"]
+        ]
+      }
+    },
+    {
+      "id": "riego-y-abonado-invernal",
+      "heading": "Cómo ajustar el riego y suspender el abonado sin asfixiar raíces",
+      "paragraphs": [
+        "Durante la latencia invernal el consumo de agua cae drásticamente, pero un cepellón seco en febrero mata tantas raíces como una helada. Revisa la humedad cada tres a cinco días y riega exclusivamente a mediodía para que el exceso de agua escurra por los agujeros de drenaje antes de la caída térmica nocturna.",
+        "Suspende por completo los abonos nitrogenados desde finales de otoño hasta que aparezcan las nuevas hojas en primavera. El único aporte útil en invierno es el tratamiento fitosanitario preventivo sobre corteza desnuda con aceite mineral parafínico, que asfixia huevos de pulgón, ácaros y cochinillas ocultos en las grietas."
+      ],
+      "callout": {
+        "label": "Precaución con macetas esmaltadas y gres",
+        "text": "Si prevés heladas por debajo de -5 °C, retira los árboles de los estantes altos y apóyalos en el suelo cubriendo la maceta con corteza de pino o fibra de coco seca para evitar que el hielo expanda el cepellón y raje la cerámica."
+      }
+    },
+    {
+      "id": "errores-frecuentes-invierno",
+      "heading": "Cuatro fallos habituales que debilitan tu colección antes de marzo",
+      "paragraphs": [
+        "Superar el invierno sin bajas consiste más en evitar intervenciones a destiempo que en hacer grandes trabajos. Ten presentes estos errores clásicos:"
+      ],
+      "bullets": [
+        "Dejar el invernadero cerrado a cal y canto en días soleados de febrero: la humedad atrapada dispara hongos de corteza y adelanta la brotación antes de las últimas heladas.",
+        "Podar ramas gruesas de arces o carpes justo al inicio del deshielo cuando empieza el flujo fuerte de savia, provocando sangrados excesivos.",
+        "Regar al anochecer en enero y dejar que el bloque de akadama empapado se congele durante la madrugada.",
+        "Pulverizar las hojas de Ficus y Carmona sobre radiadores sin ventilación, favoreciendo manchas foliares y araña roja."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué temperatura debo meter mis bonsáis de exterior en el invernadero?",
+      "answer": "La mayoría de caducos y coníferas toleran heladas ligeras hasta -2 °C sin problemas. Conviene resguardar en invernadero frío o bajo porche protegido cuando la mínima baje de -3 °C, especialmente en especies mediterráneas como Olivo, Granado y Romero o en macetas muy pequeñas."
+    },
+    {
+      "question": "¿Puedo trasplantar un bonsái en pleno mes de enero?",
+      "answer": "En zonas de heladas frecuentes no es recomendable porque las raíces cortadas no cicatrizan con frío intenso. Espera a finales de febrero o marzo, justo cuando las yemas comienzan a hincharse sin haber abierto todavía."
+    },
+    {
+      "question": "¿Qué hago si un arce empieza a abrir yemas en febrero por un invierno cálido?",
+      "answer": "Si brota antes de tiempo, vigila los partes meteorológicos: ante cualquier aviso de helada nocturna tardía, mételo temporalmente bajo techo o dentro del invernadero cerrado solo por esa noche, sacándolo de nuevo al amanecer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

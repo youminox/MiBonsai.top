@@ -1,0 +1,132 @@
+{
+  "id": 247,
+  "slug": "estres-cambio-ubicacion-bonsai-nuevo-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Estrés de Adaptación al Traer un Bonsái Nuevo a Casa: Primeros 15 Días",
+  "metaDescription": "Guía práctica en español sobre bonsai nuevo pierde hojas estres: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "bonsai nuevo pierde hojas estres",
+  "secondaryKeywords": [
+    "bonsai nuevo pierde hojas estres",
+    "bandeja de humedad con grava",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Bandeja de Humedad con Grava"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Aclimatación Inicial",
+    "material": "Bandeja de Humedad + Luz",
+    "speciesFit": "Ficus, Carmona, Olmo, Ligustrum",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Es completamente normal que un bonsái recién comprado pierda algunas hojas durante los primeros 10 a 15 días en casa debido al estrés del transporte y al cambio brusco de luz y humedad respecto al invernadero de origen. Para estabilizarlo, sitúalo de inmediato en su ubicación definitiva con máxima luz indirecta, no lo abones ni lo trasplantes todavía, y apoya la maceta sobre una bandeja de humedad con grava sin encharcar el fondo.",
+  "products": [
+    {
+      "name": "Bandeja de Humedad con Grava Volcánica para Bonsái (30 × 20 cm)",
+      "badge": "Estabilizador Ambiental",
+      "bestFor": "Compensar la sequedad del aire doméstico en Ficus, Carmona y Sagerezia recién llegados a casa",
+      "materialSpec": "Bandeja rígida impermeable + piedra volcánica/grava decorativa de soporte",
+      "dimensionSpec": "30 × 20 × 3 cm (varios tamaños disponibles)",
+      "originSpec": "Accesorio estándar para cultivo en interior luminoso",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "14–24 € / USD",
+      "keySpecs": ["Eleva humedad local sin pudrir raíces", "Recoge agua sobrante del riego", "Protege muebles de madera"],
+      "pros": [
+        "La evaporación continua desde la grava rodea la copa de un microclima más cercano al del invernadero de origen.",
+        "Mantiene las patas de la maceta por encima del nivel del agua, evitando la asfixia radicular."
+      ],
+      "cons": [
+        "Conviene limpiar la grava cada pocas semanas si aparece cal o algas verdes."
+      ],
+      "analysis": "Cuando un Ficus o una Carmona pasa de un invernadero profesional con 75 % de humedad relativa a un salón con 40 % de humedad, cierra sus estomas y suelta hojas por autodefensa. Apoyar la maceta sobre una bandeja con grava húmeda —asegurando que el agua quede por debajo de las piedras— amortigua ese choque ambiental sin caer en el error de dejar la maceta flotando en un plato con agua.",
+      "queryES": "bandeja humedad grava bonsai 30cm",
+      "queryUS": "bonsai humidity drip tray with rocks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suelta-hojas-al-llegar",
+      "heading": "Por qué tu bonsái nuevo tira hojas si ayer parecía perfecto en la tienda",
+      "paragraphs": [
+        "Un bonsái comercial suele viajar varios días dentro de una caja de cartón a oscuras desde un vivero con iluminación cenital intensa y humedad controlada hasta un almacén logístico y, finalmente, tu casa. Ese salto drástico de radiación lumínica, temperatura y corrientes de aire provoca un estrés fisiológico inevitable.",
+        "Como respuesta de supervivencia, el árbol sacrifica las hojas viejas adaptadas a la luz del vivero para ahorrar agua mientras prepara brotes nuevos adaptados a la luz de tu ventana o balcón. Si las ramitas siguen verdes y flexibles al tacto, no está muriendo: se está reajustando."
+      ]
+    },
+    {
+      "id": "plan-dia-a-dia-primeros-15-dias",
+      "heading": "Protocolo exacto para los primeros 15 días tras abrir la caja",
+      "paragraphs": [
+        "La tentación del principiante al ver caer hojas es cambiar el árbol de sitio cada dos días, echarle abono de golpe o trasplantarlo con prisas. Todo eso multiplica el estrés. Sigue esta hoja de ruta calmada:"
+      ],
+      "table": {
+        "caption": "Hoja de ruta de aclimatación durante las dos primeras semanas",
+        "headers": ["Periodo", "Ubicación y Luz", "Riego", "Qué NO Hacer"],
+        "rows": [
+          ["Días 1 a 3", "Lugar definitivo con mucha luz sin sol directo abrasador", "Revisar cepellón; regar en doble pasada si viene seco", "No abonar ni podar ramas estructurales"],
+          ["Días 4 a 10", "Mantener fijo sin rotar ni mover de habitación", "Regar solo al aclarar superficie (no por calendario)", "No trasplantar ni alambrar todavía"],
+          ["Días 11 a 15", "Si es especie de exterior, sacar gradualmente al sol", "Añadir bandeja con grava húmeda en interiores secos", "No pulverizar de noche ni dejar agua en el plato"]
+        ]
+      }
+    },
+    {
+      "id": "diferenciar-estres-normal-de-peligro",
+      "heading": "Cómo distinguir caída normal por adaptación de un problema grave",
+      "paragraphs": [
+        "En una adaptación normal, las hojas amarillean de forma salteada o caen verdes tras un envío oscuro, pero las yemas terminales se mantienen firmes y verdes. Si rascas suavemente con la uña un milímetro de corteza en la base del tronco o en una rama media, verás tejido verde húmedo y vivo.",
+        "En cambio, si las hojas se arrugan secas pegadas a las ramas sin caerse y el sustrato lleva días empapado, o si detectas telarañas finas en el envés y manchas algodonosas blancas en los nudos, estás ante una pudrición radicular previa o una plaga traída del vivero."
+      ],
+      "callout": {
+        "label": "Regla de la quietud",
+        "text": "Una vez elegido el rincón más luminoso junto a una ventana orientada al sur o este (o en terraza protegida si es árbol de exterior), no muevas la maceta de sitio durante al menos un mes."
+      }
+    },
+    {
+      "id": "cuando-empezar-a-abonar-y-trasplantar",
+      "heading": "Cuándo retomar el abonado y planificar el primer trasplante",
+      "paragraphs": [
+        "Espera a observar brotes nuevos verdes saliendo con fuerza antes de aplicar cualquier fertilizante; abonar un árbol estresado con raíces paradas quema los pelos absorbentes.",
+        "Si el bonsái llegó en primavera en un bloque de arcilla muy compacta que apenas drena, espera de tres a cuatro semanas hasta que recupere estabilidad y realiza entonces un trasplante suave a akadama y pómice, o aguarda a la primavera siguiente si llegó en pleno verano o invierno."
+      ],
+      "bullets": [
+        "No apliques abono sólido ni líquido durante las primeras 3–4 semanas en casa.",
+        "Retira las hojas secas caídas sobre el sustrato para evitar hongos.",
+        "Revisa el envés de las hojas con lupa en busca de cochinilla o araña roja antes de juntarlo con otros bonsáis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que un Ficus retusa pierda casi la mitad de sus hojas al comprarlo por Amazon?",
+      "answer": "Sí, los Ficus son muy sensibles a los cambios bruscos de luz y transporte en caja cerrada. Si el tronco sigue verde bajo la corteza y regulas bien el riego sin encharcar, rebrotará con fuerza en 3 a 5 semanas."
+    },
+    {
+      "question": "¿Debo sacar inmediatamente al sol directo un bonsái recién llegado?",
+      "answer": "No. Aunque sea un árbol de exterior como un Olmo o un Olivo, si ha pasado varios días a oscuras dentro de una caja de envío, exponlo primero a sombra luminosa durante 5–7 días y ve dándole sol directo de forma progresiva."
+    },
+    {
+      "question": "¿Sirve la vitamina B1 o el HB-101 en los primeros riegos tras el transporte?",
+      "answer": "Sí, un bioestimulante suave sin NPK químico como HB-101 (1 gota por litro) ayuda a reducir el estrés hídrico del envío sin riesgo de quemar raíces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

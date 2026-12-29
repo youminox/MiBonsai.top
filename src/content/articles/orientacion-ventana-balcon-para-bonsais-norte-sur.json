@@ -1,0 +1,132 @@
+{
+  "id": 269,
+  "slug": "orientacion-ventana-balcon-para-bonsais-norte-sur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Dónde Colocar un Bonsái Según la Orientación de tu Balcón o Ventana",
+  "metaDescription": "Guía práctica en español sobre donde colocar un bonsai orientacion sol: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "donde colocar un bonsai orientacion sol",
+  "secondaryKeywords": [
+    "donde colocar un bonsai orientacion sol",
+    "luxómetro y termohigrómetro govee",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Luxómetro y Termohigrómetro Govee"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ubicación y Clima",
+    "material": "Medidor Govee + malla sombreo",
+    "speciesFit": "Exterior e Interior",
+    "seasonality": "Ajuste verano / invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La orientación de tu balcón o ventana determina qué especies de bonsái prosperarán sin esfuerzo y cuáles sufrirán estrés crónico. En el hemisferio norte, la orientación Este es la más equilibrada (sol suave de mañana y sombra en la tarde tórrida); la orientación Sur es ideal para pinos, olivos y enebros (con malla de sombreo en julio-agosto para arces); la Oeste exige protección vespertina; y la Norte solo sirve para especies de sombra o interior con apoyo LED.",
+  "products": [
+    {
+      "name": "Termohigrómetro Digital Bluetooth Govee + Medidor de Luz (Control de Microclima)",
+      "badge": "Diagnóstico Real",
+      "bestFor": "Medir la temperatura máxima, mínima y humedad real de tu balcón o ventana antes de elegir especies",
+      "materialSpec": "Sensor suizo de alta precisión + registro en app móvil",
+      "dimensionSpec": "Compacto 5 × 5 cm · Apto balcón cubierto",
+      "originSpec": "Govee Smart Home",
+      "useLevel": "Todos los niveles",
+      "priceRange": "14–25 € / USD",
+      "keySpecs": ["Gráficas 24h en el móvil", "Alertas de helada o calor extremo", "Mide humedad relativa"],
+      "pros": [
+        "Te descubre los picos ocultos de 42 °C que alcanza un balcón acristalado a las cuatro de la tarde cuando no estás en casa.",
+        "Ayuda a saber con datos reales cuándo necesitas encender un humidificador o poner malla de sombreo."
+      ],
+      "cons": [
+        "No debe exponerse directamente a la lluvia intensa sin una pequeña visera protectora."
+      ],
+      "analysis": "Muchos bonsáis mueren porque creemos que un balcón 'es fresquito' o 'tiene luz suficiente' a ojo. Colocar un sensor Govee junto a tus macetas durante una semana revela la temperatura real del microclima y evita perder arces japoneses por golpes de calor o ficus por corrientes frías.",
+      "queryES": "termohigrometro govee sensor temperatura humedad",
+      "queryUS": "govee hygrometer thermometer bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mapa-cuatro-orientaciones",
+      "heading": "Las 4 orientaciones en balcón y terraza: qué especies triunfan en cada una.",
+      "paragraphs": [
+        "En el hemisferio norte, la trayectoria solar favorece de forma muy desigual cada fachada de un edificio (en el hemisferio sur, intercambia Norte por Sur manteniendo Este y Oeste igual). Elegir especies incompatibles con tu orientación te obligará a luchar contra la fisiología del árbol todo el año.",
+        "La orientación Este recibe el sol directo desde el amanecer hasta mediodía (cuando el aire aún es fresco) y queda en sombra luminosa por la tarde: es el paraíso absoluto para arces japoneses, hayas, azaleas, camelias y olmos. La orientación Sur recibe sol casi todo el día: perfecta para olivos, pinos, sabinas, granados y buganvillas, pero requiere sombra parcial estival para especies delicadas."
+      ],
+      "table": {
+        "caption": "Guía de especies recomendadas según orientación (Hemisferio Norte)",
+        "headers": ["Orientación", "Horas de Sol Directo", "Especies Ideales", "Protección Necesaria"],
+        "rows": [
+          ["Este (Mañana)", "4 a 6 horas suaves", "Arce japonés, Azalea, Haya, Olmo, Ficus", "Ninguna (ideal todo el año)"],
+          ["Sur (Todo el día)", "7 a 10 horas intensas", "Pino, Enebro, Olivo, Granado, Higueras", "Malla sombreo 30–40 % en Jul–Ago para caducos"],
+          ["Oeste (Tarde)", "4 a 6 horas muy cálidas", "Olivo, Acebuche, Piracanta, Romero", "Proteger macetas negras del calor de las 16–19h"],
+          ["Norte (Sombra)", "0 a 1 hora oblicua", "Solo tejo/haya en exterior muy claro, o LED", "Obligatorio apoyo LED en interior"]
+        ]
+      }
+    },
+    {
+      "id": "trampa-balcon-oeste-y-pared-blanca",
+      "heading": "La trampa del balcón Oeste y el efecto horno de las paredes claras.",
+      "paragraphs": [
+        "Un balcón orientado al Oeste recibe el sol a partir de las dos de la tarde, justo cuando el asfalto y la fachada del edificio ya llevan horas acumulando calor. La radiación de tarde es mucho más deshidratante que la de mañana y suele quemar las puntas de las hojas tiernas de arces y carpes en cuestión de días.",
+        "Ten en cuenta también el efecto reflector: si tus macetas están pegadas a una pared blanca o sobre suelo de baldosa oscura, la temperatura junto al cepellón puede subir entre 6 °C y 10 °C respecto a la previsión meteorológica oficial. Elevar los bonsáis sobre mesas de listones de madera o estanterías abiertas permite que circule el aire por debajo de las macetas."
+      ],
+      "callout": {
+        "label": "Cuidado con los balcones acristalados",
+        "text": "Un balcón cerrado con cortinas de cristal funciona como un invernadero en verano y puede superar los 50 °C en una tarde soleada. Mantén las hojas de cristal abiertas de mayo a octubre."
+      }
+    },
+    {
+      "id": "ventanas-de-interior-distancia-critica",
+      "heading": "En interior: la regla de los 50 centímetros respecto al cristal.",
+      "paragraphs": [
+        "Si cultivas bonsáis tropicales dentro de casa (Ficus, Portulacaria, Carmona, Sageretia), la orientación de la ventana manda aún más que en el balcón. Sitúa el árbol a menos de 50 cm de una ventana orientada al Sur, Este u Oeste sin cortinas gruesas que filtren la radiación.",
+        "En ventanas orientadas al Norte o habitaciones interiores con edificios altos enfrente, la luz natural rara vez supera los 1.500–2.000 lux (insuficiente a medio plazo). En esos casos, complementa la ventana con una bombilla LED de espectro completo (como una SANSI 36W) a 30 cm sobre la copa durante 10–12 horas diarias."
+      ],
+      "bullets": [
+        "Evita que las hojas toquen directamente el cristal helado en noches de invierno o el vidrio recalentado en agosto.",
+        "Gira el bonsái 90 grados cada semana para que todas las caras de la copa reciban luz homogénea."
+      ]
+    },
+    {
+      "id": "viento-en-aticos-y-plantas-altas",
+      "heading": "El viento en pisos altos: el enemigo invisible de la orientación Sur/Oeste.",
+      "paragraphs": [
+        "A partir de un cuarto o quinto piso, el viento constante acelera la transpiración de las hojas mucho más rápido de lo que las raíces pueden absorber agua, provocando puntas secas incluso con el sustrato húmedo. Si tu terraza está muy expuesta, coloca cañizo o malla cortavientos en la barandilla y ancla siempre las macetas grandes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener un arce japonés en un balcón orientado al Sur en Madrid o Sevilla?",
+      "answer": "Sí, pero necesitarás instalar una malla de sombreo negra o verde del 40–50 % por encima de la estantería desde finales de mayo hasta mediados de septiembre y colocar una bandeja con grava húmeda debajo para suavizar el aire seco."
+    },
+    {
+      "question": "¿Es malo mover el bonsái de interior a exterior cada fin de semana?",
+      "answer": "Los cambios bruscos de sol y humedad estresan al árbol porque las hojas creadas en sombra de interior se queman al sol directo. Si sacas un Ficus en verano, hazlo de forma continua dejándolo primero una semana a la sombra exterior para que se aclimate."
+    },
+    {
+      "question": "¿Cuántas horas mínimas de sol necesita un pino o un olivo?",
+      "answer": "Para mantener acículas cortas y brotación trasera sana, un pino o un olivo necesitan al menos 5 a 6 horas de sol directo al día durante la temporada de crecimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

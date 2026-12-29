@@ -1,0 +1,134 @@
+{
+  "id": 100,
+  "slug": "como-hacer-kokedama-paso-a-paso-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Cómo Hacer una Kokedama Japonesa Paso a Paso con Keto y Musgo",
+  "metaDescription": "Aprende a hacer una kokedama japonesa en casa paso a paso: mezcla perfecta de keto y akadama, plantas ideales, atado con hilo de algodón y cómo regarla sin deshacerla.",
+  "primaryKeyword": "como hacer una kokedama paso a paso",
+  "secondaryKeywords": [
+    "como hacer una kokedama paso a paso",
+    "kit kokedama completo + keto",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kit Kokedama Completo + Keto"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Arte Botánico Japonés",
+    "material": "Keto + Akadama + Musgo Plano",
+    "speciesFit": "Helechos, Ficus pumila, Asparagus y Arbolitos",
+    "seasonality": "Primavera y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una kokedama japonesa auténtica mezcla un 60 % de arcilla keto negra (o turba de fibra larga) con un 40 % de akadama fina hasta lograr una pasta moldeable que no se agriete. Envuelve con esa masa el cepellón limpio de una planta de semisombra como un helecho o un Ficus joven, recubre toda la esfera con placas de musgo natural verde y sujétala firmemente dando pasadas cruzadas con hilo de algodón oscuro.",
+  "products": [
+    {
+      "name": "Kit Completo para Hacer Kokedama Japonesa (Tierra Keto + Akadama + Musgo + Hilo)",
+      "badge": "Todo en Uno",
+      "bestFor": "Montar tus primeras 2 o 3 kokedamas en casa sin comprar sacos enormes por separado",
+      "materialSpec": "Keto japonés moldeable, akadama fina, musgo preservado/vivo e hilo resistente",
+      "dimensionSpec": "Rinde para 2–3 bolas medianas",
+      "originSpec": "Inspiración tradicional japonesa",
+      "useLevel": "Principiante",
+      "priceRange": "18–29 € / USD",
+      "keySpecs": ["Proporción ya equilibrada", "Incluye cuerda fina discreta", "Instrucciones paso a paso"],
+      "pros": [
+        "Evita que la bola se desmorone al sumergirla gracias a la adherencia real del keto.",
+        "Ideal para regalo creativo o taller doméstico de fin de semana."
+      ],
+      "cons": [
+        "La planta suele comprarse aparte para garantizar que llegue fresca."
+      ],
+      "analysis": "El fallo típico al hacer una kokedama casera con sustrato universal normal es que la bola se deshace en el primer riego por inmersión. Empezar con un kit que incluya tierra keto auténtica y akadama fina asegura la plasticidad necesaria para amasar la esfera y mantener aireadas las raíces.",
+      "queryES": "kit hacer kokedama keto akadama musgo",
+      "queryUS": "kokedama diy kit keto soil moss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-kokedama-y-plantas-ideales",
+      "heading": "Qué es una kokedama y qué plantas funcionan mejor dentro de casa.",
+      "paragraphs": [
+        "La palabra japonesa kokedama significa literalmente bola de musgo y nació como una variante humilde y naturalista del bonsái y de las plantas de acento (kusamono). En lugar de utilizar una maceta cerámica, el cepellón de la planta queda contenido en una esfera de barro vegetal y musgo vivo que puede reposar sobre un plato de pizarra o colgarse en el aire.",
+        "Para que prospere en interior luminoso sin luz solar directa abrasadora, elige especies que disfruten de humedad ambiental media-alta y raíces compactas: helecho nido de ave (Asplenium), helecho culantrillo, esparraguera (Asparagus plumosus), Ficus ginseng joven, Chamaedorea elegans o Fittonia. Evita cactus y suculentas en kokedamas tradicionales con musgo vivo, ya que sus ciclos de riego son incompatibles."
+      ]
+    },
+    {
+      "id": "preparacion-masa-keto-paso-a-paso",
+      "heading": "Cómo preparar la pasta de keto y akadama y formar la esfera.",
+      "paragraphs": [
+        "En un bol amplio mezcla 6 partes de arcilla keto (turba negra pantanosa muy plástica) con 4 partes de akadama de grano fino (1–3 mm). Ve añadiendo agua poco a poco mientras amasas con las manos hasta conseguir una consistencia parecida a la plastilina firme: si la aprietas en el puño debe mantener la forma sin soltar chorros de agua.",
+        "Saca la planta de su maceta de plástico, retira suavemente alrededor de un tercio de la tierra vieja exterior sin romper las raíces principales y envuelve el cepellón con la pasta de keto presionando de forma uniforme hasta darle forma esférica."
+      ],
+      "table": {
+        "caption": "Guía rápida de ingredientes y sustituciones para kokedama",
+        "headers": ["Componente", "Función en la Bola", "Proporción Clásica", "Alternativa Si No Hay Keto"],
+        "rows": [
+          ["Tierra Keto", "Aglutinante plástico que no se deshace", "60 %", "Turba negra fina + 15 % arcilla bentonita"],
+          ["Akadama fina", "Aireación y drenaje interno", "40 %", "Pómice fino 1–3 mm o fibra de coco corta"],
+          ["Musgo laminar", "Retiene humedad y decora", "Cobertura total", "Musgo plano vivo (nunca teñido artificial)"],
+          ["Hilo de algodón", "Comprime el musgo hasta enraizar", "15–20 vueltas", "Hilo de lino o nailon fino transparente"]
+        ]
+      }
+    },
+    {
+      "id": "colocacion-musgo-y-atado",
+      "heading": "Forrado con musgo vivo y técnica de atado sin estrangular el tallo.",
+      "paragraphs": [
+        "Humedece ligeramente las placas de musgo natural y extiéndelas alrededor de la bola de barro como si envolvieras una naranja, presionando con las palmas para eliminar bolsas de aire entre el musgo y el keto. Si te sobran solapas en la parte superior junto al tallo, recórtalas con tijeras limpias.",
+        "Sujeta el extremo del hilo de algodón oscuro bajo un dedo y empieza a dar vueltas diagonales girando la bola en todas direcciones, tensando lo justo para fijar el musgo sin aplastar el núcleo. Al terminar, ata el hilo con un nudo doble discreto bajo la base o pasando la punta por debajo de una vuelta previa."
+      ],
+      "callout": {
+        "label": "Evita el musgo teñido de floristería",
+        "text": "Muchos arreglos decorativos usan musgo muerto teñido de verde brillante que destiñe al regar y pudre el cuello de la planta. Utiliza siempre musgo vivo deshidratado o fresco de vivero."
+      }
+    },
+    {
+      "id": "riego-por-inmersion-y-cuidados",
+      "heading": "Cómo regar y cuidar tu kokedama para que dure años.",
+      "paragraphs": [
+        "Para saber cuándo regar, levanta la kokedama con una mano: aprenderás enseguida a distinguir su peso cuando está saturada frente a cuando se ha vuelto ligera. En ese momento, sumérgela en un cuenco con agua reposada o de lluvia hasta cubrir la mitad o tres cuartos de la bola durante 10 minutos, hasta que dejen de salir burbujas.",
+        "Después, déjala escurrir sobre una rejilla otros 10 minutos antes de devolverla a su plato de pizarra o cerámica."
+      ],
+      "bullets": [
+        "Pulveriza el musgo exterior 2 o 3 veces por semana en ambientes secos de calefacción.",
+        "Añade fertilizante líquido suave diluido al 50 % en el agua de inmersión una vez al mes en primavera y verano.",
+        "Colócala en luz indirecta brillante; el sol directo de verano quema el musgo en horas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo dura una kokedama antes de tener que rehacerla?",
+      "answer": "Bien cuidada dura entre 1,5 y 3 años. Cuando las raíces asomen con fuerza por fuera del musgo o la planta frene su crecimiento, basta con cortar el hilo, añadir una capa nueva de keto y reponer el musgo."
+    },
+    {
+      "question": "¿Se puede hacer una kokedama con un bonsái de pino o arce?",
+      "answer": "En Japón se hacen kokedamas con pequeños arces o coníferas jóvenes, pero deben vivir obligatoriamente en el exterior a semisombra y requieren riegos diarios en verano."
+    },
+    {
+      "question": "¿Por qué le sale moho blanco a mi kokedama?",
+      "answer": "Suele ocurrir por exceso de humedad sin ventilación o por dejar la bola apoyada sobre agua encharcada en el plato. Déjala escurrir mejor tras la inmersión y colócala en un punto más aireado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-bonsai-espanol-principiantes-avanzados",
+    "mejores-regalos-originales-amantes-bonsai",
+    "libro-del-bonsai-peter-warren-dk-analisis",
+    "clasificacion-tamanos-bonsai-mame-shohin-omono",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": 86,
+  "slug": "cuidados-bonsai-azalea-satsuki-kanuma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Azalea Satsuki: Sustrato Kanuma y Agua Blanda",
+  "metaDescription": "Guía completa de cuidados del bonsái Azalea Satsuki (Rhododendron indicum): sustrato Kanuma puro, riego con agua sin cal, poda tras la floración y ubicación.",
+  "primaryKeyword": "cuidados bonsai azalea satsuki",
+  "secondaryKeywords": [
+    "cuidados bonsai azalea satsuki",
+    "kanuma japonesa grano medio",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kanuma Japonesa Grano Medio"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies de Flor",
+    "material": "Kanuma ácida / Agua blanda",
+    "speciesFit": "Rhododendron indicum (Satsuki)",
+    "seasonality": "Exterior todo el año · Floración mayo-junio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Azalea Satsuki (Rhododendron indicum) exige tres condiciones innegociables para florecer sana: cultivo en exterior con semisombra en verano, sustrato ácido japonés Kanuma (pH 5.0–5.5) y riego frecuente con agua blanda libre de cal. Además, toda poda y trasplante debe realizarse justo al terminar la floración de primavera, nunca en invierno si quieres conservar los botones florales.",
+  "products": [
+    {
+      "name": "Kanuma Japonesa Grano Medio 3–6 mm (Saco 14–16 L / Bolsa 5 L)",
+      "badge": "Sustrato Obligatorio",
+      "bestFor": "Mantener el pH ácido y la aireación esponjosa que requieren las raicillas finas de la Azalea Satsuki",
+      "materialSpec": "Pómice volcánica ácida natural de Kanuma (Tochigi, Japón)",
+      "dimensionSpec": "Grano medio 3–6 mm · pH ~5.0–5.5",
+      "originSpec": "Kanuma, Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–42 € / USD",
+      "keySpecs": ["Acidez natural estable", "Retención hídrica sin encharcar", "Color amarillo claro indicador de humedad"],
+      "pros": [
+        "Evita la clorosis férrica (hojas amarillas con nervios verdes) al facilitar la asimilación de hierro.",
+        "Cambia claramente de amarillo pálido (seca) a dorado intenso (húmeda) para guiarte en el riego."
+      ],
+      "cons": [
+        "Grano más blando que la pómice normal: exige trasplantar cada 2 años antes de que se compacte."
+      ],
+      "analysis": "Plantar una Azalea Satsuki en akadama pura o tierra alcalina de jardín es la vía más rápida hacia el bloqueo de hierro y la pérdida progresiva de ramas. La Kanuma japonesa aporta la acidez exacta y la textura fibrosa perfecta para sus raíces capilares.",
+      "queryES": "kanuma sustrato bonsai azalea japonesa",
+      "queryUS": "kanuma bonsai soil acid japanese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-azalea-necesita-kanuma-y-agua-blanda",
+      "heading": "El binomio clave: pH ácido en la maceta y agua de riego sin cal.",
+      "paragraphs": [
+        "A diferencia de un Olmo o un Olivo, la Azalea Satsuki posee raíces extremadamente finas parecidas a cabellos densos que viven en simbiosis con micorrizas ericoides. Esas raíces solo funcionan correctamente en un entorno ácido entre pH 4.8 y 5.8. Si vives en una zona de agua dura calcárea (Valencia, Madrid sur, Mallorca, Ciudad de México), regar directamente del grifo neutraliza la acidez de la Kanuma en pocos meses.",
+        "Cuando el pH sube por encima de 6.5, el hierro queda bloqueado químicamente en el sustrato y las hojas nuevas brotan de color amarillo limón manteniendo los nervios verdes (clorosis férrica). Para evitarlo, recoge agua de lluvia, utiliza agua filtrada de mineralización débil o corrige el agua de grifo con unas gotas de ácido cítrico o vinagre hasta dejarla en pH 5.5–6.0, apoyando con quelatos de hierro en primavera."
+      ]
+    },
+    {
+      "id": "calendario-floracion-poda-trasplante",
+      "heading": "Cuándo podar y trasplantar la Satsuki para no quedarte sin flores.",
+      "paragraphs": [
+        "El error más habitual con la Azalea Satsuki es podarla en otoño o final de invierno siguiendo el calendario de los arces. La Satsuki forma sus yemas de flor durante el verano anterior: si recortas las puntas en febrero o marzo, estarás tirando a la basura toda la floración de mayo.",
+        "Su ciclo anual gira alrededor del momento en que caen las últimas flores. Justo en esa ventana de finales de primavera (mayo-junio) es cuando debes eliminar flores marchitas (incluyendo la base del ovario para que no gaste energía en semillas), podar los brotes largos dejando dos o tres hojas por ramilla y trasplantar a Kanuma fresca si le toca ese año."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados para Azalea Satsuki en bonsái",
+        "headers": ["Época del Año", "Sol y Ubicación", "Riego y Abono", "Trabajo Técnico"],
+        "rows": [
+          ["Invierno", "Exterior protegido de heladas fuertes (< -3 °C)", "Mantener Kanuma ligeramente húmeda", "Sin podas ni trasplantes"],
+          ["Primavera temprana", "Sol suave de mañana", "Riego regular; abono suave hasta abrir botones", "Limpiar brotes débiles del tronco si hace falta"],
+          ["Mayo – Junio (Post-floración)", "Semisombra tras poda/trasplante", "No mojar flores abiertas; tras florar, abono ácido", "Ventana ÚNICA de poda fuerte y trasplante"],
+          ["Verano", "Semisombra luminosa (proteger sol tarde)", "1–2 riegos diarios con agua blanda", "Vigilar araña roja y polilla de la azalea"]
+        ]
+      }
+    },
+    {
+      "id": "dominancia-basal-y-manejo-de-ramas",
+      "heading": "El secreto de la Satsuki: su dominancia basal (al revés que los pinos).",
+      "paragraphs": [
+        "Mientras casi todos los árboles concentran su fuerza en la cima (dominancia apical), la Azalea Satsuki tiene dominancia basal: sus ramas inferiores y brotes de la base del tronco crecen con muchísima fuerza y pueden llegar a debilitar el ápice si no se equilibran."
+      ],
+      "bullets": [
+        "Controla los chupones vigorosos que nacen en la base del tronco y en las ramas más bajas para que no roben savia a la copa superior.",
+        "No defolies nunca una Azalea Satsuki por completo; realiza aclareos selectivos manteniendo siempre al menos dos hojas en cada brote podado.",
+        "Usa abonos específicos para plantas acidófilas (azaleas/camelias) o abono orgánico japonés combinando quelatos de hierro cada 4–6 semanas en crecimiento."
+      ],
+      "callout": {
+        "label": "Cuidado al regar en floración",
+        "text": "Cuando la Azalea esté llena de flores, riega directamente la Kanuma retirando la roseta de la regadera: mojar los pétalos a pleno sol los mancha y acelera su marchitez."
+      }
+    },
+    {
+      "id": "alambrado-y-madera-quebradiza",
+      "heading": "Cómo alambrar ramas de Azalea Satsuki sin partir su madera quebradiza.",
+      "paragraphs": [
+        "A diferencia del Junípero o el Ficus, la madera de la Azalea Satsuki es rígida y bastante quebradiza, especialmente en ramas maduras de más de 5 mm. Si intentas doblarlas de golpe en seco, pueden saltar con un chasquido limpio en la base.",
+        "Para modelar una Satsuki con seguridad, deja que la Kanuma se seque ligeramente el día previo, alambra preferiblemente en verano tras la brotación post-floración usando aluminio anodizado de 1.5–2.5 mm y realiza las curvas de forma gradual en dos sesiones separadas por varias semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener un bonsái Azalea Satsuki dentro de casa?",
+      "answer": "No. Es un arbusto de exterior que necesita aire fresco, variación térmica estacional y frío invernal moderado para formar botones florales saludables."
+    },
+    {
+      "question": "¿Por qué mi Azalea tiene las hojas amarillas con las venas verdes?",
+      "answer": "Es clorosis férrica por exceso de cal en el agua de riego o por sustrato agotado que ha perdido su acidez. Aplica quelato de hierro líquido en el riego, cambia a agua blanda y planifica trasplante a Kanuma fresca tras la floración."
+    },
+    {
+      "question": "¿Se puede mezclar la Kanuma con akadama o kiryuzuna?",
+      "answer": "En climas muy lluviosos se puede mezclar 70–80 % de Kanuma con 20–30 % de pómice para dar más durabilidad estructural al grano, pero evita añadir akadama estándar en gran proporción si buscas máxima acidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

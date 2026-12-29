@@ -1,0 +1,133 @@
+{
+  "id": 257,
+  "slug": "cuidados-bonsai-roble-quercus-encina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Roble y Encina Mediterránea en Maceta",
+  "metaDescription": "Guía práctica en español sobre cuidados bonsai roble encina: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuidados bonsai roble encina",
+  "secondaryKeywords": [
+    "cuidados bonsai roble encina",
+    "kiryuzuna y akadama ibaraki",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Kiryuzuna y Akadama Ibaraki"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Especies Autóctonas",
+    "material": "Akadama + Kiryuzuna / Pómice",
+    "speciesFit": "Quercus robur, faginea e ilex",
+    "seasonality": "Exterior todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el roble caduco (Quercus robur, Q. faginea) como la encina mediterránea (Quercus ilex) son especies estrictamente de exterior que necesitan pleno sol, inviernos frescos y un sustrato muy aireado a base de akadama y kiryuzuna o pómice. Su mayor particularidad en bonsái es la sensibilidad a los trasplantes agresivos —nunca laves por completo el cepellón para conservar sus micorrizas— y la prevención del oídio blanco en los brotes tiernos de primavera.",
+  "products": [
+    {
+      "name": "Mezcla Mineral Kiryuzuna + Akadama Ibaraki Hard Quality (3–5 mm)",
+      "badge": "Sustrato Ideal Quercus",
+      "bestFor": "Garantizar drenaje prolongado durante 3–4 años sin asfixiar las delicadas raíces micorrizadas de robles y encinas",
+      "materialSpec": "Arcilla volcánica Akadama + Arena volcánica Kiryuzuna",
+      "dimensionSpec": "Granulometría 3–5 mm tamizada",
+      "originSpec": "Importación de Japón (Ibaraki / Kiryu)",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "24–38 € / USD (pack combinado)",
+      "keySpecs": ["Alta porosidad estructural", "Mantiene humedad sin encharcar", "pH neutro-ácido ideal"],
+      "pros": [
+        "La kiryuzuna aporta estabilidad física durante más de cuatro años, reduciendo la frecuencia de trasplantes en Quercus sensibles.",
+        "La akadama retiene la humedad justa que demandan los robles en verano sin pudrir la raíz pivotante."
+      ],
+      "cons": [
+        "Conviene tamizar ligeramente antes de usar para retirar el polvo generado durante el transporte."
+      ],
+      "analysis": "Robles y encinas odian que se les manipule el cepellón con demasiada frecuencia. Combinar Akadama Ibaraki de grano duro (60–70 %) con Kiryuzuna o pómice (30–40 %) crea una matriz estable que no se degrada en barro al segundo año, permitiendo espaciar los trasplantes cada 3 o 4 temporadas mientras las micorrizas prosperan en los poros.",
+      "queryES": "akadama ibaraki kiryuzuna sustrato bonsai",
+      "queryUS": "akadama kiryuzuna bonsai soil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-clima-y-riego-quercus",
+      "heading": "Ubicación, sol directo y diferencias clave entre roble y encina.",
+      "paragraphs": [
+        "Aunque pertenecen al mismo género Quercus, el roble común (caduco o marcescente) y la encina mediterránea (perenne de hoja coriácea) tienen exigencias ligeramente distintas en terraza. Ambos exigen cultivo 100 % al aire libre todo el año: en interior mueren en pocos meses por falta de luz ultravioleta y ausencia de parada invernal.",
+        "La encina tolera mejor la sequía ambiental y el sol intenso del centro y sur peninsular, pero sufre si sus raíces permanecen encharcadas en invierno. El roble soporta mejor el frío extremo y las heladas húmedas, aunque en julio y agosto con temperaturas superiores a 35 °C agradece sombra parcial durante las horas centrales del día para no quemar los bordes de las hojas."
+      ],
+      "callout": {
+        "label": "Respeto a las micorrizas",
+        "text": "Robles y encinas viven en simbiosis con hongos micorrícicos blancos que recubren sus raicillas. Al trasplantar, deja siempre parte del sustrato viejo adherido al centro del cepellón para no perder esa flora vital."
+      }
+    },
+    {
+      "id": "trasplante-seguro-sin-bajas",
+      "heading": "Cómo trasplantar un roble o una encina sin provocar su muerte regresiva.",
+      "paragraphs": [
+        "La fama de árboles difíciles en trasplante que tienen las encinas y los robles viene casi siempre de aplicar técnicas pensadas para olmos o arces, como el lavado a manguera con raíz desnuda. Un Quercus jamás debe quedar a raíz desnuda salvo urgencia extrema de podredumbre.",
+        "El momento exacto para trasplantar es justo cuando las yemas terminales empiezan a hincharse y tornarse verdosas a finales de invierno o inicio de primavera. Limpia suavemente solo un tercio o la mitad del sustrato antiguo perimetral, acorta las raíces gruesas desproporcionadas conservando el máximo volumen de raicillas finas micorrizadas y ancla firmemente el árbol a la maceta."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados para Bonsái Roble y Encina",
+        "headers": ["Estación", "Riego y Abono", "Poda y Alambrado", "Sanidad / Plagas"],
+        "rows": [
+          ["Primavera", "Riego abundante; abono orgánico suave al abrir hoja", "Trasplante al hinchar yemas; pinzado a 2 hojas", "Preventivo contra oídio blanco y pulgón"],
+          ["Verano", "Diario (sombra parcial en robles >34 °C)", "Pausar abono en olas de calor; defoliado parcial opcional", "Vigilar cochinilla y araña roja en encina"],
+          ["Otoño", "Reducir progresivamente; PK bajo en nitrógeno", "Poda estructural suave al caer hoja (roble)", "Retirar hojas caídas con restos de oídio"],
+          ["Invierno", "Espaciar riegos; proteger maceta de heladas <-5 °C", "Alambrado estructural con protección de corteza", "Tratamiento preventivo con cobre o polisulfuro"]
+        ]
+      }
+    },
+    {
+      "id": "poda-pinzado-y-reduccion-hoja",
+      "heading": "Pinzado, alambrado y cómo reducir el tamaño de la hoja.",
+      "paragraphs": [
+        "Una de las grandes satisfacciones de trabajar robles y encinas es que responden sorprendentemente bien a la reducción foliar cuando están sanos y bien ramificados. En primavera, deja alargar el brote nuevo hasta que despliegue 5 o 6 hojas y, cuando la base empiece a endurecerse ligeramente, pinza dejando 2 o 3 hojas. Ese gesto dispara la brotación trasera en las axilas.",
+        "Para alambrar, ten en cuenta que la corteza de la encina joven es quebradiza y la del roble se marca rápido si engorda en primavera. Es preferible alambrar en otoño o invierno utilizando alambre de aluminio anodizado sin apretar en exceso, y vigilar los cruces a partir de mayo."
+      ],
+      "bullets": [
+        "En robles vigorosos puedes hacer un defoliado parcial en junio (cortando solo las hojas gigantes y dejando las pequeñas) para forzar una segunda brotación con hojas a mitad de tamaño.",
+        "Sella siempre los cortes de ramas gruesas con pasta cicatrizante: los Quercus cierran lento y la madera expuesta tiende a agrietarse."
+      ]
+    },
+    {
+      "id": "oidio-y-plagas-frecuentes",
+      "heading": "Control del oídio blanco y la cochinilla en cultivo en maceta.",
+      "paragraphs": [
+        "Si cultivas un roble en maceta, tarde o temprano verás un polvillo blanco harinoso cubriendo los brotes tiernos de primavera y finales de verano: es el oídio (Microsphaera alphitoides). Aparece cuando se combinan noches húmedas, falta de ventilación y exceso de abono nitrogenado.",
+        "Para prevenirlo, coloca el árbol en un lugar bien aireado a pleno sol matinal, evita mojar el follaje al caer la tarde y aplica un fungicida antioídio a base de azufre mojable o bicarbonato potásico en cuanto aparezcan las primeras manchas. En encinas, revisa también el envés de las hojas por si aparece cochinilla algodonosa o quermes en primavera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi roble bonsái no tira todas las hojas secas en invierno?",
+      "answer": "Es un comportamiento completamente normal llamado marcescencia, muy típico en robles jóvenes y quejigos (Quercus faginea). Las hojas secas marrones permanecen agarradas a las ramas para proteger las yemas del frío hasta que la nueva savia primaveral las empuja en marzo."
+    },
+    {
+      "question": "¿Puedo hacer un bonsái de encina o roble a partir de una bellota?",
+      "answer": "Sí, germinan con mucha facilidad en otoño-invierno, aunque requieren paciencia. En la primera primavera tras germinar, conviene cortar la punta de la raíz pivotante principal para obligar a que ramifique lateralmente desde el primer año."
+    },
+    {
+      "question": "¿Qué hago si trasplanté mi encina y las hojas empiezan a ponerse grises y crujientes?",
+      "answer": "Es síntoma de deshidratación por daño radicular tras el trasplante. Coloca el árbol inmediatamente a la sombra total protegida del viento, pulveriza suavemente el follaje dos veces al día sin encharcar el sustrato y no abones hasta ver brotes nuevos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

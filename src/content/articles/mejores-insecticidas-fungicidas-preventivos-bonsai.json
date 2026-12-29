@@ -1,0 +1,209 @@
+{
+  "id": 31,
+  "slug": "mejores-insecticidas-fungicidas-preventivos-bonsai",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Mejores Insecticidas, Fungicidas y Preventivos para Bonsái",
+  "metaDescription": "Guía de mejores insecticidas fungicidas bonsai: comparamos Aceite de Neem Puro, Jabón Potásico Concentrado y los modelos reales mejor valorados en Amazon.",
+  "primaryKeyword": "mejores insecticidas fungicidas bonsai",
+  "secondaryKeywords": [
+    "aceite de neem puro",
+    "jabón potásico concentrado",
+    "líquido de jin polisulfuro",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Aceite de Neem Puro",
+    "Jabón Potásico Concentrado",
+    "Líquido de Jin Polisulfuro",
+    "Fungicida Cobre/Azufre"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Fitosanitarios Bonsái",
+    "material": "Neem, Jabón Potásico, Polisulfuro",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Preventivo primavera–invierno"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un botiquín básico y eficaz para mantener tus bonsáis libres de plagas sin abusar de químicos agresivos se resume en tres productos clave de Amazon: Jabón Potásico concentrado (para limpiar melaza, pulgón y cochinilla al instante), Aceite de Neem puro prensado en frío (preventivo sistémico y acaricida natural) y un fungicida preventivo de invierno como el Polisulfuro de cal (Líquido de Jin diluido) o cobre/azufre para evitar oídio, roya y hongos de corteza.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 fitosanitarios preventivos y curativos esenciales para bonsái en Amazon.",
+    "headers": ["Producto", "Plagas / Hongos Objetivo", "Modo de Acción", "Compatibilidad", "Frecuencia Preventiva"],
+    "rows": [
+      ["Jabón Potásico Concentrado", "Pulgón, cochinilla, mosca blanca, negrilla", "Contacto (disuelve quitina y limpia melaza)", "Ecológico · Seguro en interior", "Cada 10–15 días en brotación"],
+      ["Aceite de Neem Puro", "Araña roja, trips, pulgón, cochinilla joven", "Ingestión / repelente (azadiractina)", "Ecológico · Mezclar con jabón potásico", "Cada 15–20 días como preventivo"],
+      ["Líquido de Jin (Polisulfuro de Cal)", "Hongos hibernantes, cochinilla en corteza", "Fungicida e insecticida de choque invernal", "Solo en reposo invernal (sin hojas)", "1–2 veces en invierno (diluido 1:20–1:30)"],
+      ["Fungicida Cobre / Azufre", "Oídio, mildiu, moteado, roya", "Preventivo de contacto foliar", "Uso exterior · Evitar calor extremo", "Primavera y otoño húmedos"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jabón Potásico Concentrado Ecológico (1 L)",
+      "badge": "Imprescindible de Inicio",
+      "bestFor": "Limpiar brotes atacados por pulgón, cochinilla algodonosa y eliminar melaza pegajosa",
+      "materialSpec": "Oleato potásico vegetal biodegradable",
+      "dimensionSpec": "Envase 1 L concentrado (dilución 1–2 %)",
+      "originSpec": "Formulación agrícola ecológica",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–16 € / USD",
+      "keySpecs": ["Sin plazo de seguridad", "Apto para interior y terraza", "Emulsiona el aceite de Neem"],
+      "pros": [
+        "Actúa por contacto inmediato reblandeciendo el exoesqueleto de pulgones y cochinillas sin intoxicar la estancia.",
+        "Limpia la negrilla y la melaza pegajosa de las hojas de Ficus y Olmo devolviendo la capacidad fotosintética.",
+        "Sirve como emulsionante natural imprescindible para mezclar aceite de Neem en agua."
+      ],
+      "cons": [
+        "No tiene efecto residual prolongado: si quedan huevos sin eclosionar, exige repetir a los 5–7 días."
+      ],
+      "analysis": "Es el primer producto que debes tener en el armario antes de comprar químicos agresivos. Su coste por litro diluido es ridículo (10–20 ml por litro de agua) y permite actuar en cuanto ves los primeros pulgones en un brote tierno de primavera.",
+      "queryES": "jabon potasico concentrado plantas 1l",
+      "queryUS": "insecticidal potassium soap concentrate plants"
+    },
+    {
+      "name": "Aceite de Neem Puro Prensado en Frío (con Emulsionante)",
+      "badge": "Mejor Preventivo Natural",
+      "bestFor": "Frenar araña roja en interiores secos, trips y prevenir reapariciones de cochinilla",
+      "materialSpec": "Aceite vegetal de Azadirachta indica puro",
+      "dimensionSpec": "250 ml – 500 ml concentrado",
+      "originSpec": "Extracción en frío agrícola",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "14–22 € / USD",
+      "keySpecs": ["Rico en azadiractina", "Inhibe muda de insectos", "Seguro en mascotas y hogar"],
+      "pros": [
+        "No solo mata por asfixia ligera, sino que altera el ciclo de muda y alimentación de las plagas chupadoras.",
+        "Combinado con jabón potásico crea una barrera preventiva muy eficaz contra la temida araña roja en invierno."
+      ],
+      "cons": [
+        "El aceite puro se solidifica por debajo de 18 °C (basta templar el bote al baño María antes de medir)."
+      ],
+      "analysis": "La clave del aceite de Neem está en comprar un formato agrícola concentrado prensado en frío en lugar de esprays ya diluidos carísimos. Usado cada dos semanas al atardecer desde abril hasta septiembre reduce drásticamente las visitas de plagas.",
+      "queryES": "aceite de neem puro concentrado plantas",
+      "queryUS": "cold pressed neem oil concentrate plants"
+    },
+    {
+      "name": "Líquido de Jin (Polisulfuro de Cal Concentrado)",
+      "badge": "Tratamiento de Invierno y Madera",
+      "bestFor": "Blanquear madera muerta (jin/shari) y desinfectar troncos de caducos y coníferas en invierno",
+      "materialSpec": "Polisulfuro de calcio líquido",
+      "dimensionSpec": "250 ml – 500 ml",
+      "originSpec": "Especialidad bonsái",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "14–24 € / USD",
+      "keySpecs": ["Doble uso: madera muerta y fungicida", "Elimina esporas hibernantes", "Protege contra pudrición de madera"],
+      "pros": [
+        "Puro a pincel blanquea y conserva la madera muerta de Enebros y Pinos frente a hongos xilófagos.",
+        "Diluido al 1:20 o 1:30 en invierno limpia musgo indeseado del tronco y erradica cochinilla escondida en fisuras."
+      ],
+      "cons": [
+        "Olor fuerte a azufre y mancha cerámica y ropa; exige guantes y proteger el sustrato de la maceta al aplicarlo."
+      ],
+      "analysis": "Un clásico insustituible en cualquier colección exterior. Aplicado diluido en febrero antes de que hinchen las yemas de caducos, limpia la corteza y previene ataques primaverales de oídio y pulgón.",
+      "queryES": "liquido de jin bonsai polisulfuro de cal",
+      "queryUS": "lime sulfur bonsai jin liquid"
+    },
+    {
+      "name": "Fungicida Preventivo de Cobre / Azufre (Polvo Mojable o Líquido)",
+      "badge": "Escudo Antifúngico",
+      "bestFor": "Prevenir oídio blanco en Robles/Olmos y hongos foliares tras lluvias primaverales",
+      "materialSpec": "Oxicloruro de cobre o azufre micronizado",
+      "dimensionSpec": "Sobres o bote 250 ml",
+      "originSpec": "Fitosanitario autorizado jardín",
+      "useLevel": "Todos los niveles",
+      "priceRange": "10–18 € / USD",
+      "keySpecs": ["Amplio espectro fúngico", "Fácil disolución", "Protección tras podas o granizo"],
+      "pros": [
+        "Detiene rápido el polvo blanco del oídio en brotes tiernos de Olmo chino, Arce y Roble.",
+        "Muy estable y económico para aplicaciones puntuales de primavera y otoño."
+      ],
+      "cons": [
+        "El azufre no debe aplicarse con temperaturas superiores a 28–30 °C ni mezclarse con aceites minerales/Neem en la misma semana porque quema hojas."
+      ],
+      "analysis": "En climas húmedos o tras semanas de lluvia continua, los hongos foliares aparecen de la noche a la mañana. Disponer de un fungicida de cobre o azufre en dosis domésticas evita que el oídio deforme la brotación de todo el año.",
+      "queryES": "fungicida cobre azufre plantas jardin",
+      "queryUS": "copper fungicide garden spray concentrate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calendario-preventivo-4-estaciones",
+      "heading": "El secreto está en prevenir: calendario fitosanitario anual.",
+      "paragraphs": [
+        "Esperar a que un bonsái tenga las hojas enrolladas de pulgón o cubiertas de polvo blanco para buscar un producto en Amazon suele llegar tarde: el daño estético en la brotación de esa temporada ya está hecho. En bonsái, cuatro intervenciones preventivas suaves valen más que diez tratamientos de choque.",
+        "En pleno invierno (árboles caducos sin hojas), una pulverización de polisulfuro de cal diluido elimina esporas y huevos ocultos en la corteza. Al despertar las yemas en primavera, alternar jabón potásico con aceite de Neem cada 15–20 días frena las colonias iniciales antes de que se multipliquen."
+      ]
+    },
+    {
+      "id": "receta-mezcla-neem-jabon-potasico",
+      "heading": "Cómo mezclar correctamente Aceite de Neem y Jabón Potásico.",
+      "paragraphs": [
+        "Un error muy frecuente es verter aceite de Neem directamente en el pulverizador con agua fría: el aceite flota en la superficie en forma de gotas gruesas y no llega de manera uniforme a las hojas.",
+        "La mezcla correcta por cada litro de agua tibia (unos 25 °C) es disolver primero 10 ml de jabón potásico concentrado y añadir después 3–5 ml de aceite de Neem puro, agitando con energía hasta obtener una emulsión lechosa homogénea. Pulveriza siempre al caer la tarde para evitar quemaduras solares y moja bien el envés de las hojas, donde se esconde la araña roja."
+      ],
+      "callout": {
+        "label": "Precaución crítica de incompatibilidad",
+        "text": "Nunca apliques azufre ni polisulfuro de cal dentro de los 15 días previos o posteriores a un tratamiento con aceites (Neem o aceite de parafina): la combinación química quema el follaje."
+      }
+    },
+    {
+      "id": "proteger-sustrato-y-maceta",
+      "heading": "Cómo proteger la akadama y las macetas al pulverizar.",
+      "paragraphs": [
+        "Cuando apliques polisulfuro de cal puro en madera muerta (jin/shari) o diluido en invierno, cubre la superficie del sustrato con plástico o papel absorbente. El polisulfuro altera el pH superficial de la akadama y deja manchas blanquecinas difíciles de quitar en macetas esmaltadas.",
+        "Con el jabón potásico y el aceite de Neem no hay riesgo grave si cae un poco en la tierra; de hecho, ayuda a repeler mosquitos del sustrato, aunque conviene no empapar las raíces deliberadamente."
+      ],
+      "bullets": [
+        "Pulveriza siempre en exteriores o en zona muy ventilada, usando mascarilla básica con fungicidas.",
+        "Limpia la boquilla del pulverizador con agua limpia tras cada uso para evitar que el jabón o el cobre la obstruyan.",
+        "Aísla cualquier bonsái recién comprado durante 15 días antes de juntarlo con el resto de tu colección."
+      ]
+    },
+    {
+      "id": "diagnostico-rapido-plaga-mas-comun",
+      "heading": "Diagnóstico rápido en 10 segundos: qué bicho ataca a tu bonsái.",
+      "paragraphs": [
+        "Si ves hojas pegajosas y hormigas subiendo por el tronco, tienes pulgón o cochinilla algodonosa: ataca de inmediato con jabón potásico al 2 %.",
+        "Si las hojas nuevas de Ficus o Carmona aparecen con puntitos amarillos apagados y finísimas telarañas en el envés, es araña roja por ambiente seco: pulveriza agua limpia para subir humedad y trata con aceite de Neem + jabón potásico tres veces separadas 5 días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "El kit fitosanitario mínimo que conviene tener en casa",
+    "paragraphs": [
+      "Para empezar con seguridad sin gastar de más, compra juntos un envase de Jabón Potásico concentrado de 1 L y un bote de Aceite de Neem puro prensado en frío: cubren el 80 % de las plagas habituales tanto en interior como en terraza.",
+      "Si tienes árboles caducos o coníferas en exterior, completa el botiquín con un bote pequeño de Líquido de Jin para el mantenimiento invernal y un fungicida de cobre o azufre para las primaveras lluviosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar jabón potásico y aceite de Neem dentro de casa?",
+      "answer": "Sí, ambos son biodegradables y de baja toxicidad para personas y mascotas. Basta llevar el bonsái al fregadero o bañera, pulverizar bien, dejar secar en zona ventilada y devolverlo a su sitio."
+    },
+    {
+      "question": "¿El Líquido de Jin sirve para proteger cortes de poda en lugar de pasta cicatrizante?",
+      "answer": "Solo si buscas conservar madera muerta seca (jin o shari) que no va a cerrar. Nunca lo apliques sobre bordes vivos de cámbium que quieres que cicatricen, porque el polisulfuro quema el tejido verde."
+    },
+    {
+      "question": "¿Por qué no funciona el jabón potásico con una sola aplicación contra la cochinilla con caparazón?",
+      "answer": "La cochinilla adulta protegida bajo escudo ceroso resiste mejor el contacto; conviene retirarla manualmente con un bastoncillo con alcohol y aplicar jabón potásico + Neem para eliminar las larvas móviles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "por-que-se-caen-las-hojas-de-mi-bonsai",
+    "como-revivir-un-bonsai-seco-prueba-cambium",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

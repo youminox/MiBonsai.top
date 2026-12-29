@@ -1,0 +1,193 @@
+{
+  "id": 83,
+  "slug": "lanza-riego-japonesa-microperforada-takagi-dramm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Lanza de Riego Microperforada Estilo Japonés Takagi / Dramm",
+  "metaDescription": "Análisis de la lanza de riego microperforada de 50 cm para bonsái frente a Dramm 1000PL Water Breaker y regadera de 4L: caudal suave, racores y uso en manguera.",
+  "primaryKeyword": "lanza riego japonesa bonsai microperforada",
+  "secondaryKeywords": [
+    "lanza riego microperforada 50 cm",
+    "dramm 1000pl water breaker",
+    "regadera 4l latón",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lanza Riego Microperforada 50 cm",
+    "Dramm 1000PL Water Breaker",
+    "Regadera 4L Latón"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Riego y Cuidado",
+    "material": "Aluminio / Acero inoxidable / Latón",
+    "speciesFit": "Colecciones exteriores y bancos",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lanza de riego microperforada de 50 cm conectada a manguera transforma el riego diario de colecciones medianas y grandes al ofrecer un chorro abundante pero ultrasuave que no deslava la akadama ni el musgo. Frente a la regadera clásica de 4 L ahorra tiempo y esfuerzo en verano, mientras que la boquilla Dramm 1000PL Water Breaker lidera en suavidad extrema para semilleros y Shohin.",
+  "comparisonTable": {
+    "caption": "Comparativa entre lanza japonesa microperforada 50 cm, Dramm 1000PL y regadera de 4 L.",
+    "headers": ["Modelo", "Conexión / Alimentación", "Suavidad de Chorro", "Alcance y Caudal", "Perfil Ideal"],
+    "rows": [
+      ["Lanza Riego Microperforada 50 cm", "Manguera con conector rápido estándar", "Muy suave (placa microperforada)", "Medio-alto, ideal para bancos", "Terrazas y jardines con 8–40 bonsáis"],
+      ["Dramm 1000PL Water Breaker", "Rosca jardín USA (adaptable a Gardena)", "Máxima suavidad (1.000 microorificios)", "Caudal alto sin presión destructiva", "Viveros, Shohin y máxima exigencia"],
+      ["Regadera 4L Roseta Latón", "Manual (sin toma de manguera)", "Suave y muy precisa por árbol", "4 litros por carga", "Balcones sin grifo exterior o 2–8 árboles"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lanza de Riego Microperforada Estilo Japonés 50 cm (Aluminio / Inox)",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Regar mesas completas de bonsáis en terraza o jardín con manguera sin excavar el sustrato",
+      "materialSpec": "Tubo de aluminio ligero + placa difusora de acero inoxidable",
+      "dimensionSpec": "Longitud ~50 cm · Cabezal 400–600 microagujeros",
+      "originSpec": "Diseño japonés para manguera",
+      "useLevel": "Todos los niveles (con grifo cercano)",
+      "priceRange": "22–38 € / USD",
+      "keySpecs": ["Válvula reguladora de caudal en el mango", "Placa desmontable para limpieza", "Peso ligero de ~280 g"],
+      "pros": [
+        "La llave de paso en la empuñadura permite reducir la presión al instante al pasar de un pino grande a una maceta Shohin.",
+        "Su longitud de 50 cm facilita llegar a la segunda fila de bancos sin inclinarse ni mojarse.",
+        "Suele venir lista para conector rápido europeo (tipo Gardena) sin adaptadores raros."
+      ],
+      "cons": [
+        "Si el agua de tu zona tiene mucha cal, requiere desenroscar la placa y limpiarla con vinagre periódicamente.",
+        "No sirve para balcones sin toma de agua directa."
+      ],
+      "analysis": "Cuando pasas de tener cuatro bonsáis a quince o veinte, llenar una regadera de cuatro litros seis veces cada tarde de julio se vuelve agotador y acabas regando con prisas. Una pistola de jardín convencional, en cambio, dispara con demasiada presión y expulsa la akadama fuera de la maceta. La lanza microperforada de 50 cm resuelve exactamente ese cuello de botella rompiendo la presión de la red en cientos de hilos suaves.",
+      "queryES": "lanza riego bonsai microperforada 50cm",
+      "queryUS": "japanese bonsai watering wand 50cm"
+    },
+    {
+      "name": "Dramm 1000PL Water Breaker (Cabezal de 1.000 Microorificios)",
+      "badge": "Referencia de Suavidad",
+      "bestFor": "Coleccionistas exigentes que buscan el abanico de agua más suave del mercado sobre manguera",
+      "materialSpec": "Polímero de alta resistencia + disco de acero inoxidable",
+      "dimensionSpec": "Cabezal ~6 cm · 1.000 orificios",
+      "originSpec": "Dramm (EE. UU.)",
+      "useLevel": "Intermedio y Avanzado",
+      "priceRange": "18–28 € / USD (solo cabezal)",
+      "keySpecs": ["Caudal voluminoso sin impacto", "Compatible con varillas Dramm", "Muy duradero en viveros"],
+      "pros": [
+        "La densidad de 1.000 agujeros permite regar a doble pasada rapidísimo sin mover ni un grano de sustrato fino.",
+        "Estándar profesional en numerosos viveros de bonsái americanos y europeos."
+      ],
+      "cons": [
+        "En Europa suele necesitar un adaptador de rosca GHT americana a BSP 3/4\" y comprarse aparte de la vara/lanza."
+      ],
+      "analysis": "El cabezal 1000PL de Dramm es legendario entre viveristas. Si ya tienes una vara de riego con válvula o no te importa añadir un pequeño adaptador de rosca en Amazon España, su suavidad de lluvia es difícil de superar.",
+      "queryES": "dramm 1000pl water breaker",
+      "queryUS": "dramm 1000pl water breaker nozzle"
+    },
+    {
+      "name": "Regadera Tradicional de 4 Litros con Roseta de Latón",
+      "badge": "Mejor Sin Manguera",
+      "bestFor": "Balcones urbanos sin grifo o riego con agua reposada/filtrada para especies acidófilas",
+      "materialSpec": "Plástico técnico + flor de latón",
+      "dimensionSpec": "4 litros · Cuello largo",
+      "originSpec": "Estilo tradicional japonés",
+      "useLevel": "Todos los niveles",
+      "priceRange": "26–42 € / USD",
+      "keySpecs": ["Agua a temperatura ambiente", "Cero instalación de grifería", "Control individual por maceta"],
+      "pros": [
+        "Permite usar agua de lluvia recogida o agua filtrada sin cal para Azaleas y Arces.",
+        "No corres riesgo de regar con agua hirviendo acumulada en una manguera al sol."
+      ],
+      "cons": [
+        "Lenta para colecciones de más de 10–12 árboles en verano."
+      ],
+      "analysis": "Incluso quienes riegan casi toda la colección con lanza de manguera suelen conservar una regadera de 4 L para aplicar fertilizantes líquidos o regar Azaleas Satsuki con agua blanda de bidón.",
+      "queryES": "regadera bonsai 4 litros roseta laton",
+      "queryUS": "bonsai watering can 4l brass rose"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lanza-riego-vs-pistola-jardin",
+      "heading": "Por qué una pistola multifunción de jardín arruina el sustrato del bonsái.",
+      "paragraphs": [
+        "Incluso en la posición 'ducha' o 'shower', las pistolas de riego domésticas tienen pocos orificios y buscan proyectar el agua a varios metros de distancia. Ese chorro concentrado golpea la maceta plana con fuerza suficiente para cavar cráteres en la akadama, desenterrar raicillas superficiales y arrastrar las bolas de abono orgánico.",
+        "Una lanza japonesa microperforada multiplica por cinco el número de salidas en una placa plana más ancha. Al reducir drásticamente la velocidad de salida de cada gota, obtienes un volumen de agua generoso capaz de empapar un árbol en tres segundos pero con la delicadeza de una lluvia natural."
+      ]
+    },
+    {
+      "id": "precaucion-agua-caliente-manguera",
+      "heading": "El peligro oculto de la manguera al sol en verano (y cómo evitarlo).",
+      "paragraphs": [
+        "Si dejas la manguera enrollada en la terraza bajo el sol de julio o agosto, el agua estancada en su interior puede superar fácilmente los 50 °C. Si abres el grifo y apuntas directamente al bonsái, escaldarás las raíces finas en cuestión de segundos."
+      ],
+      "table": {
+        "caption": "Lista de verificación segura al regar bonsáis con lanza de manguera",
+        "headers": ["Paso Previo", "Qué Comprobar", "Por Qué Importa"],
+        "rows": [
+          ["1. Purgar manguera", "Dejar correr el agua al suelo 15–30 segundos", "Expulsa el agua recalentada acumulada al sol"],
+          ["2. Regular válvula", "Ajustar caudal medio-suave en el mango", "Evita deslavar musgo y akadama en Shohin"],
+          ["3. Doble pasada", "Humedecer bancos, esperar 3 min y repasar", "Garantiza hidratación total del centro del cepellón"]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-roscas",
+      "heading": "Compatibilidad de conectores y limpieza de la placa microperforada.",
+      "paragraphs": [
+        "Antes de comprar en Amazon, verifica el sistema de conexión: en España y Europa la inmensa mayoría de mangueras utilizan conector rápido de clic de 1/2\" o rosca BSP 3/4\". Si optas por una lanza japonesa pura como Takagi o un cabezal Dramm importado de EE. UU., comprueba si incluye adaptador rápido o si necesitas añadir un racor económico de latón."
+      ],
+      "bullets": [
+        "Desenrosca la placa frontal una vez al trimestre y sumérgela en vinagre blanco 15 minutos si notas chorros torcidos por la cal.",
+        "Guarda la lanza a la sombra en invierno o vacíala tras regar si hay heladas fuertes para que el hielo no raje la válvula interna."
+      ],
+      "callout": {
+        "label": "Uso foliar en verano",
+        "text": "Al caer la tarde en días de más de 30 °C, usa la lanza microperforada en abanico alto para refrescar todo el follaje de coníferas y caducos y limpiar el polvo acumulado."
+      }
+    },
+    {
+      "id": "longitud-50cm-vs-lanzas-largas",
+      "heading": "Por qué 50 cm es la longitud ideal para terrazas y mesas de bonsái.",
+      "paragraphs": [
+        "En el mercado existen lanzas de riego agrícola de 80 o 100 cm pensadas para jardineras altas o invernaderos profundos. En un banco doméstico de bonsái, una vara demasiado larga resulta torpe: te obliga a dar un paso atrás para apuntar bien a la maceta y aumenta el brazo de palanca en la muñeca cuando riegas durante diez minutos seguidos.",
+        "La medida estándar japonesa de 45 a 50 cm mantiene el equilibrio justo: llega con holgura a la fila trasera de un banco de 80 cm de fondo y permite dirigir el agua por debajo de las copas bajas sin tropezar con las ramas de los árboles vecinos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué sistema de riego te conviene según el tamaño de tu colección?",
+    "paragraphs": [
+      "Si tienes toma de agua en terraza o jardín y cuidas más de 6 u 8 bonsáis, la lanza microperforada de 50 cm es una mejora inmediata de calidad de vida: riegas mejor, con doble pasada real y en la mitad de tiempo.",
+      "Si vives en un piso sin grifo en el balcón o tienes especies muy sensibles a la cal como Azalea Satsuki que exigen agua filtrada de garrafa, quédate con la regadera tradicional de 4 L con roseta de latón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La lanza de 50 cm reduce la presión si vivo en un edificio con poca fuerza de agua?",
+      "answer": "Al contrario que las boquillas estrechas, las placas microperforadas funcionan sorprendentemente bien con presiones domésticas moderadas, ofreciendo una lluvia suave y constante siempre que la placa esté limpia de cal."
+    },
+    {
+      "question": "¿Puedo acoplar un dosificador de abono líquido a la manguera antes de la lanza?",
+      "answer": "Sí, existen inyectores tipo Venturi compatibles, aunque en bonsái suele ser más preciso y seguro aplicar el abono líquido diluido manualmente en regadera tras haber regado primero con agua limpia."
+    },
+    {
+      "question": "¿Es mejor una lanza de aluminio o de plástico?",
+      "answer": "El tubo de aluminio resiste mejor el sol UV sin volverse quebradizo con los años y mantiene una ligereza muy cómoda para trabajar con una sola mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

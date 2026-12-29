@@ -1,0 +1,134 @@
+{
+  "id": 233,
+  "slug": "por-que-mi-bonsai-carmona-azalea-no-florece",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Por Qué Mi Bonsái Carmona o Azalea No Florece: Luz, Poda y Fósforo",
+  "metaDescription": "Guía práctica en español sobre por que mi bonsai no florece: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "por que mi bonsai no florece",
+  "secondaryKeywords": [
+    "por que mi bonsai no florece",
+    "lombrico bonsái otoño pk",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Lombrico Bonsái Otoño PK"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Diagnóstico de Floración",
+    "material": "Abono PK + Luz Directa",
+    "speciesFit": "Carmona, Azalea Satsuki, Serissa, Granado",
+    "seasonality": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu bonsái de Carmona o Azalea Satsuki saca muchas hojas verdes pero no produce flores, casi siempre se debe a uno de estos tres fallos: falta de intensidad lumínica real, poda tardía que eliminó las yemas florales ya formadas o exceso de abono rico en nitrógeno en lugar de fósforo y potasio (PK) durante la fase de inducción floral.",
+  "products": [
+    {
+      "name": "Lombrico Bonsái Otoño PK Fertilizante Bajo en Nitrógeno (1 L)",
+      "badge": "Inductor de Floración y Maduración",
+      "bestFor": "Fortalecer yemas florales en Azalea, Carmona, Manzano y Granado sin disparar brotes largos",
+      "materialSpec": "Fertilizante líquido rico en Fósforo (P) y Potasio (K) con microelementos",
+      "dimensionSpec": "Botella 1000 ml con tapón dosificador",
+      "originSpec": "Formulación específica para bonsái",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": ["Bajo contenido en nitrógeno", "Favorece botones florales", "Asimilación rápida"],
+      "pros": [
+        "Estimula la diferenciación de yemas de flor en verano-otoño sin provocar entrenudos largos.",
+        "Mejora la lignificación de las ramas y la resistencia térmica antes del invierno."
+      ],
+      "cons": [
+        "No debe aplicarse cuando el árbol está enfermo, deshidratado o recién trasplantado."
+      ],
+      "analysis": "Muchos cultivadores aplican un único abono universal alto en nitrógeno todo el año y se sorprenden al ver sus azaleas llenas de hojas pero sin un solo capullo. Introducir Lombrico Bonsái Otoño PK a partir de finales de verano cambia el equilibrio hormonal hacia la floración y consolida los brotes para la primavera siguiente.",
+      "queryES": "lombrico bonsai otono pk fertilizante",
+      "queryUS": "low nitrogen bloom booster liquid bonsai fertilizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-insuficiente-principal-freno",
+      "heading": "El factor número uno: luz insuficiente en interior o sombra excesiva",
+      "paragraphs": [
+        "Producir flores y néctar exige un gasto energético enorme para un árbol en maceta reducida. En especies subtropicales como la Carmona (Ehretia microphylla) o la Serissa foetida, colocar el bonsái a tres metros de una ventana permite que sobreviva echando hojas blandas, pero jamás le dará radiación fotosintética suficiente para abrir sus florecillas blancas.",
+        "La Carmona necesita estar pegada a un cristal muy luminoso con al menos cuatro horas de sol directo suave o bajo una lámpara LED de cultivo de espectro completo. En el caso de la Azalea Satsuki en exterior, agradece sol de mañana y semisombra ligera solo en las horas centrales de julio y agosto."
+      ]
+    },
+    {
+      "id": "poda-a-destiempo-azaleas",
+      "heading": "Cómo una poda tardía borra todas las flores de la primavera siguiente",
+      "paragraphs": [
+        "Este es el error clásico en la Azalea Satsuki. La azalea forma los botones florales del año siguiente durante el verano, justo tras la poda posterior a la floración de junio. Si vuelves a recortar las puntas de las ramas en septiembre, octubre o en pleno invierno para dejar la copa redonda, estarás cortando literalmente todas las flores del próximo mayo.",
+        "Respeta siempre la ventana de poda de la azalea: recorta fuerte justo al caer las últimas flores en junio o inicios de julio, y limita cualquier limpieza posterior a eliminar chupones verticales en la base o flores marchitas."
+      ],
+      "table": {
+        "caption": "Causas frecuentes de ausencia de floración según especie",
+        "headers": ["Especie", "Época Natural de Flor", "Error Más Habitual", "Solución Práctica"],
+        "rows": [
+          ["Carmona (Té de Fukien)", "Primavera a Otoño (oleadas)", "Poca luz en salón y corrientes frías", "Pegar a ventana soleada o LED + riego sin cal"],
+          ["Azalea Satsuki", "Finales de primavera", "Podar puntas en otoño-invierno o agua calcárea", "Podar solo tras floración + sustrato Kanuma + agua blanda"],
+          ["Granado (Punica granatum)", "Verano", "Exceso de nitrógeno y sombra", "Pleno sol directo y abono PK desde junio"],
+          ["Manzano (Malus)", "Primavera", "Falta de frío invernal", "Mantener en exterior todo el invierno"]
+        ]
+      }
+    },
+    {
+      "id": "equilibrio-npk-y-ph-sustrato",
+      "heading": "Exceso de nitrógeno y bloqueo de nutrientes por agua dura",
+      "paragraphs": [
+        "Si abonas continuamente con fertilizantes altos en nitrógeno (como 10-5-5 o purines nitrogenados), envías al árbol la señal química de seguir fabricando tallos verdes y hojas grandes en lugar de reproducirse. Reducir el nitrógeno a mitad de verano y aportar fósforo (P) y potasio (K) redirige las reservas hacia la formación de capullos.",
+        "En la Azalea Satsuki se suma otro requisito innegociable: es una planta estrictamente acidófila. Si la riegas con agua calcárea de grifo o la mantienes en tierra universal alcalina en lugar de Kanuma pura, las raíces bloquean el hierro y el fósforo aunque el abono esté en la maceta. En esos casos verás hojas nuevas de color verde pálido amarillento con los nervios todavía marcados en verde oscuro, señal inequívoca de clorosis férrica que impide al árbol acumular energía para abrir flores."
+      ],
+      "callout": {
+        "label": "No confundas brote sano con floración",
+        "text": "Un bonsái recién trasplantado o débil necesita recuperar masa radicular antes de florecer. Si tu árbol acaba de pasar un trasplante drástico, es normal —y saludable— que no dé flor esa temporada."
+      }
+    },
+    {
+      "id": "acciones-para-recuperar-floracion",
+      "heading": "Plan de cuatro pasos para que vuelva a florecer la próxima temporada",
+      "paragraphs": [
+        "Si tu ejemplar lleva uno o dos años sin abrir ni un capullo, aplica esta corrección ordenada:"
+      ],
+      "bullets": [
+        "Aumenta la exposición lumínica de forma gradual durante dos semanas hasta darle sol suave directo.",
+        "Suspende el abono rico en nitrógeno a partir de julio y cambia a una fórmula PK baja en nitrógeno.",
+        "Corrige el pH del agua de riego con agua de lluvia o filtrada en azaleas y carmonas sensibles a la cal.",
+        "Respeta la fecha exacta de poda de cada especie para no eliminar las yemas florales terminales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo dejar muchas flores abiertas en un bonsái joven o recién trasplantado?",
+      "answer": "Sí. Abrir decenas de flores consume mucha energía. En ejemplares débiles o recién trasplantados conviene pellizcar la mayoría de capullos antes de que abran para que el árbol concentre su fuerza en echar raíces y brotes nuevos."
+    },
+    {
+      "question": "¿Por qué a mi Carmona se le caen los capullos antes de abrir?",
+      "answer": "Suele ocurrir por un cambio brusco de ubicación, falta de humedad ambiental junto a calefacción, o un sustrato que se secó demasiado entre riegos."
+    },
+    {
+      "question": "¿Puedo usar abono de floración de geranios en mi bonsái?",
+      "answer": "Solo diluido a la mitad o un cuarto de la dosis recomendada por el fabricante para evitar quemaduras salinas en la maceta plana, aunque un abono específico de bonsái PK ofrece mayor seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

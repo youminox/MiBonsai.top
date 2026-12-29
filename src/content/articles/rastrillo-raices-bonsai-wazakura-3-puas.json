@@ -1,0 +1,186 @@
+{
+  "id": 101,
+  "slug": "rastrillo-raices-bonsai-wazakura-3-puas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Wazakura Rastrillo de Raíces 3 Púas Inoxidable: Análisis",
+  "metaDescription": "Análisis del rastrillo de raíces Wazakura 3 púas en acero inoxidable: ergonomía, grosor de púas, pros, contras y comparativa con Ryuga y TianBonsai en Amazon.",
+  "primaryKeyword": "rastrillo raices bonsai wazakura",
+  "secondaryKeywords": [
+    "wazakura rastrillo 3 púas",
+    "ryuga gancho raíces",
+    "tianbonsai rastrillo inox",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Rastrillo 3 Púas",
+    "Ryuga Gancho Raíces",
+    "TianBonsai Rastrillo Inox"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Trasplante y Raíces",
+    "material": "Acero Inoxidable + Mango Ergonómico",
+    "speciesFit": "Caducos, Coníferas y Tropicales",
+    "seasonality": "Primavera (Trasplante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rastrillo de raíces Wazakura de 3 púas en acero inoxidable es una herramienta imprescindible para desenredar cepellones compactados durante el trasplante sin desgarrar las raicillas finas absorbentes. Sus tres púas redondeadas penetran con suavidad entre la akadama y la turba vieja, ofreciendo mejor acabado de puntas y mango más cómodo que el modelo equivalente de TianBonsai, mientras que el gancho simple de Ryuga resulta mejor únicamente para deshacer nudos duros de un solo tirón.",
+  "comparisonTable": {
+    "caption": "Comparativa de rastrillos y ganchos de raíces para bonsái en Amazon.",
+    "headers": ["Modelo", "Tipo de Cabeza", "Material", "Longitud", "Uso Principal"],
+    "rows": [
+      ["Wazakura Rastrillo 3 Púas", "3 púas curvas + espátula/mango", "Acero inoxidable japonés", "220–245 mm", "Peinar cepellones radiales en trasplantes"],
+      ["Ryuga Gancho de Raíces", "1 púa gruesa curva (gancho)", "Acero inox + mango madera/inox", "210 mm", "Romper barro duro en prebonsáis de vivero"],
+      ["TianBonsai Rastrillo Inox", "3 púas + espátula trasera", "Acero inoxidable 3Cr13", "225 mm", "Alternativa económica para trasplantes ocasionales"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Rastrillo de Raíces 3 Púas en Acero Inoxidable (220–245 mm)",
+      "badge": "Mejor Control",
+      "bestFor": "Desenredar y peinar en abanico las raíces de bonsáis medianos y Shohin sin romper capilares",
+      "materialSpec": "Acero inoxidable resistente con mango antideslizante (versión madera o todo acero)",
+      "dimensionSpec": "220–245 mm · 115 g",
+      "originSpec": "Diseño tradicional japonés",
+      "useLevel": "Principiante a Coleccionista",
+      "priceRange": "19–28 € / USD",
+      "keySpecs": ["3 púas de punta roma pulida", "Separación ideal entre púas (8–10 mm)", "Fácil limpieza con agua"],
+      "pros": [
+        "Las puntas están suavemente redondeadas para deslizarse entre raíces sin cortarlas.",
+        "La versión con mango ergonómico permite aplicar fuerza constante sin clavar metal en la palma.",
+        "Excelente equilibrio para peinar en estrella el nebari de arces, olmos y ficus."
+      ],
+      "cons": [
+        "En cepellones de vivero con arcilla seca muy dura, conviene aflojar primero con un gancho de una púa.",
+        "Ligeramente más caro que un rastrillo genérico."
+      ],
+      "analysis": "Peinar un cepellón a mano con un palillo de madera puede llevar cuarenta minutos si el árbol lleva tres años sin trasplantarse. El rastrillo de 3 púas de Wazakura agiliza ese trabajo a cinco minutos limpios: sus tres dedos metálicos paralelos separan el sustrato viejo desde el tronco hacia el exterior respetando el sentido natural de las raíces. El pulido de las puntas evita enganches bruscos y protege las raicillas blancas vitales para la brotación primaveral.",
+      "queryES": "wazakura rastrillo raices bonsai 3 puas",
+      "queryUS": "wazakura bonsai root rake 3 prongs"
+    },
+    {
+      "name": "Ryuga Gancho de Raíces Simple Acero Inoxidable 210 mm",
+      "badge": "Para Barro Duro",
+      "bestFor": "Deshacer cepellones muy apelmazados de prebonsáis comprados en vivero o tierra arcillosa",
+      "materialSpec": "Varilla gruesa de acero inoxidable SUS + mango ergonómico",
+      "dimensionSpec": "210 mm · 125 g",
+      "originSpec": "Ryuga Tools",
+      "useLevel": "Intermedio",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": ["Púa única de alta rigidez", "No se dobla haciendo palanca", "Penetra en nudos cerrados"],
+      "pros": [
+        "Donde tres púas se atascan contra raíces enmarañadas, una sola púa entra sin esfuerzo.",
+        "Muy sólido para retirar piedras grandes encajadas en la base del tronco."
+      ],
+      "cons": [
+        "Es más lento para peinar la corona superficial de raíces finas que un rastrillo de 3 púas."
+      ],
+      "analysis": "El gancho de una sola púa de Ryuga es el complemento ideal si trabajas mucho material de vivero o árboles rescatados (yamadori) con tierra compacta. Sin embargo, para el mantenimiento periódico de bonsáis ya establecidos en akadama, el rastrillo de 3 púas de Wazakura es mucho más rápido y delicado.",
+      "queryES": "ryuga gancho raices bonsai inoxidable",
+      "queryUS": "ryuga stainless bonsai root hook"
+    },
+    {
+      "name": "TianBonsai Rastrillo de Raíces con Espátula 225 mm Inox",
+      "badge": "Opción Económica",
+      "bestFor": "Aficionados con 1 a 3 árboles que trasplantan una vez al año y buscan función 2 en 1",
+      "materialSpec": "Acero inoxidable 3Cr13",
+      "dimensionSpec": "225 mm · 95 g",
+      "originSpec": "TianBonsai",
+      "useLevel": "Principiante",
+      "priceRange": "12–17 € / USD",
+      "keySpecs": ["3 púas + espátula trasera", "Cuerpo plano ligero", "Resistente al óxido"],
+      "pros": [
+        "La espátula trasera ayuda a despegar el cepellón de las paredes de la maceta.",
+        "Precio contenido para completar una caja de herramientas básica."
+      ],
+      "cons": [
+        "El mango plano metálico resulta menos cómodo si haces fuerza durante veinte minutos seguidos."
+      ],
+      "analysis": "TianBonsai resuelve bien el trasplante ocasional con una pieza sencilla de acero inoxidable que integra rastrillo y espátula. Si trasplantas pocos árboles al año cumple perfectamente, aunque el agarre del modelo Wazakura es más ergonómico en sesiones largas.",
+      "queryES": "tianbonsai rastrillo raices espatula",
+      "queryUS": "tianbonsai bonsai root rake spatula"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-peinar-raices-correctamente",
+      "heading": "Por qué un buen rastrillo de 3 púas evita pérdidas tras el trasplante.",
+      "paragraphs": [
+        "Cuando llega la primavera y toca trasplantar, la tentación de arrancar la tierra vieja a tirones con los dedos suele partir las raíces finas más cercanas al tronco. Esas raicillas blancas son precisamente las encargadas de absorber agua y sales minerales en las semanas críticas posteriores al corte.",
+        "Un rastrillo de 3 púas como el Wazakura trabaja por peinado radial: introduce las puntas cerca de la base del tronco y tira suavemente hacia el borde exterior del cepellón. De este modo sueltas la akadama deshecha, detectas raíces que se cruzan o giran en espiral y dejas el sistema radicular extendido como un abanico listo para recibir sustrato nuevo."
+      ]
+    },
+    {
+      "id": "tres-puas-vs-gancho-simple",
+      "heading": "Rastrillo de 3 púas o gancho de 1 púa: cuándo usar cada uno.",
+      "paragraphs": [
+        "No todas las tierras ofrecen la misma resistencia. En sustratos minerales modernos (akadama, pómice, kiryuzuna), el grano suelto cae casi solo con dos pasadas del rastrillo de 3 púas de Wazakura, permitiéndote terminar un trasplante en pocos minutos sin maltratar las micorrizas ni la corteza radicular.",
+        "Solo cuando compras un prebonsái en maceta negra de vivero lleno de turba fibrosa o arcilla dura como piedra conviene empezar abriendo huecos con un gancho simple tipo Ryuga para no doblar las púas más finas del rastrillo."
+      ],
+      "bullets": [
+        "Trabaja siempre desde el centro (tronco) hacia afuera, siguiendo la dirección natural de crecimiento.",
+        "No rastrilles nunca en seco si el cepellón tiene arcilla dura: humedécelo ligeramente antes.",
+        "Si encuentras una raíz gruesa enredada, no tires con fuerza: corta el nudo con una podadora limpia."
+      ]
+    },
+    {
+      "id": "uso-en-coniferas-vs-caducos",
+      "heading": "Diferencias al usar el rastrillo en pinos y en caducos.",
+      "paragraphs": [
+        "Los árboles de hoja caduca como Arces, Olmos y Granados toleran un peinado profundo del cepellón para renovar prácticamente todo el sustrato cada 2 o 3 años. En cambio, en coníferas (Pinos y Enebros), el uso del rastrillo de 3 púas debe ser mucho más suave y parcial.",
+        "En pinos conviene peinar únicamente el tercio exterior y la capa superficial alrededor del cepellón, conservando intacto el núcleo central con sus hongos micorrícicos blancos."
+      ],
+      "callout": {
+        "label": "Pulveriza las raíces mientras trabajas",
+        "text": "Si hace viento o sol mientras desenredas las raíces con el rastrillo Wazakura, ten a mano un pulverizador con agua para humedecer el cepellón cada tres minutos y evitar que las raicillas finas se sequen."
+      }
+    },
+    {
+      "id": "limpieza-tras-trasplante",
+      "heading": "Limpieza y desinfección tras la jornada de trasplante.",
+      "paragraphs": [
+        "Al terminar el trasplante, lava el rastrillo bajo el grifo con un cepillo de cerdas para retirar cualquier resto de tierra húmeda adherida al nacimiento de las tres púas. Si alguno de tus árboles presentaba síntomas de podredumbre radicular o agallas, sumerge las púas unos minutos en alcohol al 70 % antes de guardarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta de raíces comprar según tu tipo de árboles.",
+    "paragraphs": [
+      "El Wazakura Rastrillo de 3 Púas Inoxidable es la opción más recomendable si ya cultivas tus bonsáis en sustratos drenantes y buscas comodidad, rapidez y suavidad con las raíces finas.",
+      "Si estás recuperando material de vivero con tierra muy compacta, añade un gancho simple Ryuga para el trabajo pesado inicial; y si solo necesitas algo muy económico para trasplantes puntuales, el TianBonsai con espátula cubre lo básico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un palillo chino de bambú en vez de un rastrillo de 3 púas?",
+      "answer": "El palillo de bambú es insustituible para compactar (palillear) la tierra nueva entre las raíces al rellenar la maceta, pero para desenredar cepellones viejos es mucho más lento y cansado que un rastrillo metálico de 3 púas."
+    },
+    {
+      "question": "¿Se doblan las púas del rastrillo Wazakura?",
+      "answer": "En uso normal sobre akadama o sustratos de bonsái no se doblan. Solo podrían ceder si intentas hacer palanca bruta contra madera o piedras encajadas."
+    },
+    {
+      "question": "¿Sirve este rastrillo para bonsáis muy pequeños tipo Mame?",
+      "answer": "Para macetas diminutas de menos de 10 cm resulta algo ancho; en ese tamaño es más práctico usar un palillo de bambú o el mini rastrillo que incorporan algunas pinzas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

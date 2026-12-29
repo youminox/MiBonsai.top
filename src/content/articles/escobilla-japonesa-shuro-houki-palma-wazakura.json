@@ -1,0 +1,192 @@
+{
+  "id": 180,
+  "slug": "escobilla-japonesa-shuro-houki-palma-wazakura",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "libros-formacion-regalos-bonsai",
+  "title": "Escobilla Japonesa Shuro Houki de Fibra de Palma Wazakura",
+  "metaDescription": "Análisis técnico de Wazakura Shuro Houki Palma: materiales, rendimiento práctico en bonsái, pros, contras y comparativa frente a Escobilla Coco Bonsái en Amazon.",
+  "primaryKeyword": "escobilla palma shuro houki bonsai",
+  "secondaryKeywords": [
+    "wazakura shuro houki palma",
+    "escobilla coco bonsái",
+    "kit limpieza superficie",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Shuro Houki Palma",
+    "Escobilla Coco Bonsái",
+    "Kit Limpieza Superficie"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Limpieza y Presentación",
+    "material": "Fibra de palma Trachycarpus / Coco",
+    "speciesFit": "Todas las especies en maceta",
+    "seasonality": "Todo el año (trasplante y exposición)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escobilla japonesa Shuro Houki de Wazakura, confeccionada con fibra natural de palma de cáñamo (Trachycarpus fortunei) y atada a mano con alambre de cobre, supera a las brochas sintéticas de ferretería porque barre polvo de akadama, restos de poda y hojas secas sin desenterrar las raíces superficiales ni rayar el esmalte de la maceta. Su flexibilidad media permite peinar el musgo y alisar la capa superior tras cada trasplante.",
+  "comparisonTable": {
+    "caption": "Comparativa de la escobilla Wazakura Shuro Houki frente a sus alternativas en Amazon.",
+    "headers": ["Modelo", "Material de Cerdas", "Longitud Total", "Atado / Mango", "Uso Recomendado"],
+    "rows": [
+      ["Wazakura Shuro Houki Palma", "Fibra natural de palma Shuro", "150 mm", "Alambre de cobre artesanal", "Alisado de sustrato, limpieza de nebari y exposición"],
+      ["Escobilla de Coco para Bonsái", "Fibra rígida de cáscara de coco", "160 mm", "Casquillo metálico y cordón", "Limpieza de cortezas rugosas y musgo adherido"],
+      ["Kit Limpieza Superficie (Brocha + Pinzas)", "Cerda sintética suave + acero inox", "180 mm", "Mango de madera barnizada", "Retirada de acículas secas en pinos y mantenimiento básico"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wazakura Escobilla Japonesa Shuro Houki de Fibra de Palma",
+      "badge": "Artesanía Japonesa",
+      "bestFor": "Acabado fino tras trasplantes, limpieza de mesa de cultivo y cuidado de musgo",
+      "materialSpec": "Fibra vegetal Trachycarpus fortunei + cobre",
+      "dimensionSpec": "150 mm × 35 mm · 45 g",
+      "originSpec": "Fabricación artesanal en Japón",
+      "useLevel": "Principiante a Coleccionista",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": ["Cerdas elásticas no abrasivas", "Resistencia natural a la humedad", "Anilla superior para colgar"],
+      "pros": [
+        "La fibra de palma Shuro mantiene una elasticidad constante incluso tras mojarse repetidamente.",
+        "Permite igualar el grano de akadama y kiryuzuna recién colocado sin arrastrar las partículas más finas.",
+        "El atado en hilo de cobre no se oxida ni se afloja con el trabajo diario en el banco."
+      ],
+      "cons": [
+        "Su suavidad no basta para arrancar líquenes o algas incrustadas en troncos viejos de pino o enebro.",
+        "Precio superior al de una brocha plana convencional de bricolaje."
+      ],
+      "analysis": "Quien trabaja por primera vez con una Shuro Houki auténtica nota enseguida la diferencia frente a una brocha de pintor. Las cerdas de palma japonesa tienen una sección ligeramente cónica y un nervio flexible que acompaña el relieve del nebari sin arañar la corteza tierna de arces o hayas. Después de palillar el sustrato nuevo durante un trasplante, unas pasadas suaves dejan la superficie nivelada y lista para recibir el riego de asentamiento. Además, en la preparación previa a una muestra o fotografía, barre en segundos las briznas de musgo seco y las hojas caídas entre las piedras de acento.",
+      "queryES": "wazakura escobilla japonesa shuro houki palma bonsai",
+      "queryUS": "wazakura shuro palm brush bonsai broom"
+    },
+    {
+      "name": "Escobilla de Fibra de Coco para Corteza y Nebari",
+      "badge": "Mayor Rigidez",
+      "bestFor": "Cepillado de troncos maduros, limpieza de bordes de maceta y retirada de barro seco",
+      "materialSpec": "Fibra de coco prensada y alambre galvanizado",
+      "dimensionSpec": "160 mm · 60 g",
+      "originSpec": "Producción asiática estándar",
+      "useLevel": "Todos los niveles",
+      "priceRange": "9–15 € / USD",
+      "keySpecs": ["Cerda gruesa de alta fricción", "Punta biselada compacta", "Cordón de sujeción"],
+      "pros": [
+        "Desprende con facilidad suciedad adherida en macetas de gres sin esmaltar.",
+        "Útil para limpiar madera muerta blanda antes de aplicar polisulfuro de calcio."
+      ],
+      "cons": [
+        "Demasiado agresiva para pasarla sobre musgo recién implantado o raíces finas expuestas.",
+        "Suelta algunas fibras sueltas durante las primeras semanas de uso."
+      ],
+      "analysis": "La escobilla de coco cumple una función complementaria a la palma Shuro. Su cerda más gruesa y rígida ejerce mayor fricción mecánica, lo que la convierte en una aliada práctica para limpiar las escamas de musgo viejo que trepan por la base del tronco durante el invierno. En macetas sin esmaltar de arcilla Yixing o Tokoname, elimina manchas de humedad sin recurrir a cepillos metálicos que dejarían marcas irreversibles.",
+      "queryES": "escobilla fibra coco bonsai limpieza",
+      "queryUS": "coconut fiber bonsai brush"
+    },
+    {
+      "name": "Kit de Limpieza Superficie Bonsái (Brocha + Pinzas Curvas)",
+      "badge": "Pack Práctico",
+      "bestFor": "Mantenimiento combinado de acículas, malas hierbas y polvo en copas densas",
+      "materialSpec": "Cerda sintética de nailon + pinzas de acero inoxidable",
+      "dimensionSpec": "Brocha 180 mm + Pinzas 210 mm",
+      "originSpec": "Importación estándar",
+      "useLevel": "Principiante",
+      "priceRange": "14–21 € / USD",
+      "keySpecs": ["Combinación de dos herramientas básicas", "Mango largo cómodo", "Pinzas con espátula trasera"],
+      "pros": [
+        "Soluciona de una vez la retirada manual de tréboles y el barrido posterior del sustrato.",
+        "La espátula en el extremo de las pinzas ayuda a prensar ligeramente el borde de la maceta."
+      ],
+      "cons": [
+        "Las cerdas sintéticas tienden a deformarse si se guardan apoyadas sobre la punta.",
+        "Menor precisión que una escobilla de palma japonesa en trabajos delicados."
+      ],
+      "analysis": "Para aficionados que empiezan a reunir su equipo de mantenimiento, este conjunto ofrece versatilidad inmediata. La brocha sintética limpia con soltura el banco de cultivo y las bandejas de goteo, mientras que las pinzas con espátula permiten extraer oxalis desde la raíz antes de peinar la grava volcánica o la akadama superior.",
+      "queryES": "kit limpieza bonsai brocha pinzas",
+      "queryUS": "bonsai cleaning brush tweezers kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-shuro-houki",
+      "heading": "Qué hace única a la fibra de palma Shuro en el taller de bonsái.",
+      "paragraphs": [
+        "En Japón, la escobilla Shuro Houki forma parte del equipo tradicional doméstico desde el periodo Edo, y su adaptación al bonsái responde a una cualidad física muy concreta: la fibra de la palma Trachycarpus fortunei contiene aceites vegetales naturales que repelen el agua y evitan que las cerdas se pudran o se apelmazan tras trabajar sobre sustrato húmedo.",
+        "Mientras un cepillo de nailon barato genera electricidad estática que adhiere el polvo fino de akadama a los pelos, la palma natural desliza el grano seco con suavidad. El atado manual con hilo de cobre de Wazakura mantiene un abanico compacto en la base que se abre progresivamente hacia la punta, logrando barrer sin hundirse en el sustrato."
+      ]
+    },
+    {
+      "id": "usos-practicos-cultivo",
+      "heading": "Cuatro momentos clave en los que usarás esta escobilla cada temporada.",
+      "paragraphs": [
+        "El primer uso imprescindible llega justo al terminar un trasplante. Tras distribuir la mezcla de akadama y pomice y trabajar con el palillo entre las raíces, la superficie suele quedar irregular y con polvo fino acumulado junto al borde cerámico. Un barrido ligero con la Shuro Houki nivela el grano y deja expuesto el cuello del nebari con limpieza.",
+        "También resulta insustituible para retirar las hojas caídas en otoño, las acículas viejas de pino negro que quedan atrapadas sobre el musgo y los restos de abono orgánico descompuesto antes de renovar la dosis de primavera."
+      ],
+      "bullets": [
+        "Alisado final del sustrato tras el palillado en trasplantes de caducos y coníferas.",
+        "Limpieza de semillas voladoras, flores marchitas y pétalos en azaleas Satsuki sin dañar el musgo.",
+        "Eliminación de polvo sobre el tronco liso de arces tridentes y hayas antes de fotografiar el árbol.",
+        "Barrido rápido de restos de corteza y virutas sobre el torno giratorio entre sesiones de poda."
+      ]
+    },
+    {
+      "id": "comparativa-materiales-cerdas",
+      "heading": "Palma Shuro frente a fibra de coco y brochas sintéticas de ferretería.",
+      "paragraphs": [
+        "Elegir el material de cerda adecuado evita daños silenciosos en la capa superficial de la maceta. Una cerda demasiado dura arranca las briznas jóvenes de musgo Bryum y deja al descubierto las raicillas capilares que buscan humedad bajo la superficie.",
+        "Por el contrario, una brocha de pelo demasiado blando, como las de acuarela o repostería, se dobla al primer contacto con grava volcánica de 4 mm y no tiene fuerza para mover abono granulado ni restos húmedos."
+      ],
+      "table": {
+        "caption": "Comportamiento de cada tipo de cerda según la tarea en el bonsái",
+        "headers": ["Material", "Rigidez", "Seguridad sobre Musgo", "Durabilidad en Exterior"],
+        "rows": [
+          ["Palma Shuro (Wazakura)", "Media-suave elástica", "Alta: peina sin arrancar", "Muy alta (resistente a humedad)"],
+          ["Fibra de coco", "Alta / abrasiva", "Baja: levanta el manto verde", "Media-alta"],
+          ["Nailon sintético", "Variable", "Media: genera estática en seco", "Media (se deforma con el sol)"]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-conservacion",
+      "heading": "Cómo cuidar la escobilla para que dure años sin abrirse.",
+      "paragraphs": [
+        "El único cuidado que exige una Shuro Houki japonesa es secarla sacudiendo el exceso de humedad después de limpiar sustratos mojados y colgarla siempre por su cordón o anilla superior. Apoyarla boca abajo sobre la mesa de trabajo dobla de forma permanente las puntas de las fibras y reduce su precisión.",
+        "Si alguna vez acumula resina de pino tras limpiar un trabajo de poda en coníferas, basta con lavar las puntas con agua tibia y una gota mínima de jabón neutro, escurrir con un paño seco sin retorcer el atado de cobre y dejarla airear a la sombra."
+      ],
+      "callout": {
+        "label": "Consejo de exposición",
+        "text": "Reserva una Shuro Houki exclusivamente para acabados en seco sobre musgo y mesas expositoras, y utiliza un cepillo de coco independiente para frotar cortezas húmedas o restos de barro en macetas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una escobilla Shuro Houki en Amazon",
+    "paragraphs": [
+      "Antes de añadir una escobilla de limpieza a tu carrito, comprueba la longitud total y el tipo de atado. Los modelos compactos de unos 150 mm como el de Wazakura ofrecen mucho mejor control alrededor de macetas Shohin y entre ramas bajas que los cepillos de mango largo de 25 cm diseñados para mesas de taller.",
+      "Fíjate también en que el collarín de sujeción sea de alambre de cobre o latón y no de acero sin tratar, ya que el contacto frecuente con agua de riego y fertilizantes oxidaría un alambre común en pocos meses y mancharía la fibra natural. Si trabajas principalmente con coníferas de corteza gruesa y madera muerta, conviene combinar la compra de la Shuro Houki con una escobilla de coco económica o unas pinzas curvas de acero inoxidable para extraer hierbas adventicias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la escobilla Shuro Houki para limpiar algas verdes del tronco?",
+      "answer": "No es su punto fuerte. Para algas o líquenes incrustados en cortezas viejas funciona mejor un cepillo de fibra de coco o un cepillo dental usado húmedo; la palma Shuro está pensada para barrer sustrato, polvo y restos vegetales sin arañar."
+    },
+    {
+      "question": "¿Se puede mojar sin que se estropee el atado?",
+      "answer": "Sí. La fibra de palma Trachycarpus resiste muy bien la humedad y el hilo de cobre no se oxida con el agua de riego. Solo evita dejarla sumergida y cuélgala tras cada uso para que se airee."
+    },
+    {
+      "question": "¿Merece la pena frente a una brocha normal de pintar?",
+      "answer": "Si buscas nivelar akadama sin desenterrar raíces finas ni soltar pelos sintéticos sobre el musgo, sí. Una brocha de pintar suele tener cerdas demasiado blandas o puntas abiertas que no barren con uniformidad el grano mineral."
+    }
+  ]
+}

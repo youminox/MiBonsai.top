@@ -1,0 +1,127 @@
+{
+  "id": 199,
+  "slug": "granulometria-sustrato-bonsai-shohin-chuhin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sustratos-tierras-bonsai",
+  "title": "Granulometría del Sustrato Bonsái: Grano Fino, Medio y Capa de Drenaje",
+  "metaDescription": "Guía práctica en español sobre granulometria sustrato bonsai tamano: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "granulometria sustrato bonsai tamano",
+  "secondaryKeywords": [
+    "granulometria sustrato bonsai tamano",
+    "tamiz triple de acero inoxidable",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Tamiz Triple de Acero Inoxidable"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Sustratos y Cribado",
+    "material": "Mallas 1–2 mm / 3–6 mm / 6–9 mm",
+    "speciesFit": "Mame, Shohin, Chuhin y Omono",
+    "seasonality": "Trasplantes de primavera y otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La granulometría del sustrato debe ajustarse siempre al tamaño de la maceta y al grosor de las raíces del bonsái: utiliza grano fino (1,5–3 mm) para Mame y Shohin en macetas pequeñas, grano medio estándar (3–6 mm) para Chuhin de 20 a 45 cm, y una capa inferior de drenaje más gruesa (6–9 mm) solo en macetas profundas o árboles grandes.",
+  "products": [
+    {
+      "name": "Tamiz Triple de Acero Inoxidable para Sustrato Bonsái (3 Mallas Intercambiables)",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Separar polvo fino y clasificar akadama, pomice y lava en calibre fino, medio y grueso",
+      "materialSpec": "Acero inoxidable resistente a la corrosión",
+      "dimensionSpec": "Diámetro 20–30 cm · Mallas ~1–2 / 3–4 / 5–6 mm",
+      "originSpec": "Estándar de taller de bonsái",
+      "useLevel": "Principiante a Profesional",
+      "priceRange": "18–29 € / USD",
+      "keySpecs": ["Tres mallas intercambiables", "Aro rígido sin rebabas", "Fácil limpieza con agua"],
+      "pros": [
+        "Permite aprovechar un saco entero de akadama estándar separando grano fino para Shohin y medio para Chuhin.",
+        "Elimina el polvo arcilloso del fondo del saco que sella el drenaje de la maceta."
+      ],
+      "cons": [
+        "Las mallas de 20 cm tardan un poco más si cribas sacos grandes de 20 litros de golpe."
+      ],
+      "analysis": "Un tamiz de acero inoxidable con tres mallas intercambiables es la herramienta más rentable del trasplante: con un solo saco de akadama o grava volcánica obtienes las fracciones exactas para cada tamaño de maceta y garantizas cero polvo en el cepellón.",
+      "queryES": "tamiz acero inoxidable bonsai 3 mallas",
+      "queryUS": "stainless steel bonsai soil sifter 3 screens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-tamano-grano",
+      "heading": "Por qué el mismo saco de akadama no vale igual para un Shohin que para un Omono.",
+      "paragraphs": [
+        "El tamaño de las partículas minerales determina directamente la relación entre agua retenida y aire disponible dentro de la maceta. Cuanto más pequeño es el grano, mayor es la superficie de contacto con las raíces finas y más agua retiene por capilaridad; cuanto más grande es el grano, más amplios son los huecos de aire y más rápido escurre el riego.",
+        "Si plantas un pequeño Arce Shohin en una maceta de 10 cm usando grava gruesa de 7 mm, habrá apenas tres o cuatro granos de profundidad entre la base y el borde: las raíces quedarán expuestas a bolsas de aire enormes y se secarán en pocas horas. Al revés, meter grano fino de 2 mm en un macetón hondo de 40 cm retendrá demasiada humedad en el fondo."
+      ]
+    },
+    {
+      "id": "tabla-calibres-segun-tamano",
+      "heading": "Guía exacta de milímetros según el tamaño del bonsái.",
+      "paragraphs": [
+        "En el mercado japonés y europeo los sacos suelen venderse ya preclasificados como Fine/Shohin, Medium y Coarse, aunque casi siempre conviene darles un repaso rápido con el tamiz antes de trasplantar.",
+        "Usa esta referencia de calibres para acertar en cualquier especie."
+      ],
+      "table": {
+        "caption": "Calibre recomendado de sustrato según categoría de bonsái y profundidad de maceta",
+        "headers": ["Categoría de Bonsái", "Altura / Maceta", "Calibre Capa Principal", "Capa Inferior de Drenaje"],
+        "rows": [
+          ["Mame y Shohin (<20 cm)", "Macetas de 6 a 15 cm", "1,5 a 3 mm (Grano fino)", "No necesaria (todo grano 2–3 mm)"],
+          ["Kifu y Chuhin (20–45 cm)", "Macetas de 16 a 30 cm", "3 a 6 mm (Grano medio estándar)", "Opcional: 1 cm de 5–7 mm en macetas hondas"],
+          ["Omono y Prebonsáis (>50 cm)", "Macetas >35 cm o coladores", "5 a 8 mm (Grano grueso)", "1,5–2 cm de lava/kiryuzuna 6–9 mm"]
+        ]
+      }
+    },
+    {
+      "id": "como-tamizar-correctamente",
+      "heading": "Cómo usar el tamiz triple paso a paso antes de trasplantar.",
+      "paragraphs": [
+        "Tamiza siempre el sustrato completamente en seco, en exterior o en un lugar ventilado para no respirar polvo mineral. Coloca primero la malla fina (1,5–2 mm) y agita en pequeños lotes: todo lo que caiga por debajo es polvo descartable para el bonsái.",
+        "A continuación pasa lo retenido por la malla intermedia (4–5 mm). Lo que atraviesa esa segunda malla será tu calibre fino-medio perfecto para Shohin y acabado superficial; lo que queda arriba será el calibre medio-grueso ideal para macetas grandes o la capa base de drenaje."
+      ],
+      "bullets": [
+        "Nunca sacudas el tamiz con demasiada violencia: los granos de akadama rozándose generan polvo nuevo.",
+        "Coloca siempre una capa fina de grano fino (2–3 mm) en los últimos 5 mm superiores si quieres que arraigue el musgo.",
+        "Guarda el polvo tamizado para mezclarlo en macetas de jardín o césped, nunca en bonsáis."
+      ],
+      "callout": {
+        "label": "Regla de la profundidad",
+        "text": "En macetas muy planas (menos de 4 cm de alto) prescinde de la capa gruesa de drenaje inferior; perderías un volumen valioso donde deberían crecer raíces absorbentes."
+      }
+    },
+    {
+      "id": "ajuste-segun-clima",
+      "heading": "Cómo adaptar la granulometría al clima seco o lluvioso.",
+      "paragraphs": [
+        "La física del grano también te permite compensar el clima de tu terraza sin cambiar de especie. En regiones muy calurosas y secas de verano, bajar ligeramente al extremo fino del rango (por ejemplo, 2–4 mm en lugar de 4–6 mm) aumenta la reserva hídrica entre riegos.",
+        "Por el contrario, en zonas atlánticas muy lluviosas durante el otoño e invierno, subir a calibres de 4–7 mm acelera la evacuación del agua y evita que el sustrato permanezca saturado varios días seguidos.",
+        "Del mismo modo, los árboles de raíz gruesa y carnosa como los ficus o las portulacarias agradecen calibres ligeramente más abiertos que las azaleas Satsuki de raicillas finas como cabellos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede mezclar grano fino y grueso en la misma capa?",
+      "answer": "Es mejor evitar mezclas muy dispares en el mismo nivel, porque las partículas pequeñas rellenan los huecos entre las grandes y reducen la aireación. Mantén una granulometría uniforme por capa."
+    },
+    {
+      "question": "¿Por qué es obligatorio quitar el polvo de la akadama nueva?",
+      "answer": "Porque al regar, el polvo fino baja hacia el fondo de la maceta y forma una película de lodo impermeable que tapona las rejillas de drenaje."
+    },
+    {
+      "question": "¿Qué hago si solo compré un saco de akadama estándar 3–6 mm para un Shohin?",
+      "answer": "Tamízalo: la fracción que pase entre 2 y 3,5 mm te servirá perfectamente para el Shohin, y la fracción de 4–6 mm guárdala para tus árboles medianos."
+    }
+  ]
+}

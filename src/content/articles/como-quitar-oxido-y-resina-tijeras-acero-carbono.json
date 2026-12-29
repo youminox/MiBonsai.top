@@ -1,0 +1,134 @@
+{
+  "id": 328,
+  "slug": "como-quitar-oxido-y-resina-tijeras-acero-carbono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-poda-bonsai",
+  "title": "Cómo Eliminar Resina de Pino y Óxido en Acero al Carbono S58C",
+  "metaDescription": "Guía práctica en español sobre quitar oxido resina herramientas bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus b",
+  "primaryKeyword": "quitar oxido resina herramientas bonsai",
+  "secondaryKeywords": [
+    "quitar oxido resina herramientas bonsai",
+    "wazakura piedra sabitori y aceite camelia",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Wazakura Piedra Sabitori y Aceite Camelia"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Cuidado del Acero",
+    "material": "Acero al Carbono S58C",
+    "speciesFit": "Pinos, Enebros y Caducos",
+    "seasonality": "Tras cada poda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar resina de pino y óxido superficial en tijeras de acero al carbono S58C sin dañar el temple ni rayar los biseles, humedece una goma abrasiva Sabitori y frótala en plano siguiendo la dirección del cepillado del metal; si hay resina muy endurecida, disuélvela antes con un algodón impregnado en alcohol isopropílico o aceite de camelia. Al terminar, seca por completo y aplica dos gotas de aceite de camelia japonés para sellar el acero.",
+  "products": [
+    {
+      "name": "Wazakura Piedra Sabitori + Aceite de Camelia Japonés Kurobara (Set Completo)",
+      "badge": "Mantenimiento Japonés",
+      "bestFor": "Limpiar resina pegajosa, manchas tánicas y óxido rojo en acero S58C",
+      "materialSpec": "Goma abrasiva elástica + aceite puro de camelia",
+      "dimensionSpec": "Sabitori 65×40 mm + Frasco 100 ml",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–28 € / USD",
+      "keySpecs": ["No raya el bisel de corte", "Aceite no tóxico para plantas", "Protección anticorrosión duradera"],
+      "pros": [
+        "Devuelve el brillo limpio a tijeras ennegrecidas en menos de dos minutos.",
+        "El aceite de camelia no se vuelve pegajoso ni enrancia dentro del estuche como los aceites de cocina."
+      ],
+      "cons": [
+        "En óxidos profundos de años requiere varias pasadas pacientes o grano medio."
+      ],
+      "analysis": "El acero al carbono japonés S58C corta mejor que el acero inoxidable, pero reacciona con la humedad y los ácidos de la savia en cuestión de horas. Este dúo tradicional de Wazakura —goma Sabitori para limpieza física suave y aceite de camelia para barrera hidrófoba— mantiene el pivote fluido y el filo intacto durante décadas sin recurrir a disolventes agresivos.",
+      "queryES": "wazakura sabitori aceite camelia bonsai",
+      "queryUS": "wazakura sabitori rust eraser camellia oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-oxida-s58c",
+      "heading": "Por qué el acero S58C desarrolla pátina y cuándo es peligrosa.",
+      "paragraphs": [
+        "No todas las manchas oscuras en unas tijeras japonesas son malas. Con el uso sobre arces y olmos, el acero al carbono S58C adquiere de forma natural una pátina gris azulada mate provocada por los taninos vegetales; esa pátina estable protege de hecho al metal frente a corrosiones peores.",
+        "Lo que sí debes eliminar cuanto antes es el óxido rojo anaranjado (activo y escamoso) y las costras de resina de coníferas. La resina atrapa humedad atmosférica contra el metal y endurece el remache central, obligándote a forzar los mangos y desalinear el filo."
+      ],
+      "callout": {
+        "label": "Regla del aceite correcto",
+        "text": "Nunca lubriques herramientas de bonsái con aceite de oliva o girasol: se oxidan, se vuelven gomosos al cabo de unas semanas y atraen polvo. Usa aceite de camelia japonés (tsubaki) o aceite mineral ligero."
+      }
+    },
+    {
+      "id": "limpieza-resina-paso-a-paso",
+      "heading": "Método en 3 pasos para disolver resina de pino sin rascar con cuchillas.",
+      "paragraphs": [
+        "Muchos aficionados intentan raspar la resina seca de pino o enebro usando la punta de un destornillador o un estropajo metálico de cocina. Hacer eso raya el plano de cierre de las tijeras, creando microsurcos donde la savia se agarra todavía más en el futuro.",
+        "En su lugar, empapa un disco de algodón con alcohol isopropílico o un poco de aceite mineral y envuelve las hojas durante cinco minutos para ablandar la resina. Después, pasa la goma Sabitori humedecida en agua con movimientos suaves paralelos al filo hasta que la superficie quede uniforme, aclara, seca con papel y lubrica."
+      ],
+      "table": {
+        "caption": "Guía de limpieza según el tipo de suciedad en la herramienta",
+        "headers": ["Problema Detectado", "Qué Usar", "Qué Evitar Siempre", "Frecuencia"],
+        "rows": [
+          ["Savia verde fresca de caducos", "Paño húmedo + secado + alcohol 70 %", "Dejar secar hasta el día siguiente", "Tras cada sesión"],
+          ["Resina pegajosa de pino/enebro", "Alcohol/aceite + goma Sabitori húmeda", "Rascar con metal o estropajo verde", "Inmediato tras podar coníferas"],
+          ["Óxido rojo superficial", "Sabitori grano medio con agua", "Ácidos fuertes o vinagre prolongado", "En cuanto aparezca"],
+          ["Pivote duro o atascado", "Limpieza + 1 gota aceite camelia en el eje", "Forzar golpeando los mangos", "Cada 3–4 semanas de uso"]
+        ]
+      }
+    },
+    {
+      "id": "recuperar-herramientas-muy-oxidadas",
+      "heading": "Cómo rescatar unas tijeras olvidadas en el jardín con óxido profundo.",
+      "paragraphs": [
+        "Si dejaste unas podadoras S58C olvidadas bajo la lluvia y presentan costras de óxido naranja y el pivote bloqueado, aún tienen solución. Sumérgelas primero un par de horas en aceite penetrante o aceite mineral ligero para soltar el eje central.",
+        "Abre y cierra suavemente las hojas bajo el aceite hasta que el movimiento sea fluido. Limpia el exceso y trabaja las caras planas con la piedra Sabitori húmeda y, si persisten cráteres, con lija al agua muy fina (grano 1200–2000) apoyada sobre un taco plano, evitando siempre tocar el ángulo afilado del filo."
+      ],
+      "bullets": [
+        "No metas nunca herramientas de acero al carbono en el lavavajillas ni las dejes en remojo en agua.",
+        "Si vives cerca del mar, guarda un sobrecito de gel de sílice dentro de tu funda enrollable de herramientas.",
+        "Tras limpiar con Sabitori, seca también el interior entre las dos hojas abriendo la tijera al máximo."
+      ]
+    },
+    {
+      "id": "aceite-camelia-y-almacenaje",
+      "heading": "El ritual de cierre: aceite de camelia y funda transpirable.",
+      "paragraphs": [
+        "Aplicar aceite de camelia no consiste en empapar la herramienta hasta que gotee. Basta con depositar una gota en cada cara de la hoja y otra en el remache, extenderla con los dedos o un paño sin pelusa hasta dejar una película microscópica invisible.",
+        "Guarda las piezas en un rollo de lona encerada o cuero natural que permita respirar ligeramente al metal, evitando bolsas de plástico cerradas donde la condensación térmica puede generar humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El aceite de camelia daña las hojas o cortes del bonsái en la siguiente poda?",
+      "answer": "No. El aceite de camelia japonés es 100 % vegetal, neutro y tradicionalmente utilizado incluso en cuchillos de cocina japoneses, por lo que no resulta fitotóxico para la corteza ni las yemas."
+    },
+    {
+      "question": "¿La piedra Sabitori sirve también para acero inoxidable?",
+      "answer": "Sí. Aunque el inoxidable 4Cr13MoV no se oxida fácilmente, la savia de olivo y la resina de pino también se pegan a sus hojas. La Sabitori las deja impecables en segundos."
+    },
+    {
+      "question": "¿Puedo usar WD-40 en lugar de aceite de camelia?",
+      "answer": "El WD-40 es útil puntualmente para desbloquear un pivote oxidado, pero se evapora rápido y contiene disolventes derivados del petróleo. Límpialo después con un paño y aplica aceite de camelia para la conservación habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-herramientas-bonsai-calidad-precio",
+    "mejores-kits-herramientas-bonsai-amazon",
+    "tijeras-bonsai-wazakura-satsuki-acero-s58c",
+    "podadora-concava-wazakura-200mm-analisis",
+    "mejores-arboles-bonsai-naturales-amazon"
+  ]
+}

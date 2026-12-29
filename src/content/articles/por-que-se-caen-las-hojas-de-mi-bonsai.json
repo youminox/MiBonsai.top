@@ -1,0 +1,137 @@
+{
+  "id": 59,
+  "slug": "por-que-se-caen-las-hojas-de-mi-bonsai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Por Qué Se Caen las Hojas de mi Bonsái: Diagnóstico Rápido por Color",
+  "metaDescription": "Guía práctica en español sobre por que se caen las hojas de mi bonsai: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "por que se caen las hojas de mi bonsai",
+  "secondaryKeywords": [
+    "por que se caen las hojas de mi bonsai",
+    "hb-101 vitalizador natural japonés",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "HB-101 Vitalizador Natural Japonés"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Diagnóstico y Salud",
+    "material": "Bioestimulante / Ajuste de riego y luz",
+    "speciesFit": "Todas las especies",
+    "seasonality": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La caída de hojas en un bonsái depende de su color y textura: hojas verdes que caen de golpe indican falta severa de luz o cambio brusco de ubicación; hojas amarillas y blandas señalan exceso de riego y asfixia radicular; y hojas marrones crujientes delatan deshidratación, golpes de calor o quemadura por exceso de abono. Identifica primero el patrón y corrige el riego o la luz antes de abonar.",
+  "products": [
+    {
+      "name": "HB-101 Vitalizador Natural Japonés (100 ml) para Recuperación de Bonsái",
+      "badge": "Apoyo Ante Estrés",
+      "bestFor": "Estabilizar bonsáis debilitados tras caída masiva de hojas por trasplante, mudanza o estrés hídrico",
+      "materialSpec": "Extracto vegetal concentrado sin sales minerales NPK",
+      "dimensionSpec": "Botella gotero de 100 ml",
+      "originSpec": "Fabricado en Japón",
+      "useLevel": "Todos los niveles",
+      "priceRange": "18–28 € / USD",
+      "keySpecs": [
+        "100 % natural a base de cedro, pino, ciprés y llantén",
+        "No quema raíces debilitadas",
+        "Uso tanto radicular como foliar"
+      ],
+      "pros": [
+        "Ayuda a reactivar la emisión de brotes nuevos cuando un fertilizante químico estaría contraindicado.",
+        "Muy fácil de dosificar: 1 o 2 gotas por litro de agua de riego."
+      ],
+      "cons": [
+        "No resuelve por sí solo un problema de pudrición si no se corrige el encharcamiento o la falta de luz."
+      ],
+      "analysis": "Cuando un bonsái pierde parte de su follaje por estrés ambiental, el error más frecuente es echarle abono sólido o líquido fuerte para 'animarlo', lo que empeora el colapso radicular. Un vitalizador sin NPK como HB-101 acompaña la recuperación metabólica de forma segura mientras ajustas la exposición luminosa y el drenaje.",
+      "queryES": "hb-101 vitalizador natural bonsai",
+      "queryUS": "hb-101 plant vitalizer bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferenciar-caida-natural-vs-estres",
+      "heading": "Primero descarta la caída estacional natural de hojas viejas.",
+      "paragraphs": [
+        "Antes de alarmarte, comprueba qué especie tienes y en qué época del año te encuentras. Los árboles caducifolios como el Arce japonés, el Olmo siberiano o el Granado tiran todas sus hojas en otoño tras virar a tonos amarillos o rojizos y pasan el invierno desnudos en el exterior; eso es su reposo invernal obligatorio.",
+        "Incluso las especies perennes como el Ficus retusa o la Carmona renuevan su follaje de forma escalonada: es completamente normal que en primavera o principios de otoño amarilleen y caigan algunas hojas antiguas del interior de la copa mientras nacen brotes verdes brillantes en las puntas. El problema real existe cuando la caída es masiva, afecta a brotes jóvenes o deja ramas peladas sin rebrote."
+      ]
+    },
+    {
+      "id": "diagnostico-por-color-hoja",
+      "heading": "Tabla de diagnóstico rápido según el color y aspecto de la hoja caída.",
+      "paragraphs": [
+        "Las hojas actúan como un panel de control del estado de las raíces y del entorno. Fíjate en cómo se desprenden del árbol para dar con la causa exacta en menos de un minuto."
+      ],
+      "table": {
+        "caption": "Diagnóstico de caída de hojas en bonsái según síntomas",
+        "headers": ["Aspecto de la Hoja", "Causa Más Probable", "Comprobación Rápida", "Acción Inmediata"],
+        "rows": [
+          ["Verde sana, cae al tocarla", "Falta de luz o cambio brusco de sitio (típico en Ficus)", "Sustrato normal; árbol lejos de ventana o recién mudado", "Acercar a ventana luminosa o sacar al exterior sin sol abrasador"],
+          ["Amarilla, blanda y caída lenta", "Exceso de riego o sustrato apelmazado", "Tierra húmeda muchos días; olor a humedad en drenaje", "Espaciar riegos, perforar aireación y evitar plato con agua"],
+          ["Marrón seca y crujiente", "Falta de riego o golpe de viento cálido", "Sustrato muy seco, separado de la maceta", "Riego abundante en doble pasada o inmersión puntual"],
+          ["Puntas quemadas oscuras", "Exceso de abono o agua con mucha cal/sal", "Costra blanca en maceta o abonado reciente alto", "Lavar sustrato con riegos largos de agua blanda y suspender abono"]
+        ]
+      }
+    },
+    {
+      "id": "problema-interior-luz-calefaccion",
+      "heading": "El clásico caso del bonsái recién comprado que pierde hojas en casa.",
+      "paragraphs": [
+        "Muchos Ficus, Carmonas y Sageretias comprados en centros comerciales sufren un choque ambiental en las primeras dos semanas en casa. Pasan de invernaderos con luz cenital intensa y 70 % de humedad a una mesa de salón a tres metros de la ventana, junto a un radiador o corriente de aire acondicionado.",
+        "Ante esa caída brusca de luz, el árbol no puede mantener tantas hojas y las suelta verdes para reducir su consumo energético. No lo muevas cada dos días buscando otro sitio: elige un lugar fijo pegado a una ventana luminosa (sin que el cristal haga efecto lupa en verano), lejos de fuentes de calor directo y espera a que emita hojas adaptadas a la nueva luminosidad."
+      ],
+      "callout": {
+        "label": "Regla de oro ante caída de hojas",
+        "text": "Mientras un bonsái esté perdiendo hojas por estrés, suspende por completo cualquier abono con NPK y no realices podas ni trasplantes agresivos hasta ver brotación nueva estable."
+      }
+    },
+    {
+      "id": "plagas-ocultas-y-recuperacion",
+      "heading": "Plagas ocultas y protocolo de rescate paso a paso.",
+      "paragraphs": [
+        "Si la caída viene acompañada de hojas pegajosas, telarañas finas en el envés o motas amarillas punteadas, revisa con lupa el reverso de las hojas en busca de araña roja o cochinilla."
+      ],
+      "bullets": [
+        "Revisa el sustrato introduciendo un palillo de madera 3 cm: solo riegues si sale seco.",
+        "Comprueba que los agujeros inferiores de la maceta no estén taponados por un plato decorativo pegado.",
+        "Raspa suavemente un milímetro de corteza en una rama fina: si debajo está verde brillante, el árbol sigue vivo y rebrotará.",
+        "Mantén una rutina estable de luz y humedad ambiental sin encharcar las raíces hasta que salgan las primeras yemas verdes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi bonsái ha perdido todas las hojas significa que está muerto?",
+      "answer": "No necesariamente. Si al raspar suavemente la corteza de la base del tronco ves tejido verde y húmedo, el cambium está vivo y puede volver a brotar en pocas semanas si corriges la causa del estrés."
+    },
+    {
+      "question": "¿Debo pulverizar las hojas todos los días para frenar la caída?",
+      "answer": "Pulverizar aporta un alivio breve en ambientes muy secos, pero no sustituye a la luz ni compensa un problema de raíces podridas. Si el sustrato está encharcado, mojar demasiado el árbol puede favorecer hongos."
+    },
+    {
+      "question": "¿Cuánto tarda un Ficus en volver a echar hojas tras un cambio de sitio?",
+      "answer": "Una vez estabilizado junto a una ventana muy luminosa y con riego controlado, suele tardar entre 3 y 6 semanas en abrir nuevas yemas adaptadas al interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

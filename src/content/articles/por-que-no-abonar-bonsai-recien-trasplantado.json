@@ -1,0 +1,138 @@
+{
+  "id": 122,
+  "slug": "por-que-no-abonar-bonsai-recien-trasplantado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "abonos-fertilizantes-fitosanitarios",
+  "title": "Por Qué Nunca Debes Abonar un Bonsái Recién Trasplantado o Enfermo",
+  "metaDescription": "Guía práctica en español sobre cuando abonar bonsai despues trasplante: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsáis.",
+  "primaryKeyword": "cuando abonar bonsai despues trasplante",
+  "secondaryKeywords": [
+    "cuando abonar bonsai despues trasplante",
+    "hb-101 vitalizador natural",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "HB-101 Vitalizador Natural"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Fisiología y Abonado",
+    "material": "Bioestimulante / Pausa NPK",
+    "speciesFit": "Todas las especies tras trasplante",
+    "seasonality": "Primavera y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca debes abonar un bonsái recién trasplantado ni un árbol debilitado porque sus raíces cortadas o enfermas no pueden absorber sales minerales; aplicar fertilizante NPK en ese estado provoca deshidratación osmótica y quema las puntas radiculares nuevas. Espera entre 3 y 5 semanas tras el trasplante hasta ver brotación activa y hojas endurecidas antes de retomar el abono, usando mientras tanto solo agua limpia o un vitalizador suave sin NPK.",
+  "products": [
+    {
+      "name": "HB-101 Vitalizador Vegetal Natural Japonés (100 ml Concentrado)",
+      "badge": "Apoyo Post-Trasplante sin NPK",
+      "bestFor": "Reducir el estrés de trasplante y estimular el arraigo sin aportar sales minerales que quemen raíces cortadas",
+      "materialSpec": "Extracto vegetal de cedro japonés, ciprés, pino y llantén",
+      "dimensionSpec": "Frasco cuentagotas de 100 ml (rinde hasta 500–1000 litros)",
+      "originSpec": "Fabricado en Japón (Flora Co., Ltd.)",
+      "useLevel": "Todos los niveles",
+      "priceRange": "24–34 € / USD",
+      "keySpecs": [
+        "Cero carga de sales NPK (no es fertilizante)",
+        "Dilución altísima: 1 a 2 gotas por litro de agua",
+        "Apto para riego y pulverización foliar suave"
+      ],
+      "pros": [
+        "Puede aplicarse desde el primer día tras el trasplante sin riesgo de quemar heridas radiculares.",
+        "Ayuda a recuperar árboles estresados por poda de raíces o olas de calor."
+      ],
+      "cons": [
+        "No sustituye al abono orgánico o mineral una vez que el árbol ya ha brotado con fuerza."
+      ],
+      "analysis": "Cuando un bonsái acaba de perder un tercio de su masa radicular en el trasplante, lo último que necesita es nitrógeno o potasio concentrado. El HB-101 japonés es el estándar de viveros porque no aporta sales minerales ni fuerza un crecimiento artificial: actúa como bioestimulante suave que favorece la actividad microbiana y la recuperación de los pelos absorbentes durante las primeras semanas críticas.",
+      "queryES": "hb 101 vitalizador plantas bonsai japon",
+      "queryUS": "hb-101 natural plant vitalizer 100ml japan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-raices-cortadas",
+      "heading": "Qué ocurre bajo la tierra cuando abonas un árbol con raíces heridas o débiles.",
+      "paragraphs": [
+        "El error más extendido entre quienes buscan recuperar rápido un bonsái triste es pensar que el abono funciona como una medicina o una vitamina para humanos. En botánica ocurre exactamente lo contrario: los fertilizantes —especialmente los líquidos minerales— son sales solubles. Para que un árbol los absorba, necesita raíces blancas intactas y una transpiración foliar activa que genere succión.",
+        "Tras un trasplante con poda de raíces, o en un árbol enfermo con hojas amarillas y brotes parados, la capacidad de absorción es mínima. Si añades abono al sustrato, la concentración de sales fuera de la raíz supera a la de su interior y el agua sale de la raíz por ósmosis, quemando precisamente las puntas blancas nuevas que el árbol estaba intentando emitir."
+      ]
+    },
+    {
+      "id": "cuanto-esperar-segun-especie",
+      "heading": "Cuándo volver a abonar exactamente después del trasplante según especie.",
+      "paragraphs": [
+        "No existe un número mágico idéntico para todos los árboles, pero la regla visual nunca falla: no se abona por calendario, sino cuando el árbol demuestra que sus raíces han vuelto a conectarse con el sustrato. Ese momento llega cuando las yemas hinchadas abren, los brotes nuevos se estiran varios centímetros y las primeras hojas nuevas pasan de tono tierno rojizo o verde claro a verde firme.",
+        "En caducos vigorosos de primavera como Olmo chino o Arce tridente, esto suele ocurrir entre 3 y 4 semanas después del trasplante. En coníferas lentas como Pinos y Sabinas trasplantados en marzo, conviene esperar entre 5 y 6 semanas antes de colocar las cestas de abono orgánico."
+      ],
+      "table": {
+        "caption": "Tiempo de espera recomendado tras trasplante antes de iniciar abonado NPK",
+        "headers": ["Grupo de Especie", "Espera Mínima", "Señal Visual para Empezar", "Primer Abono Recomendado"],
+        "rows": [
+          ["Caducos vigorosos (Olmo, Arce, Granado)", "3 a 4 semanas", "Primeros brotes abiertos y hojas endurecidas", "Orgánico sólido suave (Biogold / Hanagokoro)"],
+          ["Tropicales (Ficus, Portulacaria, Sageretia)", "3 semanas", "Aparición de nuevas yemas apicales brillantes", "Orgánico sólido o líquido diluido al 50 %"],
+          ["Coníferas (Pinos, Enebros, Tejos)", "5 a 6 semanas", "Alargamiento claro de velas o puntas verde vivo", "Orgánico sólido de liberación lenta"],
+          ["Árbol enfermo / rescatado sin trasplante", "Hasta recuperación", "Detención de caída foliar y brotación sana nueva", "Solo agua equilibrada y sombra luminosa mientras tanto"]
+        ]
+      }
+    },
+    {
+      "id": "por-que-orgánico-antes-que-liquido",
+      "heading": "Por qué retomar primero con abono orgánico sólido y no con líquido fuerte.",
+      "paragraphs": [
+        "Cuando el bonsái supera la cuarentena post-trasplante, la transición más segura es empezar con pellets orgánicos sólidos como Biogold o Hanagokoro sobre la superficie de la akadama, a media dosis las primeras dos semanas. Al liberarse poco a poco con cada riego, alimentan de forma progresiva sin picos de conductividad eléctrica.",
+        "Si prefieres fertilizante líquido mineral, dilúyelo al 50 % de la dosis marcada por el fabricante durante el primer mes de abonado y aplícalo siempre sobre sustrato previamente humedecido con agua sola."
+      ],
+      "callout": {
+        "label": "Mito del abono para resucitar árboles",
+        "text": "Un bonsái que está tirando hojas por exceso de agua, falta de luz o ataque de hongos no se cura abonando. El abono solo acelera el estrés salino y empeora el colapso radicular."
+      }
+    },
+    {
+      "id": "protocolo-recuperacion-segura",
+      "heading": "Protocolo de 4 pasos durante las primeras semanas tras el trasplante.",
+      "paragraphs": [
+        "Lo que realmente salva y acelera un bonsái recién trasplantado no es el fertilizante, sino la gestión del agua, la luz y el viento durante los primeros treinta días."
+      ],
+      "bullets": [
+        "Ubica el árbol trasplantado en semisombra luminosa protegida del viento seco durante 2 a 3 semanas.",
+        "Mantén la akadama húmeda pero bien drenada, sin dejar agua encharcada en el plato inferior.",
+        "Si utilizas bioestimulantes como HB-101, aplica 2 gotas por litro en el riego semanal sin mezclarlo con NPK.",
+        "Una vez brotado con firmeza, traslada progresivamente el árbol a su exposición solar habitual y coloca el abono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner abono de liberación lenta mezclado dentro del sustrato al trasplantar?",
+      "answer": "No es buena idea en bonsái. Si el árbol sufre un parón por calor o frío, no podrás retirar los gránulos enterrados y seguirán soltando sales sobre raíces inactivas. Coloca siempre el abono sólido por encima de la superficie cuando el árbol ya esté brotando."
+    },
+    {
+      "question": "¿Qué pasa si ya aboné mi bonsái recién trasplantado por error?",
+      "answer": "Si usaste pellets sólidos, retíralos de inmediato con unas pinzas. Si aplicaste abono líquido, realiza un lavado abundante del sustrato dejando correr agua limpia suave durante 3 minutos por toda la maceta para arrastrar las sales."
+    },
+    {
+      "question": "¿Sirve el enraizante hormonal en el trasplante?",
+      "answer": "Las hormonas de enraizamiento (ácido indolbutírico) pueden ayudar puntualmente en yamadori o árboles con poquísimas raíces finas, pero en trasplantes rutinarios de bonsáis sanos basta con poda limpia, akadama cribada y un buen anclaje a la maceta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-abonos-fertilizantes-bonsai-amazon",
+    "biogold-original-abono-organico-japones-bonsai",
+    "mejores-insecticidas-fungicidas-preventivos-bonsai",
+    "biogold-original-vs-hanagokoro-abonos-bonsai",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

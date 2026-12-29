@@ -1,0 +1,195 @@
+{
+  "id": 91,
+  "slug": "spider-farmer-sf300-panel-led-bonsai-interior",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Spider Farmer SF300 / SF1000 Panel LED Samsung LM301H: Análisis",
+  "metaDescription": "Análisis técnico de Spider Farmer SF300: diodos Samsung, PPFD real para bonsáis de interior, pros, contras y comparativa frente a SF1000 y SANSI 36W en Amazon.",
+  "primaryKeyword": "spider farmer sf300 bonsai interior",
+  "secondaryKeywords": [
+    "spider farmer sf300",
+    "spider farmer sf1000",
+    "sansi 36w e27",
+    "amazon espana",
+    "cultivo bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Spider Farmer SF300",
+    "Spider Farmer SF1000",
+    "SANSI 36W E27"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Iluminación LED",
+    "material": "Diodos Samsung / OSRAM + Disipador Aluminio",
+    "speciesFit": "Ficus, Carmona, Serissa, Sageretia y Jade",
+    "seasonality": "Otoño / Invierno e Interior Todo el Año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El panel Spider Farmer SF300 es la opción más equilibrada en Amazon para iluminar una estantería de 2 a 4 bonsáis tropicales de interior sin disparar el consumo eléctrico. Con solo 33 W reales, espectro completo blanco cálido-neutro y cero ventiladores ruidosos, entrega suficiente flujo fotónico (PPFD) a 25–35 cm de la copa para frenar el ahilamiento en Ficus y Carmona, superando en cobertura lineal al Spider Farmer SF1000 en baldas estrechas y ofreciendo mucha mejor estética doméstica que una bombilla SANSI 36W E27.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de iluminación LED para bonsái de interior en Amazon.",
+    "headers": ["Modelo", "Consumo Real", "Cobertura Útil Bonsái", "Regulación (Dimmer)", "Perfil Ideal"],
+    "rows": [
+      ["Spider Farmer SF300", "33 W", "60 x 30 cm (2–4 Shohin)", "No (altura ajustable)", "Estanterías, aparadores y colecciones compactas"],
+      ["Spider Farmer SF1000 (LM301H)", "100 W", "80 x 80 cm (4–8 árboles)", "Sí (10–100 %)", "Invernadero interior o mesa amplia para varios ejemplares"],
+      ["SANSI 36W E27", "36 W", "35 x 35 cm (1 árbol)", "No", "Un único bonsái sobre escritorio con flexo estándar"]
+    ]
+  },
+  "products": [
+    {
+      "name": "Spider Farmer SF300 Panel LED Espectro Completo 33W",
+      "badge": "Mejor para Estantería",
+      "bestFor": "Iluminar de 2 a 4 bonsáis tropicales en repisas o muebles de salón sin ruido ni calor excesivo",
+      "materialSpec": "Diodos OSRAM/Samsung de alta eficiencia + placa de aluminio anodizado",
+      "dimensionSpec": "60 x 15 x 3,5 cm · 1,1 kg",
+      "originSpec": "Driver integrado sellado IP65 contra humedad de riego",
+      "useLevel": "Principiante a Avanzado",
+      "priceRange": "55–75 € / USD",
+      "keySpecs": ["Consumo real 33 W (228 diodos)", "Espectro 3000K + 5000K + 660nm + 730nm IR", "Disipación pasiva 0 dB"],
+      "pros": [
+        "Formato alargado de 60 cm que reparte la luz en horizontal sobre varios árboles alineados.",
+        "Luz blanca cálida agradable a la vista, sin el molesto tono morado de los focos baratos.",
+        "Protección frente a salpicaduras al pulverizar agua sobre las hojas de Ficus o Serissa."
+      ],
+      "cons": [
+        "No incluye ruleta de atenuación (dimmer), por lo que la intensidad se ajusta subiendo o bajando los cables.",
+        "Resulta corto para árboles altos de más de 50 cm si no tienes margen vertical en el mueble."
+      ],
+      "analysis": "El Spider Farmer SF300 resuelve el mayor problema del cultivo de bonsái en piso: la caída drástica de luz a partir de un metro de la ventana. Su diseño rectangular estrecho permite colgarlo bajo una balda de madera mediante las poleas incluidas, manteniendo unos 25 cm sobre el ápice de tres o cuatro bonsáis Shohin o medianos. Al emitir 33 W reales con una eficacia cercana a 2,3 µmol/J, proporciona entre 250 y 400 µmol/m²/s en el centro del haz, rango suficiente para mantener entrenudos cortos y brotación trasera en Ficus retusa, Portulacaria afra y Carmona microphylla durante todo el invierno.",
+      "queryES": "spider farmer sf300 led cultivo interior",
+      "queryUS": "spider farmer sf300 led grow light"
+    },
+    {
+      "name": "Spider Farmer SF1000D / SF1000 EVO Samsung LM301H 100W",
+      "badge": "Máxima Potencia",
+      "bestFor": "Mesas dedicadas con 5 a 8 bonsáis o invernaderos domésticos que exigen mayor penetración",
+      "materialSpec": "Diodos Samsung LM301H EVO + Driver MeanWell / propio regulable",
+      "dimensionSpec": "30 x 27 x 5,9 cm · 1,9 kg",
+      "originSpec": "Placa cuántica (Quantum Board) profesional",
+      "useLevel": "Intermedio y Coleccionista",
+      "priceRange": "115–155 € / USD",
+      "keySpecs": ["100 W regulables", "Eficacia hasta 2,85 µmol/J", "Enlace en cadena (daisy chain)"],
+      "pros": [
+        "Potencia sobrada para cubrir copas densas de Ficus grandes o recuperar árboles debilitados.",
+        "El regulador de intensidad evita quemaduras foliares al adaptar la potencia tras un trasplante.",
+        "Permite colgarlo más alto (45–60 cm) para fotografiar o disfrutar del árbol sin que el panel tape la vista."
+      ],
+      "cons": [
+        "Casi duplica el precio y triplica el consumo eléctrico respecto al SF300.",
+        "Su formato cuadrado concentra mucha luz en el centro y desperdicia flujo si los árboles están en fila."
+      ],
+      "analysis": "Cuando pasas de tres arbolitos junto a la ventana a una mesa completa de cultivo interior o una galería acristalada sombría, el Spider Farmer SF1000 con chips Samsung LM301H marca la diferencia. Su regulador frontal permite trabajar al 50 % en días nublados y subir al 80–100 % en pleno invierno. Además, su mayor altura de montaje (45–55 cm) genera un cono de luz mucho más uniforme en árboles altos de estilo Moyogi o Escoba.",
+      "queryES": "spider farmer sf1000 samsung lm301h",
+      "queryUS": "spider farmer sf1000 samsung lm301h evo"
+    },
+    {
+      "name": "SANSI 36W E27 Bombilla LED Espectro Completo",
+      "badge": "Alternativa Un Árbol",
+      "bestFor": "Iluminar un único bonsái de tamaño pequeño o mediano con una lámpara de pinza o pie E27",
+      "materialSpec": "Cuerpo cerámico patentado con lente óptica secundaria de 60°",
+      "dimensionSpec": "12 x 12 x 14 cm · 360 g",
+      "originSpec": "Casquillo universal E27 (220V / 110V según región)",
+      "useLevel": "Principiante",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": ["36 W reales", "Luz natural 4000K", "Disipación cerámica sin ventilador"],
+      "pros": [
+        "No requiere cables ni ganchos de techo: se enrosca en cualquier flexo metálico que soporte 400 g.",
+        "Óptica concentrada que proyecta un haz potente directamente sobre una sola maceta."
+      ],
+      "cons": [
+        "La carcasa cerámica alcanza temperaturas altas al tacto tras horas encendida.",
+        "Si tienes más de dos bonsáis, comprar tres bombillas ya cuesta más que un panel SF300."
+      ],
+      "analysis": "La bombilla SANSI de 36 W es el punto de partida más limpio para quien solo tiene un Ficus o un Jade sobre el escritorio. Su lente óptica dirige casi toda la radiación fotosintética hacia un círculo de unos 35 cm de diámetro, evitando deslumbrar el resto de la habitación. Sin embargo, en cuanto amplías la colección a un segundo o tercer ejemplar, el Spider Farmer SF300 ofrece mejor reparto de luz y menor temperatura superficial.",
+      "queryES": "sansi 36w bombilla led cultivo",
+      "queryUS": "sansi 36w led grow light bulb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-led-bonsai",
+      "heading": "Por qué la luz de una ventana no basta y qué aporta el Spider Farmer SF300.",
+      "paragraphs": [
+        "El ojo humano se adapta con enorme facilidad a habitaciones sombrías, pero el aparato fotosintético de un bonsái no. Detrás de un doble acristalamiento moderno se pierde entre el 35 % y el 55 % de la radiación útil, y a solo un metro hacia el interior la intensidad cae por debajo de los 50 µmol/m²/s. En esas condiciones, un Ficus retusa o una Sageretia alargan sus entrenudos, producen hojas enormes de sombra y acaban tirando las ramas bajas.",
+        "El Spider Farmer SF300 compensa ese déficit con 228 diodos de espectro completo que incluyen azul (450 nm) para compactar brotes, blanco cálido y neutro (3000K y 5000K) para el equilibrio vegetativo, y rojo profundo (660 nm) más infrarrojo cercano (730 nm) para estimular la fotosíntesis eficiente sin deformar los colores naturales de la corteza ni del musgo."
+      ]
+    },
+    {
+      "id": "distancia-y-fotoperiodo",
+      "heading": "Distancia exacta, horas de encendido y lectura real de PPFD.",
+      "paragraphs": [
+        "Colocar un panel LED demasiado lejos vuelve inútil la inversión, mientras que pegarlo demasiado a la copa puede blanquear las hojas nuevas por fotoinhibición. Para el SF300, la distancia dulce sobre bonsáis tropicales se sitúa entre 25 y 35 cm medidos desde el ápice del árbol hasta la placa de aluminio.",
+        "Conviene conectar el panel a un enchufe temporizador mecánico o inteligente programado de 12 a 14 horas diarias en otoño e invierno, reduciendo a 10 horas si recibe algo de sol directo matinal por la ventana. Nunca dejes la luz encendida las 24 horas: los bonsáis necesitan un periodo nocturno de oscuridad para completar la respiración celular y transportar azúcares hacia las raíces."
+      ],
+      "table": {
+        "caption": "Guía de altura y fotoperiodo del SF300 según especie de interior",
+        "headers": ["Especie", "Distancia SF300 al Ápice", "Horas Diarias", "Signo de Ajuste Correcto"],
+        "rows": [
+          ["Ficus retusa / microcarpa", "25–30 cm", "12–14 horas", "Hojas pequeñas, coriáceas y entrenudos de 1–2 cm"],
+          ["Portulacaria afra (Jade)", "20–25 cm", "13–14 horas", "Bordes rojizos sutiles y tallos rígidos"],
+          ["Carmona / Té de Fukien", "28–35 cm", "12 horas", "Floración blanca continua sin caída de hoja"],
+          ["Serissa foetida / Sageretia", "30–35 cm", "11–12 horas", "Brotación densa en ramas interiores"]
+        ]
+      }
+    },
+    {
+      "id": "sf300-vs-sf1000-diferencias",
+      "heading": "Spider Farmer SF300 frente a SF1000: cuándo compensa pagar el triple de potencia.",
+      "paragraphs": [
+        "Aunque ambos modelos comparten la filosofía de disipación pasiva silenciosa y placas selladas frente a la humedad ambiental, están pensados para geometrías muy distintas. El SF300 es un listón fino de 60 cm de largo que encaja a la perfección bajo estanterías IKEA o muebles estrechos de salón, repartiendo 33 W en línea recta sobre tres o cuatro macetas.",
+        "El SF1000, en cambio, utiliza diodos Samsung LM301H EVO de gama superior sobre una placa cuadrada de 30 x 27 cm y entrega 100 W regulables. Solo merece la pena dar el salto al SF1000 si dispones de una mesa dedicada de al menos 70 x 70 cm, cultivas ejemplares medianos-grandes de copa ancha o necesitas mantener un invernadero interior durante las heladas para especies subtropicales como Olivo joven o Buganvilla."
+      ],
+      "callout": {
+        "label": "Ojo con el riego bajo paneles LED",
+        "text": "Al recibir luz intensa durante 12 horas seguidas, los bonsáis transpiran más rápido que en una esquina oscura, pero la ausencia de viento reduce la evaporación superficial. Comprueba siempre el sustrato a 2 cm de profundidad antes de regar."
+      }
+    },
+    {
+      "id": "instalacion-segura-en-casa",
+      "heading": "Montaje limpio en estanterías y seguridad eléctrica junto al agua.",
+      "paragraphs": [
+        "El SF300 pesa apenas 1,1 kg y apenas eleva la temperatura ambiente unos pocos grados, por lo que puedes suspenderlo con las eslingas metálicas de serie desde alcayatas atornilladas bajo una balda de madera o una estructura metálica tipo rack.",
+        "Aunque la placa cuenta con recubrimiento protector contra salpicaduras, el enchufe y el temporizador deben quedar siempre por encima o fuera de la trayectoria directa de la regadera y del pulverizador. Si giras las macetas 90 grados cada semana, lograrás que todas las caras de la copa reciban la misma densidad lumínica y evitarás que el árbol se incline hacia el centro del panel."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu espacio y número de bonsáis.",
+    "paragraphs": [
+      "Elige el Spider Farmer SF300 si tienes entre 2 y 4 bonsáis tropicales alineados en una repisa o cerca de una ventana poco luminosa. Su consumo mensual ronda los 3 a 4 euros con 12 horas diarias de uso y su formato fino se integra sin invadir el salón.",
+      "Opta por el Spider Farmer SF1000 únicamente si gestionas una mesa amplia con más de 5 árboles o necesitas el regulador de potencia para adaptar la intensidad tras trasplantes y defoliados. Y si solo cuidas un único bonsái pequeño en tu despacho, la bombilla SANSI 36W E27 sobre un flexo articulado cumple de sobra por la mitad de inversión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Spider Farmer SF300 para mantener un pino o un arce dentro de casa en invierno?",
+      "answer": "No. Los pinos, enebros, arces japoneses y olmos de hoja caduca necesitan pasar frío invernal real (latencia por debajo de 7–10 °C) para sobrevivir a medio plazo. El panel LED aporta luz, pero no sustituye el descanso térmico del exterior."
+    },
+    {
+      "question": "¿Cuánto gasta de electricidad al mes el Spider Farmer SF300?",
+      "answer": "A 33 W reales durante 12 horas diarias consume 0,396 kWh al día, es decir, unos 11,9 kWh al mes. Con una tarifa doméstica media de 0,15–0,22 €/kWh supone entre 1,80 y 2,60 euros mensuales."
+    },
+    {
+      "question": "¿El SF300 emite luz ultravioleta dañina para la vista?",
+      "answer": "No emite UV-B ni UV-C peligrosos; su espectro es blanco cálido-neutro con refuerzo rojo para plantas. Aun así, conviene colgarlo por debajo de la línea de visión directa o añadir una pequeña visera en la balda para mayor confort visual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "como-regar-un-bonsai-correctamente-guia",
+    "mito-bonsai-de-interior-luz-real-necesaria",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

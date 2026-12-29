@@ -1,0 +1,134 @@
+{
+  "id": 41,
+  "slug": "cuidados-bonsai-ficus-retusa-riego-poda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "arboles-kits-bonsai",
+  "title": "Cuidados del Bonsái Ficus Retusa: Luz, Riego, Poda y Trasplante",
+  "metaDescription": "Guía completa de cuidados del bonsái Ficus retusa: cuánta luz necesita en interior, frecuencia de riego, poda sin perder savia, abonado y trasplante.",
+  "primaryKeyword": "cuidados bonsai ficus retusa",
+  "secondaryKeywords": [
+    "cuidados bonsai ficus retusa",
+    "mistral bonsai ficus retusa",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Mistral Bonsai Ficus Retusa"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Ficha de Especie",
+    "material": "Tropical Perenne",
+    "speciesFit": "Ficus retusa / microcarpa",
+    "seasonality": "Interior luminoso o exterior cálido"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bonsái Ficus retusa es la especie más resistente para iniciarse en interiores luminosos siempre que reciba mucha luz natural junto a una ventana orientada al sur o al este, se riegue únicamente cuando la superficie del sustrato comience a secar y se mantenga lejos de radiadores o corrientes frías por debajo de 12 °C. En verano agradece salir al exterior en semisombra.",
+  "products": [
+    {
+      "name": "Mistral Bonsai Ficus Retusa Natural (Maceta Cerámica)",
+      "badge": "Ejemplar Recomendado",
+      "bestFor": "Aficionados que buscan un bonsái natural robusto, tolerante al interior luminoso y de rápida cicatrización",
+      "materialSpec": "Ficus retusa cultivado en vivero especializado",
+      "dimensionSpec": "Maceta cerámica 15–20 cm · 6–8 años aprox.",
+      "originSpec": "Vivero Mistral Bonsai (Tarragona, España)",
+      "useLevel": "Principiante a Intermedio",
+      "priceRange": "34–49 € / USD",
+      "keySpecs": ["Tronco grueso sinuoso", "Alta tolerancia ambiental", "Embalaje ventilado seguro"],
+      "pros": [
+        "Vivero español con envío rápido y árboles aclimatados al entorno doméstico.",
+        "Tolera mejor los olvidos puntuales de riego y la baja humedad de piso que la Carmona o la Serissa."
+      ],
+      "cons": [
+        "Al llegar con sustrato de vivero, conviene programar un trasplante a akadama pura la siguiente primavera."
+      ],
+      "analysis": "El Ficus retusa de Mistral Bonsai ofrece un punto de partida mucho más fiable que los ejemplares masivos de supermercado con raíces encharcadas. Su corteza grisácea y su capacidad para emitir raíces aéreas y brotes traseros desde madera vieja permiten aprender poda, alambrado y defoliado sin miedo a perder el árbol ante el primer error.",
+      "queryES": "mistral bonsai ficus retusa",
+      "queryUS": "ficus retusa bonsai tree live"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-y-ubicacion-ficus",
+      "heading": "Luz y ubicación: el mito del bonsái de salón oscuro.",
+      "paragraphs": [
+        "Aunque el Ficus retusa se comercializa habitualmente como bonsái de interior, en realidad es un árbol tropical que en la naturaleza crece a pleno sol. Dentro de casa sobrevive muy bien únicamente si se coloca a menos de un metro de una ventana luminosa (orientación sur, este u oeste) sin cortinas opacas que filtren la radiación. Si lo sitúas en el centro de una sala o sobre una estantería alejada, alargará los entrenudos buscando luz y empezará a soltar hojas verdes.",
+        "Cuando las temperaturas nocturnas mínimas superen los 15 °C en primavera y verano, sacar el Ficus al balcón o terraza en semisombra transforma por completo su vigor: engrosa el tronco, acorta el tamaño de las hojas y multiplica la brotación interna. Si lo trasladas de interior a sol directo de golpe, aclimatándolo durante una semana bajo sombra ligera evitarás quemaduras foliares."
+      ]
+    },
+    {
+      "id": "riego-y-humedad-ficus",
+      "heading": "Cómo regar un Ficus retusa y controlar la caída de hojas.",
+      "paragraphs": [
+        "El Ficus almacena agua en su tronco carnoso y sus raíces gruesas, por lo que tolera mucho mejor un ligero secado superficial que el encharcamiento crónico. Toca la tierra cada dos o tres días: cuando los primeros 2 centímetros estén secos al tacto y la maceta se sienta ligera, riega a fondo hasta que el agua salga limpia por los agujeros de drenaje.",
+        "Es normal que un Ficus pierda algunas hojas amarillas durante las dos semanas posteriores a cambiarlo de casa o al encender la calefacción en otoño. No compenses esa caída regando más de la cuenta: mientras las yemas apicales sigan firmes y verdes, el árbol simplemente está reajustando su follaje a la nueva intensidad lumínica."
+      ],
+      "table": {
+        "caption": "Calendario anual de cuidados para Ficus retusa",
+        "headers": ["Estación", "Ubicación Ideal", "Riego", "Abonado", "Trabajos Permitidos"],
+        "rows": [
+          ["Primavera", "Ventana luminosa o exterior (>15 °C)", "Cuando seque la capa superior", "Cada 15 días (orgánico o líquido)", "Trasplante, poda fuerte y alambrado"],
+          ["Verano", "Exterior en semisombra o sol suave", "Casi diario en días cálidos", "Regular hasta olas >34 °C", "Pinzado, defoliado parcial y acodos"],
+          ["Otoño", "Meter dentro antes de bajar de 12 °C", "Espaciar a cada 3–4 días", "Reducir nitrógeno, subir PK", "Limpieza de brotes cruzados"],
+          ["Invierno", "Junto a ventana sin radiador cerca", "Cada 5–7 días según sequedad", "Suspender o dosis muy baja", "Solo mantenimiento muy ligero"]
+        ]
+      }
+    },
+    {
+      "id": "poda-alambrado-latex",
+      "heading": "Poda, control del látex y alambrado sin marcar la corteza.",
+      "paragraphs": [
+        "Al cortar una rama de Ficus retusa, el árbol exuda un látex blanco espeso que sella naturalmente los tejidos. Para evitar que gotee sobre la corteza o manche las tijeras, basta pulverizar un poco de agua fría sobre la herida recién hecha: el agua coagula el látex al instante. En podas estructurales gruesas puedes aplicar pasta selladora una vez que la superficie esté seca.",
+        "Para compactar la copa, deja que cada brote alcance seis u ocho hojas y recórtalo a dos hojas. En cuanto al alambrado, utiliza alambre de aluminio anodizado en primavera o verano con precaución: la corteza del Ficus es blanda y engrosa rápido, por lo que conviene revisar las espirales cada cuatro semanas para retirar el alambre antes de que deje surcos."
+      ],
+      "callout": {
+        "label": "Raíces aéreas",
+        "text": "Si mantienes humedad ambiental alta en verano (por ejemplo cubriendo temporalmente la copa con una bolsa transparente ventilada tras un trasplante), el Ficus emitirá largas raíces aéreas desde las ramas hacia la maceta que refuerzan el aspecto de árbol tropical centenario."
+      }
+    },
+    {
+      "id": "trasplante-y-sustrato",
+      "heading": "Trasplante y sustrato ideal para evitar pudrición radicular.",
+      "paragraphs": [
+        "El Ficus retusa se trasplanta cada dos o tres años en el momento más cálido del final de la primavera o inicio del verano, nunca en pleno invierno frío. Al sacar el árbol de la maceta, retira la tierra compacta vieja con un palillo o rastrillo suave, recorta alrededor de un tercio de las raíces largas manteniendo las raicillas finas fibrosas y fija firmemente el tronco con alambre de anclaje.",
+        "Funciona de maravilla en una mezcla muy aireada de 70 % akadama de grano medio (3–5 mm) y 30 % pómice o grava volcánica. Si vives en un piso muy seco y tiendes a espaciar riegos, añadir un 10 % de fibra de coco o mantillo cribado ayuda a mantener una reserva moderada de humedad."
+      ],
+      "bullets": [
+        "Aléjalo de la corriente directa de aparatos de aire acondicionado y encima de radiadores.",
+        "Vigila el envés de las hojas en invierno seco por si aparece cochinilla algodonosa o araña roja.",
+        "Gira la maceta un cuarto de vuelta cada semana junto a la ventana para que la copa crezca simétrica hacia la luz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se le caen las hojas verdes a mi Ficus retusa?",
+      "answer": "Casi siempre ocurre por falta de luz al colocarlo lejos de la ventana, por cambios bruscos de temperatura al moverlo de habitación o por exceso de riego mantenido en un sustrato apelmazado sin drenaje."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo abonar mi Ficus?",
+      "answer": "Desde primavera hasta principios de otoño, cada 15 días con abono líquido específico para bonsái o cada 4–6 semanas con pellets orgánicos de liberación lenta sobre el sustrato."
+    },
+    {
+      "question": "¿Puedo poner un Ficus retusa en exterior todo el año?",
+      "answer": "Solo en zonas libres de heladas donde las mínimas invernales no bajen de 8–10 °C (como costa mediterránea cálida, Canarias o zonas tropicales). En climas con invierno frío debe pasar la estación fría en interior luminoso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-arboles-bonsai-naturales-amazon",
+    "mejores-kits-cultivo-bonsai-principiantes",
+    "mistral-bonsai-ficus-retusa-analisis-opiniones",
+    "lego-icons-bonsai-10281-analisis-opiniones",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}

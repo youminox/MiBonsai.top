@@ -1,0 +1,136 @@
+{
+  "id": 171,
+  "slug": "calidad-agua-riego-bonsai-cal-cloro-ph",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "riego-iluminacion-clima-bonsai",
+  "title": "Agua del Grifo con Cal y Cloro en Bonsáis: Cómo Medir pH y Corregirlo",
+  "metaDescription": "Guía práctica en español sobre que agua usar para regar bonsai cal: pasos claros, calendario, errores frecuentes y equipo recomendado en Amazon para tus bonsá",
+  "primaryKeyword": "que agua usar para regar bonsai cal",
+  "secondaryKeywords": [
+    "que agua usar para regar bonsai cal",
+    "medidor digital ph y humedad",
+    "cuidados bonsai espanol",
+    "guia bonsai"
+  ],
+  "amazonBrandsModels": [
+    "Medidor Digital pH y Humedad"
+  ],
+  "bonsaiSpecBadge": {
+    "category": "Calidad del Agua",
+    "material": "pH óptimo 6,0–6,8 (Acidófilas 5,5)",
+    "speciesFit": "Todas las especies (crítico en Azalea y Arce)",
+    "seasonality": "Control todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua del grifo con exceso de cal (pH > 7,5 y alta dureza) eleva progresivamente el pH del sustrato y bloquea la absorción de hierro y manganeso, provocando clorosis férrica en arces japoneses, azaleas y camelias. Mientras el cloro libre se elimina dejando reposar el agua 24 horas en un cubo abierto, la cal no se evapora: requiere agua de lluvia, ósmosis inversa o acidificación controlada tras medir el pH real.",
+  "products": [
+    {
+      "name": "Medidor Digital de pH para Agua y Sustrato (con Compensación Automática)",
+      "badge": "Control Preciso del Agua",
+      "bestFor": "Conocer el pH exacto de tu agua del grifo antes de regar especies sensibles como Azaleas o Arces",
+      "materialSpec": "Sonda electrónica de vidrio + pantalla LCD",
+      "dimensionSpec": "Rango 0,0–14,0 pH · Precisión ±0,05 pH",
+      "originSpec": "Uso en jardinería e hidroponía",
+      "useLevel": "Todos los niveles",
+      "priceRange": "12–25 € / USD",
+      "keySpecs": [
+        "Lectura instantánea en 5 segundos",
+        "Incluye sobres de calibración pH 4.01 y 6.86",
+        "Tamaño bolsillo para tener junto al cubo de riego"
+      ],
+      "pros": [
+        "Evita adivinar a ciegas si el agua de tu ciudad está alcalinizando tus macetas.",
+        "Permite ajustar exactamente a pH 5,5–6,0 cuando acidificas agua para azaleas."
+      ],
+      "cons": [
+        "Las sondas de pincho barato para tierra suelen fallar en akadama seca; para medir pH fiable usa siempre un medidor digital de líquido."
+      ],
+      "analysis": "En ciudades con agua muy dura como Valencia, Madrid sur, Monterrey o Lima, regar a ciegas puede arruinar una azalea o un arce en una sola temporada. Un medidor digital de pH económico te permite comprobar en cinco segundos tanto el agua de tu grifo como el agua que escurre por el drenaje de la maceta.",
+      "queryES": "medidor digital ph agua riego plantas",
+      "queryUS": "digital ph meter water bonsai"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cal-vs-cloro-que-danan-realmente",
+      "heading": "Cloro vs cal (carbonatos): por qué reposar el agua 24 horas no basta en zonas duras.",
+      "paragraphs": [
+        "Es muy común escuchar que basta con llenar la regadera la noche anterior para arreglar el agua del grifo. Ese truco solo sirve para disipar el cloro libre gaseoso (y no siempre elimina las cloraminas modernas que añaden algunas compañías municipales). Aunque el cloro en dosis altas puede afectar ligeramente a las micorrizas beneficiosas de los pinos, rara vez mata un bonsái por sí solo.",
+        "El verdadero problema crónico es la cal (carbonato de calcio y magnesio disueltos). Al regar y evaporarse el agua cada día, la cal no se evapora: se queda precipitada en la akadama formando una costra blanca alrededor del cuello del tronco y subiendo el pH del cepellón por encima de 7,5–8,0."
+      ]
+    },
+    {
+      "id": "especies-sensibles-y-tolerantes",
+      "heading": "Qué bonsáis sufren más la cal y cuáles la toleran sin problemas.",
+      "paragraphs": [
+        "No todas las especies reaccionan igual ante un agua calcárea. Los árboles mediterráneos como el Olivo, el Granado, el Romero o el Algarrobo están adaptados evolutivamente a suelos calizos y toleran aguas duras sin apenas síntomas. En cambio, las especies japonesas de bosque húmedo bloquean el hierro en cuanto sube el pH, mostrando hojas jóvenes amarillas con los nervios verdes muy marcados."
+      ],
+      "table": {
+        "caption": "Sensibilidad al agua caliza y pH objetivo por grupo de bonsái",
+        "headers": ["Grupo de Especies", "Sensibilidad a la Cal", "pH Objetivo del Agua", "Solución Recomendada"],
+        "rows": [
+          ["Azalea Satsuki, Camelia, Gardenia", "Extrema (mueren con cal)", "5,0 – 5,8", "100 % lluvia, ósmosis o agua destilada"],
+          ["Arces Japoneses, Hayas, Carpes", "Alta (queman puntas y clorosis)", "6,0 – 6,5", "Mezcla 50 % ósmosis/lluvia + 50 % grifo"],
+          ["Pinos y Enebros", "Media (toleran cal moderada)", "6,0 – 6,8", "Reposar 24 h; vigilar costra blanca en nebari"],
+          ["Olivo, Ficus, Olmo Chino", "Baja (muy tolerantes)", "6,5 – 7,5", "Agua de grifo reposada 24 h es suficiente"]
+        ]
+      }
+    },
+    {
+      "id": "como-corregir-el-agua-en-casa",
+      "heading": "4 métodos reales para mejorar la calidad del agua sin gastar una fortuna.",
+      "paragraphs": [
+        "La mejor agua del mundo para tus bonsáis cae gratis del cielo: el agua de lluvia recogida en cubos limpios tiene pH neutro-ligeramente ácido (~6,2), cero cal y algo de nitrógeno atmosférico. Si llueve poco en tu región, la solución más cómoda y constante es instalar un pequeño equipo doméstico de ósmosis inversa o aprovechar el agua condensada de la secadora o aire acondicionado (filtrada y sin aditivos perfumados) mezclada con un 20 % de agua de grifo para que no carezca totalmente de minerales.",
+        "Si necesitas corregir urgentemente un depósito de agua dura sin ósmosis, puedes añadir unas gotas de acidificante agrícola (ácido cítrico o ácido fosfórico específico) midiendo con el medidor digital de pH hasta situarla en 6,0. Evita abusar del vinagre doméstico a ojo porque desestabiliza la microflora del sustrato."
+      ],
+      "callout": {
+        "label": "Precaución con descalcificadores domésticos de sal",
+        "text": "Si tu vivienda tiene un descalcificador central que intercambia calcio por sodio (sal), NUNCA uses esa agua para regar bonsáis. Aunque parezca blanda, contiene sodio disuelto que intoxica y quema las raíces rápidamente."
+      }
+    },
+    {
+      "id": "como-eliminar-costra-blanca-y-clorosis",
+      "heading": "Cómo limpiar la cal acumulada en el tronco y tratar la clorosis férrica.",
+      "paragraphs": [
+        "Cuando ya ha aparecido una banda blanca calcárea en la base del tronco o en el borde de la maceta cerámica, nunca la raspes con cuchillas metálicas que dañan la corteza viva. Humedece un cepillo de dientes suave en agua blanda con unas gotas de zumo de limón diluido y frota con suavidad, enjuagando inmediatamente con agua limpia."
+      ],
+      "bullets": [
+        "Si un arce o azalea ya muestra hojas amarillas con nervios verdes, aplica quelato de hierro (EDDHA o EDTA) diluido en el riego para desbloquear la clorofila.",
+        "Aplica el método de riego de doble pasada abundante para arrastrar sales acumuladas hacia el fondo en lugar de concentrarlas en la superficie.",
+        "Limpia los microagujeros de la roseta de tu regadera sumergiéndola una hora en vinagre blanco cada seis meses si notas chorros desviados por la cal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el agua filtrada con jarra tipo Brita para regar bonsáis?",
+      "answer": "Ayuda a reducir parte de la dureza temporal y el cloro, por lo que es útil si solo tienes 1 o 2 bonsáis pequeños de interior o un arce. Para colecciones medianas resulta más práctico recoger lluvia o usar ósmosis."
+    },
+    {
+      "question": "¿Puedo regar mis bonsáis solo con agua destilada o de ósmosis pura?",
+      "answer": "Sí en especies acidófilas como la Azalea si abonas con regularidad. En el resto de especies conviene mezclar un 80 % de agua de ósmosis con un 20 % de agua de grifo reposada para mantener un aporte mínimo natural de calcio y magnesio."
+    },
+    {
+      "question": "¿El agua mineral embotellada sirve para bonsáis?",
+      "answer": "Sí, eligiendo marcas de mineralización muy débil (residuo seco inferior a 50 mg/L), aunque económicamente solo tiene sentido en emergencias o con 1 o 2 árboles pequeños."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-regaderas-cuello-largo-bonsai-amazon",
+    "mejores-lamparas-led-cultivo-bonsai-interior",
+    "gardena-kit-riego-automatico-vacaciones-bonsai",
+    "sansi-bombilla-led-cultivo-36w-bonsai-interior",
+    "mejores-herramientas-bonsai-calidad-precio"
+  ]
+}
