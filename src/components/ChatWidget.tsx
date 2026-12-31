@@ -2,10 +2,35 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import { formatAmazonFetchedAt } from "@/lib/amazon-creators-client";
+
+export interface ChatRecommendedProduct {
+  title: string;
+  badge?: string | null;
+  reason?: string | null;
+  asin?: string | null;
+  url: string;
+  image_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean | null;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+  live?: boolean;
+  region?: AmazonRegion;
+  store?: string;
+}
 
 interface ChatMessage {
   role: "user" | "assistant";
   content: string;
+  recommended_products?: ChatRecommendedProduct[];
 }
 
 const DEFAULT_WELCOME =
@@ -17,6 +42,125 @@ const INITIAL_SUGGESTIONS = [
   "¿Por qué se le caen las hojas amarillas a mi bonsái de interior?",
 ];
 
+function ChatProductMiniCard({
+  prod,
+  region,
+}: {
+  prod: ChatRecommendedProduct;
+  region: AmazonRegion;
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  const isEsLive = Boolean(
+    region === "ES" &&
+      prod.region !== "US" &&
+      prod.live === true &&
+      prod.price_display
+  );
+  const showStrikethrough = Boolean(
+    isEsLive &&
+      prod.list_price_display &&
+      prod.list_price_display !== prod.price_display
+  );
+  const showSavings = Boolean(
+    isEsLive &&
+      typeof prod.savings_percentage === "number" &&
+      prod.savings_percentage > 0
+  );
+  const fetchedLabel = isEsLive ? formatAmazonFetchedAt(prod.fetched_at) : "";
+  const storeTag = prod.store || (region === "ES" ? "Amazon.es" : "Amazon.com");
+
+  return (
+    <div className="rounded-2xl border border-[#100d0c]/12 bg-white p-3 shadow-xs">
+      <div className="flex items-start gap-2.5">
+        {prod.image_url && !imgFailed && (
+          <a
+            href={prod.url}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-[#100d0c]/10 bg-white p-1"
+          >
+            <img
+              src={prod.image_url}
+              alt={prod.title}
+              loading="lazy"
+              onError={() => setImgFailed(true)}
+              className="h-full w-full object-contain"
+            />
+          </a>
+        )}
+
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-1">
+            {prod.badge && (
+              <span className="inline-flex rounded-full bg-[#c8101a]/12 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-[#c8101a]">
+                {prod.badge}
+              </span>
+            )}
+            {isEsLive && prod.in_stock && !prod.is_out_of_stock && (
+              <span className="inline-flex rounded-full bg-emerald-100 px-1.5 py-0.5 font-mono text-[9px] font-bold text-emerald-800">
+                ✓ En stock
+              </span>
+            )}
+            {region === "ES" && prod.live && prod.is_out_of_stock && (
+              <span className="inline-flex rounded-full bg-amber-100 px-1.5 py-0.5 font-mono text-[9px] font-bold text-amber-900">
+                ⚠ Sin stock
+              </span>
+            )}
+          </div>
+
+          <p className="mt-1 line-clamp-2 text-xs font-black leading-snug text-[#100d0c]">
+            {prod.title}
+          </p>
+
+          {prod.reason && (
+            <p className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-[#100d0c]/70">
+              {prod.reason}
+            </p>
+          )}
+
+          {isEsLive && (
+            <div className="mt-1.5 flex flex-wrap items-baseline gap-1.5">
+              <span className="font-mono text-sm font-black text-[#100d0c]">
+                {prod.price_display}
+              </span>
+              {showStrikethrough && (
+                <span className="font-mono text-[11px] text-[#100d0c]/45 line-through">
+                  {prod.list_price_display}
+                </span>
+              )}
+              {showSavings && (
+                <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+                  -{prod.savings_percentage}%
+                </span>
+              )}
+            </div>
+          )}
+
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+            <a
+              href={prod.url}
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#c8101a] px-3 py-1.5 text-[11px] font-black text-white transition-colors hover:bg-[#a90c15]"
+            >
+              <span>{isEsLive ? "Ver oferta" : "Ver en Amazon"}</span>
+              <span className="rounded-full bg-black/20 px-1.5 py-0.5 text-[9px] font-semibold">
+                {storeTag}
+              </span>
+            </a>
+            {fetchedLabel && (
+              <span className="font-mono text-[9px] text-[#100d0c]/50">
+                Act. {fetchedLabel}
+              </span>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([
@@ -27,9 +171,19 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState<string>("mibonsai-visitor");
+  const [region, setRegion] = useState<AmazonRegion>("ES");
   const bottomRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") {
+        setRegion(custom.detail);
+      }
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+
     try {
       let vid = localStorage.getItem("mibonsai_visitor_id");
       if (!vid) {
@@ -58,7 +212,10 @@ export default function ChatWidget() {
       if (custom?.detail?.prompt) setInput(custom.detail.prompt);
     };
     window.addEventListener(OPEN_CHAT_EVENT, onOpenEvent);
-    return () => window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+    return () => {
+      window.removeEventListener(REGION_EVENT, onRegion);
+      window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+    };
   }, []);
 
   useEffect(() => {
@@ -73,6 +230,9 @@ export default function ChatWidget() {
     setInput("");
     setLoading(true);
 
+    const activeRegion = detectUserAmazonRegion();
+    setRegion(activeRegion);
+
     try {
       const res = await fetch(CHAT_ENDPOINT, {
         method: "POST",
@@ -82,6 +242,7 @@ export default function ChatWidget() {
           visitor_id: visitorId,
           session_id: sessionId,
           page_url: window.location.href,
+          region: activeRegion,
           message: clean,
         }),
       });
@@ -95,8 +256,21 @@ export default function ChatWidget() {
             // ignore
           }
         }
-        setMessages((prev) => [...prev, { role: "assistant", content: data.reply }]);
-        if (Array.isArray(data.suggested_options) && data.suggested_options.length > 0) {
+        const recs = Array.isArray(data.recommended_products)
+          ? (data.recommended_products as ChatRecommendedProduct[])
+          : [];
+        setMessages((prev) => [
+          ...prev,
+          {
+            role: "assistant",
+            content: data.reply,
+            recommended_products: recs,
+          },
+        ]);
+        if (
+          Array.isArray(data.suggested_options) &&
+          data.suggested_options.length > 0
+        ) {
           setSuggestions(data.suggested_options);
         }
       } else {
@@ -141,14 +315,15 @@ export default function ChatWidget() {
           <span>Asesor MiBonsai IA</span>
         </button>
       ) : (
-        <div className="flex h-[520px] w-[min(92vw,390px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl">
+        <div className="flex h-[540px] w-[min(92vw,405px)] flex-col overflow-hidden rounded-[1.75rem] border border-[#100d0c]/20 bg-[#ece0d8] shadow-2xl">
           <div className="flex items-center justify-between bg-[#100d0c] px-5 py-4 text-[#ece0d8]">
             <div>
               <p className="text-sm font-black tracking-tight text-white">
                 Asesor Bonsái · MiBonsai.top
               </p>
               <p className="text-[11px] text-[#ece0d8]/70">
-                Poda, trasplante, sustratos y herramientas · Amazon ES/US
+                Poda, trasplante, sustratos y herramientas ·{" "}
+                {region === "ES" ? "Amazon.es" : "Amazon.com"}
               </p>
             </div>
             <button
@@ -163,19 +338,38 @@ export default function ChatWidget() {
 
           <div className="flex-1 space-y-3 overflow-y-auto p-4 text-sm">
             {messages.map((m, idx) => (
-              <div
-                key={idx}
-                className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
-              >
+              <div key={idx} className="space-y-2">
                 <div
-                  className={`max-w-[85%] rounded-2xl px-4 py-2.5 leading-relaxed whitespace-pre-wrap ${
-                    m.role === "user"
-                      ? "bg-[#c8101a] text-white"
-                      : "border border-[#100d0c]/10 bg-white text-[#100d0c]"
-                  }`}
+                  className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
                 >
-                  {m.content}
+                  <div
+                    className={`max-w-[88%] rounded-2xl px-4 py-2.5 leading-relaxed whitespace-pre-wrap ${
+                      m.role === "user"
+                        ? "bg-[#c8101a] text-white"
+                        : "border border-[#100d0c]/10 bg-white text-[#100d0c]"
+                    }`}
+                  >
+                    {m.content}
+                  </div>
                 </div>
+
+                {m.role === "assistant" &&
+                  m.recommended_products &&
+                  m.recommended_products.length > 0 && (
+                    <div className="max-w-[92%] space-y-2 pl-1">
+                      <p className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#100d0c]/60">
+                        Productos recomendados en{" "}
+                        {region === "ES" ? "Amazon.es" : "Amazon.com"}
+                      </p>
+                      {m.recommended_products.map((prod, pIdx) => (
+                        <ChatProductMiniCard
+                          key={`${prod.asin || prod.title}-${pIdx}`}
+                          prod={prod}
+                          region={region}
+                        />
+                      ))}
+                    </div>
+                  )}
               </div>
             ))}
             {loading && (

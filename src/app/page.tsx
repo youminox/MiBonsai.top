@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelBonsaiScrollFilm from "@/components/home/RavelBonsaiScrollFilm";
 import RavelBonsaiShowcaseSection from "@/components/home/RavelBonsaiShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import BonsaiCareCalendar from "@/components/BonsaiCareCalendar";
 import BonsaiPotSubstrateSelector from "@/components/BonsaiPotSubstrateSelector";
 
@@ -103,6 +104,9 @@ export default function HomePage() {
 
       {/* 4. Interactive Tool #2: Pot & Substrate Formula Selector */}
       <BonsaiPotSubstrateSelector />
+
+      {/* 4.5. Live Amazon ES/US Flagship Bonsai Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 5. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

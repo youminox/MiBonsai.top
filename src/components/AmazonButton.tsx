@@ -12,6 +12,8 @@ import {
 interface AmazonButtonProps extends AmazonLinkInput {
   label?: string;
   className?: string;
+  hrefOverride?: string | null;
+  storeLabel?: string;
 }
 
 export default function AmazonButton({
@@ -21,6 +23,8 @@ export default function AmazonButton({
   asinUS,
   label = "Ver precio en Amazon",
   className = "",
+  hrefOverride,
+  storeLabel,
 }: AmazonButtonProps) {
   const [region, setRegion] = useState<AmazonRegion>("ES");
 
@@ -36,14 +40,17 @@ export default function AmazonButton({
     return () => window.removeEventListener(REGION_EVENT, onRegion);
   }, []);
 
-  const href = buildAmazonAffiliateUrl({ queryES, queryUS, asinES, asinUS }, region);
-  const storeTag = region === "ES" ? "Amazon.es" : "Amazon.com";
+  const href =
+    hrefOverride ||
+    buildAmazonAffiliateUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const storeTag =
+    storeLabel || (region === "ES" ? "Amazon.es" : "Amazon.com");
 
   return (
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored"
+      rel="nofollow sponsored noopener noreferrer"
       className={
         className ||
         "inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#c8101a] px-6 py-2.5 text-sm font-black tracking-tight text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#a90c15] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c8101a] focus-visible:ring-offset-2"
