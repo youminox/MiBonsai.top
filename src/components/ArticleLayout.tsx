@@ -175,7 +175,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
           {hasPhoto && article.image ? (
             <header className="mt-6 overflow-hidden rounded-[2rem] border border-[#100d0c]/15 bg-[#100d0c] text-[#ece0d8] shadow-xl">
               <div className="grid items-center gap-0 lg:grid-cols-12">
-                <div className="space-y-4 p-7 sm:p-10 lg:col-span-7">
+                <div className="min-w-0 space-y-4 p-7 sm:p-10 lg:col-span-7">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex rounded-full bg-[#c8101a] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
                       {article.transactionalSubtype
@@ -214,7 +214,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
                   </div>
                 </div>
 
-                <div className="relative h-full min-h-[260px] bg-[#1d1715] lg:col-span-5">
+                <div className="min-w-0 relative h-full min-h-[260px] bg-[#1d1715] lg:col-span-5">
                   <img
                     src={article.image}
                     alt={article.imageAlt || article.title}
